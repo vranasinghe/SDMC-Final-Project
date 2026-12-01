@@ -1,10 +1,15 @@
 <!--@page {
   "nav": "home",
-  "preloadImage": "assets/images/slider/hero-bg2.jpg",
   "bodyClass": "sdmc-home"
 } -->
 	<!-- 01 · Hero (template: slider-area slider2) -->
 	<section class="slider-area slider2 sdmc-hero d-flex align-items-center" aria-labelledby="hero-title">
+		{{#each photoSlots.hero}}
+		<picture class="sdmc-hero-photo">
+			<source media="(max-width: 991.98px)" srcset="{{ root }}{{ mobile.path }}" width="{{ mobile.width }}" height="{{ mobile.height }}">
+			<img src="{{ root }}{{ src }}" srcset="{{#each sources}}{{ root }}{{ path }} {{ width }}w{{#unless @last}}, {{/unless}}{{/each}}" sizes="100vw" alt="{{ alt }}" width="{{ width }}" height="{{ height }}" fetchpriority="high" decoding="async">
+		</picture>
+		{{/each}}
 		<div class="container">
 			<div class="row align-items-center">
 				<div class="col-lg-7">
@@ -36,25 +41,17 @@
 		<div class="container">
 			<h2 class="sdmc-visually-hidden">Core expertise</h2>
 			<div class="row feature-bg">
-				{{#each home.expertise}}
+				{{#each expertiseCards}}
 				<div class="col-lg-4 col-md-6">
-					<div class="single-feature-box{{#unless @first}} uppp-1{{/unless}} wow fadeInUp" data-wow-delay="0.{{ @number }}s">
+					<a class="single-feature-box sdmc-expertise-card{{#unless @first}} uppp-1{{/unless}} wow fadeInUp" data-wow-delay="0.{{ @number }}s" href="{{ root }}{{ href }}" aria-label="Explore {{ title }} services">
+						<div class="sdmc-expertise-photo" aria-hidden="true">{{#each photo}}{{> photograph }}{{/each}}</div>
 						<div class="feature-box-inner">
 							<div class="feature-icon1 sdmc-icon-badge"><i class="bi {{ icon }}" aria-hidden="true"></i></div>
 							<div class="feature-title"><h3>{{ title }}</h3></div>
 							<div class="feature-text"><p>{{ text }}</p></div>
 							<div class="feature-bar"></div>
 						</div>
-						<div class="consen-feature-back">
-							<div class="feature-back-title" aria-hidden="true">
-								<span class="sdmc-feature-back__label">{{ backLabel }}</span>
-								<span class="sdmc-feature-back__title">{{ title }}</span>
-							</div>
-							<div class="feature-back-icon">
-								<a href="{{ root }}{{ href }}" aria-label="Explore {{ title }} services">+</a>
-							</div>
-						</div>
-					</div>
+					</a>
 				</div>
 				{{/each}}
 				<div class="feature-shape bounce-animate2" aria-hidden="true">
@@ -69,12 +66,12 @@
 		<div class="container">
 			<div class="row align-items-center">
 				<div class="col-lg-6 col-md-12">
-					<div class="dreamit-about-thumb mr-lg-4 wow fadeInLeft" data-wow-delay="0.3s" aria-hidden="true">
-						<img src="{{ root }}assets/images/about/about-2.png" alt="" width="585" height="531" loading="lazy">
-						<div class="about-shape-thumb1 bounce-animate2">
+					<div class="dreamit-about-thumb mr-lg-4 wow fadeInLeft" data-wow-delay="0.3s">
+						{{#if photoSlots.about}}{{#each photoSlots.about}}{{> photograph }}{{/each}}{{else}}<img src="{{ root }}assets/images/about/about-2.png" alt="" width="585" height="531" loading="lazy">{{/if}}
+						<div class="about-shape-thumb1 bounce-animate2" aria-hidden="true">
 							<img src="{{ root }}assets/images/about/about-badge.svg" alt="" width="499" height="254" loading="lazy">
 						</div>
-						<div class="about-shape-thumb3 bounce-animate4">
+						<div class="about-shape-thumb3 bounce-animate4" aria-hidden="true">
 							<img src="{{ root }}assets/images/about/about-shape4.png" alt="" width="101" height="100" loading="lazy">
 						</div>
 					</div>
@@ -123,6 +120,7 @@
 				<div class="col-lg-4 col-md-6">
 					<article class="dreamit-service-box sdmc-service-card wow fadeInUp" data-wow-delay="0.{{ @number }}s">
 						<div class="service-box-inner">
+							{{#each photo}}{{> photograph }}{{/each}}
 							<div class="em-service-icon1 sdmc-icon-badge"><i class="bi {{ icon }}" aria-hidden="true"></i></div>
 							<div class="em-service-title"><h3>{{ title }}</h3></div>
 							<div class="service-bar"></div>
@@ -168,9 +166,9 @@
 					</div>
 				</div>
 				<div class="col-lg-6 col-md-12 wow fadeInRight" data-wow-delay="0.3s">
-					<div class="why-choose-us-thumb" aria-hidden="true">
-						<img src="{{ root }}assets/images/resource/why-choose.png" alt="" width="570" height="605" loading="lazy">
-						<div class="why-choose-us-image">
+					<div class="why-choose-us-thumb">
+						{{#if photoSlots.why}}{{#each photoSlots.why}}{{> photograph }}{{/each}}{{else}}<img src="{{ root }}assets/images/resource/why-choose.png" alt="" width="570" height="605" loading="lazy">{{/if}}
+						<div class="why-choose-us-image" aria-hidden="true">
 							<div class="why-choose-us-shape-thumb bounce-animate"><img src="{{ root }}assets/images/resource/all-shape2.png" alt="" width="111" height="111" loading="lazy"></div>
 							<div class="why-choose-us-shape-thumb3 bounce-animate2"><img src="{{ root }}assets/images/resource/case-shape2.png" alt="" width="476" height="213" loading="lazy"></div>
 							<div class="why-choose-us-shape-thumb4"><img src="{{ root }}assets/images/about/about-shape4.png" alt="" width="101" height="100" loading="lazy"></div>
@@ -225,6 +223,7 @@
 					<div class="port-shape-thumb2 bounce-animate2"><img src="{{ root }}assets/images/resource/all-shape6.png" alt="" width="133" height="283" loading="lazy"></div>
 				</div>
 			</div>
+			<div class="sdmc-section-photo">{{#each photoSlots.industries}}{{> photograph }}{{/each}}</div>
 			<div class="row g-4">
 				{{#each industryList}}
 				<div class="col-lg-4 col-md-6">
@@ -270,6 +269,7 @@
 		</div>
 		<div class="process-extra-area style-two">
 			<div class="container">
+				<div class="sdmc-section-photo">{{#each photoSlots.process}}{{> photograph }}{{/each}}</div>
 				<ol class="row justify-content-center process-bg sdmc-steps">
 					{{#each home.process.steps}}
 					<li class="col-lg-4 col-sm-6">
@@ -330,6 +330,7 @@
 							<h2 id="faq-title">{{ home.faq.headingLead }} <span>{{ home.faq.headingHighlight }}</span></h2>
 						</div>
 						{{> faq-list }}
+						<div class="sdmc-faq-photo">{{#each photoSlots.faq}}{{> photograph }}{{/each}}</div>
 					</div>
 				</div>
 				<div class="col-lg-6">

@@ -1,0 +1,114 @@
+{
+  "results": [
+    {
+      "width": 375,
+      "card": "tax-compliance",
+      "photo": "assets/images/sdmc/expertise/expertise-tax-compliance-768.webp",
+      "href": "services.html#tax",
+      "hover": true,
+      "keyboard": true,
+      "stableDimensions": true
+    },
+    {
+      "width": 375,
+      "card": "accounting-finance",
+      "photo": "assets/images/sdmc/expertise/expertise-accounting-finance-768.webp",
+      "href": "services.html#accounting",
+      "hover": true,
+      "keyboard": true,
+      "stableDimensions": true
+    },
+    {
+      "width": 375,
+      "card": "business-corporate",
+      "photo": "assets/images/sdmc/expertise/expertise-business-corporate-768.webp",
+      "href": "services.html#consulting",
+      "hover": true,
+      "keyboard": true,
+      "stableDimensions": true
+    },
+    {
+      "width": 768,
+      "card": "tax-compliance",
+      "photo": "assets/images/sdmc/expertise/expertise-tax-compliance-768.webp",
+      "href": "services.html#tax",
+      "hover": true,
+      "keyboard": true,
+      "stableDimensions": true
+    },
+    {
+      "width": 768,
+      "card": "accounting-finance",
+      "photo": "assets/images/sdmc/expertise/expertise-accounting-finance-768.webp",
+      "href": "services.html#accounting",
+      "hover": true,
+      "keyboard": true,
+      "stableDimensions": true
+    },
+    {
+      "width": 768,
+      "card": "business-corporate",
+      "photo": "assets/images/sdmc/expertise/expertise-business-corporate-768.webp",
+      "href": "services.html#consulting",
+      "hover": true,
+      "keyboard": true,
+      "stableDimensions": true
+    },
+    {
+      "width": 1024,
+      "card": "tax-compliance",
+      "photo": "assets/images/sdmc/expertise/expertise-tax-compliance-768.webp",
+      "href": "services.html#tax",
+      "hover": true,
+      "keyboard": true,
+      "stableDimensions": true
+    },
+    {
+      "width": 1024,
+      "card": "accounting-finance",
+      "photo": "assets/images/sdmc/expertise/expertise-accounting-finance-768.webp",
+      "href": "services.html#accounting",
+      "hover": true,
+      "keyboard": true,
+      "stableDimensions": true
+    },
+    {
+      "width": 1024,
+      "card": "business-corporate",
+      "photo": "assets/images/sdmc/expertise/expertise-business-corporate-768.webp",
+      "href": "services.html#consulting",
+      "hover": true,
+      "keyboard": true,
+      "stableDimensions": true
+    },
+    {
+      "width": 1440,
+      "card": "tax-compliance",
+      "photo": "assets/images/sdmc/expertise/expertise-tax-compliance-768.webp",
+      "href": "services.html#tax",
+      "hover": true,
+      "keyboard": true,
+      "stableDimensions": true
+    },
+    {
+      "width": 1440,
+      "card": "accounting-finance",
+      "photo": "assets/images/sdmc/expertise/expertise-accounting-finance-768.webp",
+      "href": "services.html#accounting",
+      "hover": true,
+      "keyboard": true,
+      "stableDimensions": true
+    },
+    {
+      "width": 1440,
+      "card": "business-corporate",
+      "photo": "assets/images/sdmc/expertise/expertise-business-corporate-768.webp",
+      "href": "services.html#consulting",
+      "hover": true,
+      "keyboard": true,
+      "stableDimensions": true
+    }
+  ],
+  "normalMotionHover": true,
+  "failures": []
+}

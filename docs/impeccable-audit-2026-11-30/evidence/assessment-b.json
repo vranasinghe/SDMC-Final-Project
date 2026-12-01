@@ -1,0 +1,743 @@
+{
+  "target": "sdmc/src/pages/index.html",
+  "slug": "sdmc-src-pages-index-html",
+  "method": "isolated Assessment B; no Assessment A or previous critique read",
+  "detector": {
+    "sourcePages": {
+      "count": 0,
+      "exit": 0,
+      "files": 12
+    },
+    "partials": {
+      "count": 0,
+      "exit": 0,
+      "limitation": "unresolved {{ root }} stylesheet references; warnings preserved"
+    },
+    "dist": {
+      "count": 119,
+      "exit": 2,
+      "rules": {
+        "border-accent-on-rounded": {
+          "count": 2,
+          "locations": [
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\assets\\css\\sdmc-sections.css",
+              "line": 383,
+              "snippet": "border-top: 4px solid"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\assets\\css\\sdmc-sections.css",
+              "line": 406,
+              "snippet": "border-top: 4px solid"
+            }
+          ]
+        },
+        "bounce-easing": {
+          "count": 19,
+          "locations": [
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\assets\\css\\consen-base.css",
+              "line": 1948,
+              "snippet": "animation: moveLeftBounce"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\assets\\css\\consen-base.css",
+              "line": 1957,
+              "snippet": "animation: moveLeftBounce"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\assets\\css\\consen-base.css",
+              "line": 2017,
+              "snippet": "animation: moveLeftBounce"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\assets\\css\\consen-base.css",
+              "line": 2610,
+              "snippet": "animation: moveLeftBounce"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\assets\\css\\consen-base.css",
+              "line": 3914,
+              "snippet": "animation: moveLeftBounce"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\assets\\css\\consen-base.css",
+              "line": 4360,
+              "snippet": "animation: moveLeftBounce"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\assets\\css\\consen-base.css",
+              "line": 4630,
+              "snippet": "animation: moveLeftBounce"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\assets\\css\\consen-base.css",
+              "line": 5964,
+              "snippet": "animation: moveLeftBounce"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\assets\\css\\consen-base.css",
+              "line": 6160,
+              "snippet": "animation: moveLeftBounce"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\assets\\css\\consen-base.css",
+              "line": 6261,
+              "snippet": "animation: moveLeftBounces-two"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\assets\\css\\consen-base.css",
+              "line": 6315,
+              "snippet": "animation: moveLeftBounces-one"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\assets\\css\\consen-base.css",
+              "line": 6365,
+              "snippet": "animation: moveLeftBounces-one"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\assets\\css\\consen-base.css",
+              "line": 6398,
+              "snippet": "animation: moveLeftBounces-one"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\index.html",
+              "line": 0,
+              "snippet": "animation: moveLeftBounce"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\index.html",
+              "line": 0,
+              "snippet": "animation: moveLeftBounce"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\index.html",
+              "line": 0,
+              "snippet": "animation: moveLeftBounce"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\index.html",
+              "line": 0,
+              "snippet": "animation: moveLeftBounce"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\index.html",
+              "line": 0,
+              "snippet": "animation: moveLeftBounce"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\index.html",
+              "line": 0,
+              "snippet": "animation: moveLeftBounce"
+            }
+          ]
+        },
+        "cramped-padding": {
+          "count": 2,
+          "locations": [
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\index.html",
+              "line": 0,
+              "snippet": "<div> \"contact-form-title\": children flush against bg on right/left (no inset)"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\index.html",
+              "line": 0,
+              "snippet": "<section> \"blog-area\": children flush against bg on bottom (no inset)"
+            }
+          ]
+        },
+        "dark-glow": {
+          "count": 21,
+          "locations": [
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\404.html",
+              "line": 0,
+              "snippet": "Zero-offset box-shadow glow (#1769c2)"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\about.html",
+              "line": 0,
+              "snippet": "Zero-offset box-shadow glow (#1769c2)"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\consultation.html",
+              "line": 0,
+              "snippet": "Zero-offset box-shadow glow (#1769c2)"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\contact.html",
+              "line": 0,
+              "snippet": "Zero-offset box-shadow glow (#1769c2)"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\index.html",
+              "line": 0,
+              "snippet": "Zero-offset box-shadow glow (#1769c2)"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\industries.html",
+              "line": 0,
+              "snippet": "Zero-offset box-shadow glow (#1769c2)"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\knowledge-centre.html",
+              "line": 0,
+              "snippet": "Zero-offset box-shadow glow (#1769c2)"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\privacy-policy.html",
+              "line": 0,
+              "snippet": "Zero-offset box-shadow glow (#1769c2)"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\services\\auditing.html",
+              "line": 0,
+              "snippet": "Zero-offset box-shadow glow (#1769c2)"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\services\\bookkeeping-accounting.html",
+              "line": 0,
+              "snippet": "Zero-offset box-shadow glow (#1769c2)"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\services\\business-consulting.html",
+              "line": 0,
+              "snippet": "Zero-offset box-shadow glow (#1769c2)"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\services\\company-secretarial.html",
+              "line": 0,
+              "snippet": "Zero-offset box-shadow glow (#1769c2)"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\services\\employee-training.html",
+              "line": 0,
+              "snippet": "Zero-offset box-shadow glow (#1769c2)"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\services\\erp-consulting.html",
+              "line": 0,
+              "snippet": "Zero-offset box-shadow glow (#1769c2)"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\services\\financial-restructuring.html",
+              "line": 0,
+              "snippet": "Zero-offset box-shadow glow (#1769c2)"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\services\\investment-analysis.html",
+              "line": 0,
+              "snippet": "Zero-offset box-shadow glow (#1769c2)"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\services\\payroll-epf-etf.html",
+              "line": 0,
+              "snippet": "Zero-offset box-shadow glow (#1769c2)"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\services\\project-management.html",
+              "line": 0,
+              "snippet": "Zero-offset box-shadow glow (#1769c2)"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\services\\tax-advisory.html",
+              "line": 0,
+              "snippet": "Zero-offset box-shadow glow (#1769c2)"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\services.html",
+              "line": 0,
+              "snippet": "Zero-offset box-shadow glow (#1769c2)"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\terms.html",
+              "line": 0,
+              "snippet": "Zero-offset box-shadow glow (#1769c2)"
+            }
+          ]
+        },
+        "em-dash-overuse": {
+          "count": 1,
+          "locations": [
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\services.html",
+              "line": 0,
+              "snippet": "11 em-dashes in body text"
+            }
+          ]
+        },
+        "gray-on-color": {
+          "count": 14,
+          "locations": [
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\consultation.html",
+              "line": 0,
+              "snippet": "text #b1b2b4 on bg #0b1f47"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\consultation.html",
+              "line": 0,
+              "snippet": "text #b1b2b4 on bg #0b1f47"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\consultation.html",
+              "line": 0,
+              "snippet": "text #b1b2b4 on bg #0b1f47"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\consultation.html",
+              "line": 0,
+              "snippet": "text #b1b2b4 on bg #0b1f47"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\consultation.html",
+              "line": 0,
+              "snippet": "text #b1b2b4 on bg #0b1f47"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\consultation.html",
+              "line": 0,
+              "snippet": "text #b1b2b4 on bg #0b1f47"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\consultation.html",
+              "line": 0,
+              "snippet": "text #b1b2b4 on bg #0b1f47"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\index.html",
+              "line": 0,
+              "snippet": "text #b1b2b4 on bg #0b1f47"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\index.html",
+              "line": 0,
+              "snippet": "text #b1b2b4 on bg #0b1f47"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\index.html",
+              "line": 0,
+              "snippet": "text #b1b2b4 on bg #0b1f47"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\index.html",
+              "line": 0,
+              "snippet": "text #b1b2b4 on bg #0b1f47"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\index.html",
+              "line": 0,
+              "snippet": "text #b1b2b4 on bg #0b1f47"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\index.html",
+              "line": 0,
+              "snippet": "text #b1b2b4 on bg #0b1f47"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\index.html",
+              "line": 0,
+              "snippet": "text #b1b2b4 on bg #0b1f47"
+            }
+          ]
+        },
+        "low-contrast": {
+          "count": 46,
+          "locations": [
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\404.html",
+              "line": 0,
+              "snippet": ":hover state 1.0:1 (need 4.5:1) \u2014 text #12316b on #12316b"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\about.html",
+              "line": 0,
+              "snippet": ":hover state 1.0:1 (need 4.5:1) \u2014 text #12316b on #12316b"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\consultation.html",
+              "line": 0,
+              "snippet": ":hover state 1.0:1 (need 4.5:1) \u2014 text #12316b on #12316b"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\contact.html",
+              "line": 0,
+              "snippet": ":hover state 1.0:1 (need 4.5:1) \u2014 text #12316b on #12316b"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\index.html",
+              "line": 0,
+              "snippet": ":hover state 1.0:1 (need 4.5:1) \u2014 text #12316b on #12316b"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\index.html",
+              "line": 0,
+              "snippet": ":hover state 1.0:1 (need 4.5:1) \u2014 text #ffffff on #ffffff"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\index.html",
+              "line": 0,
+              "snippet": ":hover state 1.0:1 (need 4.5:1) \u2014 text #ffffff on #ffffff"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\index.html",
+              "line": 0,
+              "snippet": ":hover state 1.1:1 (need 4.5:1) \u2014 text #ffffff on #f6f5f5"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\index.html",
+              "line": 0,
+              "snippet": ":hover state 1.0:1 (need 4.5:1) \u2014 text #ffffff on #ffffff"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\index.html",
+              "line": 0,
+              "snippet": ":hover state 1.0:1 (need 4.5:1) \u2014 text #ffffff on #ffffff"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\index.html",
+              "line": 0,
+              "snippet": ":hover state 1.1:1 (need 4.5:1) \u2014 text #ffffff on #f6f5f5"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\index.html",
+              "line": 0,
+              "snippet": ":hover state 1.0:1 (need 4.5:1) \u2014 text #ffffff on #ffffff"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\index.html",
+              "line": 0,
+              "snippet": ":hover state 1.0:1 (need 4.5:1) \u2014 text #ffffff on #ffffff"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\index.html",
+              "line": 0,
+              "snippet": ":hover state 1.1:1 (need 4.5:1) \u2014 text #ffffff on #f6f5f5"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\index.html",
+              "line": 0,
+              "snippet": ":hover state 1.0:1 (need 4.5:1) \u2014 text #ffffff on #ffffff"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\index.html",
+              "line": 0,
+              "snippet": ":hover state 1.0:1 (need 4.5:1) \u2014 text #ffffff on #ffffff"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\index.html",
+              "line": 0,
+              "snippet": ":hover state 1.1:1 (need 4.5:1) \u2014 text #ffffff on #f6f5f5"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\index.html",
+              "line": 0,
+              "snippet": ":hover state 1.0:1 (need 4.5:1) \u2014 text #ffffff on #ffffff"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\index.html",
+              "line": 0,
+              "snippet": ":hover state 1.0:1 (need 4.5:1) \u2014 text #ffffff on #ffffff"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\index.html",
+              "line": 0,
+              "snippet": ":hover state 1.1:1 (need 4.5:1) \u2014 text #ffffff on #f6f5f5"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\index.html",
+              "line": 0,
+              "snippet": ":hover state 1.0:1 (need 4.5:1) \u2014 text #ffffff on #ffffff"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\index.html",
+              "line": 0,
+              "snippet": ":hover state 1.0:1 (need 4.5:1) \u2014 text #ffffff on #ffffff"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\index.html",
+              "line": 0,
+              "snippet": ":hover state 1.1:1 (need 4.5:1) \u2014 text #ffffff on #f6f5f5"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\index.html",
+              "line": 0,
+              "snippet": ":hover state 1.0:1 (need 3:1) \u2014 text #ffffff on #ffffff"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\index.html",
+              "line": 0,
+              "snippet": ":hover state 1.0:1 (need 4.5:1) \u2014 text #ffffff on #ffffff"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\index.html",
+              "line": 0,
+              "snippet": ":hover state 1.0:1 (need 3:1) \u2014 text #ffffff on #ffffff"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\index.html",
+              "line": 0,
+              "snippet": ":hover state 1.0:1 (need 4.5:1) \u2014 text #ffffff on #ffffff"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\index.html",
+              "line": 0,
+              "snippet": ":hover state 1.0:1 (need 3:1) \u2014 text #ffffff on #ffffff"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\index.html",
+              "line": 0,
+              "snippet": ":hover state 1.0:1 (need 4.5:1) \u2014 text #ffffff on #ffffff"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\industries.html",
+              "line": 0,
+              "snippet": ":hover state 1.0:1 (need 4.5:1) \u2014 text #12316b on #12316b"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\knowledge-centre.html",
+              "line": 0,
+              "snippet": ":hover state 1.0:1 (need 4.5:1) \u2014 text #12316b on #12316b"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\privacy-policy.html",
+              "line": 0,
+              "snippet": ":hover state 1.0:1 (need 4.5:1) \u2014 text #12316b on #12316b"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\services\\auditing.html",
+              "line": 0,
+              "snippet": ":hover state 1.0:1 (need 4.5:1) \u2014 text #12316b on #12316b"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\services\\bookkeeping-accounting.html",
+              "line": 0,
+              "snippet": ":hover state 1.0:1 (need 4.5:1) \u2014 text #12316b on #12316b"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\services\\business-consulting.html",
+              "line": 0,
+              "snippet": ":hover state 1.0:1 (need 4.5:1) \u2014 text #12316b on #12316b"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\services\\company-secretarial.html",
+              "line": 0,
+              "snippet": ":hover state 1.0:1 (need 4.5:1) \u2014 text #12316b on #12316b"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\services\\employee-training.html",
+              "line": 0,
+              "snippet": ":hover state 1.0:1 (need 4.5:1) \u2014 text #12316b on #12316b"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\services\\erp-consulting.html",
+              "line": 0,
+              "snippet": ":hover state 1.0:1 (need 4.5:1) \u2014 text #12316b on #12316b"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\services\\financial-restructuring.html",
+              "line": 0,
+              "snippet": ":hover state 1.0:1 (need 4.5:1) \u2014 text #12316b on #12316b"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\services\\investment-analysis.html",
+              "line": 0,
+              "snippet": ":hover state 1.0:1 (need 4.5:1) \u2014 text #12316b on #12316b"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\services\\payroll-epf-etf.html",
+              "line": 0,
+              "snippet": ":hover state 1.0:1 (need 4.5:1) \u2014 text #12316b on #12316b"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\services\\project-management.html",
+              "line": 0,
+              "snippet": ":hover state 1.0:1 (need 4.5:1) \u2014 text #12316b on #12316b"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\services\\tax-advisory.html",
+              "line": 0,
+              "snippet": ":hover state 1.0:1 (need 4.5:1) \u2014 text #12316b on #12316b"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\services.html",
+              "line": 0,
+              "snippet": "1.5:1 (need 3:1) \u2014 text #cbd5e1 on #ffffff"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\services.html",
+              "line": 0,
+              "snippet": ":hover state 1.0:1 (need 4.5:1) \u2014 text #12316b on #12316b"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\terms.html",
+              "line": 0,
+              "snippet": ":hover state 1.0:1 (need 4.5:1) \u2014 text #12316b on #12316b"
+            }
+          ]
+        },
+        "repeated-container-text": {
+          "count": 2,
+          "locations": [
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\consultation.html",
+              "line": 0,
+              "snippet": "\"(optional)\" rendered 5\u00d7 in distinct spots inside div.sdmc-form-panel"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\contact.html",
+              "line": 0,
+              "snippet": "\"(optional)\" rendered 5\u00d7 in distinct spots inside div.sdmc-form-panel"
+            }
+          ]
+        },
+        "side-tab": {
+          "count": 12,
+          "locations": [
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\assets\\css\\consen-base.css",
+              "line": 1977,
+              "snippet": "border-left: 3px solid var(--sdmc-decor)"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\assets\\css\\consen-base.css",
+              "line": 8089,
+              "snippet": "border-left: 4px solid var(--sdmc-decor)"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\assets\\css\\sdmc-theme.css",
+              "line": 228,
+              "snippet": "border-left: 4px solid var(--sdmc-accent)"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\consultation.html",
+              "line": 0,
+              "snippet": "border-top: 4px"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\consultation.html",
+              "line": 0,
+              "snippet": "border-left: 4px"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\contact.html",
+              "line": 0,
+              "snippet": "border-top: 4px"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\contact.html",
+              "line": 0,
+              "snippet": "border-left: 4px"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\index.html",
+              "line": 0,
+              "snippet": "border-left: 4px"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\privacy-policy.html",
+              "line": 0,
+              "snippet": "border-left: 4px"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\services\\auditing.html",
+              "line": 0,
+              "snippet": "border-left: 4px"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\services\\investment-analysis.html",
+              "line": 0,
+              "snippet": "border-left: 4px"
+            },
+            {
+              "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\terms.html",
+              "line": 0,
+              "snippet": "border-left: 4px"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "suites": {
+    "results": [
+      {
+        "suite": "responsive",
+        "exit": 0
+      },
+      {
+        "suite": "site",
+        "exit": 0
+      },
+      {
+        "suite": "interaction",
+        "exit": 0
+      },
+      {
+        "suite": "focus",
+        "exit": 0
+      },
+      {
+        "suite": "motion",
+        "exit": 0
+      },
+      {
+        "suite": "photography",
+        "exit": 0
+      },
+      {
+        "suite": "asset",
+        "exit": 0
+      }
+    ],
+    "blockedRequests": []
+  },
+  "coverage": {
+    "builtPages": 21,
+    "localURLs": 233,
+    "responsiveCases": 189,
+    "widths": [
+      320,
+      375,
+      390,
+      430,
+      768,
+      1024,
+      1280,
+      1440,
+      1920
+    ],
+    "hoverSamples": 60,
+    "zoom": "CSS zoom 2 approximation on four pages, not actual browser-UI zoom",
+    "revealedResponsive": {
+      "cases": 189,
+      "failures": 0,
+      "mode": "reduced motion: reveal blocks visible"
+    }
+  },
+  "browser": {
+    "native": "Fresh in-app browser tab created and inspected; requested Edge control unavailable",
+    "visibility": "background, screenshot observed",
+    "titleMutation": "TypeError: Cannot set property title of [object Object] which has only a getter",
+    "scriptAppend": "TypeError: document.createElement is not a function",
+    "overlayInjected": false,
+    "liveServer": "not started because native mutation unavailable",
+    "cleanup": "Owned Playwright browsers and native IAB tab closed. No live-server to stop; no source injection performed; evidence deliberately retained"
+  },
+  "adjudication": {
+    "confirmedTechnicalFailures": [],
+    "notes": [
+      "119 detector warnings are not119 bugs. Shared CSS warnings repeat across pages; line0 HTML reports cannot identify exact selector.",
+      "21 dark-glow alerts correspond to intentional blue input focus ring: sdmc-theme.css:264-269. Accessibility focus cue, not a defect.",
+      "19 bounce-easing alerts reference inherited template CSS. Runtime motion suite adjudicates actual animation activity; do not infer active infinite movement from declarations.",
+      "46 low-contrast: 45 static hover-state predictions plus1 pale decorative number. 60 actual hover states sampled.6 white-on-#f6f5f5 service buttons are false positives: red ::before is painted behind white text (home-service-hover.png); helper ancestor-only contrast also misses pseudo-elements. Footer logo no-text anchor also yields meaningless1:1.",
+      "The #CBD5E1 service numbers are aria-hidden decorative numbers; service titles carry actual meaning. Not a meaningful-text contrast failure.",
+      "21 identical #12316b-on-#12316b predictions were not reproduced in sampled actual nav/CTA states. Do not declare all impossible; scanner supplies no selector at line0, so exact mapping is a limitation.",
+      "gray-on-color(14) is a style heuristic: #B1B2B4 on#0B1F47 exceeds AA contrast, not a contrast failure.",
+      "repeated-container-text(2) flags5 optional labels: intentional form field guidance.",
+      "side-tab(12), border-accent-on-rounded(2), cramped-padding(2), em-dash-overuse(1) are style heuristics, not functional/accessibility failures by themselves; no associated overflow/clipping observed.",
+      "Disabled sending, preview notices, unapproved legal/article content, staging noindex, and direct404.html200 are deliberate scope controls. Missing URLs actually return404."
+    ]
+  }
+}

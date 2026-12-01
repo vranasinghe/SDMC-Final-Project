@@ -1,0 +1,872 @@
+[
+  {
+    "page": "index.html",
+    "selector": ".sdmc-header-cta a",
+    "index": 0,
+    "text": "Book a Consultation",
+    "contrast": {
+      "sel": "[data-audit-hover=true]",
+      "ratio": 6.07,
+      "need": 4.5,
+      "hasImage": false,
+      "fg": "rgb(255, 255, 255)"
+    },
+    "pseudoOverlay": null
+  },
+  {
+    "page": "index.html",
+    "selector": ".sdmc-hero__actions .sdmc-btn",
+    "index": 0,
+    "text": "Book a Consultation",
+    "contrast": {
+      "sel": "[data-audit-hover=true]",
+      "ratio": 8.07,
+      "need": 4.5,
+      "hasImage": false,
+      "fg": "rgb(255, 255, 255)"
+    },
+    "pseudoOverlay": null
+  },
+  {
+    "page": "index.html",
+    "selector": ".sdmc-hero__actions .sdmc-btn",
+    "index": 1,
+    "text": "Explore Our Services",
+    "contrast": {
+      "sel": "[data-audit-hover=true]",
+      "ratio": 12.52,
+      "need": 4.5,
+      "hasImage": false,
+      "fg": "rgb(18, 49, 107)"
+    },
+    "pseudoOverlay": null
+  },
+  {
+    "page": "index.html",
+    "selector": ".sdmc-hero__actions .sdmc-btn--outline",
+    "index": 0,
+    "text": "Explore Our Services",
+    "contrast": {
+      "sel": "[data-audit-hover=true]",
+      "ratio": 12.52,
+      "need": 4.5,
+      "hasImage": false,
+      "fg": "rgb(18, 49, 107)"
+    },
+    "pseudoOverlay": null
+  },
+  {
+    "page": "index.html",
+    "selector": ".service-button a",
+    "index": 0,
+    "text": "Explore Services\n\u2014 Tax Advisory & Compliance",
+    "contrast": {
+      "sel": "[data-audit-hover=true]",
+      "ratio": 1.09,
+      "need": 4.5,
+      "hasImage": false,
+      "fg": "rgb(255, 255, 255)"
+    },
+    "pseudoOverlay": {
+      "beforeBackground": "rgba(0, 0, 0, 0)",
+      "beforeOpacity": "1",
+      "beforeWidth": "350px",
+      "beforeHeight": "669.25px"
+    }
+  },
+  {
+    "page": "index.html",
+    "selector": ".service-button a",
+    "index": 1,
+    "text": "Explore Services\n\u2014 Accounting & Auditing",
+    "contrast": {
+      "sel": "[data-audit-hover=true]",
+      "ratio": 1.09,
+      "need": 4.5,
+      "hasImage": false,
+      "fg": "rgb(255, 255, 255)"
+    },
+    "pseudoOverlay": {
+      "beforeBackground": "rgba(0, 0, 0, 0)",
+      "beforeOpacity": "1",
+      "beforeWidth": "350px",
+      "beforeHeight": "669.25px"
+    }
+  },
+  {
+    "page": "index.html",
+    "selector": ".service-button a",
+    "index": 2,
+    "text": "Explore Services\n\u2014 Corporate & Payroll Services",
+    "contrast": {
+      "sel": "[data-audit-hover=true]",
+      "ratio": 1.09,
+      "need": 4.5,
+      "hasImage": false,
+      "fg": "rgb(255, 255, 255)"
+    },
+    "pseudoOverlay": {
+      "beforeBackground": "rgba(0, 0, 0, 0)",
+      "beforeOpacity": "1",
+      "beforeWidth": "350px",
+      "beforeHeight": "669.25px"
+    }
+  },
+  {
+    "page": "index.html",
+    "selector": ".service-button a",
+    "index": 3,
+    "text": "Explore Services\n\u2014 Business & Financial Consulting",
+    "contrast": {
+      "sel": "[data-audit-hover=true]",
+      "ratio": 1.09,
+      "need": 4.5,
+      "hasImage": false,
+      "fg": "rgb(255, 255, 255)"
+    },
+    "pseudoOverlay": {
+      "beforeBackground": "rgba(0, 0, 0, 0)",
+      "beforeOpacity": "1",
+      "beforeWidth": "350px",
+      "beforeHeight": "669.25px"
+    }
+  },
+  {
+    "page": "index.html",
+    "selector": ".service-button a",
+    "index": 4,
+    "text": "Explore Services\n\u2014 ERP & Project Consulting",
+    "contrast": {
+      "sel": "[data-audit-hover=true]",
+      "ratio": 1.09,
+      "need": 4.5,
+      "hasImage": false,
+      "fg": "rgb(255, 255, 255)"
+    },
+    "pseudoOverlay": {
+      "beforeBackground": "rgba(0, 0, 0, 0)",
+      "beforeOpacity": "1",
+      "beforeWidth": "350px",
+      "beforeHeight": "669.25px"
+    }
+  },
+  {
+    "page": "index.html",
+    "selector": ".service-button a",
+    "index": 5,
+    "text": "Explore Services\n\u2014 Training & Development",
+    "contrast": {
+      "sel": "[data-audit-hover=true]",
+      "ratio": 1.09,
+      "need": 4.5,
+      "hasImage": false,
+      "fg": "rgb(255, 255, 255)"
+    },
+    "pseudoOverlay": {
+      "beforeBackground": "rgba(0, 0, 0, 0)",
+      "beforeOpacity": "1",
+      "beforeWidth": "350px",
+      "beforeHeight": "669.25px"
+    }
+  },
+  {
+    "page": "index.html",
+    "selector": ".sdmc-cta a",
+    "index": 0,
+    "text": "Request a Consultation",
+    "contrast": {
+      "sel": "[data-audit-hover=true]",
+      "ratio": 8.07,
+      "need": 4.5,
+      "hasImage": false,
+      "fg": "rgb(255, 255, 255)"
+    },
+    "pseudoOverlay": null
+  },
+  {
+    "page": "index.html",
+    "selector": ".sdmc-cta a",
+    "index": 1,
+    "text": "Call +94 11 259 1359",
+    "contrast": {
+      "sel": "[data-audit-hover=true]",
+      "ratio": 12.52,
+      "need": 4.5,
+      "hasImage": false,
+      "fg": "rgb(18, 49, 107)"
+    },
+    "pseudoOverlay": null
+  },
+  {
+    "page": "index.html",
+    "selector": "footer a",
+    "index": 0,
+    "text": "",
+    "contrast": {
+      "sel": "[data-audit-hover=true]",
+      "ratio": 1,
+      "need": 4.5,
+      "hasImage": true,
+      "fg": "rgb(18, 49, 107)"
+    },
+    "pseudoOverlay": null
+  },
+  {
+    "page": "index.html",
+    "selector": "footer a",
+    "index": 1,
+    "text": "Home",
+    "contrast": {
+      "sel": "[data-audit-hover=true]",
+      "ratio": 5.16,
+      "need": 4.5,
+      "hasImage": true,
+      "fg": "rgb(198, 161, 91)"
+    },
+    "pseudoOverlay": null
+  },
+  {
+    "page": "index.html",
+    "selector": "footer a",
+    "index": 2,
+    "text": "About Us",
+    "contrast": {
+      "sel": "[data-audit-hover=true]",
+      "ratio": 5.16,
+      "need": 4.5,
+      "hasImage": true,
+      "fg": "rgb(198, 161, 91)"
+    },
+    "pseudoOverlay": null
+  },
+  {
+    "page": "index.html",
+    "selector": "footer a",
+    "index": 3,
+    "text": "Our Services",
+    "contrast": {
+      "sel": "[data-audit-hover=true]",
+      "ratio": 5.16,
+      "need": 4.5,
+      "hasImage": true,
+      "fg": "rgb(198, 161, 91)"
+    },
+    "pseudoOverlay": null
+  },
+  {
+    "page": "index.html",
+    "selector": "footer a",
+    "index": 4,
+    "text": "Knowledge Centre",
+    "contrast": {
+      "sel": "[data-audit-hover=true]",
+      "ratio": 5.16,
+      "need": 4.5,
+      "hasImage": true,
+      "fg": "rgb(198, 161, 91)"
+    },
+    "pseudoOverlay": null
+  },
+  {
+    "page": "index.html",
+    "selector": "footer a",
+    "index": 5,
+    "text": "Contact Us",
+    "contrast": {
+      "sel": "[data-audit-hover=true]",
+      "ratio": 5.16,
+      "need": 4.5,
+      "hasImage": true,
+      "fg": "rgb(198, 161, 91)"
+    },
+    "pseudoOverlay": null
+  },
+  {
+    "page": "index.html",
+    "selector": "footer a",
+    "index": 6,
+    "text": "Tax Advisory & Compliance",
+    "contrast": {
+      "sel": "[data-audit-hover=true]",
+      "ratio": 5.16,
+      "need": 4.5,
+      "hasImage": true,
+      "fg": "rgb(198, 161, 91)"
+    },
+    "pseudoOverlay": null
+  },
+  {
+    "page": "index.html",
+    "selector": "footer a",
+    "index": 7,
+    "text": "Accounting & Auditing",
+    "contrast": {
+      "sel": "[data-audit-hover=true]",
+      "ratio": 5.16,
+      "need": 4.5,
+      "hasImage": true,
+      "fg": "rgb(198, 161, 91)"
+    },
+    "pseudoOverlay": null
+  },
+  {
+    "page": "index.html",
+    "selector": "footer a",
+    "index": 8,
+    "text": "Corporate & Payroll Services",
+    "contrast": {
+      "sel": "[data-audit-hover=true]",
+      "ratio": 5.16,
+      "need": 4.5,
+      "hasImage": true,
+      "fg": "rgb(198, 161, 91)"
+    },
+    "pseudoOverlay": null
+  },
+  {
+    "page": "index.html",
+    "selector": "footer a",
+    "index": 9,
+    "text": "Business & Financial Consulting",
+    "contrast": {
+      "sel": "[data-audit-hover=true]",
+      "ratio": 5.16,
+      "need": 4.5,
+      "hasImage": true,
+      "fg": "rgb(198, 161, 91)"
+    },
+    "pseudoOverlay": null
+  },
+  {
+    "page": "index.html",
+    "selector": "footer a",
+    "index": 10,
+    "text": "ERP & Project Consulting",
+    "contrast": {
+      "sel": "[data-audit-hover=true]",
+      "ratio": 5.16,
+      "need": 4.5,
+      "hasImage": true,
+      "fg": "rgb(198, 161, 91)"
+    },
+    "pseudoOverlay": null
+  },
+  {
+    "page": "index.html",
+    "selector": "footer a",
+    "index": 11,
+    "text": "Training & Development",
+    "contrast": {
+      "sel": "[data-audit-hover=true]",
+      "ratio": 5.16,
+      "need": 4.5,
+      "hasImage": true,
+      "fg": "rgb(198, 161, 91)"
+    },
+    "pseudoOverlay": null
+  },
+  {
+    "page": "index.html",
+    "selector": ".consen_menu .nav_scroll > li > a",
+    "index": 0,
+    "text": "Home",
+    "contrast": {
+      "sel": "[data-audit-hover=true]",
+      "ratio": 6.07,
+      "need": 4.5,
+      "hasImage": false,
+      "fg": "rgb(184, 45, 50)"
+    },
+    "pseudoOverlay": null
+  },
+  {
+    "page": "index.html",
+    "selector": ".consen_menu .nav_scroll > li > a",
+    "index": 1,
+    "text": "About Us",
+    "contrast": {
+      "sel": "[data-audit-hover=true]",
+      "ratio": 6.07,
+      "need": 4.5,
+      "hasImage": false,
+      "fg": "rgb(184, 45, 50)"
+    },
+    "pseudoOverlay": null
+  },
+  {
+    "page": "index.html",
+    "selector": ".consen_menu .nav_scroll > li > a",
+    "index": 2,
+    "text": "Our Services ",
+    "contrast": {
+      "sel": "[data-audit-hover=true]",
+      "ratio": 6.07,
+      "need": 4.5,
+      "hasImage": false,
+      "fg": "rgb(184, 45, 50)"
+    },
+    "pseudoOverlay": null
+  },
+  {
+    "page": "index.html",
+    "selector": ".consen_menu .nav_scroll > li > a",
+    "index": 3,
+    "text": "Industries",
+    "contrast": {
+      "sel": "[data-audit-hover=true]",
+      "ratio": 6.07,
+      "need": 4.5,
+      "hasImage": false,
+      "fg": "rgb(184, 45, 50)"
+    },
+    "pseudoOverlay": null
+  },
+  {
+    "page": "index.html",
+    "selector": ".consen_menu .nav_scroll > li > a",
+    "index": 4,
+    "text": "Knowledge Centre",
+    "contrast": {
+      "sel": "[data-audit-hover=true]",
+      "ratio": 6.07,
+      "need": 4.5,
+      "hasImage": false,
+      "fg": "rgb(184, 45, 50)"
+    },
+    "pseudoOverlay": null
+  },
+  {
+    "page": "index.html",
+    "selector": ".consen_menu .nav_scroll > li > a",
+    "index": 5,
+    "text": "Contact Us",
+    "contrast": {
+      "sel": "[data-audit-hover=true]",
+      "ratio": 6.07,
+      "need": 4.5,
+      "hasImage": false,
+      "fg": "rgb(184, 45, 50)"
+    },
+    "pseudoOverlay": null
+  },
+  {
+    "page": "index.html",
+    "selector": ".sdmc-back-to-top",
+    "index": 0,
+    "text": "",
+    "contrast": {
+      "sel": "[data-audit-hover=true]",
+      "ratio": 5.47,
+      "need": 4.5,
+      "hasImage": false,
+      "fg": "rgb(255, 255, 255)"
+    },
+    "pseudoOverlay": null
+  },
+  {
+    "page": "services.html",
+    "selector": ".sdmc-filter__btn",
+    "index": 0,
+    "text": "All services",
+    "contrast": {
+      "sel": "[data-audit-hover=true]",
+      "ratio": 6.07,
+      "need": 4.5,
+      "hasImage": false,
+      "fg": "rgb(255, 255, 255)"
+    },
+    "pseudoOverlay": null
+  },
+  {
+    "page": "services.html",
+    "selector": ".sdmc-filter__btn",
+    "index": 1,
+    "text": "Tax & Compliance",
+    "contrast": {
+      "sel": "[data-audit-hover=true]",
+      "ratio": 12.52,
+      "need": 4.5,
+      "hasImage": false,
+      "fg": "rgb(18, 49, 107)"
+    },
+    "pseudoOverlay": null
+  },
+  {
+    "page": "services.html",
+    "selector": ".sdmc-filter__btn",
+    "index": 2,
+    "text": "Accounting & Auditing",
+    "contrast": {
+      "sel": "[data-audit-hover=true]",
+      "ratio": 12.52,
+      "need": 4.5,
+      "hasImage": false,
+      "fg": "rgb(18, 49, 107)"
+    },
+    "pseudoOverlay": null
+  },
+  {
+    "page": "services.html",
+    "selector": ".sdmc-filter__btn",
+    "index": 3,
+    "text": "Corporate & Payroll",
+    "contrast": {
+      "sel": "[data-audit-hover=true]",
+      "ratio": 12.52,
+      "need": 4.5,
+      "hasImage": false,
+      "fg": "rgb(18, 49, 107)"
+    },
+    "pseudoOverlay": null
+  },
+  {
+    "page": "services.html",
+    "selector": ".sdmc-filter__btn",
+    "index": 4,
+    "text": "Business Consulting",
+    "contrast": {
+      "sel": "[data-audit-hover=true]",
+      "ratio": 12.52,
+      "need": 4.5,
+      "hasImage": false,
+      "fg": "rgb(18, 49, 107)"
+    },
+    "pseudoOverlay": null
+  },
+  {
+    "page": "services.html",
+    "selector": ".sdmc-filter__btn",
+    "index": 5,
+    "text": "ERP & Projects",
+    "contrast": {
+      "sel": "[data-audit-hover=true]",
+      "ratio": 12.52,
+      "need": 4.5,
+      "hasImage": false,
+      "fg": "rgb(18, 49, 107)"
+    },
+    "pseudoOverlay": null
+  },
+  {
+    "page": "services.html",
+    "selector": ".sdmc-filter__btn",
+    "index": 6,
+    "text": "Training",
+    "contrast": {
+      "sel": "[data-audit-hover=true]",
+      "ratio": 12.52,
+      "need": 4.5,
+      "hasImage": false,
+      "fg": "rgb(18, 49, 107)"
+    },
+    "pseudoOverlay": null
+  },
+  {
+    "page": "services.html",
+    "selector": ".sdmc-link-arrow",
+    "index": 0,
+    "text": "View service\n\u2014 Tax Advisory",
+    "contrast": {
+      "sel": "[data-audit-hover=true]",
+      "ratio": 12.52,
+      "need": 4.5,
+      "hasImage": false,
+      "fg": "rgb(18, 49, 107)"
+    },
+    "pseudoOverlay": null
+  },
+  {
+    "page": "services.html",
+    "selector": ".sdmc-link-arrow",
+    "index": 1,
+    "text": "View service\n\u2014 Auditing",
+    "contrast": {
+      "sel": "[data-audit-hover=true]",
+      "ratio": 12.52,
+      "need": 4.5,
+      "hasImage": false,
+      "fg": "rgb(18, 49, 107)"
+    },
+    "pseudoOverlay": null
+  },
+  {
+    "page": "services.html",
+    "selector": ".sdmc-link-arrow",
+    "index": 2,
+    "text": "View service\n\u2014 Bookkeeping & Accounting",
+    "contrast": {
+      "sel": "[data-audit-hover=true]",
+      "ratio": 12.52,
+      "need": 4.5,
+      "hasImage": false,
+      "fg": "rgb(18, 49, 107)"
+    },
+    "pseudoOverlay": null
+  },
+  {
+    "page": "services.html",
+    "selector": ".sdmc-link-arrow",
+    "index": 3,
+    "text": "View service\n\u2014 Company Secretarial Services",
+    "contrast": {
+      "sel": "[data-audit-hover=true]",
+      "ratio": 12.52,
+      "need": 4.5,
+      "hasImage": false,
+      "fg": "rgb(18, 49, 107)"
+    },
+    "pseudoOverlay": null
+  },
+  {
+    "page": "services.html",
+    "selector": ".sdmc-link-arrow",
+    "index": 4,
+    "text": "View service\n\u2014 Filing EPF, ETF & Payroll Accounting",
+    "contrast": {
+      "sel": "[data-audit-hover=true]",
+      "ratio": 12.52,
+      "need": 4.5,
+      "hasImage": false,
+      "fg": "rgb(18, 49, 107)"
+    },
+    "pseudoOverlay": null
+  },
+  {
+    "page": "services.html",
+    "selector": ".sdmc-link-arrow",
+    "index": 5,
+    "text": "View service\n\u2014 Business Consulting",
+    "contrast": {
+      "sel": "[data-audit-hover=true]",
+      "ratio": 12.52,
+      "need": 4.5,
+      "hasImage": false,
+      "fg": "rgb(18, 49, 107)"
+    },
+    "pseudoOverlay": null
+  },
+  {
+    "page": "services.html",
+    "selector": ".sdmc-link-arrow",
+    "index": 6,
+    "text": "View service\n\u2014 Investment Analysis",
+    "contrast": {
+      "sel": "[data-audit-hover=true]",
+      "ratio": 12.52,
+      "need": 4.5,
+      "hasImage": false,
+      "fg": "rgb(18, 49, 107)"
+    },
+    "pseudoOverlay": null
+  },
+  {
+    "page": "services.html",
+    "selector": ".sdmc-link-arrow",
+    "index": 7,
+    "text": "View service\n\u2014 Financial & Operational Restructuring",
+    "contrast": {
+      "sel": "[data-audit-hover=true]",
+      "ratio": 12.52,
+      "need": 4.5,
+      "hasImage": false,
+      "fg": "rgb(18, 49, 107)"
+    },
+    "pseudoOverlay": null
+  },
+  {
+    "page": "services.html",
+    "selector": ".sdmc-link-arrow",
+    "index": 8,
+    "text": "View service\n\u2014 Consulting on ERP Systems",
+    "contrast": {
+      "sel": "[data-audit-hover=true]",
+      "ratio": 12.52,
+      "need": 4.5,
+      "hasImage": false,
+      "fg": "rgb(18, 49, 107)"
+    },
+    "pseudoOverlay": null
+  },
+  {
+    "page": "services.html",
+    "selector": ".sdmc-link-arrow",
+    "index": 9,
+    "text": "View service\n\u2014 Project Management & Project Reports",
+    "contrast": {
+      "sel": "[data-audit-hover=true]",
+      "ratio": 12.52,
+      "need": 4.5,
+      "hasImage": false,
+      "fg": "rgb(18, 49, 107)"
+    },
+    "pseudoOverlay": null
+  },
+  {
+    "page": "services.html",
+    "selector": ".sdmc-link-arrow",
+    "index": 10,
+    "text": "View service\n\u2014 Employee Training",
+    "contrast": {
+      "sel": "[data-audit-hover=true]",
+      "ratio": 12.52,
+      "need": 4.5,
+      "hasImage": false,
+      "fg": "rgb(18, 49, 107)"
+    },
+    "pseudoOverlay": null
+  },
+  {
+    "page": "consultation.html",
+    "selector": "[data-sdmc-submit]",
+    "index": 0,
+    "text": "Request a Consultation",
+    "contrast": {
+      "sel": "[data-audit-hover=true]",
+      "ratio": 8.07,
+      "need": 4.5,
+      "hasImage": false,
+      "fg": "rgb(255, 255, 255)"
+    },
+    "pseudoOverlay": null
+  },
+  {
+    "page": "consultation.html",
+    "selector": ".sdmc-acc-btn",
+    "index": 0,
+    "text": "What services does S&D Management Consultants provide?",
+    "contrast": {
+      "sel": "[data-audit-hover=true]",
+      "ratio": 5.47,
+      "need": 4.5,
+      "hasImage": false,
+      "fg": "rgb(255, 255, 255)"
+    },
+    "pseudoOverlay": null
+  },
+  {
+    "page": "consultation.html",
+    "selector": ".sdmc-acc-btn",
+    "index": 1,
+    "text": "How can I request a consultation?",
+    "contrast": {
+      "sel": "[data-audit-hover=true]",
+      "ratio": 14.12,
+      "need": 4.5,
+      "hasImage": true,
+      "fg": "rgb(255, 255, 255)"
+    },
+    "pseudoOverlay": null
+  },
+  {
+    "page": "consultation.html",
+    "selector": ".sdmc-acc-btn",
+    "index": 2,
+    "text": "Do you provide services for individuals and businesses?",
+    "contrast": {
+      "sel": "[data-audit-hover=true]",
+      "ratio": 14.12,
+      "need": 4.5,
+      "hasImage": true,
+      "fg": "rgb(255, 255, 255)"
+    },
+    "pseudoOverlay": null
+  },
+  {
+    "page": "consultation.html",
+    "selector": ".sdmc-acc-btn",
+    "index": 3,
+    "text": "Can I enquire about accounting and auditing services?",
+    "contrast": {
+      "sel": "[data-audit-hover=true]",
+      "ratio": 14.12,
+      "need": 4.5,
+      "hasImage": true,
+      "fg": "rgb(255, 255, 255)"
+    },
+    "pseudoOverlay": null
+  },
+  {
+    "page": "consultation.html",
+    "selector": ".sdmc-acc-btn",
+    "index": 4,
+    "text": "Do you provide company secretarial and payroll services?",
+    "contrast": {
+      "sel": "[data-audit-hover=true]",
+      "ratio": 14.12,
+      "need": 4.5,
+      "hasImage": true,
+      "fg": "rgb(255, 255, 255)"
+    },
+    "pseudoOverlay": null
+  },
+  {
+    "page": "consultation.html",
+    "selector": ".sdmc-acc-btn",
+    "index": 5,
+    "text": "Where is your office located?",
+    "contrast": {
+      "sel": "[data-audit-hover=true]",
+      "ratio": 14.12,
+      "need": 4.5,
+      "hasImage": true,
+      "fg": "rgb(255, 255, 255)"
+    },
+    "pseudoOverlay": null
+  },
+  {
+    "page": "consultation.html",
+    "selector": ".sdmc-acc-btn",
+    "index": 6,
+    "text": "What information should I prepare before contacting your office?",
+    "contrast": {
+      "sel": "[data-audit-hover=true]",
+      "ratio": 14.12,
+      "need": 4.5,
+      "hasImage": true,
+      "fg": "rgb(255, 255, 255)"
+    },
+    "pseudoOverlay": null
+  },
+  {
+    "page": "404.html",
+    "selector": ".sdmc-404__actions a",
+    "index": 0,
+    "text": "Go to the homepage",
+    "contrast": {
+      "sel": "[data-audit-hover=true]",
+      "ratio": 8.07,
+      "need": 4.5,
+      "hasImage": false,
+      "fg": "rgb(255, 255, 255)"
+    },
+    "pseudoOverlay": null
+  },
+  {
+    "page": "404.html",
+    "selector": ".sdmc-404__actions a",
+    "index": 1,
+    "text": "Our Services",
+    "contrast": {
+      "sel": "[data-audit-hover=true]",
+      "ratio": 12.52,
+      "need": 4.5,
+      "hasImage": false,
+      "fg": "rgb(18, 49, 107)"
+    },
+    "pseudoOverlay": null
+  },
+  {
+    "page": "404.html",
+    "selector": ".sdmc-404__actions a",
+    "index": 2,
+    "text": "Contact Us",
+    "contrast": {
+      "sel": "[data-audit-hover=true]",
+      "ratio": 12.52,
+      "need": 4.5,
+      "hasImage": false,
+      "fg": "rgb(18, 49, 107)"
+    },
+    "pseudoOverlay": null
+  }
+]

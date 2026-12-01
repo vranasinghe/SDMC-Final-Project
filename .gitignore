@@ -15,3 +15,16 @@ sdmc/*.log
 # Full Lighthouse reports (~700 KB each, embedded screenshots) stay local; summaries are committed
 docs/perf/lighthouse/*.json
 !docs/perf/lighthouse/summary-*.json
+
+# Local diagnostic captures; source photography under sdmc/src stays versioned.
+docs/image-audit/**/*.png
+docs/image-audit/**/*.jpg
+docs/image-audit/**/*.jpeg
+docs/brand-letterhead/**/*.png
+docs/brand-letterhead/**/*.jpg
+docs/brand-letterhead/**/*.jpeg
+docs/impeccable-audit-*/evidence/**/*.png
+docs/impeccable-audit-*/evidence/**/*.jpg
+docs/impeccable-audit-*/evidence/**/*.jpeg
+docs/impeccable-audit-*/evidence/lighthouse/*.json
+!docs/impeccable-audit-*/evidence/lighthouse/summary.json

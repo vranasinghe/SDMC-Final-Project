@@ -1,0 +1,1212 @@
+[
+  {
+    "antipattern": "low-contrast",
+    "name": "Low contrast text",
+    "description": "Text does not meet WCAG AA contrast requirements (4.5:1 for body, 3:1 for large text). Increase the contrast between text and background.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\404.html",
+    "line": 0,
+    "snippet": ":hover state 1.0:1 (need 4.5:1) — text #12316b on #12316b"
+  },
+  {
+    "antipattern": "dark-glow",
+    "name": "Glowing shadow accents",
+    "description": "Colored glow shadows — a zero-offset chromatic halo (box- or text-shadow) on any background, or any colored blurred shadow on a dark background — are the default \"cool\" look of AI-generated UIs. Use neutral elevation shadows and subtle, purposeful lighting instead.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\404.html",
+    "line": 0,
+    "snippet": "Zero-offset box-shadow glow (#1769c2)"
+  },
+  {
+    "antipattern": "low-contrast",
+    "name": "Low contrast text",
+    "description": "Text does not meet WCAG AA contrast requirements (4.5:1 for body, 3:1 for large text). Increase the contrast between text and background.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\about.html",
+    "line": 0,
+    "snippet": ":hover state 1.0:1 (need 4.5:1) — text #12316b on #12316b"
+  },
+  {
+    "antipattern": "dark-glow",
+    "name": "Glowing shadow accents",
+    "description": "Colored glow shadows — a zero-offset chromatic halo (box- or text-shadow) on any background, or any colored blurred shadow on a dark background — are the default \"cool\" look of AI-generated UIs. Use neutral elevation shadows and subtle, purposeful lighting instead.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\about.html",
+    "line": 0,
+    "snippet": "Zero-offset box-shadow glow (#1769c2)"
+  },
+  {
+    "antipattern": "side-tab",
+    "name": "Side-tab accent border",
+    "description": "Thick colored border on one side of a card — the most recognizable tell of AI-generated UIs. Use a subtler accent or remove it entirely.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\assets\\css\\consen-base.css",
+    "line": 1977,
+    "snippet": "border-left: 3px solid var(--sdmc-decor)"
+  },
+  {
+    "antipattern": "side-tab",
+    "name": "Side-tab accent border",
+    "description": "Thick colored border on one side of a card — the most recognizable tell of AI-generated UIs. Use a subtler accent or remove it entirely.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\assets\\css\\consen-base.css",
+    "line": 8089,
+    "snippet": "border-left: 4px solid var(--sdmc-decor)"
+  },
+  {
+    "antipattern": "bounce-easing",
+    "name": "Bounce or elastic easing",
+    "description": "Bounce and elastic easing feel dated and tacky. Real objects decelerate smoothly — use exponential easing (ease-out-quart/quint/expo) instead.",
+    "severity": "advisory",
+    "category": "slop",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\assets\\css\\consen-base.css",
+    "line": 1948,
+    "snippet": "animation: moveLeftBounce",
+    "advisory": true
+  },
+  {
+    "antipattern": "bounce-easing",
+    "name": "Bounce or elastic easing",
+    "description": "Bounce and elastic easing feel dated and tacky. Real objects decelerate smoothly — use exponential easing (ease-out-quart/quint/expo) instead.",
+    "severity": "advisory",
+    "category": "slop",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\assets\\css\\consen-base.css",
+    "line": 1957,
+    "snippet": "animation: moveLeftBounce",
+    "advisory": true
+  },
+  {
+    "antipattern": "bounce-easing",
+    "name": "Bounce or elastic easing",
+    "description": "Bounce and elastic easing feel dated and tacky. Real objects decelerate smoothly — use exponential easing (ease-out-quart/quint/expo) instead.",
+    "severity": "advisory",
+    "category": "slop",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\assets\\css\\consen-base.css",
+    "line": 2017,
+    "snippet": "animation: moveLeftBounce",
+    "advisory": true
+  },
+  {
+    "antipattern": "bounce-easing",
+    "name": "Bounce or elastic easing",
+    "description": "Bounce and elastic easing feel dated and tacky. Real objects decelerate smoothly — use exponential easing (ease-out-quart/quint/expo) instead.",
+    "severity": "advisory",
+    "category": "slop",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\assets\\css\\consen-base.css",
+    "line": 2610,
+    "snippet": "animation: moveLeftBounce",
+    "advisory": true
+  },
+  {
+    "antipattern": "bounce-easing",
+    "name": "Bounce or elastic easing",
+    "description": "Bounce and elastic easing feel dated and tacky. Real objects decelerate smoothly — use exponential easing (ease-out-quart/quint/expo) instead.",
+    "severity": "advisory",
+    "category": "slop",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\assets\\css\\consen-base.css",
+    "line": 3914,
+    "snippet": "animation: moveLeftBounce",
+    "advisory": true
+  },
+  {
+    "antipattern": "bounce-easing",
+    "name": "Bounce or elastic easing",
+    "description": "Bounce and elastic easing feel dated and tacky. Real objects decelerate smoothly — use exponential easing (ease-out-quart/quint/expo) instead.",
+    "severity": "advisory",
+    "category": "slop",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\assets\\css\\consen-base.css",
+    "line": 4360,
+    "snippet": "animation: moveLeftBounce",
+    "advisory": true
+  },
+  {
+    "antipattern": "bounce-easing",
+    "name": "Bounce or elastic easing",
+    "description": "Bounce and elastic easing feel dated and tacky. Real objects decelerate smoothly — use exponential easing (ease-out-quart/quint/expo) instead.",
+    "severity": "advisory",
+    "category": "slop",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\assets\\css\\consen-base.css",
+    "line": 4630,
+    "snippet": "animation: moveLeftBounce",
+    "advisory": true
+  },
+  {
+    "antipattern": "bounce-easing",
+    "name": "Bounce or elastic easing",
+    "description": "Bounce and elastic easing feel dated and tacky. Real objects decelerate smoothly — use exponential easing (ease-out-quart/quint/expo) instead.",
+    "severity": "advisory",
+    "category": "slop",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\assets\\css\\consen-base.css",
+    "line": 5964,
+    "snippet": "animation: moveLeftBounce",
+    "advisory": true
+  },
+  {
+    "antipattern": "bounce-easing",
+    "name": "Bounce or elastic easing",
+    "description": "Bounce and elastic easing feel dated and tacky. Real objects decelerate smoothly — use exponential easing (ease-out-quart/quint/expo) instead.",
+    "severity": "advisory",
+    "category": "slop",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\assets\\css\\consen-base.css",
+    "line": 6160,
+    "snippet": "animation: moveLeftBounce",
+    "advisory": true
+  },
+  {
+    "antipattern": "bounce-easing",
+    "name": "Bounce or elastic easing",
+    "description": "Bounce and elastic easing feel dated and tacky. Real objects decelerate smoothly — use exponential easing (ease-out-quart/quint/expo) instead.",
+    "severity": "advisory",
+    "category": "slop",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\assets\\css\\consen-base.css",
+    "line": 6261,
+    "snippet": "animation: moveLeftBounces-two",
+    "advisory": true
+  },
+  {
+    "antipattern": "bounce-easing",
+    "name": "Bounce or elastic easing",
+    "description": "Bounce and elastic easing feel dated and tacky. Real objects decelerate smoothly — use exponential easing (ease-out-quart/quint/expo) instead.",
+    "severity": "advisory",
+    "category": "slop",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\assets\\css\\consen-base.css",
+    "line": 6315,
+    "snippet": "animation: moveLeftBounces-one",
+    "advisory": true
+  },
+  {
+    "antipattern": "bounce-easing",
+    "name": "Bounce or elastic easing",
+    "description": "Bounce and elastic easing feel dated and tacky. Real objects decelerate smoothly — use exponential easing (ease-out-quart/quint/expo) instead.",
+    "severity": "advisory",
+    "category": "slop",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\assets\\css\\consen-base.css",
+    "line": 6365,
+    "snippet": "animation: moveLeftBounces-one",
+    "advisory": true
+  },
+  {
+    "antipattern": "bounce-easing",
+    "name": "Bounce or elastic easing",
+    "description": "Bounce and elastic easing feel dated and tacky. Real objects decelerate smoothly — use exponential easing (ease-out-quart/quint/expo) instead.",
+    "severity": "advisory",
+    "category": "slop",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\assets\\css\\consen-base.css",
+    "line": 6398,
+    "snippet": "animation: moveLeftBounces-one",
+    "advisory": true
+  },
+  {
+    "antipattern": "border-accent-on-rounded",
+    "name": "Border accent on rounded element",
+    "description": "Thick accent border on a rounded card — the border clashes with the rounded corners. Remove the border or the border-radius.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\assets\\css\\sdmc-sections.css",
+    "line": 383,
+    "snippet": "border-top: 4px solid"
+  },
+  {
+    "antipattern": "border-accent-on-rounded",
+    "name": "Border accent on rounded element",
+    "description": "Thick accent border on a rounded card — the border clashes with the rounded corners. Remove the border or the border-radius.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\assets\\css\\sdmc-sections.css",
+    "line": 406,
+    "snippet": "border-top: 4px solid"
+  },
+  {
+    "antipattern": "side-tab",
+    "name": "Side-tab accent border",
+    "description": "Thick colored border on one side of a card — the most recognizable tell of AI-generated UIs. Use a subtler accent or remove it entirely.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\assets\\css\\sdmc-theme.css",
+    "line": 228,
+    "snippet": "border-left: 4px solid var(--sdmc-accent)"
+  },
+  {
+    "antipattern": "side-tab",
+    "name": "Side-tab accent border",
+    "description": "Thick colored border on one side of a card — the most recognizable tell of AI-generated UIs. Use a subtler accent or remove it entirely.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\consultation.html",
+    "line": 0,
+    "snippet": "border-top: 4px"
+  },
+  {
+    "antipattern": "side-tab",
+    "name": "Side-tab accent border",
+    "description": "Thick colored border on one side of a card — the most recognizable tell of AI-generated UIs. Use a subtler accent or remove it entirely.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\consultation.html",
+    "line": 0,
+    "snippet": "border-left: 4px"
+  },
+  {
+    "antipattern": "gray-on-color",
+    "name": "Gray text on colored background",
+    "description": "Gray text looks washed out on colored backgrounds. Use a darker shade of the background color instead, or white/near-white for contrast.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\consultation.html",
+    "line": 0,
+    "snippet": "text #b1b2b4 on bg #0b1f47"
+  },
+  {
+    "antipattern": "gray-on-color",
+    "name": "Gray text on colored background",
+    "description": "Gray text looks washed out on colored backgrounds. Use a darker shade of the background color instead, or white/near-white for contrast.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\consultation.html",
+    "line": 0,
+    "snippet": "text #b1b2b4 on bg #0b1f47"
+  },
+  {
+    "antipattern": "gray-on-color",
+    "name": "Gray text on colored background",
+    "description": "Gray text looks washed out on colored backgrounds. Use a darker shade of the background color instead, or white/near-white for contrast.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\consultation.html",
+    "line": 0,
+    "snippet": "text #b1b2b4 on bg #0b1f47"
+  },
+  {
+    "antipattern": "gray-on-color",
+    "name": "Gray text on colored background",
+    "description": "Gray text looks washed out on colored backgrounds. Use a darker shade of the background color instead, or white/near-white for contrast.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\consultation.html",
+    "line": 0,
+    "snippet": "text #b1b2b4 on bg #0b1f47"
+  },
+  {
+    "antipattern": "gray-on-color",
+    "name": "Gray text on colored background",
+    "description": "Gray text looks washed out on colored backgrounds. Use a darker shade of the background color instead, or white/near-white for contrast.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\consultation.html",
+    "line": 0,
+    "snippet": "text #b1b2b4 on bg #0b1f47"
+  },
+  {
+    "antipattern": "gray-on-color",
+    "name": "Gray text on colored background",
+    "description": "Gray text looks washed out on colored backgrounds. Use a darker shade of the background color instead, or white/near-white for contrast.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\consultation.html",
+    "line": 0,
+    "snippet": "text #b1b2b4 on bg #0b1f47"
+  },
+  {
+    "antipattern": "gray-on-color",
+    "name": "Gray text on colored background",
+    "description": "Gray text looks washed out on colored backgrounds. Use a darker shade of the background color instead, or white/near-white for contrast.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\consultation.html",
+    "line": 0,
+    "snippet": "text #b1b2b4 on bg #0b1f47"
+  },
+  {
+    "antipattern": "low-contrast",
+    "name": "Low contrast text",
+    "description": "Text does not meet WCAG AA contrast requirements (4.5:1 for body, 3:1 for large text). Increase the contrast between text and background.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\consultation.html",
+    "line": 0,
+    "snippet": ":hover state 1.0:1 (need 4.5:1) — text #12316b on #12316b"
+  },
+  {
+    "antipattern": "repeated-container-text",
+    "name": "Same text repeated inside one container",
+    "description": "The same literal text rendered three or more times in structurally different spots inside a single card or panel is redundant messaging — usually a status or label wired into every slot of a template. Say it once, in the slot where it matters most.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\consultation.html",
+    "line": 0,
+    "snippet": "\"(optional)\" rendered 5× in distinct spots inside div.sdmc-form-panel"
+  },
+  {
+    "antipattern": "dark-glow",
+    "name": "Glowing shadow accents",
+    "description": "Colored glow shadows — a zero-offset chromatic halo (box- or text-shadow) on any background, or any colored blurred shadow on a dark background — are the default \"cool\" look of AI-generated UIs. Use neutral elevation shadows and subtle, purposeful lighting instead.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\consultation.html",
+    "line": 0,
+    "snippet": "Zero-offset box-shadow glow (#1769c2)"
+  },
+  {
+    "antipattern": "side-tab",
+    "name": "Side-tab accent border",
+    "description": "Thick colored border on one side of a card — the most recognizable tell of AI-generated UIs. Use a subtler accent or remove it entirely.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\contact.html",
+    "line": 0,
+    "snippet": "border-top: 4px"
+  },
+  {
+    "antipattern": "side-tab",
+    "name": "Side-tab accent border",
+    "description": "Thick colored border on one side of a card — the most recognizable tell of AI-generated UIs. Use a subtler accent or remove it entirely.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\contact.html",
+    "line": 0,
+    "snippet": "border-left: 4px"
+  },
+  {
+    "antipattern": "low-contrast",
+    "name": "Low contrast text",
+    "description": "Text does not meet WCAG AA contrast requirements (4.5:1 for body, 3:1 for large text). Increase the contrast between text and background.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\contact.html",
+    "line": 0,
+    "snippet": ":hover state 1.0:1 (need 4.5:1) — text #12316b on #12316b"
+  },
+  {
+    "antipattern": "repeated-container-text",
+    "name": "Same text repeated inside one container",
+    "description": "The same literal text rendered three or more times in structurally different spots inside a single card or panel is redundant messaging — usually a status or label wired into every slot of a template. Say it once, in the slot where it matters most.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\contact.html",
+    "line": 0,
+    "snippet": "\"(optional)\" rendered 5× in distinct spots inside div.sdmc-form-panel"
+  },
+  {
+    "antipattern": "dark-glow",
+    "name": "Glowing shadow accents",
+    "description": "Colored glow shadows — a zero-offset chromatic halo (box- or text-shadow) on any background, or any colored blurred shadow on a dark background — are the default \"cool\" look of AI-generated UIs. Use neutral elevation shadows and subtle, purposeful lighting instead.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\contact.html",
+    "line": 0,
+    "snippet": "Zero-offset box-shadow glow (#1769c2)"
+  },
+  {
+    "antipattern": "side-tab",
+    "name": "Side-tab accent border",
+    "description": "Thick colored border on one side of a card — the most recognizable tell of AI-generated UIs. Use a subtler accent or remove it entirely.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\index.html",
+    "line": 0,
+    "snippet": "border-left: 4px"
+  },
+  {
+    "antipattern": "gray-on-color",
+    "name": "Gray text on colored background",
+    "description": "Gray text looks washed out on colored backgrounds. Use a darker shade of the background color instead, or white/near-white for contrast.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\index.html",
+    "line": 0,
+    "snippet": "text #b1b2b4 on bg #0b1f47"
+  },
+  {
+    "antipattern": "gray-on-color",
+    "name": "Gray text on colored background",
+    "description": "Gray text looks washed out on colored backgrounds. Use a darker shade of the background color instead, or white/near-white for contrast.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\index.html",
+    "line": 0,
+    "snippet": "text #b1b2b4 on bg #0b1f47"
+  },
+  {
+    "antipattern": "gray-on-color",
+    "name": "Gray text on colored background",
+    "description": "Gray text looks washed out on colored backgrounds. Use a darker shade of the background color instead, or white/near-white for contrast.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\index.html",
+    "line": 0,
+    "snippet": "text #b1b2b4 on bg #0b1f47"
+  },
+  {
+    "antipattern": "gray-on-color",
+    "name": "Gray text on colored background",
+    "description": "Gray text looks washed out on colored backgrounds. Use a darker shade of the background color instead, or white/near-white for contrast.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\index.html",
+    "line": 0,
+    "snippet": "text #b1b2b4 on bg #0b1f47"
+  },
+  {
+    "antipattern": "gray-on-color",
+    "name": "Gray text on colored background",
+    "description": "Gray text looks washed out on colored backgrounds. Use a darker shade of the background color instead, or white/near-white for contrast.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\index.html",
+    "line": 0,
+    "snippet": "text #b1b2b4 on bg #0b1f47"
+  },
+  {
+    "antipattern": "gray-on-color",
+    "name": "Gray text on colored background",
+    "description": "Gray text looks washed out on colored backgrounds. Use a darker shade of the background color instead, or white/near-white for contrast.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\index.html",
+    "line": 0,
+    "snippet": "text #b1b2b4 on bg #0b1f47"
+  },
+  {
+    "antipattern": "gray-on-color",
+    "name": "Gray text on colored background",
+    "description": "Gray text looks washed out on colored backgrounds. Use a darker shade of the background color instead, or white/near-white for contrast.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\index.html",
+    "line": 0,
+    "snippet": "text #b1b2b4 on bg #0b1f47"
+  },
+  {
+    "antipattern": "low-contrast",
+    "name": "Low contrast text",
+    "description": "Text does not meet WCAG AA contrast requirements (4.5:1 for body, 3:1 for large text). Increase the contrast between text and background.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\index.html",
+    "line": 0,
+    "snippet": ":hover state 1.0:1 (need 4.5:1) — text #12316b on #12316b"
+  },
+  {
+    "antipattern": "low-contrast",
+    "name": "Low contrast text",
+    "description": "Text does not meet WCAG AA contrast requirements (4.5:1 for body, 3:1 for large text). Increase the contrast between text and background.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\index.html",
+    "line": 0,
+    "snippet": ":hover state 1.0:1 (need 4.5:1) — text #ffffff on #ffffff"
+  },
+  {
+    "antipattern": "low-contrast",
+    "name": "Low contrast text",
+    "description": "Text does not meet WCAG AA contrast requirements (4.5:1 for body, 3:1 for large text). Increase the contrast between text and background.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\index.html",
+    "line": 0,
+    "snippet": ":hover state 1.0:1 (need 4.5:1) — text #ffffff on #ffffff"
+  },
+  {
+    "antipattern": "low-contrast",
+    "name": "Low contrast text",
+    "description": "Text does not meet WCAG AA contrast requirements (4.5:1 for body, 3:1 for large text). Increase the contrast between text and background.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\index.html",
+    "line": 0,
+    "snippet": ":hover state 1.1:1 (need 4.5:1) — text #ffffff on #f6f5f5"
+  },
+  {
+    "antipattern": "low-contrast",
+    "name": "Low contrast text",
+    "description": "Text does not meet WCAG AA contrast requirements (4.5:1 for body, 3:1 for large text). Increase the contrast between text and background.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\index.html",
+    "line": 0,
+    "snippet": ":hover state 1.0:1 (need 4.5:1) — text #ffffff on #ffffff"
+  },
+  {
+    "antipattern": "low-contrast",
+    "name": "Low contrast text",
+    "description": "Text does not meet WCAG AA contrast requirements (4.5:1 for body, 3:1 for large text). Increase the contrast between text and background.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\index.html",
+    "line": 0,
+    "snippet": ":hover state 1.0:1 (need 4.5:1) — text #ffffff on #ffffff"
+  },
+  {
+    "antipattern": "low-contrast",
+    "name": "Low contrast text",
+    "description": "Text does not meet WCAG AA contrast requirements (4.5:1 for body, 3:1 for large text). Increase the contrast between text and background.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\index.html",
+    "line": 0,
+    "snippet": ":hover state 1.1:1 (need 4.5:1) — text #ffffff on #f6f5f5"
+  },
+  {
+    "antipattern": "low-contrast",
+    "name": "Low contrast text",
+    "description": "Text does not meet WCAG AA contrast requirements (4.5:1 for body, 3:1 for large text). Increase the contrast between text and background.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\index.html",
+    "line": 0,
+    "snippet": ":hover state 1.0:1 (need 4.5:1) — text #ffffff on #ffffff"
+  },
+  {
+    "antipattern": "low-contrast",
+    "name": "Low contrast text",
+    "description": "Text does not meet WCAG AA contrast requirements (4.5:1 for body, 3:1 for large text). Increase the contrast between text and background.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\index.html",
+    "line": 0,
+    "snippet": ":hover state 1.0:1 (need 4.5:1) — text #ffffff on #ffffff"
+  },
+  {
+    "antipattern": "low-contrast",
+    "name": "Low contrast text",
+    "description": "Text does not meet WCAG AA contrast requirements (4.5:1 for body, 3:1 for large text). Increase the contrast between text and background.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\index.html",
+    "line": 0,
+    "snippet": ":hover state 1.1:1 (need 4.5:1) — text #ffffff on #f6f5f5"
+  },
+  {
+    "antipattern": "low-contrast",
+    "name": "Low contrast text",
+    "description": "Text does not meet WCAG AA contrast requirements (4.5:1 for body, 3:1 for large text). Increase the contrast between text and background.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\index.html",
+    "line": 0,
+    "snippet": ":hover state 1.0:1 (need 4.5:1) — text #ffffff on #ffffff"
+  },
+  {
+    "antipattern": "low-contrast",
+    "name": "Low contrast text",
+    "description": "Text does not meet WCAG AA contrast requirements (4.5:1 for body, 3:1 for large text). Increase the contrast between text and background.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\index.html",
+    "line": 0,
+    "snippet": ":hover state 1.0:1 (need 4.5:1) — text #ffffff on #ffffff"
+  },
+  {
+    "antipattern": "low-contrast",
+    "name": "Low contrast text",
+    "description": "Text does not meet WCAG AA contrast requirements (4.5:1 for body, 3:1 for large text). Increase the contrast between text and background.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\index.html",
+    "line": 0,
+    "snippet": ":hover state 1.1:1 (need 4.5:1) — text #ffffff on #f6f5f5"
+  },
+  {
+    "antipattern": "low-contrast",
+    "name": "Low contrast text",
+    "description": "Text does not meet WCAG AA contrast requirements (4.5:1 for body, 3:1 for large text). Increase the contrast between text and background.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\index.html",
+    "line": 0,
+    "snippet": ":hover state 1.0:1 (need 4.5:1) — text #ffffff on #ffffff"
+  },
+  {
+    "antipattern": "low-contrast",
+    "name": "Low contrast text",
+    "description": "Text does not meet WCAG AA contrast requirements (4.5:1 for body, 3:1 for large text). Increase the contrast between text and background.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\index.html",
+    "line": 0,
+    "snippet": ":hover state 1.0:1 (need 4.5:1) — text #ffffff on #ffffff"
+  },
+  {
+    "antipattern": "low-contrast",
+    "name": "Low contrast text",
+    "description": "Text does not meet WCAG AA contrast requirements (4.5:1 for body, 3:1 for large text). Increase the contrast between text and background.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\index.html",
+    "line": 0,
+    "snippet": ":hover state 1.1:1 (need 4.5:1) — text #ffffff on #f6f5f5"
+  },
+  {
+    "antipattern": "low-contrast",
+    "name": "Low contrast text",
+    "description": "Text does not meet WCAG AA contrast requirements (4.5:1 for body, 3:1 for large text). Increase the contrast between text and background.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\index.html",
+    "line": 0,
+    "snippet": ":hover state 1.0:1 (need 4.5:1) — text #ffffff on #ffffff"
+  },
+  {
+    "antipattern": "low-contrast",
+    "name": "Low contrast text",
+    "description": "Text does not meet WCAG AA contrast requirements (4.5:1 for body, 3:1 for large text). Increase the contrast between text and background.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\index.html",
+    "line": 0,
+    "snippet": ":hover state 1.0:1 (need 4.5:1) — text #ffffff on #ffffff"
+  },
+  {
+    "antipattern": "low-contrast",
+    "name": "Low contrast text",
+    "description": "Text does not meet WCAG AA contrast requirements (4.5:1 for body, 3:1 for large text). Increase the contrast between text and background.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\index.html",
+    "line": 0,
+    "snippet": ":hover state 1.1:1 (need 4.5:1) — text #ffffff on #f6f5f5"
+  },
+  {
+    "antipattern": "low-contrast",
+    "name": "Low contrast text",
+    "description": "Text does not meet WCAG AA contrast requirements (4.5:1 for body, 3:1 for large text). Increase the contrast between text and background.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\index.html",
+    "line": 0,
+    "snippet": ":hover state 1.0:1 (need 3:1) — text #ffffff on #ffffff"
+  },
+  {
+    "antipattern": "low-contrast",
+    "name": "Low contrast text",
+    "description": "Text does not meet WCAG AA contrast requirements (4.5:1 for body, 3:1 for large text). Increase the contrast between text and background.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\index.html",
+    "line": 0,
+    "snippet": ":hover state 1.0:1 (need 4.5:1) — text #ffffff on #ffffff"
+  },
+  {
+    "antipattern": "low-contrast",
+    "name": "Low contrast text",
+    "description": "Text does not meet WCAG AA contrast requirements (4.5:1 for body, 3:1 for large text). Increase the contrast between text and background.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\index.html",
+    "line": 0,
+    "snippet": ":hover state 1.0:1 (need 3:1) — text #ffffff on #ffffff"
+  },
+  {
+    "antipattern": "low-contrast",
+    "name": "Low contrast text",
+    "description": "Text does not meet WCAG AA contrast requirements (4.5:1 for body, 3:1 for large text). Increase the contrast between text and background.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\index.html",
+    "line": 0,
+    "snippet": ":hover state 1.0:1 (need 4.5:1) — text #ffffff on #ffffff"
+  },
+  {
+    "antipattern": "low-contrast",
+    "name": "Low contrast text",
+    "description": "Text does not meet WCAG AA contrast requirements (4.5:1 for body, 3:1 for large text). Increase the contrast between text and background.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\index.html",
+    "line": 0,
+    "snippet": ":hover state 1.0:1 (need 3:1) — text #ffffff on #ffffff"
+  },
+  {
+    "antipattern": "low-contrast",
+    "name": "Low contrast text",
+    "description": "Text does not meet WCAG AA contrast requirements (4.5:1 for body, 3:1 for large text). Increase the contrast between text and background.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\index.html",
+    "line": 0,
+    "snippet": ":hover state 1.0:1 (need 4.5:1) — text #ffffff on #ffffff"
+  },
+  {
+    "antipattern": "bounce-easing",
+    "name": "Bounce or elastic easing",
+    "description": "Bounce and elastic easing feel dated and tacky. Real objects decelerate smoothly — use exponential easing (ease-out-quart/quint/expo) instead.",
+    "severity": "advisory",
+    "category": "slop",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\index.html",
+    "line": 0,
+    "snippet": "animation: moveLeftBounce",
+    "advisory": true
+  },
+  {
+    "antipattern": "bounce-easing",
+    "name": "Bounce or elastic easing",
+    "description": "Bounce and elastic easing feel dated and tacky. Real objects decelerate smoothly — use exponential easing (ease-out-quart/quint/expo) instead.",
+    "severity": "advisory",
+    "category": "slop",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\index.html",
+    "line": 0,
+    "snippet": "animation: moveLeftBounce",
+    "advisory": true
+  },
+  {
+    "antipattern": "bounce-easing",
+    "name": "Bounce or elastic easing",
+    "description": "Bounce and elastic easing feel dated and tacky. Real objects decelerate smoothly — use exponential easing (ease-out-quart/quint/expo) instead.",
+    "severity": "advisory",
+    "category": "slop",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\index.html",
+    "line": 0,
+    "snippet": "animation: moveLeftBounce",
+    "advisory": true
+  },
+  {
+    "antipattern": "bounce-easing",
+    "name": "Bounce or elastic easing",
+    "description": "Bounce and elastic easing feel dated and tacky. Real objects decelerate smoothly — use exponential easing (ease-out-quart/quint/expo) instead.",
+    "severity": "advisory",
+    "category": "slop",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\index.html",
+    "line": 0,
+    "snippet": "animation: moveLeftBounce",
+    "advisory": true
+  },
+  {
+    "antipattern": "bounce-easing",
+    "name": "Bounce or elastic easing",
+    "description": "Bounce and elastic easing feel dated and tacky. Real objects decelerate smoothly — use exponential easing (ease-out-quart/quint/expo) instead.",
+    "severity": "advisory",
+    "category": "slop",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\index.html",
+    "line": 0,
+    "snippet": "animation: moveLeftBounce",
+    "advisory": true
+  },
+  {
+    "antipattern": "bounce-easing",
+    "name": "Bounce or elastic easing",
+    "description": "Bounce and elastic easing feel dated and tacky. Real objects decelerate smoothly — use exponential easing (ease-out-quart/quint/expo) instead.",
+    "severity": "advisory",
+    "category": "slop",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\index.html",
+    "line": 0,
+    "snippet": "animation: moveLeftBounce",
+    "advisory": true
+  },
+  {
+    "antipattern": "cramped-padding",
+    "name": "Cramped padding",
+    "description": "Text is too close to the edge of its container. Two shapes: (1) an element with its own text where the space between the rendered text and the border box is too small for the font size, and (2) a wrapper whose children's text lands flush against a visible boundary (border, outline, or non-transparent background) with nothing to inset it. Add at least 8px (ideally 12–16px) of space inside bordered, outlined, or colored containers.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\index.html",
+    "line": 0,
+    "snippet": "<div> \"contact-form-title\": children flush against bg on right/left (no inset)"
+  },
+  {
+    "antipattern": "cramped-padding",
+    "name": "Cramped padding",
+    "description": "Text is too close to the edge of its container. Two shapes: (1) an element with its own text where the space between the rendered text and the border box is too small for the font size, and (2) a wrapper whose children's text lands flush against a visible boundary (border, outline, or non-transparent background) with nothing to inset it. Add at least 8px (ideally 12–16px) of space inside bordered, outlined, or colored containers.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\index.html",
+    "line": 0,
+    "snippet": "<section> \"blog-area\": children flush against bg on bottom (no inset)"
+  },
+  {
+    "antipattern": "dark-glow",
+    "name": "Glowing shadow accents",
+    "description": "Colored glow shadows — a zero-offset chromatic halo (box- or text-shadow) on any background, or any colored blurred shadow on a dark background — are the default \"cool\" look of AI-generated UIs. Use neutral elevation shadows and subtle, purposeful lighting instead.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\index.html",
+    "line": 0,
+    "snippet": "Zero-offset box-shadow glow (#1769c2)"
+  },
+  {
+    "antipattern": "low-contrast",
+    "name": "Low contrast text",
+    "description": "Text does not meet WCAG AA contrast requirements (4.5:1 for body, 3:1 for large text). Increase the contrast between text and background.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\industries.html",
+    "line": 0,
+    "snippet": ":hover state 1.0:1 (need 4.5:1) — text #12316b on #12316b"
+  },
+  {
+    "antipattern": "dark-glow",
+    "name": "Glowing shadow accents",
+    "description": "Colored glow shadows — a zero-offset chromatic halo (box- or text-shadow) on any background, or any colored blurred shadow on a dark background — are the default \"cool\" look of AI-generated UIs. Use neutral elevation shadows and subtle, purposeful lighting instead.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\industries.html",
+    "line": 0,
+    "snippet": "Zero-offset box-shadow glow (#1769c2)"
+  },
+  {
+    "antipattern": "low-contrast",
+    "name": "Low contrast text",
+    "description": "Text does not meet WCAG AA contrast requirements (4.5:1 for body, 3:1 for large text). Increase the contrast between text and background.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\knowledge-centre.html",
+    "line": 0,
+    "snippet": ":hover state 1.0:1 (need 4.5:1) — text #12316b on #12316b"
+  },
+  {
+    "antipattern": "dark-glow",
+    "name": "Glowing shadow accents",
+    "description": "Colored glow shadows — a zero-offset chromatic halo (box- or text-shadow) on any background, or any colored blurred shadow on a dark background — are the default \"cool\" look of AI-generated UIs. Use neutral elevation shadows and subtle, purposeful lighting instead.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\knowledge-centre.html",
+    "line": 0,
+    "snippet": "Zero-offset box-shadow glow (#1769c2)"
+  },
+  {
+    "antipattern": "side-tab",
+    "name": "Side-tab accent border",
+    "description": "Thick colored border on one side of a card — the most recognizable tell of AI-generated UIs. Use a subtler accent or remove it entirely.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\privacy-policy.html",
+    "line": 0,
+    "snippet": "border-left: 4px"
+  },
+  {
+    "antipattern": "low-contrast",
+    "name": "Low contrast text",
+    "description": "Text does not meet WCAG AA contrast requirements (4.5:1 for body, 3:1 for large text). Increase the contrast between text and background.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\privacy-policy.html",
+    "line": 0,
+    "snippet": ":hover state 1.0:1 (need 4.5:1) — text #12316b on #12316b"
+  },
+  {
+    "antipattern": "dark-glow",
+    "name": "Glowing shadow accents",
+    "description": "Colored glow shadows — a zero-offset chromatic halo (box- or text-shadow) on any background, or any colored blurred shadow on a dark background — are the default \"cool\" look of AI-generated UIs. Use neutral elevation shadows and subtle, purposeful lighting instead.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\privacy-policy.html",
+    "line": 0,
+    "snippet": "Zero-offset box-shadow glow (#1769c2)"
+  },
+  {
+    "antipattern": "side-tab",
+    "name": "Side-tab accent border",
+    "description": "Thick colored border on one side of a card — the most recognizable tell of AI-generated UIs. Use a subtler accent or remove it entirely.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\services\\auditing.html",
+    "line": 0,
+    "snippet": "border-left: 4px"
+  },
+  {
+    "antipattern": "low-contrast",
+    "name": "Low contrast text",
+    "description": "Text does not meet WCAG AA contrast requirements (4.5:1 for body, 3:1 for large text). Increase the contrast between text and background.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\services\\auditing.html",
+    "line": 0,
+    "snippet": ":hover state 1.0:1 (need 4.5:1) — text #12316b on #12316b"
+  },
+  {
+    "antipattern": "dark-glow",
+    "name": "Glowing shadow accents",
+    "description": "Colored glow shadows — a zero-offset chromatic halo (box- or text-shadow) on any background, or any colored blurred shadow on a dark background — are the default \"cool\" look of AI-generated UIs. Use neutral elevation shadows and subtle, purposeful lighting instead.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\services\\auditing.html",
+    "line": 0,
+    "snippet": "Zero-offset box-shadow glow (#1769c2)"
+  },
+  {
+    "antipattern": "low-contrast",
+    "name": "Low contrast text",
+    "description": "Text does not meet WCAG AA contrast requirements (4.5:1 for body, 3:1 for large text). Increase the contrast between text and background.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\services\\bookkeeping-accounting.html",
+    "line": 0,
+    "snippet": ":hover state 1.0:1 (need 4.5:1) — text #12316b on #12316b"
+  },
+  {
+    "antipattern": "dark-glow",
+    "name": "Glowing shadow accents",
+    "description": "Colored glow shadows — a zero-offset chromatic halo (box- or text-shadow) on any background, or any colored blurred shadow on a dark background — are the default \"cool\" look of AI-generated UIs. Use neutral elevation shadows and subtle, purposeful lighting instead.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\services\\bookkeeping-accounting.html",
+    "line": 0,
+    "snippet": "Zero-offset box-shadow glow (#1769c2)"
+  },
+  {
+    "antipattern": "low-contrast",
+    "name": "Low contrast text",
+    "description": "Text does not meet WCAG AA contrast requirements (4.5:1 for body, 3:1 for large text). Increase the contrast between text and background.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\services\\business-consulting.html",
+    "line": 0,
+    "snippet": ":hover state 1.0:1 (need 4.5:1) — text #12316b on #12316b"
+  },
+  {
+    "antipattern": "dark-glow",
+    "name": "Glowing shadow accents",
+    "description": "Colored glow shadows — a zero-offset chromatic halo (box- or text-shadow) on any background, or any colored blurred shadow on a dark background — are the default \"cool\" look of AI-generated UIs. Use neutral elevation shadows and subtle, purposeful lighting instead.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\services\\business-consulting.html",
+    "line": 0,
+    "snippet": "Zero-offset box-shadow glow (#1769c2)"
+  },
+  {
+    "antipattern": "low-contrast",
+    "name": "Low contrast text",
+    "description": "Text does not meet WCAG AA contrast requirements (4.5:1 for body, 3:1 for large text). Increase the contrast between text and background.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\services\\company-secretarial.html",
+    "line": 0,
+    "snippet": ":hover state 1.0:1 (need 4.5:1) — text #12316b on #12316b"
+  },
+  {
+    "antipattern": "dark-glow",
+    "name": "Glowing shadow accents",
+    "description": "Colored glow shadows — a zero-offset chromatic halo (box- or text-shadow) on any background, or any colored blurred shadow on a dark background — are the default \"cool\" look of AI-generated UIs. Use neutral elevation shadows and subtle, purposeful lighting instead.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\services\\company-secretarial.html",
+    "line": 0,
+    "snippet": "Zero-offset box-shadow glow (#1769c2)"
+  },
+  {
+    "antipattern": "low-contrast",
+    "name": "Low contrast text",
+    "description": "Text does not meet WCAG AA contrast requirements (4.5:1 for body, 3:1 for large text). Increase the contrast between text and background.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\services\\employee-training.html",
+    "line": 0,
+    "snippet": ":hover state 1.0:1 (need 4.5:1) — text #12316b on #12316b"
+  },
+  {
+    "antipattern": "dark-glow",
+    "name": "Glowing shadow accents",
+    "description": "Colored glow shadows — a zero-offset chromatic halo (box- or text-shadow) on any background, or any colored blurred shadow on a dark background — are the default \"cool\" look of AI-generated UIs. Use neutral elevation shadows and subtle, purposeful lighting instead.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\services\\employee-training.html",
+    "line": 0,
+    "snippet": "Zero-offset box-shadow glow (#1769c2)"
+  },
+  {
+    "antipattern": "low-contrast",
+    "name": "Low contrast text",
+    "description": "Text does not meet WCAG AA contrast requirements (4.5:1 for body, 3:1 for large text). Increase the contrast between text and background.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\services\\erp-consulting.html",
+    "line": 0,
+    "snippet": ":hover state 1.0:1 (need 4.5:1) — text #12316b on #12316b"
+  },
+  {
+    "antipattern": "dark-glow",
+    "name": "Glowing shadow accents",
+    "description": "Colored glow shadows — a zero-offset chromatic halo (box- or text-shadow) on any background, or any colored blurred shadow on a dark background — are the default \"cool\" look of AI-generated UIs. Use neutral elevation shadows and subtle, purposeful lighting instead.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\services\\erp-consulting.html",
+    "line": 0,
+    "snippet": "Zero-offset box-shadow glow (#1769c2)"
+  },
+  {
+    "antipattern": "low-contrast",
+    "name": "Low contrast text",
+    "description": "Text does not meet WCAG AA contrast requirements (4.5:1 for body, 3:1 for large text). Increase the contrast between text and background.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\services\\financial-restructuring.html",
+    "line": 0,
+    "snippet": ":hover state 1.0:1 (need 4.5:1) — text #12316b on #12316b"
+  },
+  {
+    "antipattern": "dark-glow",
+    "name": "Glowing shadow accents",
+    "description": "Colored glow shadows — a zero-offset chromatic halo (box- or text-shadow) on any background, or any colored blurred shadow on a dark background — are the default \"cool\" look of AI-generated UIs. Use neutral elevation shadows and subtle, purposeful lighting instead.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\services\\financial-restructuring.html",
+    "line": 0,
+    "snippet": "Zero-offset box-shadow glow (#1769c2)"
+  },
+  {
+    "antipattern": "side-tab",
+    "name": "Side-tab accent border",
+    "description": "Thick colored border on one side of a card — the most recognizable tell of AI-generated UIs. Use a subtler accent or remove it entirely.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\services\\investment-analysis.html",
+    "line": 0,
+    "snippet": "border-left: 4px"
+  },
+  {
+    "antipattern": "low-contrast",
+    "name": "Low contrast text",
+    "description": "Text does not meet WCAG AA contrast requirements (4.5:1 for body, 3:1 for large text). Increase the contrast between text and background.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\services\\investment-analysis.html",
+    "line": 0,
+    "snippet": ":hover state 1.0:1 (need 4.5:1) — text #12316b on #12316b"
+  },
+  {
+    "antipattern": "dark-glow",
+    "name": "Glowing shadow accents",
+    "description": "Colored glow shadows — a zero-offset chromatic halo (box- or text-shadow) on any background, or any colored blurred shadow on a dark background — are the default \"cool\" look of AI-generated UIs. Use neutral elevation shadows and subtle, purposeful lighting instead.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\services\\investment-analysis.html",
+    "line": 0,
+    "snippet": "Zero-offset box-shadow glow (#1769c2)"
+  },
+  {
+    "antipattern": "low-contrast",
+    "name": "Low contrast text",
+    "description": "Text does not meet WCAG AA contrast requirements (4.5:1 for body, 3:1 for large text). Increase the contrast between text and background.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\services\\payroll-epf-etf.html",
+    "line": 0,
+    "snippet": ":hover state 1.0:1 (need 4.5:1) — text #12316b on #12316b"
+  },
+  {
+    "antipattern": "dark-glow",
+    "name": "Glowing shadow accents",
+    "description": "Colored glow shadows — a zero-offset chromatic halo (box- or text-shadow) on any background, or any colored blurred shadow on a dark background — are the default \"cool\" look of AI-generated UIs. Use neutral elevation shadows and subtle, purposeful lighting instead.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\services\\payroll-epf-etf.html",
+    "line": 0,
+    "snippet": "Zero-offset box-shadow glow (#1769c2)"
+  },
+  {
+    "antipattern": "low-contrast",
+    "name": "Low contrast text",
+    "description": "Text does not meet WCAG AA contrast requirements (4.5:1 for body, 3:1 for large text). Increase the contrast between text and background.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\services\\project-management.html",
+    "line": 0,
+    "snippet": ":hover state 1.0:1 (need 4.5:1) — text #12316b on #12316b"
+  },
+  {
+    "antipattern": "dark-glow",
+    "name": "Glowing shadow accents",
+    "description": "Colored glow shadows — a zero-offset chromatic halo (box- or text-shadow) on any background, or any colored blurred shadow on a dark background — are the default \"cool\" look of AI-generated UIs. Use neutral elevation shadows and subtle, purposeful lighting instead.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\services\\project-management.html",
+    "line": 0,
+    "snippet": "Zero-offset box-shadow glow (#1769c2)"
+  },
+  {
+    "antipattern": "low-contrast",
+    "name": "Low contrast text",
+    "description": "Text does not meet WCAG AA contrast requirements (4.5:1 for body, 3:1 for large text). Increase the contrast between text and background.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\services\\tax-advisory.html",
+    "line": 0,
+    "snippet": ":hover state 1.0:1 (need 4.5:1) — text #12316b on #12316b"
+  },
+  {
+    "antipattern": "dark-glow",
+    "name": "Glowing shadow accents",
+    "description": "Colored glow shadows — a zero-offset chromatic halo (box- or text-shadow) on any background, or any colored blurred shadow on a dark background — are the default \"cool\" look of AI-generated UIs. Use neutral elevation shadows and subtle, purposeful lighting instead.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\services\\tax-advisory.html",
+    "line": 0,
+    "snippet": "Zero-offset box-shadow glow (#1769c2)"
+  },
+  {
+    "antipattern": "low-contrast",
+    "name": "Low contrast text",
+    "description": "Text does not meet WCAG AA contrast requirements (4.5:1 for body, 3:1 for large text). Increase the contrast between text and background.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\services.html",
+    "line": 0,
+    "snippet": "1.5:1 (need 3:1) — text #cbd5e1 on #ffffff"
+  },
+  {
+    "antipattern": "low-contrast",
+    "name": "Low contrast text",
+    "description": "Text does not meet WCAG AA contrast requirements (4.5:1 for body, 3:1 for large text). Increase the contrast between text and background.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\services.html",
+    "line": 0,
+    "snippet": ":hover state 1.0:1 (need 4.5:1) — text #12316b on #12316b"
+  },
+  {
+    "antipattern": "dark-glow",
+    "name": "Glowing shadow accents",
+    "description": "Colored glow shadows — a zero-offset chromatic halo (box- or text-shadow) on any background, or any colored blurred shadow on a dark background — are the default \"cool\" look of AI-generated UIs. Use neutral elevation shadows and subtle, purposeful lighting instead.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\services.html",
+    "line": 0,
+    "snippet": "Zero-offset box-shadow glow (#1769c2)"
+  },
+  {
+    "antipattern": "em-dash-overuse",
+    "name": "Em-dash overuse",
+    "description": "Em-dash saturation in body copy is an AI cadence tell. Advisory only: humans use em-dashes legitimately, so this fires only on saturation — at least 8 em-dashes (— or --) at a density near one per 500 characters of body text — never on a long article that uses a few. Prefer commas, colons, periods, or parentheses.",
+    "severity": "advisory",
+    "category": "slop",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\services.html",
+    "line": 0,
+    "snippet": "11 em-dashes in body text",
+    "advisory": true
+  },
+  {
+    "antipattern": "side-tab",
+    "name": "Side-tab accent border",
+    "description": "Thick colored border on one side of a card — the most recognizable tell of AI-generated UIs. Use a subtler accent or remove it entirely.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\terms.html",
+    "line": 0,
+    "snippet": "border-left: 4px"
+  },
+  {
+    "antipattern": "low-contrast",
+    "name": "Low contrast text",
+    "description": "Text does not meet WCAG AA contrast requirements (4.5:1 for body, 3:1 for large text). Increase the contrast between text and background.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\terms.html",
+    "line": 0,
+    "snippet": ":hover state 1.0:1 (need 4.5:1) — text #12316b on #12316b"
+  },
+  {
+    "antipattern": "dark-glow",
+    "name": "Glowing shadow accents",
+    "description": "Colored glow shadows — a zero-offset chromatic halo (box- or text-shadow) on any background, or any colored blurred shadow on a dark background — are the default \"cool\" look of AI-generated UIs. Use neutral elevation shadows and subtle, purposeful lighting instead.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\dist\\terms.html",
+    "line": 0,
+    "snippet": "Zero-offset box-shadow glow (#1769c2)"
+  }
+]

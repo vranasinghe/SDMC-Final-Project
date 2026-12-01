@@ -1,0 +1,4951 @@
+{
+  "images": [
+    {
+      "path": "sdmc/src/assets/images/about/about-2.png",
+      "dimensions": [
+        585,
+        531
+      ],
+      "bytes": 4344,
+      "sha256": "d540de08439c31894f106c4812a6e87fd442ffc49fdbe43607851a624070d621",
+      "referencedIn": [
+        "sdmc/src/pages/about.html",
+        "sdmc/src/pages/index.html",
+        "consenbuyerfile/consen/index-2.html",
+        "consenbuyerfile/consen/landing-2.html",
+        "consenbuyerfile/consen/service.html",
+        "consenbuyerfile/consen/team.html"
+      ],
+      "usage": "Branded placeholder panel in a photography slot; visually confirmed, not a real photograph",
+      "recommendation": "Replace active panel with locally generated illustrative activity photograph; preserve original source file",
+      "priority": "high"
+    },
+    {
+      "path": "sdmc/src/assets/images/about/about-badge.svg",
+      "dimensions": [
+        "499",
+        "254"
+      ],
+      "bytes": 1317,
+      "sha256": "f645926ed0cda755cb67f6dea3359e7f3eb964935552cf8b33933efe48e9e0c5",
+      "referencedIn": [
+        "sdmc/src/pages/about.html",
+        "sdmc/src/pages/index.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "sdmc/src/assets/images/about/about-bg.png",
+      "dimensions": [
+        1920,
+        957
+      ],
+      "bytes": 5606,
+      "sha256": "9aa45b95313a8a7e735ff821555bb203d5ebededae2bb66db84b93331b4225e7",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "sdmc/src/assets/images/about/about-bg2.jpg",
+      "dimensions": [
+        1920,
+        848
+      ],
+      "bytes": 11345,
+      "sha256": "8619a92e530b66ec78fa17193528713796ad9b8699eb63b98b9a19a4f367929c",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "sdmc/src/assets/images/about/about-shape4.png",
+      "dimensions": [
+        101,
+        100
+      ],
+      "bytes": 297,
+      "sha256": "c7f6d9449cf5cb73c4c9e3deed5a369c7e8abdb95e23ad563c9645d4554bb9c4",
+      "referencedIn": [
+        "sdmc/src/pages/about.html",
+        "sdmc/src/pages/index.html",
+        "consenbuyerfile/consen/index-2.html",
+        "consenbuyerfile/consen/landing-2.html",
+        "consenbuyerfile/consen/service.html",
+        "consenbuyerfile/consen/team.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "sdmc/src/assets/images/about/ceo-bg.png",
+      "dimensions": [
+        1920,
+        709
+      ],
+      "bytes": 57252,
+      "sha256": "d27dfbac17d7eb662e28f1dea068e7084eb9edbe84e1dbeabe1c15eff461b5ef",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "sdmc/src/assets/images/brand/apple-touch-icon.png",
+      "dimensions": [
+        180,
+        180
+      ],
+      "bytes": 2547,
+      "sha256": "35aec7dd1c7d375ea8f6adb7bf59662f5fcc1bd482d5f1ec373bc9f50a2194bf",
+      "referencedIn": [
+        "sdmc/src/config/brand.json"
+      ],
+      "usage": "brand/profile: preserve; provenance unverified",
+      "recommendation": "Preserve original; genuine client files pending where config says placeholder",
+      "priority": "preserve"
+    },
+    {
+      "path": "sdmc/src/assets/images/brand/favicon.png",
+      "dimensions": [
+        32,
+        32
+      ],
+      "bytes": 1106,
+      "sha256": "4969f943ba03aa83d153f16e010906559421ce97d15b1751be01805a4b31eb04",
+      "referencedIn": [
+        "sdmc/src/config/brand.json"
+      ],
+      "usage": "brand/profile: preserve; provenance unverified",
+      "recommendation": "Preserve original; genuine client files pending where config says placeholder",
+      "priority": "preserve"
+    },
+    {
+      "path": "sdmc/src/assets/images/brand/icon-512.png",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 5627,
+      "sha256": "7271f7d91a190b5e766f9eb3bc6735894bf1d2b29a252c98a4e8ab0068b1bd42",
+      "referencedIn": [],
+      "usage": "brand/profile: preserve; provenance unverified",
+      "recommendation": "Preserve original; genuine client files pending where config says placeholder",
+      "priority": "preserve"
+    },
+    {
+      "path": "sdmc/src/assets/images/brand/og-default.png",
+      "dimensions": [
+        1200,
+        630
+      ],
+      "bytes": 17888,
+      "sha256": "d66f405cf6bc3871b397dcc7b11ce1692c8e266a7d918f058147d58706bd6e53",
+      "referencedIn": [
+        "sdmc/src/config/seo.json"
+      ],
+      "usage": "brand/profile: preserve; provenance unverified",
+      "recommendation": "Preserve original; genuine client files pending where config says placeholder",
+      "priority": "preserve"
+    },
+    {
+      "path": "sdmc/src/assets/images/brand/sdmc-icon.svg",
+      "dimensions": [
+        "64",
+        "64"
+      ],
+      "bytes": 564,
+      "sha256": "f2edc203b2675f28b70b3159aed5a9b83db36ba5758427b43ed21b1dfdb98840",
+      "referencedIn": [
+        "sdmc/src/config/brand.json"
+      ],
+      "usage": "brand/profile: preserve; provenance unverified",
+      "recommendation": "Preserve original; genuine client files pending where config says placeholder",
+      "priority": "preserve"
+    },
+    {
+      "path": "sdmc/src/assets/images/brand/sdmc-logo-light.svg",
+      "dimensions": [
+        "200",
+        "50"
+      ],
+      "bytes": 1024,
+      "sha256": "e31cc95666fc4b8bbd8ea4c0dee89071c7a1630e0f9402309b0ea0538a1dc16b",
+      "referencedIn": [
+        "sdmc/src/config/brand.json"
+      ],
+      "usage": "brand/profile: preserve; provenance unverified",
+      "recommendation": "Preserve original; genuine client files pending where config says placeholder",
+      "priority": "preserve"
+    },
+    {
+      "path": "sdmc/src/assets/images/brand/sdmc-logo.svg",
+      "dimensions": [
+        "200",
+        "50"
+      ],
+      "bytes": 996,
+      "sha256": "9369e0a2e7944ae0021e898e600c55ba2fcc75e27e1a5414d33c60d5b618763b",
+      "referencedIn": [
+        "sdmc/src/config/brand.json"
+      ],
+      "usage": "brand/profile: preserve; provenance unverified",
+      "recommendation": "Preserve original; genuine client files pending where config says placeholder",
+      "priority": "preserve"
+    },
+    {
+      "path": "sdmc/src/assets/images/consultants/sachith-sandamanna.svg",
+      "dimensions": [
+        "370",
+        "400"
+      ],
+      "bytes": 4226,
+      "sha256": "75e7bb388f4c7093259d255bf9d6d954822c8fa42ca2cfd2207fb50839413197",
+      "referencedIn": [
+        "sdmc/src/config/consultants.json"
+      ],
+      "usage": "brand/profile: preserve; provenance unverified",
+      "recommendation": "Preserve original; genuine client files pending where config says placeholder",
+      "priority": "preserve"
+    },
+    {
+      "path": "sdmc/src/assets/images/industries/established.svg",
+      "dimensions": [
+        "371",
+        "330"
+      ],
+      "bytes": 4311,
+      "sha256": "3f3bca841342feb815554400aaefa8019f58cc85697c4e45facf9a30ebc15458",
+      "referencedIn": [
+        "sdmc/src/config/industries.json"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "sdmc/src/assets/images/industries/individuals.svg",
+      "dimensions": [
+        "371",
+        "330"
+      ],
+      "bytes": 4293,
+      "sha256": "e4d7873fcb1b214accf360c92fe91540316b770f75e413485b97b5d9a407486a",
+      "referencedIn": [
+        "sdmc/src/config/industries.json"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "sdmc/src/assets/images/industries/services.svg",
+      "dimensions": [
+        "371",
+        "330"
+      ],
+      "bytes": 4291,
+      "sha256": "564b7106065e2a37e67f9f93933ba2b99cc7b383bebb2c0af84276e4aedccc14",
+      "referencedIn": [
+        "sdmc/src/config/industries.json"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "sdmc/src/assets/images/industries/sme.svg",
+      "dimensions": [
+        "371",
+        "330"
+      ],
+      "bytes": 4290,
+      "sha256": "b310c609f0dec3ad38ed0b8b05b06e72c540322968405cfa59a4d13d780093e8",
+      "referencedIn": [
+        "sdmc/src/config/industries.json"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "sdmc/src/assets/images/industries/startups.svg",
+      "dimensions": [
+        "371",
+        "330"
+      ],
+      "bytes": 4268,
+      "sha256": "185ae3d85175e9163a58c16661cb779e18d8b4c68f762337e61fa0103758af5a",
+      "referencedIn": [
+        "sdmc/src/config/industries.json"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "sdmc/src/assets/images/industries/trading.svg",
+      "dimensions": [
+        "371",
+        "330"
+      ],
+      "bytes": 4274,
+      "sha256": "78dc39cab819633bd2fb9d08b36957521b6d5a0f5211b771106248f71ce2f355",
+      "referencedIn": [
+        "sdmc/src/config/industries.json"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "sdmc/src/assets/images/resource/a.png",
+      "dimensions": [
+        70,
+        70
+      ],
+      "bytes": 1584,
+      "sha256": "c76936c1359db08fd7344cd08c5b0803b31d6aecdb1e40d9d0be73a8d43a7be2",
+      "referencedIn": [
+        "consenbuyerfile/consen/about.html",
+        "consenbuyerfile/consen/index-2.html",
+        "consenbuyerfile/consen/index.html",
+        "consenbuyerfile/consen/landing-1.html",
+        "consenbuyerfile/consen/landing-2.html",
+        "consenbuyerfile/consen/service.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "sdmc/src/assets/images/resource/all-shape.png",
+      "dimensions": [
+        247,
+        213
+      ],
+      "bytes": 3954,
+      "sha256": "0b55d8011ce0d8d3f640a489476030023d859666560245a209e41d26e681ba2f",
+      "referencedIn": [
+        "consenbuyerfile/consen/about.html",
+        "consenbuyerfile/consen/blog-2column.html",
+        "consenbuyerfile/consen/blog-details.html",
+        "consenbuyerfile/consen/blog-grid.html",
+        "consenbuyerfile/consen/blog-list.html",
+        "consenbuyerfile/consen/contact.html",
+        "consenbuyerfile/consen/index-2.html",
+        "consenbuyerfile/consen/index.html",
+        "consenbuyerfile/consen/landing-1.html",
+        "consenbuyerfile/consen/landing-2.html",
+        "consenbuyerfile/consen/portfolio-details.html",
+        "consenbuyerfile/consen/portfolio.html",
+        "consenbuyerfile/consen/pricing.html",
+        "consenbuyerfile/consen/service-details.html",
+        "consenbuyerfile/consen/service.html",
+        "consenbuyerfile/consen/team.html",
+        "consenbuyerfile/consen/testimonial.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "sdmc/src/assets/images/resource/all-shape2.png",
+      "dimensions": [
+        111,
+        111
+      ],
+      "bytes": 2253,
+      "sha256": "e812048d053ac320964706ee2451188453114c2b81aeb1ae63e49a49b0481468",
+      "referencedIn": [
+        "sdmc/src/pages/index.html",
+        "consenbuyerfile/consen/index-2.html",
+        "consenbuyerfile/consen/landing-2.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "sdmc/src/assets/images/resource/all-shape3.png",
+      "dimensions": [
+        311,
+        281
+      ],
+      "bytes": 3802,
+      "sha256": "0ff70e21b8975b82715cfbd61defe0d0a9e84a8db8ad0b2acd52e678093f33f4",
+      "referencedIn": [
+        "sdmc/src/pages/index.html",
+        "consenbuyerfile/consen/index-2.html",
+        "consenbuyerfile/consen/landing-2.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "sdmc/src/assets/images/resource/all-shape4.png",
+      "dimensions": [
+        133,
+        280
+      ],
+      "bytes": 2880,
+      "sha256": "98558b689ab60d0a59bcd85cae091d17ce43490ce7cc397b42d20333bc23e08b",
+      "referencedIn": [
+        "sdmc/src/pages/index.html",
+        "consenbuyerfile/consen/index-2.html",
+        "consenbuyerfile/consen/landing-2.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "sdmc/src/assets/images/resource/all-shape5.png",
+      "dimensions": [
+        309,
+        281
+      ],
+      "bytes": 3788,
+      "sha256": "e51539afd4f971493975f85279af185248bceaedfe2dfaa0f8928046e49d88d0",
+      "referencedIn": [
+        "sdmc/src/pages/index.html",
+        "consenbuyerfile/consen/about.html",
+        "consenbuyerfile/consen/index-2.html",
+        "consenbuyerfile/consen/landing-1.html",
+        "consenbuyerfile/consen/landing-2.html",
+        "consenbuyerfile/consen/service.html",
+        "consenbuyerfile/consen/testimonial.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "sdmc/src/assets/images/resource/all-shape6.png",
+      "dimensions": [
+        133,
+        283
+      ],
+      "bytes": 3118,
+      "sha256": "72e49b6eade7aa34a5c7509aa9324e54b55e1a013ed2f9e0bf3414449e8e8e9c",
+      "referencedIn": [
+        "sdmc/src/pages/index.html",
+        "consenbuyerfile/consen/index-2.html",
+        "consenbuyerfile/consen/landing-2.html",
+        "consenbuyerfile/consen/portfolio.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "sdmc/src/assets/images/resource/b.png",
+      "dimensions": [
+        70,
+        70
+      ],
+      "bytes": 1686,
+      "sha256": "1c5ef34a2db7db8076fe12574dd5dead9831a34d97f1f152ea669950719b3f3b",
+      "referencedIn": [
+        "consenbuyerfile/consen/index-2.html",
+        "consenbuyerfile/consen/landing-2.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "sdmc/src/assets/images/resource/blog-bg.png",
+      "dimensions": [
+        1920,
+        803
+      ],
+      "bytes": 15246,
+      "sha256": "702325e050f87c8b5991cef784110601c950f459e2fbdee5e97237c0a0d44fb5",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "sdmc/src/assets/images/resource/box-bg.png",
+      "dimensions": [
+        295,
+        351
+      ],
+      "bytes": 3133,
+      "sha256": "a9eabfe40c44752538d87306a719a456a0d9b013c62506da340e11bc1177086f",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "sdmc/src/assets/images/resource/box-bg2.png",
+      "dimensions": [
+        370,
+        363
+      ],
+      "bytes": 2162,
+      "sha256": "4a7828b9ae204a9331990cd0ec610c34e15c5d8707dca7e50f1811a03e2ae07c",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "sdmc/src/assets/images/resource/box-bg3.png",
+      "dimensions": [
+        278,
+        370
+      ],
+      "bytes": 8680,
+      "sha256": "bb60adbbd956afd3f0da572910055433ee0df95b7f72519bc0ac1700f1bf55c5",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "sdmc/src/assets/images/resource/box-bg4.png",
+      "dimensions": [
+        377,
+        272
+      ],
+      "bytes": 8425,
+      "sha256": "f91da431fd5f40475364a4e069ab3f73068f1a69cd801b37a7839e385cb716df",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "sdmc/src/assets/images/resource/braitcam.png",
+      "dimensions": [
+        1920,
+        520
+      ],
+      "bytes": 11329,
+      "sha256": "7dd5a59e9895d4fe72bd4fb768aeea70066a40547b0d9f98599d7320235e9eef",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "sdmc/src/assets/css/sdmc-sections.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "template photo/background",
+      "recommendation": "Replace active template photography with locally generated illustrative photography",
+      "priority": "high"
+    },
+    {
+      "path": "sdmc/src/assets/images/resource/bx-bg.png",
+      "dimensions": [
+        270,
+        259
+      ],
+      "bytes": 2294,
+      "sha256": "9a46292c47426380714d56d91b6caff96392d210acf2739c563145f664b9146b",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "sdmc/src/assets/images/resource/c.png",
+      "dimensions": [
+        70,
+        70
+      ],
+      "bytes": 1598,
+      "sha256": "edf58c58cf9cf9a3267457a5decf41f1f78b885afbde46fbe35abf7368c68f2c",
+      "referencedIn": [
+        "consenbuyerfile/consen/index-2.html",
+        "consenbuyerfile/consen/landing-2.html",
+        "consenbuyerfile/consen/pricing.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "sdmc/src/assets/images/resource/call-bg.png",
+      "dimensions": [
+        1545,
+        230
+      ],
+      "bytes": 14223,
+      "sha256": "e7f44fb76d4a2d3df66765bf0f7b24c7644f4c119929ff78e9e3bc6453131ae7",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "sdmc/src/assets/images/resource/call-bg2.jpg",
+      "dimensions": [
+        1920,
+        450
+      ],
+      "bytes": 6465,
+      "sha256": "91895162edf51b2cb59d3f2e3a46c900f093a1b3b5b61515f2d729fa513457c7",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "sdmc/src/assets/images/resource/case-shape2.png",
+      "dimensions": [
+        476,
+        213
+      ],
+      "bytes": 2964,
+      "sha256": "70c2da155d3bb1b051c46793f163526dc175e6a4e708676320fe42fb661a5c9d",
+      "referencedIn": [
+        "sdmc/src/pages/index.html",
+        "consenbuyerfile/consen/index-2.html",
+        "consenbuyerfile/consen/landing-2.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "sdmc/src/assets/images/resource/cda1.jpg",
+      "dimensions": [
+        1920,
+        622
+      ],
+      "bytes": 8490,
+      "sha256": "f08fc00c5428cdd304c6f041e95b45ef24b5e751009b0f338b8688910d23027d",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "sdmc/src/assets/images/resource/counter-bg23.jpg",
+      "dimensions": [
+        1920,
+        257
+      ],
+      "bytes": 26307,
+      "sha256": "1be7cad718685c68e68cf23a19bd85ec6d4eb500cb82ab5ab71b80a0a8c47758",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "sdmc/src/assets/images/resource/date.png",
+      "dimensions": [
+        14,
+        14
+      ],
+      "bytes": 361,
+      "sha256": "cad11c705fc2c7565d3785bdeb7e34a77d38628b72f507e6598de3120d185126",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "sdmc/src/assets/images/resource/dot-grid.png",
+      "dimensions": [
+        174,
+        174
+      ],
+      "bytes": 2383,
+      "sha256": "45c524eeab85f013bf61b7f80f64cc43c72175217cfa6c6f4018e63d5486a9e5",
+      "referencedIn": [
+        "sdmc/src/pages/index.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "sdmc/src/assets/images/resource/earth.png",
+      "dimensions": [
+        286,
+        244
+      ],
+      "bytes": 6908,
+      "sha256": "3402a6e98789577b0b196a1cb67be277078ac5661c836bfc07fe07fb8c5ed5f4",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "sdmc/src/assets/images/resource/faq-bg.jpg",
+      "dimensions": [
+        1920,
+        722
+      ],
+      "bytes": 9934,
+      "sha256": "eed64d1b8ac6fa051c5bee668c3abb544b70653701f77807160ff52a42cb3045",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "template photo/background",
+      "recommendation": "Replace active template photography with locally generated illustrative photography",
+      "priority": "high"
+    },
+    {
+      "path": "sdmc/src/assets/images/resource/faq-bg2.jpg",
+      "dimensions": [
+        1920,
+        789
+      ],
+      "bytes": 10735,
+      "sha256": "adf7e4186b6b6332ca6d1751d8ddbfd506d8e45a7926a261aea2b79b05bc5c33",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "sdmc/src/assets/images/resource/feature-bg.jpg",
+      "dimensions": [
+        1920,
+        726
+      ],
+      "bytes": 16712,
+      "sha256": "f4379aa398b08ffa508a6e7714a5faa1e34e858aaa9a664b9304fbd5cfdc39a9",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "sdmc/src/assets/images/resource/footer-bg.jpg",
+      "dimensions": [
+        1920,
+        656
+      ],
+      "bytes": 45571,
+      "sha256": "df9db80536752dfeb2144f6ccc9e3829bde13cee127972923a52853093d6c174",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "sdmc/src/assets/css/sdmc-theme.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "sdmc/src/assets/images/resource/footer-bg.png",
+      "dimensions": [
+        1920,
+        703
+      ],
+      "bytes": 14167,
+      "sha256": "f4ac3d5c2431e41366cde1a533134f815cebd72b937bbd853091602d0ab9fcb1",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "sdmc/src/assets/images/resource/hand.png",
+      "dimensions": [
+        18,
+        18
+      ],
+      "bytes": 598,
+      "sha256": "5d2c13ae3f005172f8993e888285667f459fa17c52c58691e6033b5e33cbd291",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "sdmc/src/assets/images/resource/line-shape.png",
+      "dimensions": [
+        315,
+        32
+      ],
+      "bytes": 914,
+      "sha256": "1bd9e7dff158782d0c3cbd3d6336e002b77b7db5f4ff37b1f9fbbacdaaff7954",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "sdmc/src/assets/images/resource/port.png",
+      "dimensions": [
+        370,
+        160
+      ],
+      "bytes": 2124,
+      "sha256": "03d9da3f229f5b3c0f83dd8d3b39a708d09f80336fcefd2ade545992d3dc231a",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "sdmc/src/assets/images/resource/process-bg.png",
+      "dimensions": [
+        1920,
+        560
+      ],
+      "bytes": 17420,
+      "sha256": "4d0639b711ebfe20b7801449d63dee0851d97a46a42450c070f46783dd996603",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "sdmc/src/assets/images/resource/process-bg2.jpg",
+      "dimensions": [
+        1170,
+        301
+      ],
+      "bytes": 25312,
+      "sha256": "9f657e3a7d6a0bd4203cc18445743e108b1ffb9c7a3e8f8f806c02e9f239d326",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "sdmc/src/assets/images/resource/process-i1.png",
+      "dimensions": [
+        61,
+        56
+      ],
+      "bytes": 798,
+      "sha256": "bd9553b85711892ec8d3faa2c61a6ef6e1d6ccd9d3289c9b1bb992063dc44762",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "sdmc/src/assets/images/resource/process-i2.png",
+      "dimensions": [
+        61,
+        56
+      ],
+      "bytes": 735,
+      "sha256": "594a60ffd36fcdbd792b078448b98f815176fe4ef89a9e686cb090b813018590",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "sdmc/src/assets/images/resource/question.png",
+      "dimensions": [
+        22,
+        22
+      ],
+      "bytes": 506,
+      "sha256": "f69974795d7d8800c5627ced0e24e985fdf3ddc3b52afcd471e5ef9b55fcc1a7",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "sdmc/src/assets/images/resource/quote1.png",
+      "dimensions": [
+        30,
+        30
+      ],
+      "bytes": 1013,
+      "sha256": "e88d533d885a3dd134d4cee59b9d65090aaa542704aeef8d1f537fb652cfd8a6",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "sdmc/src/assets/images/resource/service-bg.png",
+      "dimensions": [
+        1920,
+        865
+      ],
+      "bytes": 11966,
+      "sha256": "d552417e7db463dfde1c5899fe33009df5cf152d3e67d2487572f62c87b044f8",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "sdmc/src/assets/images/resource/service-bg2.jpg",
+      "dimensions": [
+        1920,
+        886
+      ],
+      "bytes": 11959,
+      "sha256": "87ae34d43bfb88f281fc543a6b75262428f51ccb141dbf4a9bf682506f0065e1",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "sdmc/src/assets/images/resource/skill-bg.png",
+      "dimensions": [
+        1920,
+        691
+      ],
+      "bytes": 9699,
+      "sha256": "85a05f0ca838d14b615b565214739c9dfd60ce8deec04f581e7d2f33801f9bd1",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "sdmc/src/assets/images/resource/skill-bg2.jpg",
+      "dimensions": [
+        1920,
+        685
+      ],
+      "bytes": 24252,
+      "sha256": "00e6422fab32b7b8a12a5d02513eda210c6783b321862ab2e50eda8462c45dc0",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "sdmc/src/assets/images/resource/square-line.png",
+      "dimensions": [
+        470,
+        22
+      ],
+      "bytes": 673,
+      "sha256": "a271d05c79475fea6ea64463e703c451dac0df7ee52c0a99b373355fa9bb08e4",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "sdmc/src/assets/images/resource/srd3.jpg",
+      "dimensions": [
+        370,
+        464
+      ],
+      "bytes": 4008,
+      "sha256": "b9cd6cadade94e1887b03cf465be9007909a751473a7ce88d860b88d41367cef",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "sdmc/src/assets/images/resource/sub-bg.jpg",
+      "dimensions": [
+        1170,
+        246
+      ],
+      "bytes": 11401,
+      "sha256": "1c39a71f84ebab40d183032613765933b7409a149b1c0d25a6a88619dc5f2239",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "sdmc/src/assets/images/resource/subscribe-bg.png",
+      "dimensions": [
+        1170,
+        168
+      ],
+      "bytes": 2442,
+      "sha256": "fc0d3a3180c16388df38fbcc77e72f9d058d4dd2ce140e8f03b356b33446962d",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "sdmc/src/assets/images/resource/testi-bg.jpg",
+      "dimensions": [
+        1920,
+        938
+      ],
+      "bytes": 12235,
+      "sha256": "a96c391194d172688bbcb008acc555b62daf63e05edc40f67e2e026229aabbb2",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "sdmc/src/assets/images/resource/testimonial-bg.png",
+      "dimensions": [
+        1920,
+        742
+      ],
+      "bytes": 2939,
+      "sha256": "0b811810b2ebb1ae0d862170d8ceb2f9608e2106964c9f60f27bddec248dd14a",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "sdmc/src/assets/images/resource/why-choose-bg.png",
+      "dimensions": [
+        1920,
+        742
+      ],
+      "bytes": 70180,
+      "sha256": "804cb31136f19ee1cf71b597d64b27cf885e3d80cd881d90d1566ed2c3184b08",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "sdmc/src/assets/images/resource/why-choose.png",
+      "dimensions": [
+        570,
+        605
+      ],
+      "bytes": 3048,
+      "sha256": "13f2f97ed6f323aeaf9fc6aadf8ba9a6e12121d1e39174445a37c6afccd1e37d",
+      "referencedIn": [
+        "sdmc/src/pages/index.html",
+        "consenbuyerfile/consen/index-2.html",
+        "consenbuyerfile/consen/landing-2.html"
+      ],
+      "usage": "Branded placeholder panel in a photography slot; visually confirmed, not a real photograph",
+      "recommendation": "Replace active panel with locally generated illustrative activity photograph; preserve original source file",
+      "priority": "high"
+    },
+    {
+      "path": "sdmc/src/assets/images/resource/work-process-bg.png",
+      "dimensions": [
+        1920,
+        943
+      ],
+      "bytes": 119926,
+      "sha256": "d8dee377666cccf1a6f9a73512e2b93c37b3bc55ae0d41a633c1cd68e05fb0c0",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "sdmc/src/assets/images/services/accounting.svg",
+      "dimensions": [
+        "770",
+        "450"
+      ],
+      "bytes": 6704,
+      "sha256": "b1ed182824a6c79b5343df353cacf9793a7e03279c8115587db20e692f0ee00c",
+      "referencedIn": [
+        "sdmc/src/config/services.json"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "sdmc/src/assets/images/services/consulting.svg",
+      "dimensions": [
+        "770",
+        "450"
+      ],
+      "bytes": 6248,
+      "sha256": "ecb99b045244e093029aa0fbdb844a6bfdad7752913df7b6aab08a22cefccae5",
+      "referencedIn": [
+        "sdmc/src/config/services.json"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "sdmc/src/assets/images/services/corporate.svg",
+      "dimensions": [
+        "770",
+        "450"
+      ],
+      "bytes": 6775,
+      "sha256": "caa860082e5dcbaa84d935c30b02a622e65b6ac7f3b593edf54427f14b5c5a2d",
+      "referencedIn": [
+        "sdmc/src/config/services.json"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "sdmc/src/assets/images/services/erp.svg",
+      "dimensions": [
+        "770",
+        "450"
+      ],
+      "bytes": 6752,
+      "sha256": "e5fb862b213d6b0dcd4f7f681fdcb6eddabe2bb91f97692ed8fcb71fdd9611d8",
+      "referencedIn": [
+        "sdmc/src/config/services.json"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "sdmc/src/assets/images/services/tax.svg",
+      "dimensions": [
+        "770",
+        "450"
+      ],
+      "bytes": 6724,
+      "sha256": "07f1516a23848e504a41380623ea32e063d1128e2cd9ce53a17343566a618d2e",
+      "referencedIn": [
+        "sdmc/src/config/services.json"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "sdmc/src/assets/images/services/training.svg",
+      "dimensions": [
+        "770",
+        "450"
+      ],
+      "bytes": 6744,
+      "sha256": "a9d35e6955362368a8e486bd0be4d84c1401e9dc094ff176d1be2dfe9271a755",
+      "referencedIn": [
+        "sdmc/src/config/services.json"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "sdmc/src/assets/images/slider/banner.jpg",
+      "dimensions": [
+        1920,
+        870
+      ],
+      "bytes": 11755,
+      "sha256": "c5db399cd291a80b5e284308403fa56b18ba2c7cccf358727f36eefe232cfe95",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "sdmc/src/assets/images/slider/banner2.jpg",
+      "dimensions": [
+        1920,
+        870
+      ],
+      "bytes": 11755,
+      "sha256": "c5db399cd291a80b5e284308403fa56b18ba2c7cccf358727f36eefe232cfe95",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "sdmc/src/assets/images/slider/circle1.png",
+      "dimensions": [
+        54,
+        53
+      ],
+      "bytes": 740,
+      "sha256": "9404ca2ed176d46dd347c0b68fcec233b48475799436bda63be8bd203ea56ede",
+      "referencedIn": [
+        "sdmc/src/pages/index.html",
+        "consenbuyerfile/consen/index-2.html",
+        "consenbuyerfile/consen/landing-2.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "sdmc/src/assets/images/slider/circle2.png",
+      "dimensions": [
+        9,
+        9
+      ],
+      "bytes": 162,
+      "sha256": "024bff94bb96c063bf8d183fdaeff333d6276b2f10619cf89a328033496d4072",
+      "referencedIn": [
+        "sdmc/src/pages/index.html",
+        "consenbuyerfile/consen/index-2.html",
+        "consenbuyerfile/consen/landing-2.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "sdmc/src/assets/images/slider/circle3.png",
+      "dimensions": [
+        30,
+        30
+      ],
+      "bytes": 510,
+      "sha256": "34aedd5e983026c3ed820402ae0433082346fdbcf10c4f69aed1ee3b18af12e7",
+      "referencedIn": [
+        "sdmc/src/pages/index.html",
+        "consenbuyerfile/consen/index-2.html",
+        "consenbuyerfile/consen/landing-2.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "sdmc/src/assets/images/slider/hero-bg.png",
+      "dimensions": [
+        1920,
+        900
+      ],
+      "bytes": 11847,
+      "sha256": "8dd8203e1f96acb6cb519d998e66d31b9cb642dc7d3d36e98698d831c56b0502",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "sdmc/src/assets/images/slider/hero-bg2.jpg",
+      "dimensions": [
+        1920,
+        890
+      ],
+      "bytes": 18491,
+      "sha256": "d9329b1013f8de641ca985901096a4076e866b271f698657aa4b18bbe5d1a4ea",
+      "referencedIn": [
+        "sdmc/src/pages/index.html",
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "Branded placeholder panel in a photography slot; visually confirmed, not a real photograph",
+      "recommendation": "Replace active panel with locally generated illustrative activity photograph; preserve original source file",
+      "priority": "high"
+    },
+    {
+      "path": "sdmc/src/assets/images/slider/line.png",
+      "dimensions": [
+        675,
+        300
+      ],
+      "bytes": 3811,
+      "sha256": "46fa71f0df5f6cb701c14131479d48d98a96ba2644325365bd2f099c129c8d19",
+      "referencedIn": [
+        "sdmc/src/pages/index.html",
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/index-2.html",
+        "consenbuyerfile/consen/landing-2.html",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "sdmc/src/assets/images/slider/shape2.png",
+      "dimensions": [
+        481,
+        460
+      ],
+      "bytes": 14723,
+      "sha256": "324651018fd93c5745b816864b1270e0a526800317685e4d3460c73748e80eac",
+      "referencedIn": [
+        "sdmc/src/pages/index.html",
+        "consenbuyerfile/consen/index-2.html",
+        "consenbuyerfile/consen/index.html",
+        "consenbuyerfile/consen/landing-1.html",
+        "consenbuyerfile/consen/landing-2.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "sdmc/src/assets/images/slider/shape3.png",
+      "dimensions": [
+        404,
+        287
+      ],
+      "bytes": 2495,
+      "sha256": "26c2f1a8c536f39ec3c3f890c02de9eef7c28d7767b67143cfcd4e428e0869a1",
+      "referencedIn": [
+        "sdmc/src/pages/index.html",
+        "consenbuyerfile/consen/index-2.html",
+        "consenbuyerfile/consen/landing-2.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "sdmc/src/assets/images/slider/white-dot.png",
+      "dimensions": [
+        117,
+        117
+      ],
+      "bytes": 2444,
+      "sha256": "d865577e19a34ee6408b20817f84764a98bfd18371542ce5c1b254e12bb999f6",
+      "referencedIn": [
+        "sdmc/src/pages/index.html",
+        "consenbuyerfile/consen/index-2.html",
+        "consenbuyerfile/consen/landing-2.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/fonts/Flaticon.svg",
+      "dimensions": null,
+      "bytes": 192525,
+      "sha256": "1f9eaeaeb7d63b18c02eddc476d6216ba0ae1f1e7cad57bc03ade479f85873e0",
+      "referencedIn": [
+        "consenbuyerfile/consen/assets/css/flaticon.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/about/ab-shape.png",
+      "dimensions": [
+        212,
+        222
+      ],
+      "bytes": 9320,
+      "sha256": "ec0f0d3e58ffdccc2c64cbc4c8ef1ffaf82a0e479bf642d90aac60307f5da2a3",
+      "referencedIn": [
+        "consenbuyerfile/consen/index.html",
+        "consenbuyerfile/consen/landing-1.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/about/ab1.png",
+      "dimensions": [
+        60,
+        67
+      ],
+      "bytes": 120421,
+      "sha256": "c9dda8e77b7f43075456e3508d873cf998de32b93fee6a3d3694d4ebff28e988",
+      "referencedIn": [
+        "consenbuyerfile/consen/index-3.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/about/ab2.png",
+      "dimensions": [
+        60,
+        66
+      ],
+      "bytes": 120467,
+      "sha256": "92af253a29867213510d375729b2f5941d5098079943e27a70bccac9a0a350f8",
+      "referencedIn": [
+        "consenbuyerfile/consen/index-3.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/about/about-2.png",
+      "dimensions": [
+        585,
+        531
+      ],
+      "bytes": 11348,
+      "sha256": "2b3a4ffbd555d7f0bbb971080f8d6490a5dd28a79fab26277cb0292c7adea9b4",
+      "referencedIn": [
+        "sdmc/src/pages/about.html",
+        "sdmc/src/pages/index.html",
+        "consenbuyerfile/consen/index-2.html",
+        "consenbuyerfile/consen/landing-2.html",
+        "consenbuyerfile/consen/service.html",
+        "consenbuyerfile/consen/team.html"
+      ],
+      "usage": "template photo/background",
+      "recommendation": "Replace active template photography with locally generated illustrative photography",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/about/about-bg.png",
+      "dimensions": [
+        1920,
+        957
+      ],
+      "bytes": 13587,
+      "sha256": "d0f1f62a9843b0628f6c0243710096f4c3dda6a0a5b72501abda900ae18d8c43",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/about/about-bg2.jpg",
+      "dimensions": [
+        1920,
+        848
+      ],
+      "bytes": 191970,
+      "sha256": "32fc1775f3843a206f373b44af0a243f2a405cd3b79dfbc0b152e5fd644e3b99",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/about/about-shape2.png",
+      "dimensions": [
+        222,
+        232
+      ],
+      "bytes": 6323,
+      "sha256": "d4f7317be120de92594455d68879c3f3969a384b2c4eabb4a06f7948e279b6c5",
+      "referencedIn": [
+        "consenbuyerfile/consen/index.html",
+        "consenbuyerfile/consen/landing-1.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/about/about-shape4.png",
+      "dimensions": [
+        101,
+        100
+      ],
+      "bytes": 174,
+      "sha256": "eb92eaf92128eee40f7af022953b6a299998cafce10a06d56f5e16e77b4b09f7",
+      "referencedIn": [
+        "sdmc/src/pages/about.html",
+        "sdmc/src/pages/index.html",
+        "consenbuyerfile/consen/index-2.html",
+        "consenbuyerfile/consen/landing-2.html",
+        "consenbuyerfile/consen/service.html",
+        "consenbuyerfile/consen/team.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/about/about-shpe.png",
+      "dimensions": [
+        499,
+        254
+      ],
+      "bytes": 11362,
+      "sha256": "aaceb14d645da8b39cc411b94b8d9b13eb22fca662f69af0ef27c803dfce9f65",
+      "referencedIn": [
+        "consenbuyerfile/consen/index-2.html",
+        "consenbuyerfile/consen/landing-2.html",
+        "consenbuyerfile/consen/service.html",
+        "consenbuyerfile/consen/team.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/about/about.png",
+      "dimensions": [
+        627,
+        495
+      ],
+      "bytes": 27468,
+      "sha256": "ca3b3daf6f1a563fec4a7274577140c8efa76c230e242e54eeca80ef146d527a",
+      "referencedIn": [
+        "consenbuyerfile/consen/index.html",
+        "consenbuyerfile/consen/landing-1.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/about/about2.png",
+      "dimensions": [
+        606,
+        607
+      ],
+      "bytes": 27404,
+      "sha256": "51b26bc04fb152e0dfe17fb448a3551f1454cba2852acf25a4836db425933f40",
+      "referencedIn": [
+        "consenbuyerfile/consen/index.html",
+        "consenbuyerfile/consen/landing-1.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/about/about3.png",
+      "dimensions": [
+        616,
+        652
+      ],
+      "bytes": 2614,
+      "sha256": "83f771923fa1a1a609d10b4bc906d31fe1ad0f704892ffcf44b152807163a0cc",
+      "referencedIn": [
+        "consenbuyerfile/consen/index-3.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/about/awoard.jpg",
+      "dimensions": [
+        170,
+        227
+      ],
+      "bytes": 101646,
+      "sha256": "96fdae2c6cd9902565e2d389f25ab5b9bd49b0d72a3329962b055fa28855b8c1",
+      "referencedIn": [
+        "consenbuyerfile/consen/index-3.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/about/ceo-bg.png",
+      "dimensions": [
+        1920,
+        709
+      ],
+      "bytes": 24790,
+      "sha256": "d3b5aad7350e6e700551e64609813bde13a7b011d63255142e50f942754c40d8",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/case/1.jpg",
+      "dimensions": [
+        990,
+        400
+      ],
+      "bytes": 4565,
+      "sha256": "accb45100604aec597c306fb20d2944c11961b1246818fa9e153ef4c9fac33ee",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/about.html",
+        "consenbuyerfile/consen/blog-2column.html",
+        "consenbuyerfile/consen/blog-grid.html",
+        "consenbuyerfile/consen/blog-list.html",
+        "consenbuyerfile/consen/index-2.html",
+        "consenbuyerfile/consen/index-3.html",
+        "consenbuyerfile/consen/landing-1.html",
+        "consenbuyerfile/consen/landing-2.html",
+        "consenbuyerfile/consen/portfolio-details.html",
+        "consenbuyerfile/consen/service-details.html",
+        "consenbuyerfile/consen/team.html",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/fav-icon/icon.png",
+      "dimensions": [
+        36,
+        36
+      ],
+      "bytes": 1181,
+      "sha256": "38ef415f3b2baff8e7c018fb78ae5f79b195759fc03c902c4dbacce9b8839d15",
+      "referencedIn": [
+        "sdmc/src/config/brand.json",
+        "consenbuyerfile/consen/404.html",
+        "consenbuyerfile/consen/about.html",
+        "consenbuyerfile/consen/blog-2column.html",
+        "consenbuyerfile/consen/blog-details.html",
+        "consenbuyerfile/consen/blog-grid.html",
+        "consenbuyerfile/consen/blog-list.html",
+        "consenbuyerfile/consen/contact.html",
+        "consenbuyerfile/consen/index-2.html",
+        "consenbuyerfile/consen/index-3.html",
+        "consenbuyerfile/consen/index.html",
+        "consenbuyerfile/consen/landing-1.html",
+        "consenbuyerfile/consen/landing-2.html",
+        "consenbuyerfile/consen/portfolio-details.html",
+        "consenbuyerfile/consen/portfolio.html",
+        "consenbuyerfile/consen/pricing.html",
+        "consenbuyerfile/consen/service-details.html",
+        "consenbuyerfile/consen/service.html",
+        "consenbuyerfile/consen/team.html",
+        "consenbuyerfile/consen/testimonial.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/logo.png",
+      "dimensions": [
+        200,
+        50
+      ],
+      "bytes": 2976,
+      "sha256": "5504a476018b6df4c5faa24694229c7998d706058265ee480b7964597bbb833c",
+      "referencedIn": [
+        "consenbuyerfile/consen/about.html",
+        "consenbuyerfile/consen/blog-2column.html",
+        "consenbuyerfile/consen/blog-details.html",
+        "consenbuyerfile/consen/blog-grid.html",
+        "consenbuyerfile/consen/blog-list.html",
+        "consenbuyerfile/consen/contact.html",
+        "consenbuyerfile/consen/index-2.html",
+        "consenbuyerfile/consen/index-3.html",
+        "consenbuyerfile/consen/index.html",
+        "consenbuyerfile/consen/landing-1.html",
+        "consenbuyerfile/consen/landing-2.html",
+        "consenbuyerfile/consen/portfolio-details.html",
+        "consenbuyerfile/consen/portfolio.html",
+        "consenbuyerfile/consen/pricing.html",
+        "consenbuyerfile/consen/service-details.html",
+        "consenbuyerfile/consen/service.html",
+        "consenbuyerfile/consen/team.html",
+        "consenbuyerfile/consen/testimonial.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/logo2.png",
+      "dimensions": [
+        200,
+        50
+      ],
+      "bytes": 3078,
+      "sha256": "d5b9dc469d7ea324f83beb85284e4fa46838a8a199a1a9b7186549c76777fa9f",
+      "referencedIn": [
+        "consenbuyerfile/consen/index-2.html",
+        "consenbuyerfile/consen/index-3.html",
+        "consenbuyerfile/consen/landing-2.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/project/case1.png",
+      "dimensions": [
+        370,
+        459
+      ],
+      "bytes": 1471,
+      "sha256": "5ac9ca047738371cf2e473cac80218d36a73da335a2ab1395f2a58c778062ead",
+      "referencedIn": [
+        "consenbuyerfile/consen/index.html",
+        "consenbuyerfile/consen/landing-1.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/project/case2.png",
+      "dimensions": [
+        371,
+        459
+      ],
+      "bytes": 1432,
+      "sha256": "22f3851894d605a0a31fb68456c2ebeec8816f02509eb2951352bfe2d63633f7",
+      "referencedIn": [
+        "consenbuyerfile/consen/index.html",
+        "consenbuyerfile/consen/landing-1.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/project/case3.png",
+      "dimensions": [
+        371,
+        459
+      ],
+      "bytes": 1432,
+      "sha256": "22f3851894d605a0a31fb68456c2ebeec8816f02509eb2951352bfe2d63633f7",
+      "referencedIn": [
+        "consenbuyerfile/consen/index.html",
+        "consenbuyerfile/consen/landing-1.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/project/prt1.jpg",
+      "dimensions": [
+        423,
+        500
+      ],
+      "bytes": 2815,
+      "sha256": "416cbea80de49fb1fa5d3b623f9931e320b5fff44f264a6e41cb9e3b7a7912b7",
+      "referencedIn": [
+        "consenbuyerfile/consen/index-3.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/project/prt2.jpg",
+      "dimensions": [
+        423,
+        500
+      ],
+      "bytes": 2815,
+      "sha256": "416cbea80de49fb1fa5d3b623f9931e320b5fff44f264a6e41cb9e3b7a7912b7",
+      "referencedIn": [
+        "consenbuyerfile/consen/index-3.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/project/prt3.jpg",
+      "dimensions": [
+        423,
+        500
+      ],
+      "bytes": 2815,
+      "sha256": "416cbea80de49fb1fa5d3b623f9931e320b5fff44f264a6e41cb9e3b7a7912b7",
+      "referencedIn": [
+        "consenbuyerfile/consen/index-3.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/project/prt4.jpg",
+      "dimensions": [
+        423,
+        500
+      ],
+      "bytes": 2815,
+      "sha256": "416cbea80de49fb1fa5d3b623f9931e320b5fff44f264a6e41cb9e3b7a7912b7",
+      "referencedIn": [
+        "consenbuyerfile/consen/index-3.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/project/study1.png",
+      "dimensions": [
+        371,
+        330
+      ],
+      "bytes": 1320,
+      "sha256": "bd0131151cc5264a2dd7466d90d03bfd6e88d95cda78f3f3c238f1c8ce40ebe1",
+      "referencedIn": [
+        "consenbuyerfile/consen/index-2.html",
+        "consenbuyerfile/consen/landing-2.html",
+        "consenbuyerfile/consen/portfolio.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/project/study2.png",
+      "dimensions": [
+        371,
+        330
+      ],
+      "bytes": 1320,
+      "sha256": "bd0131151cc5264a2dd7466d90d03bfd6e88d95cda78f3f3c238f1c8ce40ebe1",
+      "referencedIn": [
+        "consenbuyerfile/consen/index-2.html",
+        "consenbuyerfile/consen/landing-2.html",
+        "consenbuyerfile/consen/portfolio.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/project/study3.png",
+      "dimensions": [
+        371,
+        330
+      ],
+      "bytes": 1320,
+      "sha256": "bd0131151cc5264a2dd7466d90d03bfd6e88d95cda78f3f3c238f1c8ce40ebe1",
+      "referencedIn": [
+        "consenbuyerfile/consen/index-2.html",
+        "consenbuyerfile/consen/landing-2.html",
+        "consenbuyerfile/consen/portfolio.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/project/study4.png",
+      "dimensions": [
+        371,
+        330
+      ],
+      "bytes": 1320,
+      "sha256": "bd0131151cc5264a2dd7466d90d03bfd6e88d95cda78f3f3c238f1c8ce40ebe1",
+      "referencedIn": [
+        "consenbuyerfile/consen/index-2.html",
+        "consenbuyerfile/consen/landing-2.html",
+        "consenbuyerfile/consen/portfolio.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/project/study5.png",
+      "dimensions": [
+        371,
+        330
+      ],
+      "bytes": 1320,
+      "sha256": "bd0131151cc5264a2dd7466d90d03bfd6e88d95cda78f3f3c238f1c8ce40ebe1",
+      "referencedIn": [
+        "consenbuyerfile/consen/index-2.html",
+        "consenbuyerfile/consen/landing-2.html",
+        "consenbuyerfile/consen/portfolio.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/project/study6.png",
+      "dimensions": [
+        371,
+        330
+      ],
+      "bytes": 1320,
+      "sha256": "bd0131151cc5264a2dd7466d90d03bfd6e88d95cda78f3f3c238f1c8ce40ebe1",
+      "referencedIn": [
+        "consenbuyerfile/consen/index-2.html",
+        "consenbuyerfile/consen/landing-2.html",
+        "consenbuyerfile/consen/portfolio.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/1-side-img.png",
+      "dimensions": [
+        570,
+        620
+      ],
+      "bytes": 2550,
+      "sha256": "d28fed38079f14917d38531a8086fd7770960f812f2719158bda8c838b5f47ce",
+      "referencedIn": [],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/404.png",
+      "dimensions": [
+        728,
+        338
+      ],
+      "bytes": 2993,
+      "sha256": "58035e1e2bcf6b84ba47dd0aebf3aec119a91c910d3807833a56b3445a1e62b7",
+      "referencedIn": [
+        "consenbuyerfile/consen/404.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/a.png",
+      "dimensions": [
+        70,
+        70
+      ],
+      "bytes": 1850,
+      "sha256": "2e8332c33376f5247f1a6813a62b35fa1c74afbabc657114ba01f6b47b864bb8",
+      "referencedIn": [
+        "consenbuyerfile/consen/about.html",
+        "consenbuyerfile/consen/index-2.html",
+        "consenbuyerfile/consen/index.html",
+        "consenbuyerfile/consen/landing-1.html",
+        "consenbuyerfile/consen/landing-2.html",
+        "consenbuyerfile/consen/service.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/abouts_1.png",
+      "dimensions": [
+        535,
+        400
+      ],
+      "bytes": 2108,
+      "sha256": "89342eb3b7ccc1ba04ba2cd4ffaf03e518e13d0265302632f4540273b5bff1c4",
+      "referencedIn": [
+        "consenbuyerfile/consen/about.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/abouts_2.png",
+      "dimensions": [
+        535,
+        400
+      ],
+      "bytes": 2108,
+      "sha256": "89342eb3b7ccc1ba04ba2cd4ffaf03e518e13d0265302632f4540273b5bff1c4",
+      "referencedIn": [
+        "consenbuyerfile/consen/about.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/all-shape.png",
+      "dimensions": [
+        247,
+        213
+      ],
+      "bytes": 5427,
+      "sha256": "f3b78dcf63f4bfb21affb6a42fc17b1f868ec3d4ccaf11bf22c71b65bc8ae2ad",
+      "referencedIn": [
+        "consenbuyerfile/consen/about.html",
+        "consenbuyerfile/consen/blog-2column.html",
+        "consenbuyerfile/consen/blog-details.html",
+        "consenbuyerfile/consen/blog-grid.html",
+        "consenbuyerfile/consen/blog-list.html",
+        "consenbuyerfile/consen/contact.html",
+        "consenbuyerfile/consen/index-2.html",
+        "consenbuyerfile/consen/index.html",
+        "consenbuyerfile/consen/landing-1.html",
+        "consenbuyerfile/consen/landing-2.html",
+        "consenbuyerfile/consen/portfolio-details.html",
+        "consenbuyerfile/consen/portfolio.html",
+        "consenbuyerfile/consen/pricing.html",
+        "consenbuyerfile/consen/service-details.html",
+        "consenbuyerfile/consen/service.html",
+        "consenbuyerfile/consen/team.html",
+        "consenbuyerfile/consen/testimonial.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/all-shape2.png",
+      "dimensions": [
+        111,
+        111
+      ],
+      "bytes": 2300,
+      "sha256": "a857825e036cbe5573fc7c350eb9068c4cb2a233ad60d6dffcb32cbc907ad04d",
+      "referencedIn": [
+        "sdmc/src/pages/index.html",
+        "consenbuyerfile/consen/index-2.html",
+        "consenbuyerfile/consen/landing-2.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/all-shape3.png",
+      "dimensions": [
+        311,
+        281
+      ],
+      "bytes": 10432,
+      "sha256": "61b326ad79c24cd653c88d67a7fa2b8ed6f02ab56f2805338ae631e35e1dd74f",
+      "referencedIn": [
+        "sdmc/src/pages/index.html",
+        "consenbuyerfile/consen/index-2.html",
+        "consenbuyerfile/consen/landing-2.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/all-shape4.png",
+      "dimensions": [
+        133,
+        280
+      ],
+      "bytes": 6062,
+      "sha256": "ac2f13cf9b31d3e5dca7cedea30b3273cc339de94c18f8f6841bf0a5cac90118",
+      "referencedIn": [
+        "sdmc/src/pages/index.html",
+        "consenbuyerfile/consen/index-2.html",
+        "consenbuyerfile/consen/landing-2.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/all-shape5.png",
+      "dimensions": [
+        309,
+        281
+      ],
+      "bytes": 4581,
+      "sha256": "22b14ffa34bd593682f82f574dfa14e565c6ac6ac8e3cd710791712b83566b44",
+      "referencedIn": [
+        "sdmc/src/pages/index.html",
+        "consenbuyerfile/consen/about.html",
+        "consenbuyerfile/consen/index-2.html",
+        "consenbuyerfile/consen/landing-1.html",
+        "consenbuyerfile/consen/landing-2.html",
+        "consenbuyerfile/consen/service.html",
+        "consenbuyerfile/consen/testimonial.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/all-shape6.png",
+      "dimensions": [
+        133,
+        283
+      ],
+      "bytes": 7638,
+      "sha256": "1c87683d4b28022163e0377f98e14b76557a8f7016b11a2cc749aa9086df020e",
+      "referencedIn": [
+        "sdmc/src/pages/index.html",
+        "consenbuyerfile/consen/index-2.html",
+        "consenbuyerfile/consen/landing-2.html",
+        "consenbuyerfile/consen/portfolio.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/allian.png",
+      "dimensions": [
+        141,
+        42
+      ],
+      "bytes": 398,
+      "sha256": "fe3148d0b9b6d0ad1173c26f2abf312bc6912a09c50287ecfee99d61ad7e54c5",
+      "referencedIn": [
+        "consenbuyerfile/consen/about.html",
+        "consenbuyerfile/consen/index.html",
+        "consenbuyerfile/consen/landing-1.html",
+        "consenbuyerfile/consen/service.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/app-store.png",
+      "dimensions": [
+        139,
+        47
+      ],
+      "bytes": 2499,
+      "sha256": "af6cbb21e761d663819b5257dfa34b52185c5e32f84fc68733d8ac2309561172",
+      "referencedIn": [
+        "consenbuyerfile/consen/about.html",
+        "consenbuyerfile/consen/blog-2column.html",
+        "consenbuyerfile/consen/blog-details.html",
+        "consenbuyerfile/consen/blog-grid.html",
+        "consenbuyerfile/consen/blog-list.html",
+        "consenbuyerfile/consen/contact.html",
+        "consenbuyerfile/consen/index-2.html",
+        "consenbuyerfile/consen/landing-2.html",
+        "consenbuyerfile/consen/portfolio-details.html",
+        "consenbuyerfile/consen/portfolio.html",
+        "consenbuyerfile/consen/pricing.html",
+        "consenbuyerfile/consen/service.html",
+        "consenbuyerfile/consen/team.html",
+        "consenbuyerfile/consen/testimonial.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/b.png",
+      "dimensions": [
+        70,
+        70
+      ],
+      "bytes": 2112,
+      "sha256": "6e6af47a04a09fbb715f765991b8014e67a57f313fcadb2a3ea5bd201d443a5e",
+      "referencedIn": [
+        "consenbuyerfile/consen/index-2.html",
+        "consenbuyerfile/consen/landing-2.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/basic.png",
+      "dimensions": [
+        60,
+        60
+      ],
+      "bytes": 1011,
+      "sha256": "c0f6ca71604732aa1fe460025e7f99815f2414c228c68135eb3a99d12c696051",
+      "referencedIn": [
+        "consenbuyerfile/consen/pricing.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/big-dot.png",
+      "dimensions": [
+        126,
+        126
+      ],
+      "bytes": 2402,
+      "sha256": "c418a4571c1f7f5ebb573ee23ee9168cf385e956befce5d4e15de57b2a28c584",
+      "referencedIn": [
+        "consenbuyerfile/consen/index.html",
+        "consenbuyerfile/consen/landing-1.html",
+        "consenbuyerfile/consen/service-details.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/bl1.jpg",
+      "dimensions": [
+        370,
+        280
+      ],
+      "bytes": 1544,
+      "sha256": "7da5842c51c003e6482ade335fc7c53017ac18edf961b53b6ba51936b9f37743",
+      "referencedIn": [
+        "consenbuyerfile/consen/index-3.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/bl2.jpg",
+      "dimensions": [
+        370,
+        280
+      ],
+      "bytes": 1544,
+      "sha256": "7da5842c51c003e6482ade335fc7c53017ac18edf961b53b6ba51936b9f37743",
+      "referencedIn": [
+        "consenbuyerfile/consen/index-3.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/bl3.jpg",
+      "dimensions": [
+        370,
+        280
+      ],
+      "bytes": 1544,
+      "sha256": "7da5842c51c003e6482ade335fc7c53017ac18edf961b53b6ba51936b9f37743",
+      "referencedIn": [
+        "consenbuyerfile/consen/index-3.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/blog-1.jpg",
+      "dimensions": [
+        730,
+        493
+      ],
+      "bytes": 3240,
+      "sha256": "ff77f3c01c8067b67c097c10613ea9b84537682918132aa26bca23ae5af07691",
+      "referencedIn": [
+        "consenbuyerfile/consen/blog-list.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/blog-2.jpg",
+      "dimensions": [
+        730,
+        493
+      ],
+      "bytes": 3240,
+      "sha256": "ff77f3c01c8067b67c097c10613ea9b84537682918132aa26bca23ae5af07691",
+      "referencedIn": [
+        "consenbuyerfile/consen/blog-list.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/blog-3.jpg",
+      "dimensions": [
+        730,
+        493
+      ],
+      "bytes": 3240,
+      "sha256": "ff77f3c01c8067b67c097c10613ea9b84537682918132aa26bca23ae5af07691",
+      "referencedIn": [
+        "consenbuyerfile/consen/blog-list.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/blog-4.jpg",
+      "dimensions": [
+        730,
+        493
+      ],
+      "bytes": 3240,
+      "sha256": "ff77f3c01c8067b67c097c10613ea9b84537682918132aa26bca23ae5af07691",
+      "referencedIn": [
+        "consenbuyerfile/consen/blog-details.html",
+        "consenbuyerfile/consen/blog-list.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/blog-5.jpg",
+      "dimensions": [
+        730,
+        493
+      ],
+      "bytes": 3240,
+      "sha256": "ff77f3c01c8067b67c097c10613ea9b84537682918132aa26bca23ae5af07691",
+      "referencedIn": [
+        "consenbuyerfile/consen/blog-details.html",
+        "consenbuyerfile/consen/blog-list.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/blog-6.jpg",
+      "dimensions": [
+        730,
+        493
+      ],
+      "bytes": 3240,
+      "sha256": "ff77f3c01c8067b67c097c10613ea9b84537682918132aa26bca23ae5af07691",
+      "referencedIn": [
+        "consenbuyerfile/consen/blog-list.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/blog-bg.png",
+      "dimensions": [
+        1920,
+        803
+      ],
+      "bytes": 5869,
+      "sha256": "6f92c7657bc06d47c6fbfbcb870462c3c3a04701e5a25834bb098b119889a92e",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/blog-icon.png",
+      "dimensions": [
+        24,
+        24
+      ],
+      "bytes": 563,
+      "sha256": "d4065adf38c32521255ef76eb4874e9143ff27cfd1a32373f5d61f90829b825d",
+      "referencedIn": [
+        "consenbuyerfile/consen/blog-2column.html",
+        "consenbuyerfile/consen/blog-grid.html",
+        "consenbuyerfile/consen/blog-list.html",
+        "consenbuyerfile/consen/index-2.html",
+        "consenbuyerfile/consen/index.html",
+        "consenbuyerfile/consen/landing-1.html",
+        "consenbuyerfile/consen/landing-2.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/blog-sm-1.jpg",
+      "dimensions": [
+        370,
+        250
+      ],
+      "bytes": 1332,
+      "sha256": "f60ec9e005a440212c782ff08fd14ed4157ffe63923c51b54cc6075583d4797f",
+      "referencedIn": [
+        "consenbuyerfile/consen/blog-2column.html",
+        "consenbuyerfile/consen/blog-grid.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/blog-sm-2.jpg",
+      "dimensions": [
+        370,
+        250
+      ],
+      "bytes": 1332,
+      "sha256": "f60ec9e005a440212c782ff08fd14ed4157ffe63923c51b54cc6075583d4797f",
+      "referencedIn": [
+        "consenbuyerfile/consen/blog-2column.html",
+        "consenbuyerfile/consen/blog-grid.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/blog1.png",
+      "dimensions": [
+        370,
+        250
+      ],
+      "bytes": 1332,
+      "sha256": "f60ec9e005a440212c782ff08fd14ed4157ffe63923c51b54cc6075583d4797f",
+      "referencedIn": [
+        "consenbuyerfile/consen/blog-2column.html",
+        "consenbuyerfile/consen/blog-grid.html",
+        "consenbuyerfile/consen/index-2.html",
+        "consenbuyerfile/consen/index.html",
+        "consenbuyerfile/consen/landing-1.html",
+        "consenbuyerfile/consen/landing-2.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/blog2.png",
+      "dimensions": [
+        370,
+        250
+      ],
+      "bytes": 1332,
+      "sha256": "f60ec9e005a440212c782ff08fd14ed4157ffe63923c51b54cc6075583d4797f",
+      "referencedIn": [
+        "consenbuyerfile/consen/blog-2column.html",
+        "consenbuyerfile/consen/blog-grid.html",
+        "consenbuyerfile/consen/index-2.html",
+        "consenbuyerfile/consen/index.html",
+        "consenbuyerfile/consen/landing-1.html",
+        "consenbuyerfile/consen/landing-2.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/blog3.png",
+      "dimensions": [
+        370,
+        250
+      ],
+      "bytes": 1332,
+      "sha256": "f60ec9e005a440212c782ff08fd14ed4157ffe63923c51b54cc6075583d4797f",
+      "referencedIn": [
+        "consenbuyerfile/consen/blog-2column.html",
+        "consenbuyerfile/consen/blog-grid.html",
+        "consenbuyerfile/consen/index-2.html",
+        "consenbuyerfile/consen/index.html",
+        "consenbuyerfile/consen/landing-1.html",
+        "consenbuyerfile/consen/landing-2.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/box-bg.png",
+      "dimensions": [
+        295,
+        351
+      ],
+      "bytes": 2743,
+      "sha256": "91d09eada1a8337826b8605421d925ff1da2e273f8acf7a8a071e1d12cb94efa",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/box-bg2.png",
+      "dimensions": [
+        370,
+        363
+      ],
+      "bytes": 1274,
+      "sha256": "d1b2397b8e0b2cdc9aff2ca2d04946112802bb663d24e76454272e8494ca28d6",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/box-bg3.png",
+      "dimensions": [
+        278,
+        370
+      ],
+      "bytes": 14051,
+      "sha256": "a61c1a533c09546b3ea8f39fa6e378f910cf94b016f5952c91d7777bb8faefd9",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/box-bg4.png",
+      "dimensions": [
+        377,
+        272
+      ],
+      "bytes": 13574,
+      "sha256": "f1ec76b260f7e9142f7efb6d8b33a027adde4728a02379331edd5bcbecb98b3a",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/br1.png",
+      "dimensions": [
+        186,
+        33
+      ],
+      "bytes": 1049,
+      "sha256": "ca6fd7fccc583d4c8afc684d1ff1d478c3d728af6561851feb0e6b2823032ad8",
+      "referencedIn": [
+        "consenbuyerfile/consen/index-3.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/br2.png",
+      "dimensions": [
+        188,
+        28
+      ],
+      "bytes": 1055,
+      "sha256": "71422bb6feb4ebfe625876464c328eccd7d0767aa0f1576be7444bb1a973d873",
+      "referencedIn": [
+        "consenbuyerfile/consen/index-3.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/br3.png",
+      "dimensions": [
+        174,
+        33
+      ],
+      "bytes": 991,
+      "sha256": "470233260141b0aaaa8a20c2883eb82a3b1c330fa88c77761f9823bc9b96db63",
+      "referencedIn": [
+        "consenbuyerfile/consen/index-3.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/br4.png",
+      "dimensions": [
+        176,
+        30
+      ],
+      "bytes": 1118,
+      "sha256": "fd15fb018572c8c9fc0e67217f9fdfcfba5d910d60048bd5469057e63bae00bd",
+      "referencedIn": [
+        "consenbuyerfile/consen/index-3.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/braitcam.png",
+      "dimensions": [
+        1920,
+        520
+      ],
+      "bytes": 41308,
+      "sha256": "7be2571b1eee3a1b4cf5f91a508cae640d85a13783c5e7a4fc4624f0e4643f93",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "sdmc/src/assets/css/sdmc-sections.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "template photo/background",
+      "recommendation": "Replace active template photography with locally generated illustrative photography",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/brand-1.png",
+      "dimensions": [
+        400,
+        267
+      ],
+      "bytes": 1469,
+      "sha256": "cc68792ec7eb72131a662557e2cf52826dd684fb8e427a153bf7aa69220e2dce",
+      "referencedIn": [
+        "consenbuyerfile/consen/team.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/brand-2.png",
+      "dimensions": [
+        400,
+        267
+      ],
+      "bytes": 1469,
+      "sha256": "cc68792ec7eb72131a662557e2cf52826dd684fb8e427a153bf7aa69220e2dce",
+      "referencedIn": [
+        "consenbuyerfile/consen/team.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/brand-3.png",
+      "dimensions": [
+        400,
+        267
+      ],
+      "bytes": 1469,
+      "sha256": "cc68792ec7eb72131a662557e2cf52826dd684fb8e427a153bf7aa69220e2dce",
+      "referencedIn": [
+        "consenbuyerfile/consen/team.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/brand-4.png",
+      "dimensions": [
+        400,
+        267
+      ],
+      "bytes": 1469,
+      "sha256": "cc68792ec7eb72131a662557e2cf52826dd684fb8e427a153bf7aa69220e2dce",
+      "referencedIn": [
+        "consenbuyerfile/consen/team.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/brand-5.png",
+      "dimensions": [
+        400,
+        267
+      ],
+      "bytes": 1469,
+      "sha256": "cc68792ec7eb72131a662557e2cf52826dd684fb8e427a153bf7aa69220e2dce",
+      "referencedIn": [
+        "consenbuyerfile/consen/team.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/bx-bg.png",
+      "dimensions": [
+        270,
+        259
+      ],
+      "bytes": 2083,
+      "sha256": "98fdf2e8e9e5e3e1c12f13dd249ca6772a84dbe8c1c8c3000246c49422c1e1b2",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/c.png",
+      "dimensions": [
+        70,
+        70
+      ],
+      "bytes": 1795,
+      "sha256": "4c150961b6ecbceafdc7c1849cc8b850eca92e8899dee8a1b91f1347b824c4b2",
+      "referencedIn": [
+        "consenbuyerfile/consen/index-2.html",
+        "consenbuyerfile/consen/landing-2.html",
+        "consenbuyerfile/consen/pricing.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/call-bg.png",
+      "dimensions": [
+        1545,
+        230
+      ],
+      "bytes": 23129,
+      "sha256": "7f9d933c2dfd65091dc4208c58047f6d444ee4d04887246283aa21ad40d89a89",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/call-bg2.jpg",
+      "dimensions": [
+        1920,
+        450
+      ],
+      "bytes": 10571,
+      "sha256": "8f3f30f33ab282be982586249d46f647f0bf79bfd30ac62821361bb3b60a31d3",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/case-shape.png",
+      "dimensions": [
+        250,
+        251
+      ],
+      "bytes": 757,
+      "sha256": "89af08fd6920099382a3815c98512f3938e1add75ff5dd5c4d55b5c8d1cc4c6e",
+      "referencedIn": [
+        "consenbuyerfile/consen/index-2.html",
+        "consenbuyerfile/consen/landing-2.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/case-shape2.png",
+      "dimensions": [
+        476,
+        213
+      ],
+      "bytes": 3062,
+      "sha256": "71e90e6448918b7e19e5050a16760ba314fe22a372431cfb26f63c31d99d156e",
+      "referencedIn": [
+        "sdmc/src/pages/index.html",
+        "consenbuyerfile/consen/index-2.html",
+        "consenbuyerfile/consen/landing-2.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/cda1.jpg",
+      "dimensions": [
+        1920,
+        622
+      ],
+      "bytes": 11203,
+      "sha256": "969948c88d2e29baca4cd8e6ae297113b060bf409d73708199ea90f27ee92127",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/counter-bg23.jpg",
+      "dimensions": [
+        1920,
+        257
+      ],
+      "bytes": 36970,
+      "sha256": "cce91b32aa2aeff98c273ea79d2db24eb7c758adb2258d762fe67df81cb232fc",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/date.png",
+      "dimensions": [
+        14,
+        14
+      ],
+      "bytes": 423,
+      "sha256": "c70e8b84b1efa5f88d420f9dc889441038dd2889c2dce8896e2cba68ae8df3ed",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/details-icon1.jpg",
+      "dimensions": [
+        70,
+        70
+      ],
+      "bytes": 37286,
+      "sha256": "061299791f3b39f21838ed6ab8a0d736dfc67c494258caf8c4e0371ad5b3dd19",
+      "referencedIn": [
+        "consenbuyerfile/consen/service-details.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/details-icon2.jpg",
+      "dimensions": [
+        70,
+        70
+      ],
+      "bytes": 35028,
+      "sha256": "96232a90f6cb7b49dc1e61c3d20b7c7b2a5befe11248aba1da61dcbb31513912",
+      "referencedIn": [
+        "consenbuyerfile/consen/service-details.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/details-icon3.jpg",
+      "dimensions": [
+        70,
+        70
+      ],
+      "bytes": 36073,
+      "sha256": "118bb65e56e75a9b6f459ccf939eef0958006899e99271d61f7139d88d19c5b7",
+      "referencedIn": [
+        "consenbuyerfile/consen/service-details.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/details-icon4.jpg",
+      "dimensions": [
+        70,
+        70
+      ],
+      "bytes": 36657,
+      "sha256": "aa31ff14dd93e93e6a57fce8256a2d40b495f013c701712764171e182cd05b67",
+      "referencedIn": [
+        "consenbuyerfile/consen/service-details.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/dreamit-shape.png",
+      "dimensions": [
+        158,
+        159
+      ],
+      "bytes": 2767,
+      "sha256": "89d62dbf36e17a48d2abfb62a3475812beb19322bb2031aaa3ef4d6dcaa4414a",
+      "referencedIn": [
+        "consenbuyerfile/consen/index.html",
+        "consenbuyerfile/consen/landing-1.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/earth.png",
+      "dimensions": [
+        286,
+        244
+      ],
+      "bytes": 11220,
+      "sha256": "47a90e37907545a42ac63cb69eafc2798fd007c5ac21e3460ce434a0b87deade",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/faq-bg.jpg",
+      "dimensions": [
+        1920,
+        722
+      ],
+      "bytes": 10471,
+      "sha256": "35d6ee7674680f6f92d1c4111a094696f48a6aadab2152f5ff77a7bdc841ee95",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "template photo/background",
+      "recommendation": "Replace active template photography with locally generated illustrative photography",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/faq-bg2.jpg",
+      "dimensions": [
+        1920,
+        789
+      ],
+      "bytes": 18131,
+      "sha256": "9a7efc5866111551b8adedbde6d6aa9ac4513982668938a53e8baf0d9bb44166",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/feature-bg.jpg",
+      "dimensions": [
+        1920,
+        726
+      ],
+      "bytes": 14793,
+      "sha256": "0204d94dd468ff10bf2cfc30a66a4190cf0941efca604e2fb55d40b605fe46e1",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/figma.png",
+      "dimensions": [
+        141,
+        42
+      ],
+      "bytes": 398,
+      "sha256": "fe3148d0b9b6d0ad1173c26f2abf312bc6912a09c50287ecfee99d61ad7e54c5",
+      "referencedIn": [
+        "consenbuyerfile/consen/about.html",
+        "consenbuyerfile/consen/index.html",
+        "consenbuyerfile/consen/landing-1.html",
+        "consenbuyerfile/consen/service.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/footer-bg.jpg",
+      "dimensions": [
+        1920,
+        656
+      ],
+      "bytes": 311637,
+      "sha256": "a8e1d46c9ce367321654ab80f84bbddf0870eb0a5aaa3c9710c04d137042552c",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "sdmc/src/assets/css/sdmc-theme.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/footer-bg.png",
+      "dimensions": [
+        1920,
+        703
+      ],
+      "bytes": 52496,
+      "sha256": "cc4c652a12b2d7b06f9a02612e1ed3d5e6eed7f27fcaba3a6d34cfbe288dfb6d",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/footer1.png",
+      "dimensions": [
+        70,
+        70
+      ],
+      "bytes": 224,
+      "sha256": "4f53b0b7f41d39fbba4eb400ab81ba211979e7cfb2a846e9b1aaba16153d601d",
+      "referencedIn": [
+        "consenbuyerfile/consen/blog-2column.html",
+        "consenbuyerfile/consen/blog-details.html",
+        "consenbuyerfile/consen/blog-list.html",
+        "consenbuyerfile/consen/index.html",
+        "consenbuyerfile/consen/landing-1.html",
+        "consenbuyerfile/consen/service-details.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/footer2.png",
+      "dimensions": [
+        70,
+        70
+      ],
+      "bytes": 224,
+      "sha256": "4f53b0b7f41d39fbba4eb400ab81ba211979e7cfb2a846e9b1aaba16153d601d",
+      "referencedIn": [
+        "consenbuyerfile/consen/blog-2column.html",
+        "consenbuyerfile/consen/blog-details.html",
+        "consenbuyerfile/consen/blog-list.html",
+        "consenbuyerfile/consen/index.html",
+        "consenbuyerfile/consen/landing-1.html",
+        "consenbuyerfile/consen/service-details.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/fv1.png",
+      "dimensions": [
+        60,
+        56
+      ],
+      "bytes": 118895,
+      "sha256": "1fbad5ed66734a3c40a26e85327b24c0e3f2c0cdcefcbe365b955df7b369baf6",
+      "referencedIn": [
+        "consenbuyerfile/consen/index-3.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/fv2.png",
+      "dimensions": [
+        60,
+        60
+      ],
+      "bytes": 118760,
+      "sha256": "2c4d30b646bdcdb75afaf56f643d47b99e9f57ba8d683f928e05bc530b13f7f7",
+      "referencedIn": [
+        "consenbuyerfile/consen/index-3.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/fv3.png",
+      "dimensions": [
+        56,
+        56
+      ],
+      "bytes": 119299,
+      "sha256": "5557a8ddc954279b1adb79d940c116777accd24d9d6bf57af9ecbc5e16b8335c",
+      "referencedIn": [
+        "consenbuyerfile/consen/index-3.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/google-play.png",
+      "dimensions": [
+        138,
+        47
+      ],
+      "bytes": 3014,
+      "sha256": "c953974c121d58d0e78df51447aa442d5da25f12996e49ff90f304599f5680e5",
+      "referencedIn": [
+        "consenbuyerfile/consen/about.html",
+        "consenbuyerfile/consen/blog-2column.html",
+        "consenbuyerfile/consen/blog-details.html",
+        "consenbuyerfile/consen/blog-grid.html",
+        "consenbuyerfile/consen/blog-list.html",
+        "consenbuyerfile/consen/contact.html",
+        "consenbuyerfile/consen/index-2.html",
+        "consenbuyerfile/consen/landing-2.html",
+        "consenbuyerfile/consen/portfolio-details.html",
+        "consenbuyerfile/consen/portfolio.html",
+        "consenbuyerfile/consen/pricing.html",
+        "consenbuyerfile/consen/service.html",
+        "consenbuyerfile/consen/team.html",
+        "consenbuyerfile/consen/testimonial.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/google.png",
+      "dimensions": [
+        141,
+        42
+      ],
+      "bytes": 398,
+      "sha256": "fe3148d0b9b6d0ad1173c26f2abf312bc6912a09c50287ecfee99d61ad7e54c5",
+      "referencedIn": [
+        "consenbuyerfile/consen/about.html",
+        "consenbuyerfile/consen/index.html",
+        "consenbuyerfile/consen/landing-1.html",
+        "consenbuyerfile/consen/service.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/hand.png",
+      "dimensions": [
+        18,
+        18
+      ],
+      "bytes": 408,
+      "sha256": "8e68dc9aad14f4693a73a5fd3b73146d8b5f854a0fba2e2365e2cd735e877247",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/iab1.jpg",
+      "dimensions": [
+        1920,
+        520
+      ],
+      "bytes": 11521,
+      "sha256": "7e7a9620d298e2508c7143c8b0c17f0f5de52d9f690b5e209fed09e051778759",
+      "referencedIn": [],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/img-1.png",
+      "dimensions": [
+        215,
+        170
+      ],
+      "bytes": 730,
+      "sha256": "e6ac0201e425552e5557c5240c6655c0a6c06641a37aa2233d3991bc92bdcb90",
+      "referencedIn": [
+        "consenbuyerfile/consen/about.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/img-2.png",
+      "dimensions": [
+        215,
+        170
+      ],
+      "bytes": 730,
+      "sha256": "e6ac0201e425552e5557c5240c6655c0a6c06641a37aa2233d3991bc92bdcb90",
+      "referencedIn": [
+        "consenbuyerfile/consen/about.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/img-3.png",
+      "dimensions": [
+        215,
+        170
+      ],
+      "bytes": 730,
+      "sha256": "e6ac0201e425552e5557c5240c6655c0a6c06641a37aa2233d3991bc92bdcb90",
+      "referencedIn": [
+        "consenbuyerfile/consen/about.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/line-shape.png",
+      "dimensions": [
+        315,
+        32
+      ],
+      "bytes": 914,
+      "sha256": "1bd9e7dff158782d0c3cbd3d6336e002b77b7db5f4ff37b1f9fbbacdaaff7954",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/main1.png",
+      "dimensions": [
+        60,
+        60
+      ],
+      "bytes": 1693,
+      "sha256": "6fc53dc38fd990491e5688da8f79760b5e22d8025e861fc67e7f14041b2f731f",
+      "referencedIn": [
+        "consenbuyerfile/consen/index-2.html",
+        "consenbuyerfile/consen/landing-2.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/main2.png",
+      "dimensions": [
+        60,
+        60
+      ],
+      "bytes": 1550,
+      "sha256": "404f4a6154214380b758c05fb7b9096a5b7fe91f2034daab9db0bb5eeb01e4e1",
+      "referencedIn": [
+        "consenbuyerfile/consen/index-2.html",
+        "consenbuyerfile/consen/landing-2.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/main3.png",
+      "dimensions": [
+        60,
+        60
+      ],
+      "bytes": 1280,
+      "sha256": "695a6c06d770351f522cee55888dfcbb5551a3484884229c02e8aea4832631f9",
+      "referencedIn": [
+        "consenbuyerfile/consen/index-2.html",
+        "consenbuyerfile/consen/landing-2.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/port.png",
+      "dimensions": [
+        370,
+        160
+      ],
+      "bytes": 2571,
+      "sha256": "362344b4425ddf0a8f4ae76f263c67bf5d0727ab62533fca6151b4ff8962ac93",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/portfolio-details.jpg",
+      "dimensions": [
+        495,
+        495
+      ],
+      "bytes": 2125,
+      "sha256": "d62251014774c5283b2f17f02c3719ce703deee8b3b636a63b6556f6e0838953",
+      "referencedIn": [
+        "consenbuyerfile/consen/portfolio-details.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/premium.png",
+      "dimensions": [
+        60,
+        60
+      ],
+      "bytes": 1126,
+      "sha256": "d5ba3c322dac021b6fb53ecef0c4f7844918a4773f48bc3f26ab674773c5bd36",
+      "referencedIn": [
+        "consenbuyerfile/consen/pricing.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/process-bg.png",
+      "dimensions": [
+        1920,
+        560
+      ],
+      "bytes": 165007,
+      "sha256": "41f14fd495dd2b464f669f42203f78441266aadc26f7e17ac3e7d596a03a249b",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/process-bg2.jpg",
+      "dimensions": [
+        1170,
+        301
+      ],
+      "bytes": 39488,
+      "sha256": "a7cfd8971b7992bba613cd879973e3f2ae84530210fd657ae7e42ca046da8c52",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/process-i1.png",
+      "dimensions": [
+        61,
+        56
+      ],
+      "bytes": 426,
+      "sha256": "b7401e7063fc1c64a933b548444638300589ecf06969225ccc77bb0c7b5d9106",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/process-i2.png",
+      "dimensions": [
+        61,
+        56
+      ],
+      "bytes": 426,
+      "sha256": "5e9e571924322d53c2cf6806b46d881ff4c6aa7e47759f203d6b78eeeab18177",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/process-shape.png",
+      "dimensions": [
+        278,
+        278
+      ],
+      "bytes": 2113,
+      "sha256": "75fc18bfc5e08daad9d8bf355b875cd4a455fcbc2c9e63a49b4fdfd8843dd4f8",
+      "referencedIn": [
+        "consenbuyerfile/consen/index.html",
+        "consenbuyerfile/consen/landing-1.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/question.png",
+      "dimensions": [
+        22,
+        22
+      ],
+      "bytes": 506,
+      "sha256": "f69974795d7d8800c5627ced0e24e985fdf3ddc3b52afcd471e5ef9b55fcc1a7",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/quote1.png",
+      "dimensions": [
+        30,
+        30
+      ],
+      "bytes": 660,
+      "sha256": "02271cd564f2dd7bdae1f48b3b0d6b7bf57644ebaa433266a096b5bfa4663768",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/red-dot.png",
+      "dimensions": [
+        174,
+        174
+      ],
+      "bytes": 2592,
+      "sha256": "5ec285617ea38dc2a00a0ad5444389df47a83726eac687f1035385243a01021a",
+      "referencedIn": [
+        "consenbuyerfile/consen/about.html",
+        "consenbuyerfile/consen/blog-2column.html",
+        "consenbuyerfile/consen/blog-details.html",
+        "consenbuyerfile/consen/blog-grid.html",
+        "consenbuyerfile/consen/blog-list.html",
+        "consenbuyerfile/consen/contact.html",
+        "consenbuyerfile/consen/index-2.html",
+        "consenbuyerfile/consen/index.html",
+        "consenbuyerfile/consen/landing-1.html",
+        "consenbuyerfile/consen/landing-2.html",
+        "consenbuyerfile/consen/portfolio-details.html",
+        "consenbuyerfile/consen/portfolio.html",
+        "consenbuyerfile/consen/pricing.html",
+        "consenbuyerfile/consen/service-details.html",
+        "consenbuyerfile/consen/service.html",
+        "consenbuyerfile/consen/team.html",
+        "consenbuyerfile/consen/testimonial.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/redit.png",
+      "dimensions": [
+        141,
+        42
+      ],
+      "bytes": 398,
+      "sha256": "fe3148d0b9b6d0ad1173c26f2abf312bc6912a09c50287ecfee99d61ad7e54c5",
+      "referencedIn": [
+        "consenbuyerfile/consen/about.html",
+        "consenbuyerfile/consen/index.html",
+        "consenbuyerfile/consen/landing-1.html",
+        "consenbuyerfile/consen/service.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/service-bg.png",
+      "dimensions": [
+        1920,
+        865
+      ],
+      "bytes": 37623,
+      "sha256": "e291115fd19dd1d8928e74bf63d64a314cc6cfe31c447871a689d037a9ba9ed4",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/service-bg2.jpg",
+      "dimensions": [
+        1920,
+        886
+      ],
+      "bytes": 11815,
+      "sha256": "2df6eb418874d155badb0aab310dcfc41bcbb757017d2512e30cfb030058a02e",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/service-icon.png",
+      "dimensions": [
+        38,
+        38
+      ],
+      "bytes": 788,
+      "sha256": "f75bc5d6959408adfc977d64b761ec4222a7b3890e4bab8d39284de853bc18e8",
+      "referencedIn": [
+        "consenbuyerfile/consen/index.html",
+        "consenbuyerfile/consen/landing-1.html",
+        "consenbuyerfile/consen/service.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/service-icon2.png",
+      "dimensions": [
+        40,
+        40
+      ],
+      "bytes": 884,
+      "sha256": "e29e852a67ae7cd33c7cff0fc7384cd57d2530665b6697f63d0abe8a9ef1145e",
+      "referencedIn": [
+        "consenbuyerfile/consen/index.html",
+        "consenbuyerfile/consen/landing-1.html",
+        "consenbuyerfile/consen/service.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/service-icon3.png",
+      "dimensions": [
+        38,
+        38
+      ],
+      "bytes": 826,
+      "sha256": "9a2b1bec5e572bc6a5239ef38de850667eed4c220705cf7c281261dab7ff67df",
+      "referencedIn": [
+        "consenbuyerfile/consen/index.html",
+        "consenbuyerfile/consen/landing-1.html",
+        "consenbuyerfile/consen/service.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/service-icon4.png",
+      "dimensions": [
+        38,
+        38
+      ],
+      "bytes": 953,
+      "sha256": "5e41aed7dafb61aebee50dd958b4baa5592174af44bf3836c35dc3a1ce02272b",
+      "referencedIn": [],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/service-icon5.png",
+      "dimensions": [
+        54,
+        54
+      ],
+      "bytes": 1307,
+      "sha256": "3cfe57cb1e3316cc3b5dcb75b6ec69001e142f54055571be68446227a79730f9",
+      "referencedIn": [
+        "consenbuyerfile/consen/index-2.html",
+        "consenbuyerfile/consen/landing-2.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/service-icon6.png",
+      "dimensions": [
+        50,
+        50
+      ],
+      "bytes": 1365,
+      "sha256": "45ffa9b5c84911d6a7e1717d2a49f25b6b6befd424f612f2a405b4deb893d82d",
+      "referencedIn": [
+        "consenbuyerfile/consen/index-2.html",
+        "consenbuyerfile/consen/landing-2.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/service-icon7.png",
+      "dimensions": [
+        50,
+        50
+      ],
+      "bytes": 1143,
+      "sha256": "5db265ec4871e0da248a1f6164ec8f6715c38e8ac5e6f4a48c53ba418f5953f6",
+      "referencedIn": [
+        "consenbuyerfile/consen/index-2.html",
+        "consenbuyerfile/consen/landing-2.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/service-icon8.png",
+      "dimensions": [
+        50,
+        46
+      ],
+      "bytes": 883,
+      "sha256": "710ad623e867a16f0a7d1b11345f3c5aa3e2429bc075e4ef99d19b08534b5c82",
+      "referencedIn": [
+        "consenbuyerfile/consen/index-2.html",
+        "consenbuyerfile/consen/landing-2.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/service-top-img.png",
+      "dimensions": [
+        375,
+        136
+      ],
+      "bytes": 1381,
+      "sha256": "4e23a0717b5c2bcf43b4e5318b7cf0b69638d27b1aa4ee416793b392c3f80a04",
+      "referencedIn": [],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/sket.png",
+      "dimensions": [
+        141,
+        42
+      ],
+      "bytes": 398,
+      "sha256": "fe3148d0b9b6d0ad1173c26f2abf312bc6912a09c50287ecfee99d61ad7e54c5",
+      "referencedIn": [],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/skill-bg.png",
+      "dimensions": [
+        1920,
+        691
+      ],
+      "bytes": 30031,
+      "sha256": "01281b0af9471fa3ab857d4cdce8f838aecd5457eda1ca8ab023d55c644118dd",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/skill-bg2.jpg",
+      "dimensions": [
+        1920,
+        685
+      ],
+      "bytes": 231474,
+      "sha256": "955f216dd5809ad4e20847d69195c239c18137805762a7e94817080e2c7d67e7",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/skill-shape.png",
+      "dimensions": [
+        44,
+        44
+      ],
+      "bytes": 347,
+      "sha256": "00c9ce6397e50f1f6d6518d9898f94f8dbae39c2859059f96a8568b5e0b5df55",
+      "referencedIn": [
+        "consenbuyerfile/consen/index.html",
+        "consenbuyerfile/consen/landing-1.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/skill.png",
+      "dimensions": [
+        627,
+        495
+      ],
+      "bytes": 2781,
+      "sha256": "57896702d3e43b1a1bfbd1bb2f7c0acc3b194863871aa40e5a68e399697cb6c7",
+      "referencedIn": [
+        "consenbuyerfile/consen/index-3.html",
+        "consenbuyerfile/consen/index.html",
+        "consenbuyerfile/consen/landing-1.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/small-dot.png",
+      "dimensions": [
+        49,
+        38
+      ],
+      "bytes": 553,
+      "sha256": "2268fbe31a30a5bb00f0d6cf817476d8b925d97182b510aaa3e9cce31ad8ebd1",
+      "referencedIn": [
+        "consenbuyerfile/consen/index.html",
+        "consenbuyerfile/consen/landing-1.html",
+        "consenbuyerfile/consen/service-details.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/square-line.png",
+      "dimensions": [
+        470,
+        22
+      ],
+      "bytes": 1618,
+      "sha256": "c0ce9701517dadeb48484d1a9b2cbc49a1772cffcbaed344346ed62d73690f2b",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/sr1.jpg",
+      "dimensions": [
+        350,
+        250
+      ],
+      "bytes": 1367,
+      "sha256": "febc2461b30216d9f333d2afe13552bffc53b967932df785ef434a7e1e970e71",
+      "referencedIn": [
+        "consenbuyerfile/consen/index-3.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/sr2.jpg",
+      "dimensions": [
+        350,
+        250
+      ],
+      "bytes": 1367,
+      "sha256": "febc2461b30216d9f333d2afe13552bffc53b967932df785ef434a7e1e970e71",
+      "referencedIn": [
+        "consenbuyerfile/consen/index-3.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/sr3.jpg",
+      "dimensions": [
+        350,
+        250
+      ],
+      "bytes": 1367,
+      "sha256": "febc2461b30216d9f333d2afe13552bffc53b967932df785ef434a7e1e970e71",
+      "referencedIn": [
+        "consenbuyerfile/consen/index-3.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/srd1.jpg",
+      "dimensions": [
+        770,
+        450
+      ],
+      "bytes": 2956,
+      "sha256": "543121a18f3808715a3a098edbdf20119c6cb349f7f7f927ed02d10c641db363",
+      "referencedIn": [
+        "consenbuyerfile/consen/service-details.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/srd2.jpg",
+      "dimensions": [
+        300,
+        250
+      ],
+      "bytes": 1097,
+      "sha256": "c84162d8cc84f4ed875cf298051733116027b766f58002ecb40fe4b77e269129",
+      "referencedIn": [
+        "consenbuyerfile/consen/service-details.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/srd3.jpg",
+      "dimensions": [
+        370,
+        464
+      ],
+      "bytes": 52054,
+      "sha256": "9e8b083c333cf52553c365935cf06b1d46810cb0bc6504258ef2e40a725ced01",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/srv1.png",
+      "dimensions": [
+        91,
+        71
+      ],
+      "bytes": 119517,
+      "sha256": "5faf048e20003875d13347ba7493b91e5ce39d34076539a6fdfda4190895a2e2",
+      "referencedIn": [
+        "consenbuyerfile/consen/index-3.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/srv2.png",
+      "dimensions": [
+        91,
+        71
+      ],
+      "bytes": 119034,
+      "sha256": "65e0d976dc787d1094d8998e33a242aea1604432972b5f88d1e4954cbd5579d8",
+      "referencedIn": [
+        "consenbuyerfile/consen/index-3.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/srv3.png",
+      "dimensions": [
+        91,
+        71
+      ],
+      "bytes": 119786,
+      "sha256": "8fedc4d156e88304d2adf756b46049d6fb5efc7cc03a8fcc4985c03dee9bc752",
+      "referencedIn": [
+        "consenbuyerfile/consen/index-3.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/standard.png",
+      "dimensions": [
+        60,
+        60
+      ],
+      "bytes": 1238,
+      "sha256": "ae8ab1204cb0609676dd78b1bdbe1666130403f7d2ead834f620463d04f8835c",
+      "referencedIn": [
+        "consenbuyerfile/consen/pricing.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/sub-bg.jpg",
+      "dimensions": [
+        1170,
+        246
+      ],
+      "bytes": 159876,
+      "sha256": "7040c03f6b0e743ceea45e3a18268e91a3cc0861fd5ce6231ab9323e89d6a030",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/sub-img.jpg",
+      "dimensions": [
+        370,
+        246
+      ],
+      "bytes": 1403,
+      "sha256": "7821fdeb40143a5138abaa4e0a02fa0f9fc65f9fd2b172a1e52bf698a0aaebb5",
+      "referencedIn": [
+        "consenbuyerfile/consen/index-3.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/subscribe-bg.png",
+      "dimensions": [
+        1170,
+        168
+      ],
+      "bytes": 2669,
+      "sha256": "db679fd619682eed980034379f0291932b2416711ed7f3f3d425b6e0d3e32409",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/team-1.jpg",
+      "dimensions": [
+        370,
+        400
+      ],
+      "bytes": 1329,
+      "sha256": "5bc9203513edc418854dbd38c8ecab9596560ff29cde218d33b68fc2ee0cf76d",
+      "referencedIn": [
+        "consenbuyerfile/consen/about.html",
+        "consenbuyerfile/consen/index-2.html",
+        "consenbuyerfile/consen/landing-1.html",
+        "consenbuyerfile/consen/landing-2.html",
+        "consenbuyerfile/consen/team.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/team-2.jpg",
+      "dimensions": [
+        370,
+        400
+      ],
+      "bytes": 1329,
+      "sha256": "5bc9203513edc418854dbd38c8ecab9596560ff29cde218d33b68fc2ee0cf76d",
+      "referencedIn": [
+        "consenbuyerfile/consen/about.html",
+        "consenbuyerfile/consen/index-2.html",
+        "consenbuyerfile/consen/landing-1.html",
+        "consenbuyerfile/consen/landing-2.html",
+        "consenbuyerfile/consen/team.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/team-3.jpg",
+      "dimensions": [
+        370,
+        400
+      ],
+      "bytes": 1329,
+      "sha256": "5bc9203513edc418854dbd38c8ecab9596560ff29cde218d33b68fc2ee0cf76d",
+      "referencedIn": [
+        "consenbuyerfile/consen/about.html",
+        "consenbuyerfile/consen/index-2.html",
+        "consenbuyerfile/consen/landing-1.html",
+        "consenbuyerfile/consen/landing-2.html",
+        "consenbuyerfile/consen/team.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/testi-bg.jpg",
+      "dimensions": [
+        1920,
+        938
+      ],
+      "bytes": 205964,
+      "sha256": "0070ece24d17191b53a29147e889f75122b0aa6efffe120879bb22c98d4d2c39",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/testi-icon.png",
+      "dimensions": [
+        40,
+        31
+      ],
+      "bytes": 118071,
+      "sha256": "560cf729866350e8eb884a83f5e47989b9e2ff09342226b06120aa29261edd1f",
+      "referencedIn": [
+        "consenbuyerfile/consen/index-3.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/testi-img.png",
+      "dimensions": [
+        549,
+        506
+      ],
+      "bytes": 19131,
+      "sha256": "84bc20447b1c4cbf5142533361c949b0bd7048b62973c4e33ec96fa48be778d1",
+      "referencedIn": [
+        "consenbuyerfile/consen/index-3.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/testi1.png",
+      "dimensions": [
+        76,
+        76
+      ],
+      "bytes": 262,
+      "sha256": "b18d889bc9bd5a2ec7b781ad5b75c65da7d55a9f7b85f8d29ce157b81c55cfd2",
+      "referencedIn": [
+        "consenbuyerfile/consen/about.html",
+        "consenbuyerfile/consen/index-2.html",
+        "consenbuyerfile/consen/landing-2.html",
+        "consenbuyerfile/consen/service.html",
+        "consenbuyerfile/consen/testimonial.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/testi2.png",
+      "dimensions": [
+        76,
+        76
+      ],
+      "bytes": 262,
+      "sha256": "b18d889bc9bd5a2ec7b781ad5b75c65da7d55a9f7b85f8d29ce157b81c55cfd2",
+      "referencedIn": [
+        "consenbuyerfile/consen/about.html",
+        "consenbuyerfile/consen/index-2.html",
+        "consenbuyerfile/consen/landing-2.html",
+        "consenbuyerfile/consen/service.html",
+        "consenbuyerfile/consen/testimonial.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/testi3.png",
+      "dimensions": [
+        76,
+        76
+      ],
+      "bytes": 262,
+      "sha256": "b18d889bc9bd5a2ec7b781ad5b75c65da7d55a9f7b85f8d29ce157b81c55cfd2",
+      "referencedIn": [
+        "consenbuyerfile/consen/about.html",
+        "consenbuyerfile/consen/index-2.html",
+        "consenbuyerfile/consen/landing-2.html",
+        "consenbuyerfile/consen/service.html",
+        "consenbuyerfile/consen/testimonial.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/testimonial-bg.png",
+      "dimensions": [
+        1920,
+        742
+      ],
+      "bytes": 18627,
+      "sha256": "4c11dbb79d8aab2b6dc44aeb3b170c8ad267ec5ed991a4bc135cec01f2748384",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/testimonial-map.png",
+      "dimensions": [
+        747,
+        714
+      ],
+      "bytes": 48203,
+      "sha256": "d3a1a9ead3b14e6659b01438b201055e2be0c1735e5607c66e46cb3a73247a05",
+      "referencedIn": [
+        "consenbuyerfile/consen/about.html",
+        "consenbuyerfile/consen/index-2.html",
+        "consenbuyerfile/consen/landing-2.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/why-choose-bg.png",
+      "dimensions": [
+        1920,
+        742
+      ],
+      "bytes": 70180,
+      "sha256": "804cb31136f19ee1cf71b597d64b27cf885e3d80cd881d90d1566ed2c3184b08",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/why-choose.png",
+      "dimensions": [
+        570,
+        605
+      ],
+      "bytes": 2578,
+      "sha256": "5a3a575cc1530ec9b9b7c3a30342df33ffc7b2164f34048aaff9df16930a76e1",
+      "referencedIn": [
+        "sdmc/src/pages/index.html",
+        "consenbuyerfile/consen/index-2.html",
+        "consenbuyerfile/consen/landing-2.html"
+      ],
+      "usage": "template photo/background",
+      "recommendation": "Replace active template photography with locally generated illustrative photography",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/resource/work-process-bg.png",
+      "dimensions": [
+        1920,
+        943
+      ],
+      "bytes": 63663,
+      "sha256": "7b41516dde00e5c8330e404027cc43839e31548f881f759151cbba0a76125a9e",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/slider/banner-img.png",
+      "dimensions": [
+        549,
+        506
+      ],
+      "bytes": 19131,
+      "sha256": "84bc20447b1c4cbf5142533361c949b0bd7048b62973c4e33ec96fa48be778d1",
+      "referencedIn": [
+        "consenbuyerfile/consen/index-3.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/slider/banner-img2.png",
+      "dimensions": [
+        616,
+        550
+      ],
+      "bytes": 23479,
+      "sha256": "e25c8f06c93e18212642871f78757351111437a6738e2204a8aeb3d89b15cb65",
+      "referencedIn": [
+        "consenbuyerfile/consen/index-3.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/slider/banner-sp.png",
+      "dimensions": [
+        151,
+        151
+      ],
+      "bytes": 120666,
+      "sha256": "849647305326aa7c8b97cd3d86df4670011a0b685a02b12f89ea160ad1b18ec3",
+      "referencedIn": [
+        "consenbuyerfile/consen/index-3.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/slider/banner.jpg",
+      "dimensions": [
+        1920,
+        870
+      ],
+      "bytes": 19931,
+      "sha256": "516a06de2c2b95eb246b147b3df73b8307b27a7ea97a2118f2fd8d7431e33cc1",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/slider/banner2.jpg",
+      "dimensions": [
+        1920,
+        870
+      ],
+      "bytes": 19931,
+      "sha256": "516a06de2c2b95eb246b147b3df73b8307b27a7ea97a2118f2fd8d7431e33cc1",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/slider/call.png",
+      "dimensions": [
+        60,
+        60
+      ],
+      "bytes": 849,
+      "sha256": "2f269a922bbca79e22fc1dae4dc55fe0412eb03e3d91f0c59c7edd1852ba70ad",
+      "referencedIn": [
+        "consenbuyerfile/consen/index.html",
+        "consenbuyerfile/consen/landing-1.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/slider/circle1.png",
+      "dimensions": [
+        54,
+        53
+      ],
+      "bytes": 475,
+      "sha256": "0629b540db6fea6aea250fa2c87944a3cdf9d4393011d8764d8cf869d537859a",
+      "referencedIn": [
+        "sdmc/src/pages/index.html",
+        "consenbuyerfile/consen/index-2.html",
+        "consenbuyerfile/consen/landing-2.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/slider/circle2.png",
+      "dimensions": [
+        9,
+        9
+      ],
+      "bytes": 145,
+      "sha256": "92331492e9dc03dc44b1e3d345c93333eb2e376e02e76f981915d0f2ee923a4e",
+      "referencedIn": [
+        "sdmc/src/pages/index.html",
+        "consenbuyerfile/consen/index-2.html",
+        "consenbuyerfile/consen/landing-2.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/slider/circle3.png",
+      "dimensions": [
+        30,
+        30
+      ],
+      "bytes": 327,
+      "sha256": "23797528bc46f6e5768775087a4b5a3e9b51e7fdf1ca0115ad68bdbad7ea803a",
+      "referencedIn": [
+        "sdmc/src/pages/index.html",
+        "consenbuyerfile/consen/index-2.html",
+        "consenbuyerfile/consen/landing-2.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/slider/hero-bg.png",
+      "dimensions": [
+        1920,
+        900
+      ],
+      "bytes": 11542,
+      "sha256": "0d4f7b22176447f9baa59b00ca3d58c20fd062046caea81b8f60dea9bb5f67df",
+      "referencedIn": [
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/slider/hero-bg2.jpg",
+      "dimensions": [
+        1920,
+        890
+      ],
+      "bytes": 12644,
+      "sha256": "075246831725afa3844948aa07a9f813d421f1c93c9fcf1da8f593474bc6faaf",
+      "referencedIn": [
+        "sdmc/src/pages/index.html",
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "template photo/background",
+      "recommendation": "Replace active template photography with locally generated illustrative photography",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/slider/hero-img.png",
+      "dimensions": [
+        600,
+        539
+      ],
+      "bytes": 2843,
+      "sha256": "1d2eacfb15b003257ef1e3afb2fc7cc32d224fd95a9d68e70a00e086bd65c0d5",
+      "referencedIn": [
+        "consenbuyerfile/consen/index.html",
+        "consenbuyerfile/consen/landing-1.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/slider/hero-line.png",
+      "dimensions": [
+        361,
+        376
+      ],
+      "bytes": 2726,
+      "sha256": "0ba13b0f979362800dd72192342c8cacf16fa503cd1309583f92270cd422322e",
+      "referencedIn": [],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/slider/hero-shape.png",
+      "dimensions": [
+        452,
+        337
+      ],
+      "bytes": 9030,
+      "sha256": "963086079076a090966e65c945114e103541b82923cc3cb42d25bfc6337b2eb0",
+      "referencedIn": [
+        "consenbuyerfile/consen/index.html",
+        "consenbuyerfile/consen/landing-1.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/slider/hero-shape2.png",
+      "dimensions": [
+        361,
+        376
+      ],
+      "bytes": 2648,
+      "sha256": "7bee99a85e6f62bea284da2e4c48c48258c8e5d730379794a5b76c00fbbf5849",
+      "referencedIn": [
+        "consenbuyerfile/consen/index.html",
+        "consenbuyerfile/consen/landing-1.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/slider/line.png",
+      "dimensions": [
+        675,
+        300
+      ],
+      "bytes": 4542,
+      "sha256": "20b33ca11fe781cfd0c58f71abee17019af276f53b1e0fa25ed5565d79c4e97a",
+      "referencedIn": [
+        "sdmc/src/pages/index.html",
+        "sdmc/src/assets/css/consen-base.css",
+        "consenbuyerfile/consen/index-2.html",
+        "consenbuyerfile/consen/landing-2.html",
+        "consenbuyerfile/consen/assets/css/style.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/slider/shape2.png",
+      "dimensions": [
+        481,
+        460
+      ],
+      "bytes": 27792,
+      "sha256": "55e9ae7137d52911862e739799272921f325cd9a9cb93b8ae9109942f37f6a06",
+      "referencedIn": [
+        "sdmc/src/pages/index.html",
+        "consenbuyerfile/consen/index-2.html",
+        "consenbuyerfile/consen/index.html",
+        "consenbuyerfile/consen/landing-1.html",
+        "consenbuyerfile/consen/landing-2.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/slider/shape3.png",
+      "dimensions": [
+        404,
+        287
+      ],
+      "bytes": 3254,
+      "sha256": "e343d307ec62273566072eb9084576557cb8d3dbab3df9c05f858b1f35e2f71d",
+      "referencedIn": [
+        "sdmc/src/pages/index.html",
+        "consenbuyerfile/consen/index-2.html",
+        "consenbuyerfile/consen/landing-2.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/images/slider/white-dot.png",
+      "dimensions": [
+        117,
+        117
+      ],
+      "bytes": 2444,
+      "sha256": "d865577e19a34ee6408b20817f84764a98bfd18371542ce5c1b254e12bb999f6",
+      "referencedIn": [
+        "sdmc/src/pages/index.html",
+        "consenbuyerfile/consen/index-2.html",
+        "consenbuyerfile/consen/landing-2.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/webfonts/fa-brands-400.svg",
+      "dimensions": null,
+      "bytes": 730302,
+      "sha256": "8fc9d755ed7e52796ca3aa1cac33b0dc0c63092b831838ea00a6a28137125105",
+      "referencedIn": [
+        "consenbuyerfile/consen/assets/css/all.min.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/webfonts/fa-regular-400.svg",
+      "dimensions": null,
+      "bytes": 144715,
+      "sha256": "297de1a06532760cb874a167a6c8fc46cdef17113784834c9f7242b93acb5e05",
+      "referencedIn": [
+        "consenbuyerfile/consen/assets/css/all.min.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/assets/webfonts/fa-solid-900.svg",
+      "dimensions": null,
+      "bytes": 914125,
+      "sha256": "1605439187f733cbcd5ea40dc1b67bb145be411d303f66bc3a0844f86b44f2d2",
+      "referencedIn": [
+        "consenbuyerfile/consen/assets/css/all.min.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/venobox/close.gif",
+      "dimensions": [
+        20,
+        20
+      ],
+      "bytes": 1144,
+      "sha256": "f932a06ff67feed84d8953c22892c6d9975656029016e57ee2465ef4614da30f",
+      "referencedIn": [
+        "consenbuyerfile/consen/venobox/venobox.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/venobox/next.gif",
+      "dimensions": [
+        30,
+        30
+      ],
+      "bytes": 1177,
+      "sha256": "dc6fabd893a83c77159a74e011302ec895e8c0d963843dba25c09e1279d6fba8",
+      "referencedIn": [
+        "consenbuyerfile/consen/venobox/venobox.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/venobox/preload-circle.png",
+      "dimensions": [
+        576,
+        32
+      ],
+      "bytes": 15933,
+      "sha256": "01979523e70f5a7c10316833ef8bc0fe623a245734797887d6703c18496872b9",
+      "referencedIn": [
+        "consenbuyerfile/consen/venobox/venobox.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/venobox/preload-dots.png",
+      "dimensions": [
+        768,
+        11
+      ],
+      "bytes": 14158,
+      "sha256": "ffdc75a6150eae9a49be847294833398060f5f8e59fc89f2b16017474531b8a5",
+      "referencedIn": [
+        "consenbuyerfile/consen/venobox/venobox.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/venobox/preload-ios.png",
+      "dimensions": [
+        384,
+        32
+      ],
+      "bytes": 31122,
+      "sha256": "388c7d46ffc3ef43becf553c1a689cacdbe6c1f915e62eabd303229398861698",
+      "referencedIn": [
+        "consenbuyerfile/consen/venobox/venobox.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/venobox/preload-quads.png",
+      "dimensions": [
+        384,
+        10
+      ],
+      "bytes": 11132,
+      "sha256": "ab26aa195aca57ea10fa8d06391319ca2adb26c401f960251b99330eb7160c72",
+      "referencedIn": [
+        "consenbuyerfile/consen/venobox/venobox.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/venobox/preload.png",
+      "dimensions": [
+        576,
+        32
+      ],
+      "bytes": 15933,
+      "sha256": "01979523e70f5a7c10316833ef8bc0fe623a245734797887d6703c18496872b9",
+      "referencedIn": [],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen/venobox/prev.gif",
+      "dimensions": [
+        30,
+        30
+      ],
+      "bytes": 1177,
+      "sha256": "0979ce89c4c86eb69b94c0dea2fd5e5b9fe217bf4e15eb17b4bd41e2a8ba14af",
+      "referencedIn": [
+        "consenbuyerfile/consen/venobox/venobox.css"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen-documentation/img/favicon.png",
+      "dimensions": [
+        36,
+        36
+      ],
+      "bytes": 1181,
+      "sha256": "38ef415f3b2baff8e7c018fb78ae5f79b195759fc03c902c4dbacce9b8839d15",
+      "referencedIn": [
+        "sdmc/src/config/brand.json"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    },
+    {
+      "path": "consenbuyerfile/consen-documentation/img/logo.png",
+      "dimensions": [
+        200,
+        50
+      ],
+      "bytes": 2976,
+      "sha256": "5504a476018b6df4c5faa24694229c7998d706058265ee480b7964597bbb833c",
+      "referencedIn": [
+        "consenbuyerfile/consen/about.html",
+        "consenbuyerfile/consen/blog-2column.html",
+        "consenbuyerfile/consen/blog-details.html",
+        "consenbuyerfile/consen/blog-grid.html",
+        "consenbuyerfile/consen/blog-list.html",
+        "consenbuyerfile/consen/contact.html",
+        "consenbuyerfile/consen/index-2.html",
+        "consenbuyerfile/consen/index-3.html",
+        "consenbuyerfile/consen/index.html",
+        "consenbuyerfile/consen/landing-1.html",
+        "consenbuyerfile/consen/landing-2.html",
+        "consenbuyerfile/consen/portfolio-details.html",
+        "consenbuyerfile/consen/portfolio.html",
+        "consenbuyerfile/consen/pricing.html",
+        "consenbuyerfile/consen/service-details.html",
+        "consenbuyerfile/consen/service.html",
+        "consenbuyerfile/consen/team.html",
+        "consenbuyerfile/consen/testimonial.html"
+      ],
+      "usage": "existing graphic/image",
+      "recommendation": "Retain suitable SVGs/decorations; do not introduce unused assets",
+      "priority": "low"
+    }
+  ],
+  "duplicates": [
+    [
+      "sdmc/src/assets/images/resource/line-shape.png",
+      "consenbuyerfile/consen/assets/images/resource/line-shape.png"
+    ],
+    [
+      "sdmc/src/assets/images/resource/question.png",
+      "consenbuyerfile/consen/assets/images/resource/question.png"
+    ],
+    [
+      "sdmc/src/assets/images/resource/why-choose-bg.png",
+      "consenbuyerfile/consen/assets/images/resource/why-choose-bg.png"
+    ],
+    [
+      "sdmc/src/assets/images/slider/banner.jpg",
+      "sdmc/src/assets/images/slider/banner2.jpg"
+    ],
+    [
+      "sdmc/src/assets/images/slider/white-dot.png",
+      "consenbuyerfile/consen/assets/images/slider/white-dot.png"
+    ],
+    [
+      "consenbuyerfile/consen/assets/images/fav-icon/icon.png",
+      "consenbuyerfile/consen-documentation/img/favicon.png"
+    ],
+    [
+      "consenbuyerfile/consen/assets/images/logo.png",
+      "consenbuyerfile/consen-documentation/img/logo.png"
+    ],
+    [
+      "consenbuyerfile/consen/assets/images/project/case2.png",
+      "consenbuyerfile/consen/assets/images/project/case3.png"
+    ],
+    [
+      "consenbuyerfile/consen/assets/images/project/prt1.jpg",
+      "consenbuyerfile/consen/assets/images/project/prt2.jpg",
+      "consenbuyerfile/consen/assets/images/project/prt3.jpg",
+      "consenbuyerfile/consen/assets/images/project/prt4.jpg"
+    ],
+    [
+      "consenbuyerfile/consen/assets/images/project/study1.png",
+      "consenbuyerfile/consen/assets/images/project/study2.png",
+      "consenbuyerfile/consen/assets/images/project/study3.png",
+      "consenbuyerfile/consen/assets/images/project/study4.png",
+      "consenbuyerfile/consen/assets/images/project/study5.png",
+      "consenbuyerfile/consen/assets/images/project/study6.png"
+    ],
+    [
+      "consenbuyerfile/consen/assets/images/resource/abouts_1.png",
+      "consenbuyerfile/consen/assets/images/resource/abouts_2.png"
+    ],
+    [
+      "consenbuyerfile/consen/assets/images/resource/allian.png",
+      "consenbuyerfile/consen/assets/images/resource/figma.png",
+      "consenbuyerfile/consen/assets/images/resource/google.png",
+      "consenbuyerfile/consen/assets/images/resource/redit.png",
+      "consenbuyerfile/consen/assets/images/resource/sket.png"
+    ],
+    [
+      "consenbuyerfile/consen/assets/images/resource/bl1.jpg",
+      "consenbuyerfile/consen/assets/images/resource/bl2.jpg",
+      "consenbuyerfile/consen/assets/images/resource/bl3.jpg"
+    ],
+    [
+      "consenbuyerfile/consen/assets/images/resource/blog-1.jpg",
+      "consenbuyerfile/consen/assets/images/resource/blog-2.jpg",
+      "consenbuyerfile/consen/assets/images/resource/blog-3.jpg",
+      "consenbuyerfile/consen/assets/images/resource/blog-4.jpg",
+      "consenbuyerfile/consen/assets/images/resource/blog-5.jpg",
+      "consenbuyerfile/consen/assets/images/resource/blog-6.jpg"
+    ],
+    [
+      "consenbuyerfile/consen/assets/images/resource/blog-sm-1.jpg",
+      "consenbuyerfile/consen/assets/images/resource/blog-sm-2.jpg",
+      "consenbuyerfile/consen/assets/images/resource/blog1.png",
+      "consenbuyerfile/consen/assets/images/resource/blog2.png",
+      "consenbuyerfile/consen/assets/images/resource/blog3.png"
+    ],
+    [
+      "consenbuyerfile/consen/assets/images/resource/brand-1.png",
+      "consenbuyerfile/consen/assets/images/resource/brand-2.png",
+      "consenbuyerfile/consen/assets/images/resource/brand-3.png",
+      "consenbuyerfile/consen/assets/images/resource/brand-4.png",
+      "consenbuyerfile/consen/assets/images/resource/brand-5.png"
+    ],
+    [
+      "consenbuyerfile/consen/assets/images/resource/footer1.png",
+      "consenbuyerfile/consen/assets/images/resource/footer2.png"
+    ],
+    [
+      "consenbuyerfile/consen/assets/images/resource/img-1.png",
+      "consenbuyerfile/consen/assets/images/resource/img-2.png",
+      "consenbuyerfile/consen/assets/images/resource/img-3.png"
+    ],
+    [
+      "consenbuyerfile/consen/assets/images/resource/sr1.jpg",
+      "consenbuyerfile/consen/assets/images/resource/sr2.jpg",
+      "consenbuyerfile/consen/assets/images/resource/sr3.jpg"
+    ],
+    [
+      "consenbuyerfile/consen/assets/images/resource/team-1.jpg",
+      "consenbuyerfile/consen/assets/images/resource/team-2.jpg",
+      "consenbuyerfile/consen/assets/images/resource/team-3.jpg"
+    ],
+    [
+      "consenbuyerfile/consen/assets/images/resource/testi-img.png",
+      "consenbuyerfile/consen/assets/images/slider/banner-img.png"
+    ],
+    [
+      "consenbuyerfile/consen/assets/images/resource/testi1.png",
+      "consenbuyerfile/consen/assets/images/resource/testi2.png",
+      "consenbuyerfile/consen/assets/images/resource/testi3.png"
+    ],
+    [
+      "consenbuyerfile/consen/assets/images/slider/banner.jpg",
+      "consenbuyerfile/consen/assets/images/slider/banner2.jpg"
+    ],
+    [
+      "consenbuyerfile/consen/venobox/preload-circle.png",
+      "consenbuyerfile/consen/venobox/preload.png"
+    ]
+  ],
+  "referenceMethod": "Filename matches; CSS shared selectors and config usages require semantic review. Includes unused template originals."
+}

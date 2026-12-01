@@ -1,0 +1,68 @@
+{
+  "source": "C:\\Users\\LENOVO\\OneDrive\\Desktop\\Letterhead copy.pdf",
+  "sha256": "42a650ccc68231115135f6765501862dd349a83c450f8e3104342c332f3f94fc",
+  "sourceSpace": "CMYK/DeviceN vector gradient endpoints; unprofiled PDF",
+  "conversion": "MuPDF default CMYK to RGB, 8-bit web rendering",
+  "colours": {
+    "cyan": {
+      "cmyk": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "web": "#00AEEF"
+    },
+    "deepBlue": {
+      "cmyk": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "web": "#2E3092"
+    },
+    "red": {
+      "cmyk": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "web": "#ED1C24"
+    },
+    "darkRed": {
+      "cmyk": [
+        0,
+        1,
+        1,
+        0.73
+      ],
+      "web": "#620000"
+    },
+    "black": {
+      "cmyk": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "web": "#231F20"
+    }
+  },
+  "roles": {
+    "heading": "var(--sdmc-navy)",
+    "body": "var(--sdmc-text-muted)",
+    "btn": "var(--sdmc-red-dark)",
+    "btn-hover": "var(--sdmc-navy)",
+    "active": "var(--sdmc-red-dark)",
+    "accent": "var(--sdmc-navy)",
+    "accent-on-dark": "var(--sdmc-white)",
+    "decor": "var(--sdmc-cyan)",
+    "band": "var(--sdmc-navy)",
+    "surface-dark": "var(--sdmc-navy-deep)",
+    "link": "var(--sdmc-navy)",
+    "link-hover": "var(--sdmc-navy)",
+    "focus": "var(--sdmc-navy)"
+  }
+}

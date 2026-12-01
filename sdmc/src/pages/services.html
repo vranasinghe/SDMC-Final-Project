@@ -36,6 +36,7 @@
 	<section class="sdmc-service-category{{#if @first}} is-first{{/if}}" id="{{ id }}" data-category="{{ id }}" aria-labelledby="cat-{{ id }}-title">
 		<div class="container">
 			<div class="sdmc-service-category__head">
+				{{#each photo}}{{> photograph }}{{/each}}
 				<span class="sdmc-service-category__icon"><i class="bi {{ icon }}" aria-hidden="true"></i></span>
 				<div>
 					<p class="sdmc-service-category__count">{{ countLabel }}</p>

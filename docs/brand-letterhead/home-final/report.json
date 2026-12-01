@@ -1,0 +1,236 @@
+{
+  "method": "Fresh browser context per page; DPR 1; resource timing wire transfer includes response headers; first viewport recorded before scrolling; screenshots after every lazy image decoded. Local unthrottled, not field data.",
+  "results": {
+    "index.html@375": {
+      "firstViewport": {
+        "transferBytes": 450808,
+        "encodedBodyBytes": 440308,
+        "decodedBodyBytes": 921127,
+        "imageTransferBytes": 186415
+      },
+      "probes": {
+        "broken": [],
+        "missingAlt": [],
+        "photos": [
+          {
+            "src": "http://localhost:8080/assets/images/sdmc/hero/hero-business-consultation-mobile.webp",
+            "fit": "cover",
+            "alt": "Sri Lankan professionals reviewing financial records at a meeting table.",
+            "position": "50% 50%"
+          },
+          {
+            "src": "http://localhost:8080/assets/images/sdmc/expertise/expertise-tax-compliance-480.webp",
+            "fit": "cover",
+            "alt": "",
+            "position": "50% 30%"
+          },
+          {
+            "src": "http://localhost:8080/assets/images/sdmc/expertise/expertise-accounting-finance-480.webp",
+            "fit": "cover",
+            "alt": "",
+            "position": "50% 30%"
+          },
+          {
+            "src": "http://localhost:8080/assets/images/sdmc/expertise/expertise-business-corporate-480.webp",
+            "fit": "cover",
+            "alt": "",
+            "position": "50% 30%"
+          },
+          {
+            "src": "http://localhost:8080/assets/images/sdmc/home/about-consulting-480.webp",
+            "fit": "cover",
+            "alt": "Two professionals reviewing business records together.",
+            "position": "50% 50%"
+          },
+          {
+            "src": "http://localhost:8080/assets/images/sdmc/categories/category-tax-compliance-480.webp",
+            "fit": "cover",
+            "alt": "Female advisor organising tax records with a male small business owner.",
+            "position": "50% 50%"
+          },
+          {
+            "src": "http://localhost:8080/assets/images/sdmc/categories/category-accounting-auditing-480.webp",
+            "fit": "cover",
+            "alt": "Two Sri Lankan accountants, woman age 30 and man age 50, cross checking ledger documents with a calculator.",
+            "position": "50% 50%"
+          },
+          {
+            "src": "http://localhost:8080/assets/images/sdmc/categories/category-corporate-payroll-480.webp",
+            "fit": "cover",
+            "alt": "Sri Lankan woman corporate administrator organising plain employee folders beside laptop in a bright practical office.",
+            "position": "50% 50%"
+          },
+          {
+            "src": "http://localhost:8080/assets/images/sdmc/categories/category-business-financial-480.webp",
+            "fit": "cover",
+            "alt": "A Sri Lankan male advisor and two business owners reviewing a business plan around a small table, centre composition.",
+            "position": "50% 50%"
+          },
+          {
+            "src": "http://localhost:8080/assets/images/sdmc/categories/category-erp-project-480.webp",
+            "fit": "cover",
+            "alt": "Sri Lankan female systems consultant and male operations manager reviewing a laptop workflow diagram, screen angled away without legible UI.",
+            "position": "50% 50%"
+          },
+          {
+            "src": "http://localhost:8080/assets/images/sdmc/categories/category-training-development-480.webp",
+            "fit": "cover",
+            "alt": "Sri Lankan facilitator leading a small practical employee workshop with three adult participants seated around a table, no readable whiteboard.",
+            "position": "50% 50%"
+          },
+          {
+            "src": "http://localhost:8080/assets/images/sdmc/home/why-choose-sdmc-480.webp",
+            "fit": "cover",
+            "alt": "Financial professional checking statements against supporting records.",
+            "position": "50% 50%"
+          },
+          {
+            "src": "http://localhost:8080/assets/images/sdmc/home/industries-businesses-480.webp",
+            "fit": "cover",
+            "alt": "Consultant and small business owner reviewing inventory records.",
+            "position": "50% 50%"
+          },
+          {
+            "src": "http://localhost:8080/assets/images/sdmc/home/consultation-process-480.webp",
+            "fit": "cover",
+            "alt": "Consultant explaining a financial plan to a business owner.",
+            "position": "50% 50%"
+          },
+          {
+            "src": "http://localhost:8080/assets/images/sdmc/home/faq-consultant-480.webp",
+            "fit": "cover",
+            "alt": "Advisor listening to a question during a business discussion.",
+            "position": "50% 50%"
+          },
+          {
+            "src": "http://localhost:8080/assets/images/sdmc/home/consultation-cta-background-768.webp",
+            "fit": "cover",
+            "alt": "",
+            "position": "50% 50%"
+          }
+        ],
+        "overflow": false,
+        "highPriority": 1
+      },
+      "javascriptErrors": [],
+      "failedRequests": [],
+      "thirdPartyHosts": []
+    },
+    "index.html@1440": {
+      "firstViewport": {
+        "transferBytes": 502456,
+        "encodedBodyBytes": 491956,
+        "decodedBodyBytes": 972775,
+        "imageTransferBytes": 238063
+      },
+      "probes": {
+        "broken": [],
+        "missingAlt": [],
+        "photos": [
+          {
+            "src": "http://localhost:8080/assets/images/sdmc/hero/hero-business-consultation-1600.webp",
+            "fit": "cover",
+            "alt": "Sri Lankan professionals reviewing financial records at a meeting table.",
+            "position": "75% 50%"
+          },
+          {
+            "src": "http://localhost:8080/assets/images/sdmc/expertise/expertise-tax-compliance-480.webp",
+            "fit": "cover",
+            "alt": "",
+            "position": "50% 30%"
+          },
+          {
+            "src": "http://localhost:8080/assets/images/sdmc/expertise/expertise-accounting-finance-480.webp",
+            "fit": "cover",
+            "alt": "",
+            "position": "50% 30%"
+          },
+          {
+            "src": "http://localhost:8080/assets/images/sdmc/expertise/expertise-business-corporate-480.webp",
+            "fit": "cover",
+            "alt": "",
+            "position": "50% 30%"
+          },
+          {
+            "src": "http://localhost:8080/assets/images/sdmc/home/about-consulting-768.webp",
+            "fit": "cover",
+            "alt": "Two professionals reviewing business records together.",
+            "position": "50% 50%"
+          },
+          {
+            "src": "http://localhost:8080/assets/images/sdmc/categories/category-tax-compliance-480.webp",
+            "fit": "cover",
+            "alt": "Female advisor organising tax records with a male small business owner.",
+            "position": "50% 50%"
+          },
+          {
+            "src": "http://localhost:8080/assets/images/sdmc/categories/category-accounting-auditing-480.webp",
+            "fit": "cover",
+            "alt": "Two Sri Lankan accountants, woman age 30 and man age 50, cross checking ledger documents with a calculator.",
+            "position": "50% 50%"
+          },
+          {
+            "src": "http://localhost:8080/assets/images/sdmc/categories/category-corporate-payroll-480.webp",
+            "fit": "cover",
+            "alt": "Sri Lankan woman corporate administrator organising plain employee folders beside laptop in a bright practical office.",
+            "position": "50% 50%"
+          },
+          {
+            "src": "http://localhost:8080/assets/images/sdmc/categories/category-business-financial-480.webp",
+            "fit": "cover",
+            "alt": "A Sri Lankan male advisor and two business owners reviewing a business plan around a small table, centre composition.",
+            "position": "50% 50%"
+          },
+          {
+            "src": "http://localhost:8080/assets/images/sdmc/categories/category-erp-project-480.webp",
+            "fit": "cover",
+            "alt": "Sri Lankan female systems consultant and male operations manager reviewing a laptop workflow diagram, screen angled away without legible UI.",
+            "position": "50% 50%"
+          },
+          {
+            "src": "http://localhost:8080/assets/images/sdmc/categories/category-training-development-480.webp",
+            "fit": "cover",
+            "alt": "Sri Lankan facilitator leading a small practical employee workshop with three adult participants seated around a table, no readable whiteboard.",
+            "position": "50% 50%"
+          },
+          {
+            "src": "http://localhost:8080/assets/images/sdmc/home/why-choose-sdmc-768.webp",
+            "fit": "cover",
+            "alt": "Financial professional checking statements against supporting records.",
+            "position": "50% 50%"
+          },
+          {
+            "src": "http://localhost:8080/assets/images/sdmc/home/industries-businesses-768.webp",
+            "fit": "cover",
+            "alt": "Consultant and small business owner reviewing inventory records.",
+            "position": "50% 50%"
+          },
+          {
+            "src": "http://localhost:8080/assets/images/sdmc/home/consultation-process-768.webp",
+            "fit": "cover",
+            "alt": "Consultant explaining a financial plan to a business owner.",
+            "position": "50% 50%"
+          },
+          {
+            "src": "http://localhost:8080/assets/images/sdmc/home/faq-consultant-768.webp",
+            "fit": "cover",
+            "alt": "Advisor listening to a question during a business discussion.",
+            "position": "50% 50%"
+          },
+          {
+            "src": "http://localhost:8080/assets/images/sdmc/home/consultation-cta-background-768.webp",
+            "fit": "cover",
+            "alt": "",
+            "position": "50% 50%"
+          }
+        ],
+        "overflow": false,
+        "highPriority": 1
+      },
+      "javascriptErrors": [],
+      "failedRequests": [],
+      "thirdPartyHosts": []
+    }
+  },
+  "failures": []
+}

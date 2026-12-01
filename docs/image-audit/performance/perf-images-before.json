@@ -1,0 +1,632 @@
+{
+ "404.html@mobile": {
+  "requests": 22,
+  "bytes": {
+   "document": 12942,
+   "css": 474696,
+   "font": 140392,
+   "image": 47591,
+   "js": 18449,
+   "other": 564
+  },
+  "total": 694634,
+  "thirdParty": [],
+  "lcpMs": 288,
+  "cls": 0
+ },
+ "about.html@mobile": {
+  "requests": 26,
+  "bytes": {
+   "document": 23089,
+   "css": 474696,
+   "font": 140392,
+   "image": 146940,
+   "js": 18449,
+   "other": 564
+  },
+  "total": 804130,
+  "thirdParty": [],
+  "lcpMs": 124,
+  "cls": 0
+ },
+ "consultation.html@mobile": {
+  "requests": 25,
+  "bytes": {
+   "document": 26595,
+   "css": 474696,
+   "font": 175740,
+   "image": 71838,
+   "js": 18449,
+   "other": 564
+  },
+  "total": 767882,
+  "thirdParty": [],
+  "lcpMs": 164,
+  "cls": 0
+ },
+ "contact.html@mobile": {
+  "requests": 24,
+  "bytes": {
+   "document": 23404,
+   "css": 474696,
+   "font": 175740,
+   "image": 72119,
+   "js": 18449,
+   "other": 564
+  },
+  "total": 764972,
+  "thirdParty": [],
+  "lcpMs": 116,
+  "cls": 0
+ },
+ "index.html@mobile": {
+  "requests": 42,
+  "bytes": {
+   "document": 54225,
+   "image": 241120,
+   "css": 474696,
+   "font": 175740,
+   "js": 18449,
+   "other": 564
+  },
+  "total": 964794,
+  "thirdParty": [],
+  "lcpMs": 148,
+  "cls": 0
+ },
+ "industries.html@mobile": {
+  "requests": 25,
+  "bytes": {
+   "document": 22327,
+   "css": 474696,
+   "font": 140392,
+   "image": 80702,
+   "js": 18449,
+   "other": 564
+  },
+  "total": 737130,
+  "thirdParty": [],
+  "lcpMs": 112,
+  "cls": 0
+ },
+ "knowledge-centre.html@mobile": {
+  "requests": 24,
+  "bytes": {
+   "document": 15914,
+   "css": 474696,
+   "font": 140392,
+   "image": 73143,
+   "js": 18449,
+   "other": 564
+  },
+  "total": 723158,
+  "thirdParty": [],
+  "lcpMs": 108,
+  "cls": 0
+ },
+ "privacy-policy.html@mobile": {
+  "requests": 23,
+  "bytes": {
+   "document": 16558,
+   "css": 474696,
+   "font": 175740,
+   "image": 57896,
+   "js": 18449,
+   "other": 564
+  },
+  "total": 743903,
+  "thirdParty": [],
+  "lcpMs": 92,
+  "cls": 0
+ },
+ "services.html@mobile": {
+  "requests": 23,
+  "bytes": {
+   "document": 25898,
+   "css": 474696,
+   "font": 140392,
+   "image": 72119,
+   "js": 18449,
+   "other": 564
+  },
+  "total": 732118,
+  "thirdParty": [],
+  "lcpMs": 100,
+  "cls": 0
+ },
+ "services/auditing.html@mobile": {
+  "requests": 26,
+  "bytes": {
+   "document": 29210,
+   "css": 474696,
+   "font": 175740,
+   "image": 82831,
+   "js": 18449,
+   "other": 564
+  },
+  "total": 781490,
+  "thirdParty": [],
+  "lcpMs": 132,
+  "cls": 0
+ },
+ "services/bookkeeping-accounting.html@mobile": {
+  "requests": 26,
+  "bytes": {
+   "document": 28907,
+   "css": 474696,
+   "font": 175740,
+   "image": 82831,
+   "js": 18449,
+   "other": 564
+  },
+  "total": 781187,
+  "thirdParty": [],
+  "lcpMs": 108,
+  "cls": 0
+ },
+ "services/business-consulting.html@mobile": {
+  "requests": 26,
+  "bytes": {
+   "document": 28945,
+   "css": 474696,
+   "font": 175740,
+   "image": 82375,
+   "js": 18449,
+   "other": 564
+  },
+  "total": 780769,
+  "thirdParty": [],
+  "lcpMs": 104,
+  "cls": 0
+ },
+ "services/company-secretarial.html@mobile": {
+  "requests": 26,
+  "bytes": {
+   "document": 28988,
+   "css": 474696,
+   "font": 175740,
+   "image": 82902,
+   "js": 18449,
+   "other": 564
+  },
+  "total": 781339,
+  "thirdParty": [],
+  "lcpMs": 104,
+  "cls": 0
+ },
+ "services/employee-training.html@mobile": {
+  "requests": 26,
+  "bytes": {
+   "document": 28581,
+   "css": 474696,
+   "font": 175740,
+   "image": 82871,
+   "js": 18449,
+   "other": 564
+  },
+  "total": 780901,
+  "thirdParty": [],
+  "lcpMs": 112,
+  "cls": 0
+ },
+ "services/erp-consulting.html@mobile": {
+  "requests": 26,
+  "bytes": {
+   "document": 28800,
+   "css": 474696,
+   "font": 175740,
+   "image": 82879,
+   "js": 18449,
+   "other": 564
+  },
+  "total": 781128,
+  "thirdParty": [],
+  "lcpMs": 116,
+  "cls": 0
+ },
+ "services/financial-restructuring.html@mobile": {
+  "requests": 26,
+  "bytes": {
+   "document": 28999,
+   "css": 474696,
+   "font": 175740,
+   "image": 82375,
+   "js": 18449,
+   "other": 564
+  },
+  "total": 780823,
+  "thirdParty": [],
+  "lcpMs": 112,
+  "cls": 0
+ },
+ "services/investment-analysis.html@mobile": {
+  "requests": 26,
+  "bytes": {
+   "document": 29471,
+   "css": 474696,
+   "font": 175740,
+   "image": 82375,
+   "js": 18449,
+   "other": 564
+  },
+  "total": 781295,
+  "thirdParty": [],
+  "lcpMs": 108,
+  "cls": 0
+ },
+ "services/payroll-epf-etf.html@mobile": {
+  "requests": 26,
+  "bytes": {
+   "document": 28848,
+   "css": 474696,
+   "font": 175740,
+   "image": 82902,
+   "js": 18449,
+   "other": 564
+  },
+  "total": 781199,
+  "thirdParty": [],
+  "lcpMs": 116,
+  "cls": 0
+ },
+ "services/project-management.html@mobile": {
+  "requests": 26,
+  "bytes": {
+   "document": 28852,
+   "css": 474696,
+   "font": 175740,
+   "image": 82879,
+   "js": 18449,
+   "other": 564
+  },
+  "total": 781180,
+  "thirdParty": [],
+  "lcpMs": 124,
+  "cls": 0
+ },
+ "services/tax-advisory.html@mobile": {
+  "requests": 26,
+  "bytes": {
+   "document": 28996,
+   "css": 474696,
+   "font": 175740,
+   "image": 82851,
+   "js": 18449,
+   "other": 564
+  },
+  "total": 781296,
+  "thirdParty": [],
+  "lcpMs": 128,
+  "cls": 0
+ },
+ "terms.html@mobile": {
+  "requests": 24,
+  "bytes": {
+   "document": 15850,
+   "css": 474696,
+   "font": 175740,
+   "image": 58920,
+   "js": 18449,
+   "other": 564
+  },
+  "total": 744219,
+  "thirdParty": [],
+  "lcpMs": 96,
+  "cls": 0
+ },
+ "404.html@desktop": {
+  "requests": 23,
+  "bytes": {
+   "document": 12942,
+   "css": 474696,
+   "font": 140392,
+   "image": 58920,
+   "js": 18449,
+   "other": 564
+  },
+  "total": 705963,
+  "thirdParty": [],
+  "lcpMs": 128,
+  "cls": 0
+ },
+ "about.html@desktop": {
+  "requests": 26,
+  "bytes": {
+   "document": 23089,
+   "css": 474696,
+   "font": 140392,
+   "image": 146940,
+   "js": 18449,
+   "other": 564
+  },
+  "total": 804130,
+  "thirdParty": [],
+  "lcpMs": 128,
+  "cls": 0
+ },
+ "consultation.html@desktop": {
+  "requests": 25,
+  "bytes": {
+   "document": 26595,
+   "css": 474696,
+   "font": 175740,
+   "image": 71838,
+   "js": 18449,
+   "other": 564
+  },
+  "total": 767882,
+  "thirdParty": [],
+  "lcpMs": 116,
+  "cls": 0
+ },
+ "contact.html@desktop": {
+  "requests": 24,
+  "bytes": {
+   "document": 23404,
+   "css": 474696,
+   "font": 175740,
+   "image": 72119,
+   "js": 18449,
+   "other": 564
+  },
+  "total": 764972,
+  "thirdParty": [],
+  "lcpMs": 116,
+  "cls": 0
+ },
+ "index.html@desktop": {
+  "requests": 45,
+  "bytes": {
+   "document": 54225,
+   "image": 271148,
+   "css": 474696,
+   "font": 175740,
+   "js": 18449,
+   "other": 564
+  },
+  "total": 994822,
+  "thirdParty": [],
+  "lcpMs": 140,
+  "cls": 0
+ },
+ "industries.html@desktop": {
+  "requests": 27,
+  "bytes": {
+   "document": 22327,
+   "css": 474696,
+   "font": 140392,
+   "image": 89281,
+   "js": 18449,
+   "other": 564
+  },
+  "total": 745709,
+  "thirdParty": [],
+  "lcpMs": 136,
+  "cls": 0
+ },
+ "knowledge-centre.html@desktop": {
+  "requests": 24,
+  "bytes": {
+   "document": 15914,
+   "css": 474696,
+   "font": 140392,
+   "image": 73143,
+   "js": 18449,
+   "other": 564
+  },
+  "total": 723158,
+  "thirdParty": [],
+  "lcpMs": 120,
+  "cls": 0
+ },
+ "privacy-policy.html@desktop": {
+  "requests": 24,
+  "bytes": {
+   "document": 16558,
+   "css": 474696,
+   "font": 175740,
+   "image": 58920,
+   "js": 18449,
+   "other": 564
+  },
+  "total": 744927,
+  "thirdParty": [],
+  "lcpMs": 112,
+  "cls": 0.001
+ },
+ "services.html@desktop": {
+  "requests": 23,
+  "bytes": {
+   "document": 25898,
+   "css": 474696,
+   "font": 140392,
+   "image": 72119,
+   "js": 18449,
+   "other": 564
+  },
+  "total": 732118,
+  "thirdParty": [],
+  "lcpMs": 152,
+  "cls": 0.016
+ },
+ "services/auditing.html@desktop": {
+  "requests": 26,
+  "bytes": {
+   "document": 29210,
+   "css": 474696,
+   "font": 175740,
+   "image": 82831,
+   "js": 18449,
+   "other": 564
+  },
+  "total": 781490,
+  "thirdParty": [],
+  "lcpMs": 140,
+  "cls": 0.001
+ },
+ "services/bookkeeping-accounting.html@desktop": {
+  "requests": 26,
+  "bytes": {
+   "document": 28907,
+   "css": 474696,
+   "font": 175740,
+   "image": 82831,
+   "js": 18449,
+   "other": 564
+  },
+  "total": 781187,
+  "thirdParty": [],
+  "lcpMs": 128,
+  "cls": 0
+ },
+ "services/business-consulting.html@desktop": {
+  "requests": 26,
+  "bytes": {
+   "document": 28945,
+   "css": 474696,
+   "font": 175740,
+   "image": 82375,
+   "js": 18449,
+   "other": 564
+  },
+  "total": 780769,
+  "thirdParty": [],
+  "lcpMs": 124,
+  "cls": 0.001
+ },
+ "services/company-secretarial.html@desktop": {
+  "requests": 26,
+  "bytes": {
+   "document": 28988,
+   "css": 474696,
+   "font": 175740,
+   "image": 82902,
+   "js": 18449,
+   "other": 564
+  },
+  "total": 781339,
+  "thirdParty": [],
+  "lcpMs": 132,
+  "cls": 0
+ },
+ "services/employee-training.html@desktop": {
+  "requests": 26,
+  "bytes": {
+   "document": 28581,
+   "css": 474696,
+   "font": 175740,
+   "image": 82871,
+   "js": 18449,
+   "other": 564
+  },
+  "total": 780901,
+  "thirdParty": [],
+  "lcpMs": 136,
+  "cls": 0
+ },
+ "services/erp-consulting.html@desktop": {
+  "requests": 26,
+  "bytes": {
+   "document": 28800,
+   "css": 474696,
+   "font": 175740,
+   "image": 82879,
+   "js": 18449,
+   "other": 564
+  },
+  "total": 781128,
+  "thirdParty": [],
+  "lcpMs": 140,
+  "cls": 0
+ },
+ "services/financial-restructuring.html@desktop": {
+  "requests": 26,
+  "bytes": {
+   "document": 28999,
+   "css": 474696,
+   "font": 175740,
+   "image": 82375,
+   "js": 18449,
+   "other": 564
+  },
+  "total": 780823,
+  "thirdParty": [],
+  "lcpMs": 136,
+  "cls": 0
+ },
+ "services/investment-analysis.html@desktop": {
+  "requests": 26,
+  "bytes": {
+   "document": 29471,
+   "css": 474696,
+   "font": 175740,
+   "image": 82375,
+   "js": 18449,
+   "other": 564
+  },
+  "total": 781295,
+  "thirdParty": [],
+  "lcpMs": 116,
+  "cls": 0
+ },
+ "services/payroll-epf-etf.html@desktop": {
+  "requests": 26,
+  "bytes": {
+   "document": 28848,
+   "css": 474696,
+   "font": 175740,
+   "image": 82902,
+   "js": 18449,
+   "other": 564
+  },
+  "total": 781199,
+  "thirdParty": [],
+  "lcpMs": 132,
+  "cls": 0
+ },
+ "services/project-management.html@desktop": {
+  "requests": 26,
+  "bytes": {
+   "document": 28852,
+   "css": 474696,
+   "font": 175740,
+   "image": 82879,
+   "js": 18449,
+   "other": 564
+  },
+  "total": 781180,
+  "thirdParty": [],
+  "lcpMs": 128,
+  "cls": 0
+ },
+ "services/tax-advisory.html@desktop": {
+  "requests": 26,
+  "bytes": {
+   "document": 28996,
+   "css": 474696,
+   "font": 175740,
+   "image": 82851,
+   "js": 18449,
+   "other": 564
+  },
+  "total": 781296,
+  "thirdParty": [],
+  "lcpMs": 120,
+  "cls": 0
+ },
+ "terms.html@desktop": {
+  "requests": 24,
+  "bytes": {
+   "document": 15850,
+   "css": 474696,
+   "font": 175740,
+   "image": 58920,
+   "js": 18449,
+   "other": 564
+  },
+  "total": 744219,
+  "thirdParty": [],
+  "lcpMs": 100,
+  "cls": 0.001
+ }
+}

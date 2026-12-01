@@ -1,0 +1,1077 @@
+{
+  "method": "Read existing staging output; production build and indexing not changed. Parser is a metadata/JSON checker, not a full HTML conformance validator.",
+  "pages": [
+    {
+      "route": "404.html",
+      "title": "Page Not Found | S&D Management Consultants",
+      "titleLength": 43,
+      "description": "The page you are looking for could not be found on the S&D Management Consultants website.",
+      "descriptionLength": 90,
+      "canonical": "https://sdmc.lk/404.html",
+      "robots": "noindex,nofollow",
+      "ogImage": "https://sdmc.lk/assets/images/brand/og-default.png",
+      "ogType": "website",
+      "twitterCard": "summary_large_image",
+      "jsonLD": [],
+      "jsonLDErrors": []
+    },
+    {
+      "route": "about.html",
+      "title": "About Us | S&D Management Consultants",
+      "titleLength": 37,
+      "description": "About S&D Management Consultants: a Sri Lankan advisory firm in Colombo 05 offering tax, accounting, auditing, corporate and business consultancy services.",
+      "descriptionLength": 155,
+      "canonical": "https://sdmc.lk/about.html",
+      "robots": "noindex,nofollow",
+      "ogImage": "https://sdmc.lk/assets/images/brand/og-default.png",
+      "ogType": "website",
+      "twitterCard": "summary_large_image",
+      "jsonLD": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://sdmc.lk/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "About Us",
+                  "item": "https://sdmc.lk/about.html"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "jsonLDErrors": []
+    },
+    {
+      "route": "consultation.html",
+      "title": "Book a Consultation | S&D Management Consultants",
+      "titleLength": 48,
+      "description": "Request a consultation with S&D Management Consultants in Colombo for tax, accounting, corporate, consulting, ERP or training services.",
+      "descriptionLength": 135,
+      "canonical": "https://sdmc.lk/consultation.html",
+      "robots": "noindex,nofollow",
+      "ogImage": "https://sdmc.lk/assets/images/brand/og-default.png",
+      "ogType": "website",
+      "twitterCard": "summary_large_image",
+      "jsonLD": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://sdmc.lk/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Book a Consultation",
+                  "item": "https://sdmc.lk/consultation.html"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "jsonLDErrors": []
+    },
+    {
+      "route": "contact.html",
+      "title": "Contact Us | S&D Management Consultants",
+      "titleLength": 39,
+      "description": "Contact S&D Management Consultants at 109/1, Fife Road, Colombo 05, Sri Lanka. Telephone +94 11 259 1359, mobile +94 77 226 2878.",
+      "descriptionLength": 129,
+      "canonical": "https://sdmc.lk/contact.html",
+      "robots": "noindex,nofollow",
+      "ogImage": "https://sdmc.lk/assets/images/brand/og-default.png",
+      "ogType": "website",
+      "twitterCard": "summary_large_image",
+      "jsonLD": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://sdmc.lk/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Contact Us",
+                  "item": "https://sdmc.lk/contact.html"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "jsonLDErrors": []
+    },
+    {
+      "route": "index.html",
+      "title": "S&D Management Consultants | Tax, Accounting & Business Advisory Sri Lanka",
+      "titleLength": 74,
+      "description": "Professional tax advisory, accounting, auditing, company secretarial and business consulting services from S&D Management Consultants in Colombo, Sri Lanka.",
+      "descriptionLength": 156,
+      "canonical": "https://sdmc.lk/",
+      "robots": "noindex,nofollow",
+      "ogImage": "https://sdmc.lk/assets/images/brand/og-default.png",
+      "ogType": "website",
+      "twitterCard": "summary_large_image",
+      "jsonLD": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "ProfessionalService",
+              "@id": "https://sdmc.lk/#organization",
+              "name": "S&D Management Consultants",
+              "alternateName": "SDMC",
+              "url": "https://sdmc.lk/",
+              "description": "S&D Management Consultants provides professional tax, accounting and business advisory solutions for individuals and organisations in Sri Lanka.",
+              "telephone": "+94112591359",
+              "email": "sandamanna@gmail.com",
+              "image": "https://sdmc.lk/assets/images/brand/og-default.png",
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "109/1, Fife Road",
+                "addressLocality": "Colombo 05",
+                "addressRegion": "Western Province",
+                "addressCountry": "LK"
+              },
+              "areaServed": {
+                "@type": "Country",
+                "name": "Sri Lanka"
+              }
+            }
+          ]
+        }
+      ],
+      "jsonLDErrors": []
+    },
+    {
+      "route": "industries.html",
+      "title": "Industries & Client Segments | S&D Management Consultants",
+      "titleLength": 57,
+      "description": "S&D Management Consultants supports individuals, SMEs, startups, established companies, service businesses and trading businesses across Sri Lanka.",
+      "descriptionLength": 147,
+      "canonical": "https://sdmc.lk/industries.html",
+      "robots": "noindex,nofollow",
+      "ogImage": "https://sdmc.lk/assets/images/brand/og-default.png",
+      "ogType": "website",
+      "twitterCard": "summary_large_image",
+      "jsonLD": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://sdmc.lk/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Industries",
+                  "item": "https://sdmc.lk/industries.html"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "jsonLDErrors": []
+    },
+    {
+      "route": "knowledge-centre.html",
+      "title": "Knowledge Centre | S&D Management Consultants",
+      "titleLength": 45,
+      "description": "Tax and business articles from S&D Management Consultants, prepared and reviewed before publication, with references to official Sri Lankan sources.",
+      "descriptionLength": 148,
+      "canonical": "https://sdmc.lk/knowledge-centre.html",
+      "robots": "noindex,nofollow",
+      "ogImage": "https://sdmc.lk/assets/images/brand/og-default.png",
+      "ogType": "website",
+      "twitterCard": "summary_large_image",
+      "jsonLD": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://sdmc.lk/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Knowledge Centre",
+                  "item": "https://sdmc.lk/knowledge-centre.html"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "jsonLDErrors": []
+    },
+    {
+      "route": "privacy-policy.html",
+      "title": "Privacy Policy (Draft) | S&D Management Consultants",
+      "titleLength": 51,
+      "description": "Draft privacy policy outline for S&D Management Consultants \u2014 under review, not yet published.",
+      "descriptionLength": 94,
+      "canonical": "https://sdmc.lk/privacy-policy.html",
+      "robots": "noindex,nofollow",
+      "ogImage": "https://sdmc.lk/assets/images/brand/og-default.png",
+      "ogType": "website",
+      "twitterCard": "summary_large_image",
+      "jsonLD": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://sdmc.lk/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Privacy Policy",
+                  "item": "https://sdmc.lk/privacy-policy.html"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "jsonLDErrors": []
+    },
+    {
+      "route": "services/auditing.html",
+      "title": "Auditing Services | S&D Management Consultants",
+      "titleLength": 46,
+      "description": "Auditing services from S&D Management Consultants in Colombo, Sri Lanka, provided within the firm's confirmed scope and applicable qualifications.",
+      "descriptionLength": 146,
+      "canonical": "https://sdmc.lk/services/auditing.html",
+      "robots": "noindex,nofollow",
+      "ogImage": "https://sdmc.lk/assets/images/brand/og-default.png",
+      "ogType": "website",
+      "twitterCard": "summary_large_image",
+      "jsonLD": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://sdmc.lk/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Our Services",
+                  "item": "https://sdmc.lk/services.html"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "Accounting & Auditing",
+                  "item": "https://sdmc.lk/services.html#accounting"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 4,
+                  "name": "Auditing",
+                  "item": "https://sdmc.lk/services/auditing.html"
+                }
+              ]
+            },
+            {
+              "@type": "Service",
+              "name": "Auditing",
+              "serviceType": "Accounting & Auditing",
+              "description": "Auditing services from S&D Management Consultants in Colombo, Sri Lanka, provided within the firm's confirmed scope and applicable qualifications.",
+              "url": "https://sdmc.lk/services/auditing.html",
+              "areaServed": {
+                "@type": "Country",
+                "name": "Sri Lanka"
+              },
+              "provider": {
+                "@id": "https://sdmc.lk/#organization",
+                "@type": "ProfessionalService",
+                "name": "S&D Management Consultants"
+              }
+            }
+          ]
+        }
+      ],
+      "jsonLDErrors": []
+    },
+    {
+      "route": "services/bookkeeping-accounting.html",
+      "title": "Bookkeeping & Accounting Services | S&D Management Consultants",
+      "titleLength": 62,
+      "description": "Bookkeeping and accounting services in Colombo that keep business records organised and support reliable financial reporting.",
+      "descriptionLength": 125,
+      "canonical": "https://sdmc.lk/services/bookkeeping-accounting.html",
+      "robots": "noindex,nofollow",
+      "ogImage": "https://sdmc.lk/assets/images/brand/og-default.png",
+      "ogType": "website",
+      "twitterCard": "summary_large_image",
+      "jsonLD": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://sdmc.lk/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Our Services",
+                  "item": "https://sdmc.lk/services.html"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "Accounting & Auditing",
+                  "item": "https://sdmc.lk/services.html#accounting"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 4,
+                  "name": "Bookkeeping & Accounting",
+                  "item": "https://sdmc.lk/services/bookkeeping-accounting.html"
+                }
+              ]
+            },
+            {
+              "@type": "Service",
+              "name": "Bookkeeping & Accounting",
+              "serviceType": "Accounting & Auditing",
+              "description": "Bookkeeping and accounting services in Colombo that keep business records organised and support reliable financial reporting.",
+              "url": "https://sdmc.lk/services/bookkeeping-accounting.html",
+              "areaServed": {
+                "@type": "Country",
+                "name": "Sri Lanka"
+              },
+              "provider": {
+                "@id": "https://sdmc.lk/#organization",
+                "@type": "ProfessionalService",
+                "name": "S&D Management Consultants"
+              }
+            }
+          ]
+        }
+      ],
+      "jsonLDErrors": []
+    },
+    {
+      "route": "services/business-consulting.html",
+      "title": "Business Consulting Services | S&D Management Consultants",
+      "titleLength": 57,
+      "description": "Business consulting from S&D Management Consultants in Colombo: practical support for business planning and operational requirements.",
+      "descriptionLength": 133,
+      "canonical": "https://sdmc.lk/services/business-consulting.html",
+      "robots": "noindex,nofollow",
+      "ogImage": "https://sdmc.lk/assets/images/brand/og-default.png",
+      "ogType": "website",
+      "twitterCard": "summary_large_image",
+      "jsonLD": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://sdmc.lk/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Our Services",
+                  "item": "https://sdmc.lk/services.html"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "Business & Financial Consulting",
+                  "item": "https://sdmc.lk/services.html#consulting"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 4,
+                  "name": "Business Consulting",
+                  "item": "https://sdmc.lk/services/business-consulting.html"
+                }
+              ]
+            },
+            {
+              "@type": "Service",
+              "name": "Business Consulting",
+              "serviceType": "Business & Financial Consulting",
+              "description": "Business consulting from S&D Management Consultants in Colombo: practical support for business planning and operational requirements.",
+              "url": "https://sdmc.lk/services/business-consulting.html",
+              "areaServed": {
+                "@type": "Country",
+                "name": "Sri Lanka"
+              },
+              "provider": {
+                "@id": "https://sdmc.lk/#organization",
+                "@type": "ProfessionalService",
+                "name": "S&D Management Consultants"
+              }
+            }
+          ]
+        }
+      ],
+      "jsonLDErrors": []
+    },
+    {
+      "route": "services/company-secretarial.html",
+      "title": "Company Secretarial Services | S&D Management Consultants",
+      "titleLength": 57,
+      "description": "Company secretarial and corporate administration support for companies in Sri Lanka from S&D Management Consultants, Colombo.",
+      "descriptionLength": 125,
+      "canonical": "https://sdmc.lk/services/company-secretarial.html",
+      "robots": "noindex,nofollow",
+      "ogImage": "https://sdmc.lk/assets/images/brand/og-default.png",
+      "ogType": "website",
+      "twitterCard": "summary_large_image",
+      "jsonLD": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://sdmc.lk/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Our Services",
+                  "item": "https://sdmc.lk/services.html"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "Corporate & Payroll Services",
+                  "item": "https://sdmc.lk/services.html#corporate"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 4,
+                  "name": "Company Secretarial Services",
+                  "item": "https://sdmc.lk/services/company-secretarial.html"
+                }
+              ]
+            },
+            {
+              "@type": "Service",
+              "name": "Company Secretarial Services",
+              "serviceType": "Corporate & Payroll Services",
+              "description": "Company secretarial and corporate administration support for companies in Sri Lanka from S&D Management Consultants, Colombo.",
+              "url": "https://sdmc.lk/services/company-secretarial.html",
+              "areaServed": {
+                "@type": "Country",
+                "name": "Sri Lanka"
+              },
+              "provider": {
+                "@id": "https://sdmc.lk/#organization",
+                "@type": "ProfessionalService",
+                "name": "S&D Management Consultants"
+              }
+            }
+          ]
+        }
+      ],
+      "jsonLDErrors": []
+    },
+    {
+      "route": "services/employee-training.html",
+      "title": "Employee Training Services | S&D Management Consultants",
+      "titleLength": 55,
+      "description": "Professional employee training services that support staff development and operational capabilities, from S&D Management Consultants.",
+      "descriptionLength": 133,
+      "canonical": "https://sdmc.lk/services/employee-training.html",
+      "robots": "noindex,nofollow",
+      "ogImage": "https://sdmc.lk/assets/images/brand/og-default.png",
+      "ogType": "website",
+      "twitterCard": "summary_large_image",
+      "jsonLD": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://sdmc.lk/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Our Services",
+                  "item": "https://sdmc.lk/services.html"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "Training & Development",
+                  "item": "https://sdmc.lk/services.html#training"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 4,
+                  "name": "Employee Training",
+                  "item": "https://sdmc.lk/services/employee-training.html"
+                }
+              ]
+            },
+            {
+              "@type": "Service",
+              "name": "Employee Training",
+              "serviceType": "Training & Development",
+              "description": "Professional employee training services that support staff development and operational capabilities, from S&D Management Consultants.",
+              "url": "https://sdmc.lk/services/employee-training.html",
+              "areaServed": {
+                "@type": "Country",
+                "name": "Sri Lanka"
+              },
+              "provider": {
+                "@id": "https://sdmc.lk/#organization",
+                "@type": "ProfessionalService",
+                "name": "S&D Management Consultants"
+              }
+            }
+          ]
+        }
+      ],
+      "jsonLDErrors": []
+    },
+    {
+      "route": "services/erp-consulting.html",
+      "title": "ERP Systems Consulting | S&D Management Consultants",
+      "titleLength": 51,
+      "description": "Professional guidance on enterprise resource planning (ERP) systems and business process requirements from S&D Management Consultants.",
+      "descriptionLength": 134,
+      "canonical": "https://sdmc.lk/services/erp-consulting.html",
+      "robots": "noindex,nofollow",
+      "ogImage": "https://sdmc.lk/assets/images/brand/og-default.png",
+      "ogType": "website",
+      "twitterCard": "summary_large_image",
+      "jsonLD": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://sdmc.lk/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Our Services",
+                  "item": "https://sdmc.lk/services.html"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "ERP & Project Consulting",
+                  "item": "https://sdmc.lk/services.html#erp"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 4,
+                  "name": "Consulting on ERP Systems",
+                  "item": "https://sdmc.lk/services/erp-consulting.html"
+                }
+              ]
+            },
+            {
+              "@type": "Service",
+              "name": "Consulting on ERP Systems",
+              "serviceType": "ERP & Project Consulting",
+              "description": "Professional guidance on enterprise resource planning (ERP) systems and business process requirements from S&D Management Consultants.",
+              "url": "https://sdmc.lk/services/erp-consulting.html",
+              "areaServed": {
+                "@type": "Country",
+                "name": "Sri Lanka"
+              },
+              "provider": {
+                "@id": "https://sdmc.lk/#organization",
+                "@type": "ProfessionalService",
+                "name": "S&D Management Consultants"
+              }
+            }
+          ]
+        }
+      ],
+      "jsonLDErrors": []
+    },
+    {
+      "route": "services/financial-restructuring.html",
+      "title": "Financial Restructuring Support | S&D Management Consultants",
+      "titleLength": 60,
+      "description": "Advisory support for financial and operational improvement and restructuring from S&D Management Consultants, Colombo.",
+      "descriptionLength": 118,
+      "canonical": "https://sdmc.lk/services/financial-restructuring.html",
+      "robots": "noindex,nofollow",
+      "ogImage": "https://sdmc.lk/assets/images/brand/og-default.png",
+      "ogType": "website",
+      "twitterCard": "summary_large_image",
+      "jsonLD": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://sdmc.lk/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Our Services",
+                  "item": "https://sdmc.lk/services.html"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "Business & Financial Consulting",
+                  "item": "https://sdmc.lk/services.html#consulting"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 4,
+                  "name": "Financial & Operational Restructuring",
+                  "item": "https://sdmc.lk/services/financial-restructuring.html"
+                }
+              ]
+            },
+            {
+              "@type": "Service",
+              "name": "Financial & Operational Restructuring",
+              "serviceType": "Business & Financial Consulting",
+              "description": "Advisory support for financial and operational improvement and restructuring from S&D Management Consultants, Colombo.",
+              "url": "https://sdmc.lk/services/financial-restructuring.html",
+              "areaServed": {
+                "@type": "Country",
+                "name": "Sri Lanka"
+              },
+              "provider": {
+                "@id": "https://sdmc.lk/#organization",
+                "@type": "ProfessionalService",
+                "name": "S&D Management Consultants"
+              }
+            }
+          ]
+        }
+      ],
+      "jsonLDErrors": []
+    },
+    {
+      "route": "services/investment-analysis.html",
+      "title": "Investment Analysis Support | S&D Management Consultants",
+      "titleLength": 56,
+      "description": "Financial and investment analysis support from S&D Management Consultants in Colombo, provided within the firm's approved service scope.",
+      "descriptionLength": 136,
+      "canonical": "https://sdmc.lk/services/investment-analysis.html",
+      "robots": "noindex,nofollow",
+      "ogImage": "https://sdmc.lk/assets/images/brand/og-default.png",
+      "ogType": "website",
+      "twitterCard": "summary_large_image",
+      "jsonLD": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://sdmc.lk/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Our Services",
+                  "item": "https://sdmc.lk/services.html"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "Business & Financial Consulting",
+                  "item": "https://sdmc.lk/services.html#consulting"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 4,
+                  "name": "Investment Analysis",
+                  "item": "https://sdmc.lk/services/investment-analysis.html"
+                }
+              ]
+            },
+            {
+              "@type": "Service",
+              "name": "Investment Analysis",
+              "serviceType": "Business & Financial Consulting",
+              "description": "Financial and investment analysis support from S&D Management Consultants in Colombo, provided within the firm's approved service scope.",
+              "url": "https://sdmc.lk/services/investment-analysis.html",
+              "areaServed": {
+                "@type": "Country",
+                "name": "Sri Lanka"
+              },
+              "provider": {
+                "@id": "https://sdmc.lk/#organization",
+                "@type": "ProfessionalService",
+                "name": "S&D Management Consultants"
+              }
+            }
+          ]
+        }
+      ],
+      "jsonLDErrors": []
+    },
+    {
+      "route": "services/payroll-epf-etf.html",
+      "title": "Payroll Accounting, EPF & ETF Filing | S&D Management Consultants",
+      "titleLength": 65,
+      "description": "Payroll accounting and assistance with EPF and ETF filing for employers in Sri Lanka from S&D Management Consultants.",
+      "descriptionLength": 117,
+      "canonical": "https://sdmc.lk/services/payroll-epf-etf.html",
+      "robots": "noindex,nofollow",
+      "ogImage": "https://sdmc.lk/assets/images/brand/og-default.png",
+      "ogType": "website",
+      "twitterCard": "summary_large_image",
+      "jsonLD": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://sdmc.lk/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Our Services",
+                  "item": "https://sdmc.lk/services.html"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "Corporate & Payroll Services",
+                  "item": "https://sdmc.lk/services.html#corporate"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 4,
+                  "name": "Filing EPF, ETF & Payroll Accounting",
+                  "item": "https://sdmc.lk/services/payroll-epf-etf.html"
+                }
+              ]
+            },
+            {
+              "@type": "Service",
+              "name": "Filing EPF, ETF & Payroll Accounting",
+              "serviceType": "Corporate & Payroll Services",
+              "description": "Payroll accounting and assistance with EPF and ETF filing for employers in Sri Lanka from S&D Management Consultants.",
+              "url": "https://sdmc.lk/services/payroll-epf-etf.html",
+              "areaServed": {
+                "@type": "Country",
+                "name": "Sri Lanka"
+              },
+              "provider": {
+                "@id": "https://sdmc.lk/#organization",
+                "@type": "ProfessionalService",
+                "name": "S&D Management Consultants"
+              }
+            }
+          ]
+        }
+      ],
+      "jsonLDErrors": []
+    },
+    {
+      "route": "services/project-management.html",
+      "title": "Project Management & Project Reports | S&D Management Consultants",
+      "titleLength": 65,
+      "description": "Support for project planning, project management and project reports and documentation from S&D Management Consultants, Colombo.",
+      "descriptionLength": 128,
+      "canonical": "https://sdmc.lk/services/project-management.html",
+      "robots": "noindex,nofollow",
+      "ogImage": "https://sdmc.lk/assets/images/brand/og-default.png",
+      "ogType": "website",
+      "twitterCard": "summary_large_image",
+      "jsonLD": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://sdmc.lk/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Our Services",
+                  "item": "https://sdmc.lk/services.html"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "ERP & Project Consulting",
+                  "item": "https://sdmc.lk/services.html#erp"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 4,
+                  "name": "Project Management & Project Reports",
+                  "item": "https://sdmc.lk/services/project-management.html"
+                }
+              ]
+            },
+            {
+              "@type": "Service",
+              "name": "Project Management & Project Reports",
+              "serviceType": "ERP & Project Consulting",
+              "description": "Support for project planning, project management and project reports and documentation from S&D Management Consultants, Colombo.",
+              "url": "https://sdmc.lk/services/project-management.html",
+              "areaServed": {
+                "@type": "Country",
+                "name": "Sri Lanka"
+              },
+              "provider": {
+                "@id": "https://sdmc.lk/#organization",
+                "@type": "ProfessionalService",
+                "name": "S&D Management Consultants"
+              }
+            }
+          ]
+        }
+      ],
+      "jsonLDErrors": []
+    },
+    {
+      "route": "services/tax-advisory.html",
+      "title": "Tax Advisory Services in Colombo | S&D Management Consultants",
+      "titleLength": 61,
+      "description": "Professional tax advisory and guidance for individuals and businesses in Sri Lanka from S&D Management Consultants, Colombo 05.",
+      "descriptionLength": 127,
+      "canonical": "https://sdmc.lk/services/tax-advisory.html",
+      "robots": "noindex,nofollow",
+      "ogImage": "https://sdmc.lk/assets/images/brand/og-default.png",
+      "ogType": "website",
+      "twitterCard": "summary_large_image",
+      "jsonLD": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://sdmc.lk/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Our Services",
+                  "item": "https://sdmc.lk/services.html"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "Tax Advisory & Compliance",
+                  "item": "https://sdmc.lk/services.html#tax"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 4,
+                  "name": "Tax Advisory",
+                  "item": "https://sdmc.lk/services/tax-advisory.html"
+                }
+              ]
+            },
+            {
+              "@type": "Service",
+              "name": "Tax Advisory",
+              "serviceType": "Tax Advisory & Compliance",
+              "description": "Professional tax advisory and guidance for individuals and businesses in Sri Lanka from S&D Management Consultants, Colombo 05.",
+              "url": "https://sdmc.lk/services/tax-advisory.html",
+              "areaServed": {
+                "@type": "Country",
+                "name": "Sri Lanka"
+              },
+              "provider": {
+                "@id": "https://sdmc.lk/#organization",
+                "@type": "ProfessionalService",
+                "name": "S&D Management Consultants"
+              }
+            }
+          ]
+        }
+      ],
+      "jsonLDErrors": []
+    },
+    {
+      "route": "services.html",
+      "title": "Our Services | S&D Management Consultants",
+      "titleLength": 41,
+      "description": "Tax advisory, auditing, bookkeeping, company secretarial, payroll, business consulting, ERP, project and training services from S&D Management Consultants, Colombo.",
+      "descriptionLength": 164,
+      "canonical": "https://sdmc.lk/services.html",
+      "robots": "noindex,nofollow",
+      "ogImage": "https://sdmc.lk/assets/images/brand/og-default.png",
+      "ogType": "website",
+      "twitterCard": "summary_large_image",
+      "jsonLD": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://sdmc.lk/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Our Services",
+                  "item": "https://sdmc.lk/services.html"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "jsonLDErrors": []
+    },
+    {
+      "route": "terms.html",
+      "title": "Terms of Use (Draft) | S&D Management Consultants",
+      "titleLength": 49,
+      "description": "Draft terms of use outline for S&D Management Consultants \u2014 under review, not yet published.",
+      "descriptionLength": 92,
+      "canonical": "https://sdmc.lk/terms.html",
+      "robots": "noindex,nofollow",
+      "ogImage": "https://sdmc.lk/assets/images/brand/og-default.png",
+      "ogType": "website",
+      "twitterCard": "summary_large_image",
+      "jsonLD": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://sdmc.lk/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Terms of Use",
+                  "item": "https://sdmc.lk/terms.html"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "jsonLDErrors": []
+    }
+  ],
+  "uniqueTitles": true,
+  "uniqueDescriptions": true,
+  "robotsText": "User-agent: *\nDisallow: /\n",
+  "sitemapExists": false,
+  "reviewRatingFound": false
+}

@@ -63,13 +63,13 @@ Fonts are **self-hosted** (Phase 8) from `assets/fonts/` as WOFF2, latin + latin
 | `og-default.png` (1200×630) | Social share image |
 
 - **Slot sizes:** 200×50 in the desktop header and footer, 160×40 in the mobile header (140×35 under 375px). Images use `object-fit: contain`, so a replacement logo with a different aspect ratio still fits.
-- **Clear space:** at least the height of the "S&D" square's gold bar ×3 on every side.
+- **Clear space:** at least the height of the "S&D" square's cyan bar ×3 on every side.
 - **Do not** recolour, stretch, add effects, or set the wordmark on photos without a navy overlay.
 - **Replacement:** put the client's files at the same paths, or change `brand.json → logo`. No HTML changes are needed.
 
 ## 5. Imagery
 
-- **Photography is pending.** The purchased template contains no real photos. Until licensed or client photography is approved, image slots use **branded panels**: deep navy, navy hairline texture, a blue block and a gold dot grid.
+- **Illustrative photography is integrated locally for client review.** See `image-audit/02-photography-design-system.md` and `image-audit/04-asset-manifest.json` for generated photographs, provenance, crops and approval status. Original branded panels remain preserved. Generated people and rooms never represent verified SDMC employees, clients or premises; named consultant profiles retain their neutral initials until genuine client photography is supplied.
 - **People:** never attach a stock photo to a named person. Sachith Sandamanna's profile uses an "SS" initials tile until an approved photograph is supplied.
 - Stock photography, when approved, may illustrate *topics* (meetings, documents, Colombo). It must not be presented as SDMC staff or offices.
 - Photos placed behind text need a navy overlay of about 85–90% so the text stays readable.

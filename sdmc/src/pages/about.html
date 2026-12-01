@@ -11,10 +11,10 @@
 		<div class="container">
 			<div class="row align-items-center">
 				<div class="col-lg-6 col-md-12">
-					<div class="dreamit-about-thumb mr-lg-4" aria-hidden="true">
-						<img src="{{ root }}assets/images/about/about-2.png" alt="" width="585" height="531" loading="lazy">
-						<div class="about-shape-thumb1 bounce-animate2"><img src="{{ root }}assets/images/about/about-badge.svg" alt="" width="499" height="254" loading="lazy"></div>
-						<div class="about-shape-thumb3 bounce-animate4"><img src="{{ root }}assets/images/about/about-shape4.png" alt="" width="101" height="100" loading="lazy"></div>
+					<div class="dreamit-about-thumb mr-lg-4">
+						{{#if photoSlots.about}}{{#each photoSlots.about}}{{> photograph }}{{/each}}{{else}}<img src="{{ root }}assets/images/about/about-2.png" alt="" width="585" height="531" loading="lazy">{{/if}}
+						<div class="about-shape-thumb1 bounce-animate2" aria-hidden="true"><img src="{{ root }}assets/images/about/about-badge.svg" alt="" width="499" height="254" loading="lazy"></div>
+						<div class="about-shape-thumb3 bounce-animate4" aria-hidden="true"><img src="{{ root }}assets/images/about/about-shape4.png" alt="" width="101" height="100" loading="lazy"></div>
 					</div>
 				</div>
 				<div class="col-lg-6 col-md-12">

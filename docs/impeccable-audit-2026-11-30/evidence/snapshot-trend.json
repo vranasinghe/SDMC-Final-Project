@@ -1,0 +1,15 @@
+[
+  {
+    "target": "SDMC full website read-only design critique and UI/UX audit",
+    "total_score": 24,
+    "max_score": 36,
+    "na_heuristics": 7,
+    "p0_count": 0,
+    "p1_count": 2,
+    "target_identity": "file:C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\src\\pages\\index.html",
+    "target_fingerprint": "sha256:72db01bb258f3f3fa16bb34b027c7de073705d01fd9701135f38c6ba868cc70a",
+    "target_path": "C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\sdmc\\src\\pages\\index.html",
+    "timestamp": "2026-11-30T11-53-26Z",
+    "slug": "sdmc-src-pages-index-html"
+  }
+]

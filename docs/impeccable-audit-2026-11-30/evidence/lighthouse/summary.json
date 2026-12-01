@@ -1,0 +1,1250 @@
+{
+  "method": "Cached Lighthouse12.6.0; installed Edge; mobile default simulated throttling and desktop preset. Localhost staging build, not field data; no source changes or production deployment.",
+  "runs": [
+    {
+      "route": "index.html",
+      "preset": "mobile",
+      "command": [
+        "node",
+        "C:\\Users\\LENOVO\\AppData\\Local\\npm-cache\\_npx\\325431a8ccff5984\\node_modules\\lighthouse\\cli\\index.js",
+        "http://localhost:8080/index.html",
+        "--quiet",
+        "--chrome-flags=--headless=new --no-first-run --no-default-browser-check",
+        "--only-categories=performance,accessibility,best-practices,seo",
+        "--output=json",
+        "--output-path=C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\docs\\impeccable-audit-2026-11-30\\evidence\\lighthouse\\index-mobile.json",
+        "--max-wait-for-load=45000"
+      ],
+      "startedAtUTC": "2026-11-30T11:42:32.009633+00:00",
+      "exitCode": 0,
+      "version": "12.6.0",
+      "runtimeError": null,
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0",
+      "environment": {
+        "output": [
+          "json"
+        ],
+        "maxWaitForFcp": 30000,
+        "maxWaitForLoad": 45000,
+        "pauseAfterFcpMs": 1000,
+        "pauseAfterLoadMs": 1000,
+        "networkQuietThresholdMs": 1000,
+        "cpuQuietThresholdMs": 1000,
+        "formFactor": "mobile",
+        "throttling": {
+          "rttMs": 150,
+          "throughputKbps": 1638.4,
+          "requestLatencyMs": 562.5,
+          "downloadThroughputKbps": 1474.5600000000002,
+          "uploadThroughputKbps": 675,
+          "cpuSlowdownMultiplier": 4
+        },
+        "throttlingMethod": "simulate",
+        "screenEmulation": {
+          "mobile": true,
+          "width": 412,
+          "height": 823,
+          "deviceScaleFactor": 1.75,
+          "disabled": false
+        },
+        "emulatedUserAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+        "auditMode": false,
+        "gatherMode": false,
+        "clearStorageTypes": [
+          "file_systems",
+          "shader_cache",
+          "service_workers",
+          "cache_storage"
+        ],
+        "disableStorageReset": false,
+        "debugNavigation": false,
+        "channel": "cli",
+        "usePassiveGathering": false,
+        "disableFullPageScreenshot": false,
+        "skipAboutBlank": false,
+        "blankPage": "about:blank",
+        "ignoreStatusCode": false,
+        "locale": "en-US",
+        "blockedUrlPatterns": null,
+        "additionalTraceCategories": null,
+        "extraHeaders": null,
+        "precomputedLanternData": null,
+        "onlyAudits": null,
+        "onlyCategories": [
+          "performance",
+          "accessibility",
+          "best-practices",
+          "seo"
+        ],
+        "skipAudits": null
+      },
+      "scores": {
+        "performance": 92,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 69
+      },
+      "metrics": {
+        "first-contentful-paint": {
+          "value": 2255.20125,
+          "display": "2.3\u00a0s"
+        },
+        "largest-contentful-paint": {
+          "value": 3008.66875,
+          "display": "3.0\u00a0s"
+        },
+        "cumulative-layout-shift": {
+          "value": 0.0002578559191603077,
+          "display": "0"
+        },
+        "total-blocking-time": {
+          "value": 0,
+          "display": "0\u00a0ms"
+        },
+        "speed-index": {
+          "value": 2255.20125,
+          "display": "2.3\u00a0s"
+        },
+        "total-byte-weight": {
+          "value": 816046,
+          "display": "Total size was 797\u00a0KiB"
+        }
+      },
+      "nonPassingAudits": [
+        {
+          "id": "first-contentful-paint",
+          "title": "First Contentful Paint",
+          "score": 0.76,
+          "display": "2.3\u00a0s"
+        },
+        {
+          "id": "largest-contentful-paint",
+          "title": "Largest Contentful Paint",
+          "score": 0.78,
+          "display": "3.0\u00a0s"
+        },
+        {
+          "id": "speed-index",
+          "title": "Speed Index",
+          "score": 0.99,
+          "display": "2.3\u00a0s"
+        },
+        {
+          "id": "interactive",
+          "title": "Time to Interactive",
+          "score": 0.96,
+          "display": "3.0\u00a0s"
+        },
+        {
+          "id": "largest-contentful-paint-element",
+          "title": "Largest Contentful Paint element",
+          "score": 0,
+          "display": "3,010\u00a0ms"
+        },
+        {
+          "id": "render-blocking-resources",
+          "title": "Eliminate render-blocking resources",
+          "score": 0,
+          "display": "Est savings of 1,190\u00a0ms"
+        },
+        {
+          "id": "unminified-css",
+          "title": "Minify CSS",
+          "score": 0.5,
+          "display": "Est savings of 9\u00a0KiB"
+        },
+        {
+          "id": "unused-css-rules",
+          "title": "Reduce unused CSS",
+          "score": 0,
+          "display": "Est savings of 37\u00a0KiB"
+        },
+        {
+          "id": "modern-image-formats",
+          "title": "Serve images in next-gen formats",
+          "score": 0.5,
+          "display": "Est savings of 75\u00a0KiB"
+        },
+        {
+          "id": "uses-responsive-images",
+          "title": "Properly size images",
+          "score": 0.5,
+          "display": "Est savings of 118\u00a0KiB"
+        },
+        {
+          "id": "dom-size",
+          "title": "Avoid an excessive DOM size",
+          "score": 0.5,
+          "display": "832 elements"
+        },
+        {
+          "id": "is-crawlable",
+          "title": "Page is blocked from indexing",
+          "score": 0,
+          "display": null
+        },
+        {
+          "id": "bf-cache",
+          "title": "Page prevented back/forward cache restoration",
+          "score": 0,
+          "display": "2 failure reasons"
+        },
+        {
+          "id": "dom-size-insight",
+          "title": "Optimize DOM size",
+          "score": 0,
+          "display": null
+        },
+        {
+          "id": "image-delivery-insight",
+          "title": "Improve image delivery",
+          "score": 0,
+          "display": "Est savings of 238\u00a0KiB"
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "title": "Network dependency tree",
+          "score": 0,
+          "display": null
+        },
+        {
+          "id": "render-blocking-insight",
+          "title": "Render blocking requests",
+          "score": 0,
+          "display": null
+        }
+      ]
+    },
+    {
+      "route": "index.html",
+      "preset": "desktop",
+      "command": [
+        "node",
+        "C:\\Users\\LENOVO\\AppData\\Local\\npm-cache\\_npx\\325431a8ccff5984\\node_modules\\lighthouse\\cli\\index.js",
+        "http://localhost:8080/index.html",
+        "--quiet",
+        "--chrome-flags=--headless=new --no-first-run --no-default-browser-check",
+        "--only-categories=performance,accessibility,best-practices,seo",
+        "--output=json",
+        "--output-path=C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\docs\\impeccable-audit-2026-11-30\\evidence\\lighthouse\\index-desktop.json",
+        "--max-wait-for-load=45000",
+        "--preset=desktop"
+      ],
+      "startedAtUTC": "2026-11-30T11:42:54.550414+00:00",
+      "exitCode": 0,
+      "version": "12.6.0",
+      "runtimeError": null,
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0",
+      "environment": {
+        "output": [
+          "json"
+        ],
+        "maxWaitForFcp": 30000,
+        "maxWaitForLoad": 45000,
+        "pauseAfterFcpMs": 1000,
+        "pauseAfterLoadMs": 1000,
+        "networkQuietThresholdMs": 1000,
+        "cpuQuietThresholdMs": 1000,
+        "formFactor": "desktop",
+        "throttling": {
+          "rttMs": 40,
+          "throughputKbps": 10240,
+          "requestLatencyMs": 0,
+          "downloadThroughputKbps": 0,
+          "uploadThroughputKbps": 0,
+          "cpuSlowdownMultiplier": 1
+        },
+        "throttlingMethod": "simulate",
+        "screenEmulation": {
+          "mobile": false,
+          "width": 1350,
+          "height": 940,
+          "deviceScaleFactor": 1,
+          "disabled": false
+        },
+        "emulatedUserAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Safari/537.36",
+        "auditMode": false,
+        "gatherMode": false,
+        "clearStorageTypes": [
+          "file_systems",
+          "shader_cache",
+          "service_workers",
+          "cache_storage"
+        ],
+        "disableStorageReset": false,
+        "debugNavigation": false,
+        "channel": "cli",
+        "usePassiveGathering": false,
+        "disableFullPageScreenshot": false,
+        "skipAboutBlank": false,
+        "blankPage": "about:blank",
+        "ignoreStatusCode": false,
+        "locale": "en-US",
+        "blockedUrlPatterns": null,
+        "additionalTraceCategories": null,
+        "extraHeaders": null,
+        "precomputedLanternData": null,
+        "onlyAudits": null,
+        "onlyCategories": [
+          "performance",
+          "accessibility",
+          "best-practices",
+          "seo"
+        ],
+        "skipAudits": null
+      },
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 69
+      },
+      "metrics": {
+        "first-contentful-paint": {
+          "value": 485.4060000000001,
+          "display": "0.5\u00a0s"
+        },
+        "largest-contentful-paint": {
+          "value": 749.0100000000002,
+          "display": "0.7\u00a0s"
+        },
+        "cumulative-layout-shift": {
+          "value": 0.0001602764634542705,
+          "display": "0"
+        },
+        "total-blocking-time": {
+          "value": 0,
+          "display": "0\u00a0ms"
+        },
+        "speed-index": {
+          "value": 489.03142648218636,
+          "display": "0.5\u00a0s"
+        },
+        "total-byte-weight": {
+          "value": 911866,
+          "display": "Total size was 890\u00a0KiB"
+        }
+      },
+      "nonPassingAudits": [
+        {
+          "id": "largest-contentful-paint",
+          "title": "Largest Contentful Paint",
+          "score": 0.98,
+          "display": "0.7\u00a0s"
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "score": 0,
+          "display": null
+        },
+        {
+          "id": "render-blocking-resources",
+          "title": "Eliminate render-blocking resources",
+          "score": 0,
+          "display": "Est savings of 200\u00a0ms"
+        },
+        {
+          "id": "unminified-css",
+          "title": "Minify CSS",
+          "score": 0.5,
+          "display": "Est savings of 9\u00a0KiB"
+        },
+        {
+          "id": "unused-css-rules",
+          "title": "Reduce unused CSS",
+          "score": 0,
+          "display": "Est savings of 36\u00a0KiB"
+        },
+        {
+          "id": "modern-image-formats",
+          "title": "Serve images in next-gen formats",
+          "score": 0.5,
+          "display": "Est savings of 75\u00a0KiB"
+        },
+        {
+          "id": "uses-responsive-images",
+          "title": "Properly size images",
+          "score": 0,
+          "display": "Est savings of 166\u00a0KiB"
+        },
+        {
+          "id": "dom-size",
+          "title": "Avoid an excessive DOM size",
+          "score": 0.5,
+          "display": "832 elements"
+        },
+        {
+          "id": "is-crawlable",
+          "title": "Page is blocked from indexing",
+          "score": 0,
+          "display": null
+        },
+        {
+          "id": "bf-cache",
+          "title": "Page prevented back/forward cache restoration",
+          "score": 0,
+          "display": "2 failure reasons"
+        },
+        {
+          "id": "dom-size-insight",
+          "title": "Optimize DOM size",
+          "score": 0,
+          "display": null
+        },
+        {
+          "id": "image-delivery-insight",
+          "title": "Improve image delivery",
+          "score": 0.5,
+          "display": "Est savings of 146\u00a0KiB"
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "title": "Network dependency tree",
+          "score": 0,
+          "display": null
+        },
+        {
+          "id": "render-blocking-insight",
+          "title": "Render blocking requests",
+          "score": 0,
+          "display": null
+        }
+      ]
+    },
+    {
+      "route": "services/tax-advisory.html",
+      "preset": "mobile",
+      "command": [
+        "node",
+        "C:\\Users\\LENOVO\\AppData\\Local\\npm-cache\\_npx\\325431a8ccff5984\\node_modules\\lighthouse\\cli\\index.js",
+        "http://localhost:8080/services/tax-advisory.html",
+        "--quiet",
+        "--chrome-flags=--headless=new --no-first-run --no-default-browser-check",
+        "--only-categories=performance,accessibility,best-practices,seo",
+        "--output=json",
+        "--output-path=C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\docs\\impeccable-audit-2026-11-30\\evidence\\lighthouse\\services_tax-advisory-mobile.json",
+        "--max-wait-for-load=45000"
+      ],
+      "startedAtUTC": "2026-11-30T11:43:13.226138+00:00",
+      "exitCode": 0,
+      "version": "12.6.0",
+      "runtimeError": null,
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0",
+      "environment": {
+        "output": [
+          "json"
+        ],
+        "maxWaitForFcp": 30000,
+        "maxWaitForLoad": 45000,
+        "pauseAfterFcpMs": 1000,
+        "pauseAfterLoadMs": 1000,
+        "networkQuietThresholdMs": 1000,
+        "cpuQuietThresholdMs": 1000,
+        "formFactor": "mobile",
+        "throttling": {
+          "rttMs": 150,
+          "throughputKbps": 1638.4,
+          "requestLatencyMs": 562.5,
+          "downloadThroughputKbps": 1474.5600000000002,
+          "uploadThroughputKbps": 675,
+          "cpuSlowdownMultiplier": 4
+        },
+        "throttlingMethod": "simulate",
+        "screenEmulation": {
+          "mobile": true,
+          "width": 412,
+          "height": 823,
+          "deviceScaleFactor": 1.75,
+          "disabled": false
+        },
+        "emulatedUserAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+        "auditMode": false,
+        "gatherMode": false,
+        "clearStorageTypes": [
+          "file_systems",
+          "shader_cache",
+          "service_workers",
+          "cache_storage"
+        ],
+        "disableStorageReset": false,
+        "debugNavigation": false,
+        "channel": "cli",
+        "usePassiveGathering": false,
+        "disableFullPageScreenshot": false,
+        "skipAboutBlank": false,
+        "blankPage": "about:blank",
+        "ignoreStatusCode": false,
+        "locale": "en-US",
+        "blockedUrlPatterns": null,
+        "additionalTraceCategories": null,
+        "extraHeaders": null,
+        "precomputedLanternData": null,
+        "onlyAudits": null,
+        "onlyCategories": [
+          "performance",
+          "accessibility",
+          "best-practices",
+          "seo"
+        ],
+        "skipAudits": null
+      },
+      "scores": {
+        "performance": 90,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 69
+      },
+      "metrics": {
+        "first-contentful-paint": {
+          "value": 2257.5597,
+          "display": "2.3\u00a0s"
+        },
+        "largest-contentful-paint": {
+          "value": 3087.5995000000007,
+          "display": "3.1\u00a0s"
+        },
+        "cumulative-layout-shift": {
+          "value": 0.0001514563613856352,
+          "display": "0"
+        },
+        "total-blocking-time": {
+          "value": 121,
+          "display": "120\u00a0ms"
+        },
+        "speed-index": {
+          "value": 2257.5597,
+          "display": "2.3\u00a0s"
+        },
+        "total-byte-weight": {
+          "value": 367064,
+          "display": "Total size was 358\u00a0KiB"
+        }
+      },
+      "nonPassingAudits": [
+        {
+          "id": "first-contentful-paint",
+          "title": "First Contentful Paint",
+          "score": 0.76,
+          "display": "2.3\u00a0s"
+        },
+        {
+          "id": "largest-contentful-paint",
+          "title": "Largest Contentful Paint",
+          "score": 0.75,
+          "display": "3.1\u00a0s"
+        },
+        {
+          "id": "speed-index",
+          "title": "Speed Index",
+          "score": 0.99,
+          "display": "2.3\u00a0s"
+        },
+        {
+          "id": "total-blocking-time",
+          "title": "Total Blocking Time",
+          "score": 0.97,
+          "display": "120\u00a0ms"
+        },
+        {
+          "id": "max-potential-fid",
+          "title": "Max Potential First Input Delay",
+          "score": 0.77,
+          "display": "170\u00a0ms"
+        },
+        {
+          "id": "interactive",
+          "title": "Time to Interactive",
+          "score": 0.95,
+          "display": "3.1\u00a0s"
+        },
+        {
+          "id": "largest-contentful-paint-element",
+          "title": "Largest Contentful Paint element",
+          "score": 0,
+          "display": "3,090\u00a0ms"
+        },
+        {
+          "id": "prioritize-lcp-image",
+          "title": "Preload Largest Contentful Paint image",
+          "score": 0.5,
+          "display": ""
+        },
+        {
+          "id": "offscreen-images",
+          "title": "Defer offscreen images",
+          "score": 0.5,
+          "display": "Est savings of 4\u00a0KiB"
+        },
+        {
+          "id": "render-blocking-resources",
+          "title": "Eliminate render-blocking resources",
+          "score": 0,
+          "display": "Est savings of 1,480\u00a0ms"
+        },
+        {
+          "id": "unminified-css",
+          "title": "Minify CSS",
+          "score": 0.5,
+          "display": "Est savings of 9\u00a0KiB"
+        },
+        {
+          "id": "unused-css-rules",
+          "title": "Reduce unused CSS",
+          "score": 0,
+          "display": "Est savings of 39\u00a0KiB"
+        },
+        {
+          "id": "modern-image-formats",
+          "title": "Serve images in next-gen formats",
+          "score": 0.5,
+          "display": "Est savings of 14\u00a0KiB"
+        },
+        {
+          "id": "is-crawlable",
+          "title": "Page is blocked from indexing",
+          "score": 0,
+          "display": null
+        },
+        {
+          "id": "bf-cache",
+          "title": "Page prevented back/forward cache restoration",
+          "score": 0,
+          "display": "2 failure reasons"
+        },
+        {
+          "id": "dom-size-insight",
+          "title": "Optimize DOM size",
+          "score": 0,
+          "display": null
+        },
+        {
+          "id": "forced-reflow-insight",
+          "title": "Forced reflow",
+          "score": 0,
+          "display": null
+        },
+        {
+          "id": "image-delivery-insight",
+          "title": "Improve image delivery",
+          "score": 0,
+          "display": "Est savings of 33\u00a0KiB"
+        },
+        {
+          "id": "lcp-discovery-insight",
+          "title": "LCP request discovery",
+          "score": 0,
+          "display": null
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "title": "Network dependency tree",
+          "score": 0,
+          "display": null
+        },
+        {
+          "id": "render-blocking-insight",
+          "title": "Render blocking requests",
+          "score": 0,
+          "display": null
+        }
+      ]
+    },
+    {
+      "route": "services/tax-advisory.html",
+      "preset": "desktop",
+      "command": [
+        "node",
+        "C:\\Users\\LENOVO\\AppData\\Local\\npm-cache\\_npx\\325431a8ccff5984\\node_modules\\lighthouse\\cli\\index.js",
+        "http://localhost:8080/services/tax-advisory.html",
+        "--quiet",
+        "--chrome-flags=--headless=new --no-first-run --no-default-browser-check",
+        "--only-categories=performance,accessibility,best-practices,seo",
+        "--output=json",
+        "--output-path=C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\docs\\impeccable-audit-2026-11-30\\evidence\\lighthouse\\services_tax-advisory-desktop.json",
+        "--max-wait-for-load=45000",
+        "--preset=desktop"
+      ],
+      "startedAtUTC": "2026-11-30T11:43:29.873395+00:00",
+      "exitCode": 0,
+      "version": "12.6.0",
+      "runtimeError": null,
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0",
+      "environment": {
+        "output": [
+          "json"
+        ],
+        "maxWaitForFcp": 30000,
+        "maxWaitForLoad": 45000,
+        "pauseAfterFcpMs": 1000,
+        "pauseAfterLoadMs": 1000,
+        "networkQuietThresholdMs": 1000,
+        "cpuQuietThresholdMs": 1000,
+        "formFactor": "desktop",
+        "throttling": {
+          "rttMs": 40,
+          "throughputKbps": 10240,
+          "requestLatencyMs": 0,
+          "downloadThroughputKbps": 0,
+          "uploadThroughputKbps": 0,
+          "cpuSlowdownMultiplier": 1
+        },
+        "throttlingMethod": "simulate",
+        "screenEmulation": {
+          "mobile": false,
+          "width": 1350,
+          "height": 940,
+          "deviceScaleFactor": 1,
+          "disabled": false
+        },
+        "emulatedUserAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Safari/537.36",
+        "auditMode": false,
+        "gatherMode": false,
+        "clearStorageTypes": [
+          "file_systems",
+          "shader_cache",
+          "service_workers",
+          "cache_storage"
+        ],
+        "disableStorageReset": false,
+        "debugNavigation": false,
+        "channel": "cli",
+        "usePassiveGathering": false,
+        "disableFullPageScreenshot": false,
+        "skipAboutBlank": false,
+        "blankPage": "about:blank",
+        "ignoreStatusCode": false,
+        "locale": "en-US",
+        "blockedUrlPatterns": null,
+        "additionalTraceCategories": null,
+        "extraHeaders": null,
+        "precomputedLanternData": null,
+        "onlyAudits": null,
+        "onlyCategories": [
+          "performance",
+          "accessibility",
+          "best-practices",
+          "seo"
+        ],
+        "skipAudits": null
+      },
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 69
+      },
+      "metrics": {
+        "first-contentful-paint": {
+          "value": 487.0782,
+          "display": "0.5\u00a0s"
+        },
+        "largest-contentful-paint": {
+          "value": 534.1564000000001,
+          "display": "0.5\u00a0s"
+        },
+        "cumulative-layout-shift": {
+          "value": 0.0002141154147651319,
+          "display": "0"
+        },
+        "total-blocking-time": {
+          "value": 0,
+          "display": "0\u00a0ms"
+        },
+        "speed-index": {
+          "value": 487.0782,
+          "display": "0.5\u00a0s"
+        },
+        "total-byte-weight": {
+          "value": 396436,
+          "display": "Total size was 387\u00a0KiB"
+        }
+      },
+      "nonPassingAudits": [
+        {
+          "id": "prioritize-lcp-image",
+          "title": "Preload Largest Contentful Paint image",
+          "score": 0.5,
+          "display": ""
+        },
+        {
+          "id": "render-blocking-resources",
+          "title": "Eliminate render-blocking resources",
+          "score": 0,
+          "display": "Est savings of 240\u00a0ms"
+        },
+        {
+          "id": "unminified-css",
+          "title": "Minify CSS",
+          "score": 0.5,
+          "display": "Est savings of 9\u00a0KiB"
+        },
+        {
+          "id": "unused-css-rules",
+          "title": "Reduce unused CSS",
+          "score": 0,
+          "display": "Est savings of 38\u00a0KiB"
+        },
+        {
+          "id": "modern-image-formats",
+          "title": "Serve images in next-gen formats",
+          "score": 0.5,
+          "display": "Est savings of 14\u00a0KiB"
+        },
+        {
+          "id": "is-crawlable",
+          "title": "Page is blocked from indexing",
+          "score": 0,
+          "display": null
+        },
+        {
+          "id": "bf-cache",
+          "title": "Page prevented back/forward cache restoration",
+          "score": 0,
+          "display": "2 failure reasons"
+        },
+        {
+          "id": "dom-size-insight",
+          "title": "Optimize DOM size",
+          "score": 0,
+          "display": null
+        },
+        {
+          "id": "image-delivery-insight",
+          "title": "Improve image delivery",
+          "score": 0.5,
+          "display": "Est savings of 6\u00a0KiB"
+        },
+        {
+          "id": "lcp-discovery-insight",
+          "title": "LCP request discovery",
+          "score": 0,
+          "display": null
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "title": "Network dependency tree",
+          "score": 0,
+          "display": null
+        },
+        {
+          "id": "render-blocking-insight",
+          "title": "Render blocking requests",
+          "score": 0,
+          "display": null
+        }
+      ]
+    },
+    {
+      "route": "contact.html",
+      "preset": "mobile",
+      "command": [
+        "node",
+        "C:\\Users\\LENOVO\\AppData\\Local\\npm-cache\\_npx\\325431a8ccff5984\\node_modules\\lighthouse\\cli\\index.js",
+        "http://localhost:8080/contact.html",
+        "--quiet",
+        "--chrome-flags=--headless=new --no-first-run --no-default-browser-check",
+        "--only-categories=performance,accessibility,best-practices,seo",
+        "--output=json",
+        "--output-path=C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\docs\\impeccable-audit-2026-11-30\\evidence\\lighthouse\\contact-mobile.json",
+        "--max-wait-for-load=45000"
+      ],
+      "startedAtUTC": "2026-11-30T11:43:46.163608+00:00",
+      "exitCode": 0,
+      "version": "12.6.0",
+      "runtimeError": null,
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0",
+      "environment": {
+        "output": [
+          "json"
+        ],
+        "maxWaitForFcp": 30000,
+        "maxWaitForLoad": 45000,
+        "pauseAfterFcpMs": 1000,
+        "pauseAfterLoadMs": 1000,
+        "networkQuietThresholdMs": 1000,
+        "cpuQuietThresholdMs": 1000,
+        "formFactor": "mobile",
+        "throttling": {
+          "rttMs": 150,
+          "throughputKbps": 1638.4,
+          "requestLatencyMs": 562.5,
+          "downloadThroughputKbps": 1474.5600000000002,
+          "uploadThroughputKbps": 675,
+          "cpuSlowdownMultiplier": 4
+        },
+        "throttlingMethod": "simulate",
+        "screenEmulation": {
+          "mobile": true,
+          "width": 412,
+          "height": 823,
+          "deviceScaleFactor": 1.75,
+          "disabled": false
+        },
+        "emulatedUserAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+        "auditMode": false,
+        "gatherMode": false,
+        "clearStorageTypes": [
+          "file_systems",
+          "shader_cache",
+          "service_workers",
+          "cache_storage"
+        ],
+        "disableStorageReset": false,
+        "debugNavigation": false,
+        "channel": "cli",
+        "usePassiveGathering": false,
+        "disableFullPageScreenshot": false,
+        "skipAboutBlank": false,
+        "blankPage": "about:blank",
+        "ignoreStatusCode": false,
+        "locale": "en-US",
+        "blockedUrlPatterns": null,
+        "additionalTraceCategories": null,
+        "extraHeaders": null,
+        "precomputedLanternData": null,
+        "onlyAudits": null,
+        "onlyCategories": [
+          "performance",
+          "accessibility",
+          "best-practices",
+          "seo"
+        ],
+        "skipAudits": null
+      },
+      "scores": {
+        "performance": 93,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 69
+      },
+      "metrics": {
+        "first-contentful-paint": {
+          "value": 2258.1445500000004,
+          "display": "2.3\u00a0s"
+        },
+        "largest-contentful-paint": {
+          "value": 2788.57425,
+          "display": "2.8\u00a0s"
+        },
+        "cumulative-layout-shift": {
+          "value": 3.862974794182638e-05,
+          "display": "0"
+        },
+        "total-blocking-time": {
+          "value": 0,
+          "display": "0\u00a0ms"
+        },
+        "speed-index": {
+          "value": 2258.1445500000004,
+          "display": "2.3\u00a0s"
+        },
+        "total-byte-weight": {
+          "value": 329642,
+          "display": "Total size was 322\u00a0KiB"
+        }
+      },
+      "nonPassingAudits": [
+        {
+          "id": "first-contentful-paint",
+          "title": "First Contentful Paint",
+          "score": 0.76,
+          "display": "2.3\u00a0s"
+        },
+        {
+          "id": "largest-contentful-paint",
+          "title": "Largest Contentful Paint",
+          "score": 0.83,
+          "display": "2.8\u00a0s"
+        },
+        {
+          "id": "speed-index",
+          "title": "Speed Index",
+          "score": 0.99,
+          "display": "2.3\u00a0s"
+        },
+        {
+          "id": "interactive",
+          "title": "Time to Interactive",
+          "score": 0.97,
+          "display": "2.8\u00a0s"
+        },
+        {
+          "id": "largest-contentful-paint-element",
+          "title": "Largest Contentful Paint element",
+          "score": 0,
+          "display": "2,790\u00a0ms"
+        },
+        {
+          "id": "lcp-lazy-loaded",
+          "title": "Largest Contentful Paint image was lazily loaded",
+          "score": 0,
+          "display": null
+        },
+        {
+          "id": "render-blocking-resources",
+          "title": "Eliminate render-blocking resources",
+          "score": 0,
+          "display": "Est savings of 1,500\u00a0ms"
+        },
+        {
+          "id": "unminified-css",
+          "title": "Minify CSS",
+          "score": 0.5,
+          "display": "Est savings of 9\u00a0KiB"
+        },
+        {
+          "id": "unused-css-rules",
+          "title": "Reduce unused CSS",
+          "score": 0,
+          "display": "Est savings of 39\u00a0KiB"
+        },
+        {
+          "id": "modern-image-formats",
+          "title": "Serve images in next-gen formats",
+          "score": 0.5,
+          "display": "Est savings of 14\u00a0KiB"
+        },
+        {
+          "id": "is-crawlable",
+          "title": "Page is blocked from indexing",
+          "score": 0,
+          "display": null
+        },
+        {
+          "id": "bf-cache",
+          "title": "Page prevented back/forward cache restoration",
+          "score": 0,
+          "display": "2 failure reasons"
+        },
+        {
+          "id": "dom-size-insight",
+          "title": "Optimize DOM size",
+          "score": 0,
+          "display": null
+        },
+        {
+          "id": "image-delivery-insight",
+          "title": "Improve image delivery",
+          "score": 0.5,
+          "display": "Est savings of 5\u00a0KiB"
+        },
+        {
+          "id": "lcp-discovery-insight",
+          "title": "LCP request discovery",
+          "score": 0,
+          "display": null
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "title": "Network dependency tree",
+          "score": 0,
+          "display": null
+        },
+        {
+          "id": "render-blocking-insight",
+          "title": "Render blocking requests",
+          "score": 0,
+          "display": null
+        }
+      ]
+    },
+    {
+      "route": "contact.html",
+      "preset": "desktop",
+      "command": [
+        "node",
+        "C:\\Users\\LENOVO\\AppData\\Local\\npm-cache\\_npx\\325431a8ccff5984\\node_modules\\lighthouse\\cli\\index.js",
+        "http://localhost:8080/contact.html",
+        "--quiet",
+        "--chrome-flags=--headless=new --no-first-run --no-default-browser-check",
+        "--only-categories=performance,accessibility,best-practices,seo",
+        "--output=json",
+        "--output-path=C:\\Users\\LENOVO\\Downloads\\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\\docs\\impeccable-audit-2026-11-30\\evidence\\lighthouse\\contact-desktop.json",
+        "--max-wait-for-load=45000",
+        "--preset=desktop"
+      ],
+      "startedAtUTC": "2026-11-30T11:44:02.668497+00:00",
+      "exitCode": 0,
+      "version": "12.6.0",
+      "runtimeError": null,
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0",
+      "environment": {
+        "output": [
+          "json"
+        ],
+        "maxWaitForFcp": 30000,
+        "maxWaitForLoad": 45000,
+        "pauseAfterFcpMs": 1000,
+        "pauseAfterLoadMs": 1000,
+        "networkQuietThresholdMs": 1000,
+        "cpuQuietThresholdMs": 1000,
+        "formFactor": "desktop",
+        "throttling": {
+          "rttMs": 40,
+          "throughputKbps": 10240,
+          "requestLatencyMs": 0,
+          "downloadThroughputKbps": 0,
+          "uploadThroughputKbps": 0,
+          "cpuSlowdownMultiplier": 1
+        },
+        "throttlingMethod": "simulate",
+        "screenEmulation": {
+          "mobile": false,
+          "width": 1350,
+          "height": 940,
+          "deviceScaleFactor": 1,
+          "disabled": false
+        },
+        "emulatedUserAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Safari/537.36",
+        "auditMode": false,
+        "gatherMode": false,
+        "clearStorageTypes": [
+          "file_systems",
+          "shader_cache",
+          "service_workers",
+          "cache_storage"
+        ],
+        "disableStorageReset": false,
+        "debugNavigation": false,
+        "channel": "cli",
+        "usePassiveGathering": false,
+        "disableFullPageScreenshot": false,
+        "skipAboutBlank": false,
+        "blankPage": "about:blank",
+        "ignoreStatusCode": false,
+        "locale": "en-US",
+        "blockedUrlPatterns": null,
+        "additionalTraceCategories": null,
+        "extraHeaders": null,
+        "precomputedLanternData": null,
+        "onlyAudits": null,
+        "onlyCategories": [
+          "performance",
+          "accessibility",
+          "best-practices",
+          "seo"
+        ],
+        "skipAudits": null
+      },
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 69
+      },
+      "metrics": {
+        "first-contentful-paint": {
+          "value": 487.83810000000005,
+          "display": "0.5\u00a0s"
+        },
+        "largest-contentful-paint": {
+          "value": 693.0635000000001,
+          "display": "0.7\u00a0s"
+        },
+        "cumulative-layout-shift": {
+          "value": 0.0001538577763929442,
+          "display": "0"
+        },
+        "total-blocking-time": {
+          "value": 0,
+          "display": "0\u00a0ms"
+        },
+        "speed-index": {
+          "value": 487.83810000000005,
+          "display": "0.5\u00a0s"
+        },
+        "total-byte-weight": {
+          "value": 403214,
+          "display": "Total size was 394\u00a0KiB"
+        }
+      },
+      "nonPassingAudits": [
+        {
+          "id": "largest-contentful-paint",
+          "title": "Largest Contentful Paint",
+          "score": 0.99,
+          "display": "0.7\u00a0s"
+        },
+        {
+          "id": "lcp-lazy-loaded",
+          "title": "Largest Contentful Paint image was lazily loaded",
+          "score": 0,
+          "display": null
+        },
+        {
+          "id": "render-blocking-resources",
+          "title": "Eliminate render-blocking resources",
+          "score": 0,
+          "display": "Est savings of 230\u00a0ms"
+        },
+        {
+          "id": "unminified-css",
+          "title": "Minify CSS",
+          "score": 0.5,
+          "display": "Est savings of 9\u00a0KiB"
+        },
+        {
+          "id": "unused-css-rules",
+          "title": "Reduce unused CSS",
+          "score": 0,
+          "display": "Est savings of 39\u00a0KiB"
+        },
+        {
+          "id": "modern-image-formats",
+          "title": "Serve images in next-gen formats",
+          "score": 0.5,
+          "display": "Est savings of 14\u00a0KiB"
+        },
+        {
+          "id": "uses-responsive-images",
+          "title": "Properly size images",
+          "score": 0,
+          "display": "Est savings of 26\u00a0KiB"
+        },
+        {
+          "id": "is-crawlable",
+          "title": "Page is blocked from indexing",
+          "score": 0,
+          "display": null
+        },
+        {
+          "id": "bf-cache",
+          "title": "Page prevented back/forward cache restoration",
+          "score": 0,
+          "display": "2 failure reasons"
+        },
+        {
+          "id": "dom-size-insight",
+          "title": "Optimize DOM size",
+          "score": 0,
+          "display": null
+        },
+        {
+          "id": "image-delivery-insight",
+          "title": "Improve image delivery",
+          "score": 0,
+          "display": "Est savings of 18\u00a0KiB"
+        },
+        {
+          "id": "lcp-discovery-insight",
+          "title": "LCP request discovery",
+          "score": 0,
+          "display": null
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "title": "Network dependency tree",
+          "score": 0,
+          "display": null
+        },
+        {
+          "id": "render-blocking-insight",
+          "title": "Render blocking requests",
+          "score": 0,
+          "display": null
+        }
+      ]
+    }
+  ]
+}

@@ -12,8 +12,10 @@
 						<!-- Overview -->
 						<div class="consen-service-details-box">
 							<div class="consen-service-thumb sdmc-service-thumb">
+								{{#if service.photo}}{{#each service.photo}}{{> photograph }}{{/each}}{{else}}
 								<img src="{{ root }}{{ service.category.image }}" alt="" width="770" height="450">
 								<span class="sdmc-service-thumb__icon"><i class="bi {{ service.category.icon }}" aria-hidden="true"></i></span>
+								{{/if}}
 							</div>
 							<div class="service-details-content">
 								<p class="sdmc-service-eyebrow"><a href="{{ root }}{{ service.category.href }}">{{ service.category.title }}</a></p>

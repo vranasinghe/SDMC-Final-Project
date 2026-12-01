@@ -1,0 +1,569 @@
+[
+  {
+    "route": "index.html",
+    "width": 1440,
+    "height": 11963,
+    "overflow": 0,
+    "h1": [
+      "Expert Guidance.Stronger Businesses."
+    ]
+  },
+  {
+    "route": "about.html",
+    "width": 1440,
+    "height": 4687,
+    "overflow": 0,
+    "h1": [
+      "About Us"
+    ]
+  },
+  {
+    "route": "services.html",
+    "width": 1440,
+    "height": 5446,
+    "overflow": 0,
+    "h1": [
+      "Our Services"
+    ]
+  },
+  {
+    "route": "industries.html",
+    "width": 1440,
+    "height": 5076,
+    "overflow": 0,
+    "h1": [
+      "Industries We Serve"
+    ]
+  },
+  {
+    "route": "contact.html",
+    "width": 1440,
+    "height": 3506,
+    "overflow": 0,
+    "h1": [
+      "Contact Us"
+    ]
+  },
+  {
+    "route": "consultation.html",
+    "width": 1440,
+    "height": 3785,
+    "overflow": 0,
+    "h1": [
+      "Book a Consultation"
+    ]
+  },
+  {
+    "route": "knowledge-centre.html",
+    "width": 1440,
+    "height": 2222,
+    "overflow": 0,
+    "h1": [
+      "Knowledge Centre"
+    ]
+  },
+  {
+    "route": "404.html",
+    "width": 1440,
+    "height": 1445,
+    "overflow": 0,
+    "h1": [
+      "Page Not Found"
+    ]
+  },
+  {
+    "route": "privacy-policy.html",
+    "width": 1440,
+    "height": 2480,
+    "overflow": 0,
+    "h1": [
+      "Privacy Policy"
+    ]
+  },
+  {
+    "route": "terms.html",
+    "width": 1440,
+    "height": 2216,
+    "overflow": 0,
+    "h1": [
+      "Terms of Use"
+    ]
+  },
+  {
+    "route": "services/tax-advisory.html",
+    "width": 1440,
+    "height": 4571,
+    "overflow": 0,
+    "h1": [
+      "Tax Advisory"
+    ]
+  },
+  {
+    "route": "services/auditing.html",
+    "width": 1440,
+    "height": 4666,
+    "overflow": 0,
+    "h1": [
+      "Auditing"
+    ]
+  },
+  {
+    "route": "services/bookkeeping-accounting.html",
+    "width": 1440,
+    "height": 4583,
+    "overflow": 0,
+    "h1": [
+      "Bookkeeping & Accounting"
+    ]
+  },
+  {
+    "route": "services/company-secretarial.html",
+    "width": 1440,
+    "height": 4519,
+    "overflow": 0,
+    "h1": [
+      "Company Secretarial Services"
+    ]
+  },
+  {
+    "route": "services/payroll-epf-etf.html",
+    "width": 1440,
+    "height": 4467,
+    "overflow": 0,
+    "h1": [
+      "Filing EPF, ETF & Payroll Accounting"
+    ]
+  },
+  {
+    "route": "services/business-consulting.html",
+    "width": 1440,
+    "height": 4531,
+    "overflow": 0,
+    "h1": [
+      "Business Consulting"
+    ]
+  },
+  {
+    "route": "services/investment-analysis.html",
+    "width": 1440,
+    "height": 4666,
+    "overflow": 0,
+    "h1": [
+      "Investment Analysis"
+    ]
+  },
+  {
+    "route": "services/financial-restructuring.html",
+    "width": 1440,
+    "height": 4545,
+    "overflow": 0,
+    "h1": [
+      "Financial & Operational Restructuring"
+    ]
+  },
+  {
+    "route": "services/erp-consulting.html",
+    "width": 1440,
+    "height": 4557,
+    "overflow": 0,
+    "h1": [
+      "Consulting on ERP Systems"
+    ]
+  },
+  {
+    "route": "services/project-management.html",
+    "width": 1440,
+    "height": 4470,
+    "overflow": 0,
+    "h1": [
+      "Project Management & Project Reports"
+    ]
+  },
+  {
+    "route": "services/employee-training.html",
+    "width": 1440,
+    "height": 4481,
+    "overflow": 0,
+    "h1": [
+      "Employee Training"
+    ]
+  },
+  {
+    "route": "index.html",
+    "width": 768,
+    "height": 15858,
+    "overflow": 0,
+    "h1": [
+      "Expert Guidance.Stronger Businesses."
+    ]
+  },
+  {
+    "route": "about.html",
+    "width": 768,
+    "height": 6069,
+    "overflow": 0,
+    "h1": [
+      "About Us"
+    ]
+  },
+  {
+    "route": "services.html",
+    "width": 768,
+    "height": 5949,
+    "overflow": 0,
+    "h1": [
+      "Our Services"
+    ]
+  },
+  {
+    "route": "industries.html",
+    "width": 768,
+    "height": 5660,
+    "overflow": 0,
+    "h1": [
+      "Industries We Serve"
+    ]
+  },
+  {
+    "route": "contact.html",
+    "width": 768,
+    "height": 4192,
+    "overflow": 0,
+    "h1": [
+      "Contact Us"
+    ]
+  },
+  {
+    "route": "consultation.html",
+    "width": 768,
+    "height": 5124,
+    "overflow": 0,
+    "h1": [
+      "Book a Consultation"
+    ]
+  },
+  {
+    "route": "knowledge-centre.html",
+    "width": 768,
+    "height": 2392,
+    "overflow": 0,
+    "h1": [
+      "Knowledge Centre"
+    ]
+  },
+  {
+    "route": "404.html",
+    "width": 768,
+    "height": 1575,
+    "overflow": 0,
+    "h1": [
+      "Page Not Found"
+    ]
+  },
+  {
+    "route": "privacy-policy.html",
+    "width": 768,
+    "height": 2703,
+    "overflow": 0,
+    "h1": [
+      "Privacy Policy"
+    ]
+  },
+  {
+    "route": "terms.html",
+    "width": 768,
+    "height": 2492,
+    "overflow": 0,
+    "h1": [
+      "Terms of Use"
+    ]
+  },
+  {
+    "route": "services/tax-advisory.html",
+    "width": 768,
+    "height": 6629,
+    "overflow": 0,
+    "h1": [
+      "Tax Advisory"
+    ]
+  },
+  {
+    "route": "services/auditing.html",
+    "width": 768,
+    "height": 6722,
+    "overflow": 0,
+    "h1": [
+      "Auditing"
+    ]
+  },
+  {
+    "route": "services/bookkeeping-accounting.html",
+    "width": 768,
+    "height": 6613,
+    "overflow": 0,
+    "h1": [
+      "Bookkeeping & Accounting"
+    ]
+  },
+  {
+    "route": "services/company-secretarial.html",
+    "width": 768,
+    "height": 6638,
+    "overflow": 0,
+    "h1": [
+      "Company Secretarial Services"
+    ]
+  },
+  {
+    "route": "services/payroll-epf-etf.html",
+    "width": 768,
+    "height": 6586,
+    "overflow": 0,
+    "h1": [
+      "Filing EPF, ETF & Payroll Accounting"
+    ]
+  },
+  {
+    "route": "services/business-consulting.html",
+    "width": 768,
+    "height": 6525,
+    "overflow": 0,
+    "h1": [
+      "Business Consulting"
+    ]
+  },
+  {
+    "route": "services/investment-analysis.html",
+    "width": 768,
+    "height": 6684,
+    "overflow": 0,
+    "h1": [
+      "Investment Analysis"
+    ]
+  },
+  {
+    "route": "services/financial-restructuring.html",
+    "width": 768,
+    "height": 6628,
+    "overflow": 0,
+    "h1": [
+      "Financial & Operational Restructuring"
+    ]
+  },
+  {
+    "route": "services/erp-consulting.html",
+    "width": 768,
+    "height": 6601,
+    "overflow": 0,
+    "h1": [
+      "Consulting on ERP Systems"
+    ]
+  },
+  {
+    "route": "services/project-management.html",
+    "width": 768,
+    "height": 6598,
+    "overflow": 0,
+    "h1": [
+      "Project Management & Project Reports"
+    ]
+  },
+  {
+    "route": "services/employee-training.html",
+    "width": 768,
+    "height": 6501,
+    "overflow": 0,
+    "h1": [
+      "Employee Training"
+    ]
+  },
+  {
+    "route": "index.html",
+    "width": 375,
+    "height": 19965,
+    "overflow": 0,
+    "h1": [
+      "Expert Guidance.Stronger Businesses."
+    ]
+  },
+  {
+    "route": "about.html",
+    "width": 375,
+    "height": 7374,
+    "overflow": 0,
+    "h1": [
+      "About Us"
+    ]
+  },
+  {
+    "route": "services.html",
+    "width": 375,
+    "height": 9981,
+    "overflow": 0,
+    "h1": [
+      "Our Services"
+    ]
+  },
+  {
+    "route": "industries.html",
+    "width": 375,
+    "height": 7307,
+    "overflow": 0,
+    "h1": [
+      "Industries We Serve"
+    ]
+  },
+  {
+    "route": "contact.html",
+    "width": 375,
+    "height": 5932,
+    "overflow": 0,
+    "h1": [
+      "Contact Us"
+    ]
+  },
+  {
+    "route": "consultation.html",
+    "width": 375,
+    "height": 6466,
+    "overflow": 0,
+    "h1": [
+      "Book a Consultation"
+    ]
+  },
+  {
+    "route": "knowledge-centre.html",
+    "width": 375,
+    "height": 3224,
+    "overflow": 0,
+    "h1": [
+      "Knowledge Centre"
+    ]
+  },
+  {
+    "route": "404.html",
+    "width": 375,
+    "height": 2047,
+    "overflow": 0,
+    "h1": [
+      "Page Not Found"
+    ]
+  },
+  {
+    "route": "privacy-policy.html",
+    "width": 375,
+    "height": 3659,
+    "overflow": 0,
+    "h1": [
+      "Privacy Policy"
+    ]
+  },
+  {
+    "route": "terms.html",
+    "width": 375,
+    "height": 3238,
+    "overflow": 0,
+    "h1": [
+      "Terms of Use"
+    ]
+  },
+  {
+    "route": "services/tax-advisory.html",
+    "width": 375,
+    "height": 8852,
+    "overflow": 0,
+    "h1": [
+      "Tax Advisory"
+    ]
+  },
+  {
+    "route": "services/auditing.html",
+    "width": 375,
+    "height": 8957,
+    "overflow": 0,
+    "h1": [
+      "Auditing"
+    ]
+  },
+  {
+    "route": "services/bookkeeping-accounting.html",
+    "width": 375,
+    "height": 8786,
+    "overflow": 0,
+    "h1": [
+      "Bookkeeping & Accounting"
+    ]
+  },
+  {
+    "route": "services/company-secretarial.html",
+    "width": 375,
+    "height": 8734,
+    "overflow": 0,
+    "h1": [
+      "Company Secretarial Services"
+    ]
+  },
+  {
+    "route": "services/payroll-epf-etf.html",
+    "width": 375,
+    "height": 8706,
+    "overflow": 0,
+    "h1": [
+      "Filing EPF, ETF & Payroll Accounting"
+    ]
+  },
+  {
+    "route": "services/business-consulting.html",
+    "width": 375,
+    "height": 8694,
+    "overflow": 0,
+    "h1": [
+      "Business Consulting"
+    ]
+  },
+  {
+    "route": "services/investment-analysis.html",
+    "width": 375,
+    "height": 8988,
+    "overflow": 0,
+    "h1": [
+      "Investment Analysis"
+    ]
+  },
+  {
+    "route": "services/financial-restructuring.html",
+    "width": 375,
+    "height": 8786,
+    "overflow": 0,
+    "h1": [
+      "Financial & Operational Restructuring"
+    ]
+  },
+  {
+    "route": "services/erp-consulting.html",
+    "width": 375,
+    "height": 8818,
+    "overflow": 0,
+    "h1": [
+      "Consulting on ERP Systems"
+    ]
+  },
+  {
+    "route": "services/project-management.html",
+    "width": 375,
+    "height": 8731,
+    "overflow": 0,
+    "h1": [
+      "Project Management & Project Reports"
+    ]
+  },
+  {
+    "route": "services/employee-training.html",
+    "width": 375,
+    "height": 8644,
+    "overflow": 0,
+    "h1": [
+      "Employee Training"
+    ]
+  }
+]

@@ -114,12 +114,17 @@ function validateConfig(cfg) {
 
 // ---------------------------------------------------------------- derived data
 function derive(cfg) {
-  const services = cfg.services.services.map((s) => ({ ...s, href: `services/${s.slug}.html` }));
+  const photo = (id, sizes) => {
+    const p = cfg.photography?.assets[id];
+    return p ? [{ ...p, sizes: sizes || p.sizes }] : [];
+  };
+  const categoryPhotoIds = { tax: 'tax-compliance', accounting: 'accounting-auditing', corporate: 'corporate-payroll', consulting: 'business-financial', erp: 'erp-project', training: 'training-development' };
+  const services = cfg.services.services.map((s) => ({ ...s, href: `services/${s.slug}.html`, photo: photo(`service-${s.slug}`, '(min-width: 1200px) 736px, (min-width: 992px) 62vw, 100vw') }));
   const categories = [...cfg.services.categories]
     .sort((a, b) => a.order - b.order)
     .map((c) => {
       const list = services.filter((s) => s.categoryId === c.id);
-      return { ...c, href: `services.html#${c.id}`, services: list, countLabel: `${list.length} ${list.length === 1 ? 'service' : 'services'}` };
+      return { ...c, photo: photo(`category-${categoryPhotoIds[c.id]}`, '(min-width: 1200px) 360px, (min-width: 768px) 45vw, 100vw'), href: `services.html#${c.id}`, services: list, countLabel: `${list.length} ${list.length === 1 ? 'service' : 'services'}` };
     });
   for (const s of services) {
     s.category = categories.find((c) => c.id === s.categoryId);
@@ -136,6 +141,16 @@ function derive(cfg) {
   }
   return {
     ...cfg,
+    photoSlots: {
+      hero: photo('hero-business-consultation'),
+      about: photo('about-consulting'),
+      why: photo('why-choose-sdmc'),
+      process: photo('consultation-process'),
+      industries: photo('industries-businesses'),
+      faq: photo('faq-consultant'),
+      cta: photo('consultation-cta-background'),
+    },
+    expertiseCards: cfg.home.expertise.map((item) => ({ ...item, photo: photo(item.photoId, '(min-width: 1200px) 350px, (min-width: 768px) 45vw, 100vw') })),
     year: new Date().getFullYear(),
     env: ENV,
     isProduction: PROD,
@@ -223,6 +238,8 @@ function pageContext(data, meta, outRel) {
   const breadcrumb = (meta.breadcrumb || []).map(([label, href], i, arr) => ({
     label, href, isLast: i === arr.length - 1, position: i + 1,
   }));
+  const bannerId = { 'about.html': 'about', 'services.html': 'services', 'contact.html': 'contact', 'knowledge-centre.html': 'knowledge-centre' }[outRel];
+  const banner = bannerId && data.photography?.assets[`banner-${bannerId}`];
   return {
     ...data,
     root,
@@ -240,6 +257,7 @@ function pageContext(data, meta, outRel) {
       bodyClass: meta.bodyClass || '',
       breadcrumb,
       hasBreadcrumb: breadcrumb.length > 0,
+      photoBanner: banner ? [{ ...banner, sizes: '100vw' }] : [],
     },
   };
 }
