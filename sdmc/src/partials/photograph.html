@@ -1,0 +1,3 @@
+<picture class="sdmc-photo"{{#if decorative}} aria-hidden="true"{{/if}}>
+  <img src="{{ root }}{{ src }}" srcset="{{#each sources}}{{ root }}{{ path }} {{ width }}w{{#unless @last}}, {{/unless}}{{/each}}" sizes="{{ sizes }}" alt="{{ alt }}" width="{{ width }}" height="{{ height }}" loading="lazy" decoding="async" style="object-position: {{ focal }}">
+</picture>

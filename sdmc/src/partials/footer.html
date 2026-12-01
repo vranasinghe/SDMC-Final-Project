@@ -1,0 +1,70 @@
+<footer class="footer-middle style-two sdmc-on-dark">
+		<div class="container">
+			<div class="footer-bg">
+				<div class="row gy-5">
+					<div class="col-lg-3 col-md-6">
+						<div class="widget widgets-company-info sdmc-footer-brand">
+							<a href="{{ root }}index.html"><img src="{{ root }}{{ brand.logo.light }}" alt="{{ brand.logo.alt }} – home" width="{{ brand.logo.width }}" height="{{ brand.logo.height }}" loading="lazy"></a>
+							<div class="company-info-desc">
+								<p><strong class="text-white">{{ site.name }}</strong><br>{{ site.footerSummary }}</p>
+							</div>
+						</div>
+					</div>
+					<div class="col-lg-2 col-md-6">
+						<nav class="widget widget-nav-menu" aria-labelledby="footer-quick-links">
+							<h2 class="widget-title" id="footer-quick-links">Quick Links</h2>
+							<ul class="footer-menu">
+								{{#each navigation.footerQuickLinks}}
+								<li><a href="{{ root }}{{ href }}">{{ label }}</a></li>
+								{{/each}}
+							</ul>
+						</nav>
+					</div>
+					<div class="col-lg-3 col-md-6">
+						<nav class="widget widget-nav-menu" aria-labelledby="footer-expertise">
+							<h2 class="widget-title" id="footer-expertise">Our Expertise</h2>
+							<ul class="footer-menu">
+								{{#each serviceCategories}}
+								<li><a href="{{ root }}{{ href }}">{{ title }}</a></li>
+								{{/each}}
+							</ul>
+						</nav>
+					</div>
+					<div class="col-lg-4 col-md-6">
+						<div class="widget">
+							<h2 class="widget-title">Contact Information</h2>
+							<ul class="sdmc-footer-contact">
+								<li><i class="bi bi-geo-alt" aria-hidden="true"></i><address class="m-0">{{ contact.address.singleLine }}</address></li>
+								<li><i class="bi bi-telephone" aria-hidden="true"></i><span><span class="sdmc-visually-hidden">{{ contact.telephone.label }}: </span><a href="{{ contact.telephone.href }}">{{ contact.telephone.display }}</a></span></li>
+								<li><i class="bi bi-phone" aria-hidden="true"></i><span><span class="sdmc-visually-hidden">{{ contact.mobile.label }}: </span><a href="{{ contact.mobile.href }}">{{ contact.mobile.display }}</a></span></li>
+								<li><i class="bi bi-envelope" aria-hidden="true"></i><span><span class="sdmc-visually-hidden">{{ contact.email.label }}: </span><a href="{{ contact.email.href }}">{{ contact.email.display }}</a></span></li>
+							</ul>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="footer-bottom-area d-flex align-items-center">
+			<div class="container">
+				<div class="row align-items-center">
+					<div class="col-md-7">
+						<div class="footer-bottom-content-copy">
+							<p>Copyright &copy; {{ year }} {{ site.copyrightHolder }}. All rights reserved.{{#if site.templateCredit.show}} {{ site.templateCredit.text }}.{{/if}}</p>
+							{{#if photography}}<p class="sdmc-photo-disclosure">AI-generated photography illustrates professional activities; it does not depict SDMC staff, clients or verified premises.</p>{{/if}}
+						</div>
+					</div>
+					<div class="col-md-5">
+						{{#if site.legalPagesApproved}}
+						<ul class="sdmc-footer-legal">
+							{{#each navigation.legalLinks}}
+							<li><a href="{{ root }}{{ href }}">{{ label }}</a></li>
+							{{/each}}
+						</ul>
+						{{/if}}
+					</div>
+				</div>
+			</div>
+		</div>
+	</footer>
+
+	<button type="button" class="sdmc-back-to-top" aria-label="Back to top"><i class="bi bi-arrow-up" aria-hidden="true"></i></button>

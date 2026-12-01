@@ -1,0 +1,56 @@
+{
+  "name": "sdmc-nextjs",
+  "version": "0.1.0",
+  "private": true,
+  "description": "S&D Management Consultants website — Next.js migration of the static sdmc/ site (framework migration only, no redesign).",
+  "type": "module",
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "predev": "node scripts/sync-assets.ts",
+    "dev": "next dev",
+    "prebuild": "node scripts/sync-assets.ts",
+    "build": "node scripts/build.ts",
+    "prebuild:export": "node scripts/sync-assets.ts",
+    "build:export": "node scripts/build-export.ts",
+    "start": "next start",
+    "lint": "eslint --max-warnings=0 .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:unit": "vitest run --project unit",
+    "test:component": "vitest run --project component",
+    "test:e2e": "playwright test --project=edge",
+    "test:e2e:all": "playwright test",
+    "test:visual": "node scripts/regression.ts visual",
+    "test:seo": "playwright test --project=edge seo security",
+    "validate:content": "node scripts/validate-content.ts",
+    "validate:assets": "node scripts/validate-assets.ts",
+    "sync:assets": "node scripts/sync-assets.ts",
+    "check": "npm run typecheck && npm run lint && npm run validate:content && npm run sync:assets && npm run validate:assets && npm run test && npm run build:export && npm run check:export",
+    "check:build": "node scripts/check-build.ts",
+    "check:export": "node scripts/check-export.ts",
+    "test:regression": "node scripts/regression.ts suites"
+  },
+  "dependencies": {
+    "next": "16.4.6",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.1",
+    "@testing-library/dom": "10.4.2",
+    "@testing-library/react": "16.3.3",
+    "@types/node": "24.19.2",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.3.0",
+    "eslint": "9.39.5",
+    "eslint-config-next": "16.4.6",
+    "jsdom": "31.0.1",
+    "typescript": "6.0.3",
+    "vitest": "5.1.1"
+  }
+}

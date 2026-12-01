@@ -1,0 +1,20 @@
+{
+  "_comment": "Only these files are copied from the original template (consenbuyerfile/consen) into dist/. Anything not listed can never be deployed. Paths are relative to the template folder; 'to' is relative to dist/.",
+  "templateRoot": "../consenbuyerfile/consen",
+  "files": [
+    {
+      "from": "assets/css/bootstrap.min.css",
+      "to": "assets/vendor/bootstrap/bootstrap.min.css"
+    }
+  ],
+  "images": {
+    "_comment": "Neutral (non-orange) template images reused unchanged. Orange/near-black ones are recoloured by tools/recolour-images.py into src/assets/images/. Optimised copies now live in src/assets/images (tools/compress-images.py).",
+    "files": []
+  },
+  "_notes": [
+    "jQuery is intentionally not copied: sdmc.js is plain JavaScript. Re-add assets/js/vendor/jquery-3.6.2.min.js only if a retained plugin needs it.",
+    "animate.css is not copied: src/assets/css/animate-subset.css (tools/subset-animate.mjs) contains only the 4 effects in use.",
+    "wow.js is not shipped: sdmc.js has an accessible IntersectionObserver reveal (opacity only, focusable, reduced-motion aware).",
+    "Bootstrap Icons are not copied: tools/subset-icons.py writes src/assets/fonts/bootstrap-icons-subset.woff2 + src/assets/css/bootstrap-icons-subset.css with only the icons in use."
+  ]
+}

@@ -1,0 +1,22 @@
+<!-- Final consultation CTA (template subscribe band) -->
+	<section class="subscribe-area style-two sdmc-cta" aria-labelledby="cta-title">
+		<div class="container">
+			<div class="subscribe sdmc-on-dark">
+				<div class="sdmc-cta-photo">{{#each photoSlots.cta}}{{> photograph }}{{/each}}</div>
+				<div class="row align-items-center g-4">
+					<div class="col-lg-6">
+						<div class="subscribe-title">
+							<h2 id="cta-title">Let's Discuss Your Business Needs.</h2>
+							<p class="mb-0">Contact {{ site.name }} to explore professional advisory services tailored to your requirements.</p>
+						</div>
+					</div>
+					<div class="col-lg-6">
+						<div class="sdmc-cta__actions">
+							<a class="sdmc-btn" href="{{ root }}{{ navigation.cta.href }}"><i class="bi bi-calendar-check" aria-hidden="true"></i> Request a Consultation</a>
+							<a class="sdmc-btn sdmc-btn--outline" href="{{ contact.telephone.href }}"><i class="bi bi-telephone" aria-hidden="true"></i> Call {{ contact.telephone.display }}</a>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>

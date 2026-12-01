@@ -1,0 +1,16 @@
+<div class="header_top_menu d-flex align-items-center" role="region" aria-label="Contact information">
+		<div class="container">
+			<div class="row align-items-center">
+				<div class="col-lg-8">
+					<ul class="sdmc-topbar">
+						<li><i class="bi bi-geo-alt" aria-hidden="true"></i> {{ contact.address.short }}</li>
+						<li><i class="bi bi-telephone" aria-hidden="true"></i> <a href="{{ contact.telephone.href }}">{{ contact.telephone.display }}</a></li>
+						<li><i class="bi bi-envelope" aria-hidden="true"></i> <a href="{{ contact.email.href }}">{{ contact.email.display }}</a></li>
+					</ul>
+				</div>
+				<div class="col-lg-4 d-none d-lg-block">
+					<p class="sdmc-topbar-tagline">{{ site.tagline }}</p>
+				</div>
+			</div>
+		</div>
+	</div>

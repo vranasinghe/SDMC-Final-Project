@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="499" height="254" viewBox="0 0 499 254">
+  <!-- SDMC redraw of the Consen about-section badge (about-shpe.png), which had demo wording baked in.
+       Same geometry: curve line, end dot, rotating-text badge. Text uses the approved tagline. -->
+  <path d="M0 190 C 60 170, 110 120, 150 70 S 205 -5, 235 40 S 300 150, 325 115 S 345 20, 362 12 S 440 25, 499 58"
+        fill="none" stroke="#C6A15B" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="362" cy="12" r="10" fill="#B82D32"/>
+  <circle cx="276" cy="148" r="92" fill="#1769C2" fill-opacity="0.35"/>
+  <circle cx="276" cy="148" r="78" fill="#12316B"/>
+  <defs>
+    <path id="ring" d="M276 148 m -60 0 a 60 60 0 1 1 120 0 a 60 60 0 1 1 -120 0"/>
+  </defs>
+  <text font-family="'Fira Sans','Segoe UI',Arial,sans-serif" font-size="12.5" font-weight="600" letter-spacing="1.6" fill="#FFFFFF">
+    <textPath href="#ring" textLength="372" lengthAdjust="spacing">EXPERT GUIDANCE • STRONGER BUSINESSES • </textPath>
+  </text>
+  <circle cx="276" cy="148" r="34" fill="none" stroke="#C6A15B" stroke-width="1.5"/>
+  <text x="276" y="155" text-anchor="middle" font-family="'Fira Sans','Segoe UI',Arial,sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">S<tspan fill="#E8C98A">&amp;</tspan>D</text>
+</svg>
