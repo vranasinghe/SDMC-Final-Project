@@ -13,7 +13,7 @@ export const slugSchema = z
   .regex(SLUG_PATTERN, 'use lowercase letters, numbers and single hyphens (e.g. tax-advisory)')
   .refine((s) => !RESERVED_SLUGS.has(s), 'is reserved by the website');
 
-/** "Tax Advisory & Compliance" → "tax-advisory-compliance". Never returns an empty string for real input. */
+/** "Tax Advisory & Compliance" → "tax-advisory-and-compliance". Never returns an empty string for real input. */
 export function slugify(input: string): string {
   return input
     .normalize('NFKD')

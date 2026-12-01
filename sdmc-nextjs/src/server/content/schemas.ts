@@ -17,7 +17,7 @@ const required = (max: number, what = 'This field') => z.string().trim().min(1, 
 const optionalText = (max: number) => trimmed(max).nullable().transform((v) => (v ? v : null));
 const textList = (maxItems: number, maxLen: number) => z.array(z.string().trim().max(maxLen, `items must be at most ${maxLen} characters`)).max(maxItems, `at most ${maxItems} items`).transform((a) => a.filter(Boolean));
 const icon = z.string().refine(isApprovedIcon, 'choose an icon from the approved set');
-const isoDate = z.string().regex(/^\d{4}-\d{2}-\d{2}$/, 'use the date picker (YYYY-MM-DD)').refine((d) => !Number.isNaN(Date.parse(`${d}T00:00:00Z`)), 'is not a valid date');
+const isoDate = z.string().regex(/^\d{4}-\d{2}-\d{2}$/, 'use the date picker (YYYY-MM-DD)').refine((d) => { const t = new Date(`${d}T00:00:00Z`); return !Number.isNaN(t.getTime()) && t.toISOString().slice(0, 10) === d; }, 'is not a valid date'); // rejects 2026-02-30 (Date.parse rolls it over)
 export const version = z.number().int().min(1);
 export const approvalStatus = z.enum(['draft', 'approved']);
 
