@@ -252,7 +252,41 @@
       .then(function () { submit.disabled = false; submit.removeAttribute('aria-busy'); });
   }
 
+  /* ---------------------------------------------------------- category filter (services page)
+     Filter buttons are hidden in HTML and revealed here, so without JS every
+     category stays visible and #category anchors still work. */
+  function categoryFilters() {
+    document.querySelectorAll('[data-sdmc-filter]').forEach(function (group) {
+      var buttons = Array.prototype.slice.call(group.querySelectorAll('[data-filter]'));
+      var sections = Array.prototype.slice.call(document.querySelectorAll('[data-category]'));
+      var status = document.querySelector('[data-sdmc-filter-status]');
+      group.hidden = false;
+      function apply(value, announce) {
+        var shown = 0;
+        buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-filter') === value)); });
+        sections.forEach(function (s) {
+          var show = value === 'all' || s.getAttribute('data-category') === value;
+          s.hidden = !show;
+          if (show) shown += s.querySelectorAll('article').length;
+        });
+        if (status && announce) status.textContent = 'Showing ' + shown + (shown === 1 ? ' service' : ' services') + '.';
+      }
+      buttons.forEach(function (b) {
+        b.addEventListener('click', function () { apply(b.getAttribute('data-filter'), true); });
+      });
+      // Arriving via a nav link such as services.html#tax (fresh load, or the dropdown used
+      // while already on this page) pre-selects that category.
+      function fromHash(announce) {
+        var hash = window.location.hash.replace('#', '');
+        if (hash && buttons.some(function (b) { return b.getAttribute('data-filter') === hash; })) apply(hash, announce);
+      }
+      fromHash(false);
+      window.addEventListener('hashchange', function () { fromHash(true); });
+    });
+  }
+
   function init() {
+    categoryFilters();
     stickyHeader();
     mobileNav();
     desktopDropdowns();

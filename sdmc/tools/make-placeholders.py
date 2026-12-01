@@ -72,6 +72,26 @@ def industry_svg(ind, i):
 </svg>
 '''
 
+
+def service_header_svg(cat, i):
+    w, h = 770, 450
+    L = LAYOUTS[i % len(LAYOUTS)]
+    bx, by, bw, bh = L["block"]
+    sx, sy = w / 371, h / 330
+    dx, dy = L["dots"]
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-labelledby="t">
+  <title id="t">{xml_escape(cat["title"])} (illustrative header)</title>
+  <!-- PLACEHOLDER header for service pages in this category; swap for approved photography via services.json categories[].image -->
+  <rect width="{w}" height="{h}" fill="{DEEP}"/>
+  {hairlines(w, h, 30, 0.5)}
+  <rect x="{bx * sx:.0f}" y="{by * sy:.0f}" width="{bw * sx:.0f}" height="{bh * sy:.0f}" fill="{BLUE}" opacity="0.92"/>
+  {dots(dx * sx, dy * sy, 8, 5, 18)}
+  <circle cx="{w / 2}" cy="{h / 2}" r="96" fill="none" stroke="{GOLD}" stroke-width="2.5" opacity="0.9"/>
+  <circle cx="{w / 2}" cy="{h / 2}" r="70" fill="{WHITE}"/>
+  <rect x="0" y="{h - 8}" width="{w * 0.3:.0f}" height="8" fill="{GOLD}"/>
+</svg>
+'''
+
 def og_image(site, contact):
     W, H = 1200, 630
     im = Image.new("RGB", (W, H), DEEP)
@@ -112,6 +132,9 @@ def main():
     for i, ind in enumerate(json.loads((CFG / "industries.json").read_text(encoding="utf-8"))["industries"]):
         p = OUT / "industries" / f"{ind['id']}.svg"; p.parent.mkdir(parents=True, exist_ok=True)
         p.write_text(industry_svg(ind, i), encoding="utf-8"); print("wrote", p.relative_to(ROOT))
+    for i, cat in enumerate(json.loads((CFG / "services.json").read_text(encoding="utf-8"))["categories"]):
+        p = OUT / "services" / f"{cat['id']}.svg"; p.parent.mkdir(parents=True, exist_ok=True)
+        p.write_text(service_header_svg(cat, i), encoding="utf-8"); print("wrote", p.relative_to(ROOT))
     p = OUT / "brand" / "og-default.png"
     og_image(site, contact).save(p, optimize=True); print("wrote", p.relative_to(ROOT), p.stat().st_size // 1024, "KB")
 

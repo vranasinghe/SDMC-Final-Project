@@ -25,6 +25,18 @@
 - **Template engine fix:** `{{ this }}` in loops over strings returned the scope object.
 - **New build check:** every `bi-*` icon class used must exist in the bundled Bootstrap Icons. `rocket-takeoff` and `buildings` were missing.
 
+### Phase 4 additions
+
+- `src/config/service-details.json` holds the expanded content for each service, keyed by slug. The build merges it into `services.json` and **fails** if any service lacks content, doesn't have exactly 4 scope items, or shares an SEO description with another service.
+- **Service pages:** `pages/_service.html` renders all 11. The build supplies per-page front-matter overrides (title, description, H1, breadcrumb), per-page sidebar data (`isCurrent`), the service FAQs and up to 3 related services.
+- **Breadcrumb banner:** inner pages now use the template's `breadcumb-area`, with the gold `britcam-shape` strip showing the tagline (decorative, `aria-hidden`). The trail is a real `<nav><ol>` with `aria-current`.
+- **Structured data:** JSON-LD is generated from config only.
+  - `ProfessionalService` on the homepage
+  - `BreadcrumbList` on every inner page
+  - `Service` on each service page
+- **JSON-LD safety:** `<` is escaped as `\u003c` so the data can never close the script tag. The build validates that the JSON parses and rejects any rating or review markup.
+- **Services page filter:** buttons are hidden in the HTML and revealed by JS, so without JS every category shows. `#category` links pre-select a category, both on a fresh load and on an in-page hash change.
+
 Local preview: `.claude/launch.json` defines `sdmc-preview` (`node sdmc/build/serve.mjs --port=8080`).
 **Constraints:** static HTML/CSS/jQuery/Bootstrap from the Consen template. No React, Next.js or Tailwind. The build uses only built-in Node.js modules (zero npm dependencies).
 

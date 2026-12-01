@@ -63,7 +63,7 @@ const BANNED = [
 ];
 
 function validateConfig(cfg) {
-  const need = ['site', 'contact', 'brand', 'navigation', 'services', 'consultants', 'faqs', 'industries', 'articles', 'seo', 'forms'];
+  const need = ['site', 'contact', 'brand', 'navigation', 'services', 'service-details', 'consultants', 'faqs', 'industries', 'articles', 'seo', 'forms', 'home'];
   for (const n of need) if (!cfg[n]) errors.push(`config/${n}.json is missing`);
   if (errors.length) return;
   const { categories, services, excluded } = cfg.services;
@@ -77,6 +77,19 @@ function validateConfig(cfg) {
     if (!/^[a-z0-9-]+$/.test(s.slug)) errors.push(`services.json: bad slug ${s.slug}`);
     slugs.add(s.slug);
   }
+  const details = cfg['service-details'].details;
+  for (const s of services) {
+    const d = details[s.slug];
+    if (!d) { errors.push(`service-details.json: no content for ${s.slug}`); continue; }
+    for (const k of ['seoTitle', 'seoDescription', 'intro', 'audience', 'scope', 'benefits', 'faqs']) {
+      if (!d[k] || (Array.isArray(d[k]) && d[k].length === 0)) errors.push(`service-details.json: ${s.slug} is missing "${k}"`);
+    }
+    if (d.scope && d.scope.length !== 4) errors.push(`service-details.json: ${s.slug} needs exactly 4 scope items (2x2 layout)`);
+    if (d.seoDescription && (d.seoDescription.length < 70 || d.seoDescription.length > 170)) warnings.push(`service-details.json: ${s.slug} seoDescription is ${d.seoDescription.length} chars (aim 70–160)`);
+  }
+  for (const slug of Object.keys(details)) if (!services.some((s) => s.slug === slug)) errors.push(`service-details.json: unknown slug ${slug}`);
+  const descs = services.map((s) => details[s.slug] && details[s.slug].seoDescription).filter(Boolean);
+  if (new Set(descs).size !== descs.length) errors.push('service-details.json: duplicate SEO descriptions');
   for (const c of categories) if (!services.some((s) => s.categoryId === c.id)) errors.push(`services.json: category ${c.id} has no services`);
   for (const x of excluded || []) if (services.some((s) => s.title === x.title)) errors.push(`services.json: excluded service "${x.title}" is present`);
   const endpoint = cfg.forms.consultation.endpoint;
@@ -94,8 +107,23 @@ function derive(cfg) {
   const services = cfg.services.services.map((s) => ({ ...s, href: `services/${s.slug}.html` }));
   const categories = [...cfg.services.categories]
     .sort((a, b) => a.order - b.order)
-    .map((c) => ({ ...c, href: `services.html#${c.id}`, services: services.filter((s) => s.categoryId === c.id) }));
-  for (const s of services) s.category = categories.find((c) => c.id === s.categoryId);
+    .map((c) => {
+      const list = services.filter((s) => s.categoryId === c.id);
+      return { ...c, href: `services.html#${c.id}`, services: list, countLabel: `${list.length} ${list.length === 1 ? 'service' : 'services'}` };
+    });
+  for (const s of services) {
+    s.category = categories.find((c) => c.id === s.categoryId);
+    Object.assign(s, cfg['service-details'].details[s.slug] || {});
+    s.faqItems = (s.faqs || []).map((f, i) => ({ id: `${s.slug}-${i + 1}`, question: f.q, answer: f.a }));
+  }
+  for (const s of services) {
+    // related: other services in the same category first, then the next categories' first services; max 3
+    const same = services.filter((o) => o.categoryId === s.categoryId && o.slug !== s.slug);
+    const others = categories.filter((c) => c.id !== s.categoryId).map((c) => c.services[0]);
+    const start = categories.findIndex((c) => c.id === s.categoryId);
+    const rotated = others.slice(start % others.length).concat(others.slice(0, start % others.length));
+    s.related = [...same, ...rotated].slice(0, 3).map((o) => ({ title: o.title, summary: o.summary, href: o.href, icon: o.category.icon, categoryTitle: o.category.title }));
+  }
   return {
     ...cfg,
     year: new Date().getFullYear(),
@@ -168,15 +196,68 @@ function pageContext(data, meta, outRel) {
   };
 }
 
-function renderPage(srcName, src, data, outRel, extra = {}) {
-  const { meta, body } = splitFrontMatter(src, srcName);
+function renderPage(srcName, src, data, outRel, extra = {}, metaOverride = {}) {
+  const parsed = splitFrontMatter(src, srcName);
+  const meta = { ...parsed.meta, ...metaOverride };
+  const body = parsed.body;
   for (const k of Object.keys(meta)) if (!ALLOWED_META.has(k)) throw new TemplateError(`${srcName}: unknown front-matter key "${k}"`);
   const ctx = { ...pageContext(data, meta, outRel), ...extra };
+  ctx.jsonLd = jsonLd(data, ctx, extra.service);
   const content = engine.render(body, ctx, srcName);
   const layoutName = meta.layout || 'base';
   const layoutPath = path.join(SRC, 'layouts', `${layoutName}.html`);
   if (!fs.existsSync(layoutPath)) throw new TemplateError(`${srcName}: layout "${layoutName}" not found`);
   return engine.render(read(layoutPath), { ...ctx, content }, `layout:${layoutName}`);
+}
+
+// ---------------------------------------------------------------- structured data
+// Facts only (from config). No ratings/reviews. `<` escaped so JSON can never close the script tag.
+function jsonLd(data, ctx, service) {
+  const org = {
+    '@type': 'ProfessionalService',
+    '@id': `${data.site.domain}/#organization`,
+    name: data.site.name,
+    alternateName: data.site.shortName,
+    url: `${data.site.domain}/`,
+    description: data.site.positioning,
+    telephone: data.contact.telephone.href.replace('tel:', ''),
+    email: data.contact.email.display,
+    image: `${data.site.domain}/${data.seo.ogImage}`,
+    address: {
+      '@type': 'PostalAddress',
+      streetAddress: data.contact.address.streetAddress,
+      addressLocality: data.contact.address.locality,
+      addressRegion: data.contact.address.region,
+      addressCountry: data.contact.address.country,
+    },
+    areaServed: { '@type': 'Country', name: data.site.country },
+  };
+  const graph = [];
+  if (ctx.page.path === 'index.html') graph.push(org);
+  if (ctx.page.breadcrumb.length) {
+    graph.push({
+      '@type': 'BreadcrumbList',
+      itemListElement: ctx.page.breadcrumb.map((b) => ({
+        '@type': 'ListItem',
+        position: b.position,
+        name: b.label,
+        ...(b.href ? { item: `${data.site.domain}/${b.href === 'index.html' ? '' : b.href}` } : { item: ctx.page.canonical }),
+      })),
+    });
+  }
+  if (service) {
+    graph.push({
+      '@type': 'Service',
+      name: service.title,
+      serviceType: service.category.title,
+      description: service.seoDescription,
+      url: ctx.page.canonical,
+      areaServed: { '@type': 'Country', name: data.site.country },
+      provider: { '@id': `${data.site.domain}/#organization`, '@type': 'ProfessionalService', name: data.site.name },
+    });
+  }
+  if (!graph.length) return null;
+  return JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replace(/</g, '\\u003c');
 }
 
 // ---------------------------------------------------------------- checks
@@ -214,6 +295,10 @@ function checkDist(plannedPages) {
     if (!/<title>[^<]+<\/title>/.test(html)) errors.push(`${rel}: missing <title>`);
     if (!/<meta name="description" content="[^"]+"/.test(html)) errors.push(`${rel}: missing meta description`);
     if (/<form[^>]+action="https?:/i.test(html)) errors.push(`${rel}: a form posts to an external URL`);
+    for (const m of html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) {
+      try { JSON.parse(m[1]); } catch (e) { errors.push(`${rel}: invalid JSON-LD (${e.message})`); }
+      if (/aggregateRating|"review"/i.test(m[1])) errors.push(`${rel}: JSON-LD must not contain ratings/reviews`);
+    }
     const imgsNoAlt = [...html.matchAll(/<img\b(?![^>]*\balt=)[^>]*>/gi)].length;
     if (imgsNoAlt) errors.push(`${rel}: ${imgsNoAlt} <img> without alt attribute`);
 
@@ -301,7 +386,16 @@ function main() {
     for (const service of data.allServices) {
       const rel = `services/${service.slug}.html`;
       try {
-        writeFile(rel, renderPage('pages/_service.html', src, data, rel, { service }));
+        const metaOverride = {
+          title: service.seoTitle,
+          description: service.seoDescription,
+          heading: service.title,
+          breadcrumb: [['Home', 'index.html'], ['Our Services', 'services.html'], [service.category.title, service.category.href], [service.title, null]],
+        };
+        const serviceCategories = data.serviceCategories.map((c) => ({
+          ...c, services: c.services.map((x) => ({ ...x, isCurrent: x.slug === service.slug })),
+        }));
+        writeFile(rel, renderPage('pages/_service.html', src, data, rel, { service, faqList: service.faqItems, serviceCategories }, metaOverride));
         built.push({ rel, sitemap: true });
       } catch (e) {
         errors.push(e instanceof TemplateError ? `${rel}: ${e.message}` : `${rel}: ${e.stack}`);

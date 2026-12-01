@@ -6,15 +6,19 @@
       "short": "Tax & Compliance",
       "summary": "Professional tax advisory and guidance for individual and business requirements.",
       "icon": "bi-receipt",
-      "order": 1
+      "order": 1,
+      "image": "assets/images/services/tax.svg",
+      "imageIsPlaceholder": true
     },
     {
       "id": "accounting",
       "title": "Accounting & Auditing",
-      "short": "Accounting & Finance",
+      "short": "Accounting & Auditing",
       "summary": "Bookkeeping, accounting and auditing services to support financial reporting and accountability.",
       "icon": "bi-calculator",
-      "order": 2
+      "order": 2,
+      "image": "assets/images/services/accounting.svg",
+      "imageIsPlaceholder": true
     },
     {
       "id": "corporate",
@@ -22,7 +26,9 @@
       "short": "Corporate & Payroll",
       "summary": "Company secretarial services, payroll accounting and EPF and ETF filing assistance.",
       "icon": "bi-building",
-      "order": 3
+      "order": 3,
+      "image": "assets/images/services/corporate.svg",
+      "imageIsPlaceholder": true
     },
     {
       "id": "consulting",
@@ -30,7 +36,9 @@
       "short": "Business Consulting",
       "summary": "Business consulting, investment analysis and financial and operational restructuring support.",
       "icon": "bi-graph-up-arrow",
-      "order": 4
+      "order": 4,
+      "image": "assets/images/services/consulting.svg",
+      "imageIsPlaceholder": true
     },
     {
       "id": "erp",
@@ -38,7 +46,9 @@
       "short": "ERP & Projects",
       "summary": "Consulting for ERP systems, project management and project reporting.",
       "icon": "bi-diagram-3",
-      "order": 5
+      "order": 5,
+      "image": "assets/images/services/erp.svg",
+      "imageIsPlaceholder": true
     },
     {
       "id": "training",
@@ -46,7 +56,9 @@
       "short": "Training",
       "summary": "Employee training services supporting professional and operational development.",
       "icon": "bi-mortarboard",
-      "order": 6
+      "order": 6,
+      "image": "assets/images/services/training.svg",
+      "imageIsPlaceholder": true
     }
   ],
   "services": [
@@ -142,6 +154,9 @@
     }
   ],
   "excluded": [
-    { "title": "Creating Business Logo & Trademarks", "reason": "Crossed out on the client's business card." }
+    {
+      "title": "Creating Business Logo & Trademarks",
+      "reason": "Crossed out on the client's business card."
+    }
   ]
 }

@@ -1,6 +1,6 @@
 # SDMC Implementation Plan
 
-**Date:** 2026-11-28 · **Current status:** Phases 0–1 ✅ approved. Phases 0–2 ✅ approved. Phase 3 ✅ complete, awaiting client review. **Phase 4 (service catalogue) does not start until Phase 3 is approved.**
+**Date:** 2026-11-28 · **Current status:** Phases 0–1 ✅ approved. Phases 0–3 ✅ approved. Phase 4 ✅ complete, awaiting client review. **Phase 5 (remaining pages) does not start until Phase 4 is approved.**
 
 ## 1. Milestones
 
@@ -12,7 +12,7 @@ Each milestone ends with a Git commit, a written report (files changed, features
 | 1 | Foundation + global design system ✅ | `sdmc/` scaffold, build system, config files, token CSS, refactored base CSS, shared header/footer, specimen page, tests |
 | 2 | Logo, images, typography ✅ | Placeholder SVG wordmark/icon/favicon, recoloured decorations, initials avatar, font loading, OG image, industry panels, BRAND_GUIDELINES.md |
 | 3 | Homepage transformation ✅ | `index.html`: Landing 2 Sections 01–14, accessible FAQ, safe consultation form |
-| 4 | Service catalogue | `services.html` + 11 `services/<slug>.html` from one template |
+| 4 | Service catalogue ✅ | `services.html` (filterable) + 11 `services/<slug>.html` from one template, breadcrumbs, JSON-LD |
 | 5 | Remaining pages | About, Industries, Consultants, Knowledge Centre (+ article template), Consultation, Contact, Privacy/Terms drafts, 404 |
 | 6 | Forms + interactions | Validation, preview mode, accessible accordion/menu, trimmed `sdmc.js`, reduced motion |
 | 7 | Responsive pass | 320 → 1920 checks and fixes |

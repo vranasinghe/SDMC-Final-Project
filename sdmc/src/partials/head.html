@@ -4,6 +4,7 @@
 	<meta name="description" content="{{ page.description }}">
 	<meta name="robots" content="{{ page.robots }}">
 	<link rel="canonical" href="{{ page.canonical }}">
+	{{#if jsonLd}}<script type="application/ld+json">{{{ jsonLd }}}</script>{{/if}}
 	<meta name="theme-color" content="{{ seo.themeColor }}">
 
 	<!-- Open Graph / Twitter -->

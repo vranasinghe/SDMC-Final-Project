@@ -51,7 +51,27 @@
 | 10 | ERP & Project Consulting | Project Management & Project Reports | /services/project-management.html | 🟡 |
 | 11 | Training & Development | Employee Training | /services/employee-training.html | 🟡 |
 
-The expanded text on each page (overview, audience, scope, benefits, process, FAQs) will be drafted from the brief and marked 🟡 in `services.json` (`"approval": "draft"`).
+**Phase 4 status:** the expanded text for all 11 pages is drafted in `sdmc/src/config/service-details.json` (`"approval": "draft"`). Each page has:
+- an SEO title and meta description
+- a two-paragraph overview
+- 4 "what the service covers" items
+- 4 audience groups and 4 potential benefits
+- 2 FAQs (22 in total)
+
+Rules followed in the drafting: no fees, deadlines, legal requirements, qualifications or guarantees.
+
+**Items needing specific client confirmation:**
+
+| Page | Item | Status |
+|---|---|---|
+| Auditing | Scope note: "provided within the firm's confirmed scope and applicable qualifications". Scope items are generic (review of records, process review, reporting, improvement points) | ⛔ Confirm audit scope and signing qualification |
+| Investment Analysis | Scope note: within approved scope, no guaranteed returns, "not a substitute for advice from a licensed investment adviser where one is required"; the FAQ says plainly "We do not guarantee outcomes or returns" | ⛔ Confirm regulatory position |
+| Company Secretarial | The FAQ names Sachith Sandamanna, Tax Consultant & Company Secretary, as leading the service | 🟡 Confirm |
+| ERP Consulting | The FAQ says the service is consulting and guidance (it does not say SDMC sells software) | 🟡 Confirm whether any software is resold or partnered |
+| Payroll / EPF & ETF | The wording is "assistance with EPF and ETF filing", not "filing on your behalf" | 🟡 Confirm the exact role |
+| All pages | The "How a consultation works" steps reuse the homepage's 3-step process | 🟡 |
+| All pages | Related services: other services in the same category first, then services from other categories (generated automatically) | — |
+| Services page | Filter labels: Tax & Compliance · Accounting & Auditing · Corporate & Payroll · Business Consulting · ERP & Projects · Training | 🟡 |
 
 ## 4. Draft copy needing approval
 

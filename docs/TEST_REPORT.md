@@ -118,3 +118,43 @@ Screenshots: `docs/phase-screenshots/phase-2/`.
 - Firefox, WebKit, real devices and screen readers
 - Lighthouse
 - the future endpoint code path, which can't run until a backend exists
+
+## Phase 4: service catalogue (2026-11-28)
+
+**Environment:** Edge 158 via Playwright (Python), Node 24.
+
+| Test | Result |
+|---|---|
+| Staging build | ✅ 13 pages; 1 expected warning (5 pages planned for Phase 5) |
+| New build checks | ✅ all 11 services have complete content, exactly 4 scope items, and unique SEO descriptions; JSON-LD parses on every page; no rating/review schema |
+| Site checks (`tests/site_checks.py`, new) | ✅ **39/39**. See the breakdown below |
+| Interaction checks | ✅ 106/106 (homepage, unchanged) |
+| Asset checks | ✅ 0 orange in images or CSS; fonts load |
+| Visual capture: 13 pages × 1440 / 768 / 375 | ✅ 39/39 captures; 0 console errors, 0 failed requests, 0 non-allow-listed hosts, 0 non-GET requests, 0 overflow, 0 broken images |
+
+**Site checks (39/39):**
+- **Each of the 11 service pages:**
+  - returns 200, has one H1 equal to the service title, and a breadcrumb trail of Home › Our Services › category › service
+  - the sidebar marks the current service with `aria-current`
+  - shows 3 related services, and its FAQ toggles
+  - its JSON-LD contains `Service` and `BreadcrumbList`
+- **Regulated services:** the scope notes show on Auditing and Investment Analysis.
+- **Unique metadata:** all 11 titles and meta descriptions are unique.
+- **Services page:**
+  - lists 6 categories and 11 services
+  - the filter shows one category, announces the count and sets `aria-pressed`; "All services" restores everything
+  - an in-page hash change and a fresh load of `#erp` both pre-select the category
+  - every nav dropdown anchor exists
+- **Contrast:** 28 elements on a service page and 9 on the services page, all AA.
+- **Crawl:** 13 pages, 65 unique internal URLs, no broken links or assets.
+- **JavaScript:** no errors across the pages.
+
+**Defects found and fixed during Phase 4:**
+1. **Class-name collision:** `.sdmc-service-category` was used both for the service-page label and the catalogue section, so the label picked up 56px of padding.
+2. **Invisible expanded FAQ:** on light backgrounds the expanded FAQ button was white text on white (a rule-order clash).
+3. **Grey-section contrast:** category summaries on grey sections measured 4.43:1 (below AA). Now 5.1:1.
+4. **Hash change ignored:** the filter ignored in-page hash changes (dropdown used while already on the services page). A `hashchange` handler was added.
+5. **JSON-LD escaping:** `\u003c` was lost to shell escaping in a first attempt, which left the `</script>` protection ineffective. Fixed and verified.
+6. **Label mismatch:** the "Accounting & Finance" filter label didn't match the "Accounting & Auditing" category.
+
+**Not tested yet:** Firefox, WebKit, real devices, screen readers, Lighthouse. JSON-LD has not been run through Google's Rich Results Test, because that is an external service.
