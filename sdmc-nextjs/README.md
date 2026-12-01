@@ -1,15 +1,15 @@
 # SDMC — Next.js application
 
-Next.js migration of the static SDMC website in [`../sdmc`](../sdmc). This is a **framework migration only**: the design, content, layouts and behaviour stay exactly as they are. The plan, milestone reports and evidence are in [`../docs/nextjs`](../docs/nextjs).
+Next.js migration of the static SDMC website. This is a **framework migration only**: the design, content, layouts and behaviour stay exactly as they are. Content, images and page templates come from [`../sdmc`](../sdmc), and the page inventories the tests use as baselines are in [`../docs/nextjs/evidence/m0`](../docs/nextjs/evidence/m0).
 
-**Status:** milestone **M9 (full regression)**. Every page is migrated and pixel-identical to the static site (with and without JavaScript), all interactive behaviour of `sdmc.js` runs as React client islands, and the site ships as a **static export** (`npm run build:export` → `out/`, decision D-1) with SEO metadata, legacy redirects, security headers and a hash-based CSP. The consultation form transmits nothing. The static site in `../sdmc` is still the real website and the rollback.
+**Status:** milestone **M9 (full regression)**. Every page is migrated and pixel-identical to the static site (with and without JavaScript), all interactive behaviour of `sdmc.js` runs as React client islands, and the site ships as a **static export** (`npm run build:export` → `out/`, decision D-1) with SEO metadata, legacy redirects, security headers and a hash-based CSP. The consultation form transmits nothing. In this repository, `../sdmc` holds only what the app needs to build and test (content, assets, page templates and the reference build); the full original static site is not included.
 
 ## Requirements
 
 - Node.js 24 (`.nvmrc`; tested with 24.16). The `.ts` scripts in `scripts/` run directly on Node, which needs native TypeScript support.
 - Microsoft Edge, for the Playwright end-to-end tests (project `edge`). Optional: Playwright's Firefox and WebKit (`npx playwright install firefox webkit`) for the `firefox` / `webkit` projects.
 - OpenSSL on `PATH` (Git for Windows ships one): the e2e suite serves the export over HTTPS with a throwaway local test certificate.
-- For the comparison against the original site (`test:visual`, `test:regression`): Python 3 with Playwright, Pillow and NumPy.
+- For the comparison against the original site (`test:visual`, `test:regression` and the `tests/visual/*.py` commands): Python 3 with Playwright, Pillow and NumPy, plus the full original static site (including `sdmc/tests` and `sdmc/tools`), which this repository does not include.
 - The sibling `../sdmc` folder. Content is read from `../sdmc/src/config` (see below).
 
 ## Getting started
@@ -48,6 +48,8 @@ On Windows PowerShell, use `npm.cmd` if the execution policy blocks `npm`.
 | `python -I tests/visual/perf_compare.py <sdmc dir> <out> --target name=url …` | Lighthouse (the original runner) on 6 pages × 2 presets × N rounds; medians |
 | `test:visual` | compares every page of `out/` with the ORIGINAL site (built from committed `sdmc/` in a throwaway git worktree): no-JS structure + pixels and pixels with JavaScript, at `--widths` (default 375,1024,1440) |
 | `test:regression` | runs the original site's own `sdmc/tests` suites on both sites (`-- --suites site,interaction,…`) |
+
+> The `tests/visual/*.py` commands, `test:visual` and `test:regression` compare against the original static site, so they need its full source (`sdmc/tests`, `sdmc/tools`). That source is not in this repository, so these commands do not run here. Every other script works with the files included.
 
 ## Environment
 
