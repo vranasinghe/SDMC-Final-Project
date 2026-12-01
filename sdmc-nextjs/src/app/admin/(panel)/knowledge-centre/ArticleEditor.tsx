@@ -14,7 +14,7 @@ import type { ContentStatus } from '@/generated/prisma/enums';
 import type { ImagePreview } from '@/server/admin/preview';
 import type { ArticleDraft } from '@/server/content/schemas';
 import { MediaImageField } from '../media/MediaImageField';
-import { lifecycleAction } from '../lifecycle-actions';
+import { lifecycleAction, restoreAction, revisionsAction } from '../lifecycle-actions';
 import { saveArticleAction } from './actions';
 import { BodyField } from './BodyField';
 import s from './article.module.css';
@@ -45,7 +45,7 @@ export function ArticleEditor(props: ArticleEditorProps) {
   const editor = useDraftEditor<ArticleDraft>({
     type: 'ARTICLE', noun: 'article', basePath: '/admin/knowledge-centre',
     id: props.id, version: props.version, status: props.status, hasUnpublishedChanges: props.hasUnpublishedChanges, publishedAt: props.publishedAt,
-    initialDraft: props.draft, initialNotice: props.notice, save: saveArticleAction, lifecycle: lifecycleAction,
+    initialDraft: props.draft, initialNotice: props.notice, save: saveArticleAction, lifecycle: lifecycleAction, revisions: revisionsAction, restore: restoreAction,
   });
   const { draft: d, set, errors } = editor;
   const hasText = (v: string | null) => Boolean(v?.trim());

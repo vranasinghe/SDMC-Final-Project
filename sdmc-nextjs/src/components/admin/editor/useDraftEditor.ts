@@ -1,7 +1,7 @@
 'use client';
 
-import { useRouter } from 'next/navigation';
-import { useCallback, useEffect, useMemo, useState, useTransition } from 'react';
+import { useRouter, useSearchParams } from 'next/navigation';
+import { useEffect, useState, useTransition } from 'react';
 import type { ContentStatus } from '@/generated/prisma/enums';
 import type { SaveResult } from '@/server/content/common';
 import type { OpResult } from '@/server/publishing/engine';
@@ -35,7 +35,11 @@ export interface EditorConfig<D> {
   initialNotice?: Notice | null;
   save: (id: string | null, version: number | null, draft: D) => Promise<SaveResult>;
   lifecycle: (type: PublishType, op: LifecycleOp, id: string, version: number) => Promise<OpResult>;
+  revisions: (type: PublishType, id: string) => Promise<RevisionItem[]>;
+  restore: (type: PublishType, id: string, revisionId: string, version: number) => Promise<OpResult>;
 }
+
+export interface RevisionItem { id: string; number: number; note: string; createdAt: string; by: string; current: boolean }
 
 const OP_DONE: Record<LifecycleOp, (noun: string, r: Extract<OpResult, { ok: true }>) => Notice> = {
   publish: (noun, r) => ({ tone: 'success', title: 'Published', text: `The website now shows this ${noun} (revision ${r.revisionNumber}).` }),
@@ -46,6 +50,7 @@ const OP_DONE: Record<LifecycleOp, (noun: string, r: Extract<OpResult, { ok: tru
 
 export function useDraftEditor<D>(config: EditorConfig<D>) {
   const router = useRouter();
+  const restored = useSearchParams().get('restored');
   const [draft, setDraft] = useState<D>(config.initialDraft);
   const [saved, setSaved] = useState(() => JSON.stringify(config.initialDraft));
   const [id, setId] = useState(config.id);
@@ -54,10 +59,12 @@ export function useDraftEditor<D>(config: EditorConfig<D>) {
   const [unpublished, setUnpublished] = useState(config.hasUnpublishedChanges);
   const [publishedAt, setPublishedAt] = useState(config.publishedAt);
   const [errors, setErrors] = useState<Record<string, string>>({});
-  const [notice, setNotice] = useState<Notice | null>(config.initialNotice ?? null);
+  const [notice, setNotice] = useState<Notice | null>(config.initialNotice
+    ?? (restored && /^\d+$/.test(restored) ? { tone: 'success', title: 'Earlier version restored', text: `It is on the website again as revision ${restored}, and the form shows its content.` } : null));
   const [pending, startTransition] = useTransition();
 
-  const dirty = useMemo(() => JSON.stringify(draft) !== saved, [draft, saved]);
+  // The React Compiler memoizes this hook; no manual useCallback/useMemo.
+  const dirty = JSON.stringify(draft) !== saved;
 
   // Leaving with unsaved edits asks first (browser dialog).
   useEffect(() => {
@@ -67,19 +74,19 @@ export function useDraftEditor<D>(config: EditorConfig<D>) {
     return () => window.removeEventListener('beforeunload', onLeave);
   }, [dirty]);
 
-  const set = useCallback(<K extends keyof D>(key: K, value: D[K]) => {
+  const set = <K extends keyof D>(key: K, value: D[K]) => {
     setDraft((d) => ({ ...d, [key]: value }));
-  }, []);
+  };
 
-  const fail = useCallback((r: { message: string; errors?: Record<string, string>; conflict?: boolean }, title: string) => {
+  const fail = (r: { message: string; errors?: Record<string, string>; conflict?: boolean }, title: string) => {
     const mapped = Object.fromEntries(Object.entries(r.errors ?? {}).map(([k, v]) => [draftKey(k), v]));
     setErrors(mapped);
     setNotice({ tone: 'error', title, text: r.message, conflict: r.conflict, errors: Object.entries(mapped).map(([key, message]) => ({ key, message })) });
     requestAnimationFrame(() => document.getElementById('editor-notice')?.focus());
-  }, []);
+  };
 
   /** Saves the form. Returns the new version, or null when it failed. */
-  const persist = useCallback(async (): Promise<{ id: string; version: number } | null> => {
+  const persist = async (): Promise<{ id: string; version: number } | null> => {
     const result = await config.save(id, id ? version : null, draft);
     if (!result.ok) { fail(result, 'The draft was not saved'); return null; }
     setErrors({});
@@ -91,16 +98,16 @@ export function useDraftEditor<D>(config: EditorConfig<D>) {
       router.replace(`${config.basePath}/${result.id}?created=1`);
     }
     return { id: result.id, version: result.version };
-  }, [config, draft, fail, id, router, version]);
+  };
 
-  const saveDraft = useCallback(() => {
+  const saveDraft = () => {
     startTransition(async () => {
       const r = await persist();
       if (r && id) setNotice({ tone: 'success', title: 'Draft saved', text: status === 'PUBLISHED' ? 'The website still shows the published version until you publish again.' : 'Drafts are not visible on the website.' });
     });
-  }, [id, persist, status]);
+  };
 
-  const run = useCallback((op: LifecycleOp) => {
+  const run = (op: LifecycleOp) => {
     startTransition(async () => {
       let target = id ? { id, version } : null;
       if (op === 'publish' && (dirty || !target)) target = await persist();
@@ -115,9 +122,23 @@ export function useDraftEditor<D>(config: EditorConfig<D>) {
       setNotice(OP_DONE[op](config.noun, r));
       router.refresh();
     });
-  }, [config, dirty, fail, id, persist, router, version]);
+  };
 
-  return { draft, set, setDraft, errors, notice, setNotice, pending, dirty, id, version, status, unpublished, publishedAt, saveDraft, run };
+  /** Restores a revision, then reloads the page so the form shows the restored content. */
+  const restoreRevision = (revisionId: string) => {
+    startTransition(async () => {
+      if (!id) return;
+      const r = await config.restore(config.type, id, revisionId, version);
+      if (!r.ok) { fail(r, 'Not restored'); return; }
+      // A full reload is intentional: every field re-initialises from the restored content.
+      // eslint-disable-next-line @next/next/no-location-assign-relative-destination
+      window.location.assign(`${config.basePath}/${id}?restored=${r.revisionNumber}`);
+    });
+  };
+
+  const loadRevisions = () => (id ? config.revisions(config.type, id) : Promise.resolve([]));
+
+  return { type: config.type, basePath: config.basePath, restoreRevision, loadRevisions, draft, set, setDraft, errors, notice, setNotice, pending, dirty, id, version, status, unpublished, publishedAt, saveDraft, run };
 }
 
 export type DraftEditor<D> = ReturnType<typeof useDraftEditor<D>>;

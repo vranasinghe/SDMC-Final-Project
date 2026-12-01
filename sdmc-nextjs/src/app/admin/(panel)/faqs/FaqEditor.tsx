@@ -7,7 +7,7 @@ import type { Notice } from '@/components/admin/editor/useDraftEditor';
 import { Grid, Section, SelectField, TextField } from '@/components/admin/forms/fields';
 import type { ContentStatus } from '@/generated/prisma/enums';
 import type { FaqDraft } from '@/server/content/schemas';
-import { lifecycleAction } from '../lifecycle-actions';
+import { lifecycleAction, restoreAction, revisionsAction } from '../lifecycle-actions';
 import { saveFaqAction } from './actions';
 
 const GENERAL = 'general';
@@ -28,7 +28,7 @@ export function FaqEditor(props: FaqEditorProps) {
   const editor = useDraftEditor<FaqDraft>({
     type: 'FAQ', noun: 'FAQ', basePath: '/admin/faqs',
     id: props.id, version: props.version, status: props.status, hasUnpublishedChanges: props.hasUnpublishedChanges, publishedAt: props.publishedAt,
-    initialDraft: props.draft, initialNotice: props.notice, save: saveFaqAction, lifecycle: lifecycleAction,
+    initialDraft: props.draft, initialNotice: props.notice, save: saveFaqAction, lifecycle: lifecycleAction, revisions: revisionsAction, restore: restoreAction,
   });
   const { draft: d, set, errors } = editor;
   const placement = d.serviceId ?? GENERAL;

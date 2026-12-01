@@ -234,4 +234,47 @@ test.describe('content management', () => {
     await expect(page).toHaveURL(/\/admin\/media\?deleted=1$/);
     expect((await page.request.get(src)).status()).toBe(404);
   });
+  test('a draft is previewed privately and the revision history lists the live version', async ({ page, browser }) => {
+    const csp = watchCsp(page);
+    await signInTo(page, '/admin/services');
+    await page.getByRole('table').getByRole('link').first().click();
+    const panel = page.getByRole('complementary', { name: 'Publication' });
+    const previewLink = page.getByRole('link', { name: /Preview draft/ });
+    await expect(previewLink).toHaveAttribute('target', '_blank');
+    const href = (await previewLink.getAttribute('href'))!;
+    expect(href).toMatch(/^\/preview\/service\/[a-z0-9]+$/);
+
+    await panel.getByText('Revision history').click();
+    await expect(panel.getByText('On the website')).toBeVisible();
+
+    const res = await page.goto(href);
+    expect(res?.headers()['x-robots-tag']).toContain('noindex');
+    expect(res?.headers()['cache-control']).toContain('no-store');
+    await expect(page.getByRole('status').filter({ hasText: 'Visitors do not see this page' })).toBeVisible();
+
+    // Signed out, the preview is not reachable.
+    const anon = await browser.newContext({ baseURL: new URL(page.url()).origin, ignoreHTTPSErrors: true });
+    const other = await anon.newPage();
+    await other.goto(href);
+    await expect(other).toHaveURL(/\/admin\/login/);
+    await anon.close();
+    expect(csp).toEqual([]);
+  });
+
+  test('the Activity Log filters entries', async ({ page }) => {
+    await signInTo(page, '/admin/activity');
+    await expect(page.getByRole('heading', { level: 1, name: 'Activity Log' })).toBeVisible();
+    await expect(page.getByRole('list', { name: 'Activity entries' }).getByText('Signed in').first()).toBeVisible();
+    await page.getByLabel('What happened').selectOption('LOGIN');
+    await page.getByRole('button', { name: 'Filter' }).click();
+    await expect(page).toHaveURL(/action=LOGIN/);
+    await expect(page.getByText(/match the filters/)).toBeVisible();
+    await page.getByLabel('What happened').selectOption('PASSWORD_CHANGE');
+    await page.getByLabel('From').fill('2000-01-01');
+    await page.getByLabel('To').fill('2000-01-02');
+    await page.getByRole('button', { name: 'Filter' }).click();
+    await expect(page.getByText('Nothing matches these filters')).toBeVisible();
+    await page.getByRole('link', { name: 'Clear filters' }).click();
+    await expect(page).toHaveURL(/\/admin\/activity$/);
+  });
 });

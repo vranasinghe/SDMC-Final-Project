@@ -1,6 +1,6 @@
 'use client';
 
-import { Archive, ArchiveArrowUp, CircleCheck, CircleExclamationPoint, ExternalLink, EyeOff, Info, LoaderCircle, RotateCw, Save, Send, X } from 'lucide-react';
+import { Archive, ArchiveArrowUp, CircleCheck, CircleExclamationPoint, Eye, ExternalLink, EyeOff, Info, LoaderCircle, RotateCw, Save, Send, X } from 'lucide-react';
 import Link from 'next/link';
 import { useState } from 'react';
 import type { ReactNode } from 'react';
@@ -12,6 +12,7 @@ import { PageHeader } from '../ui/PageHeader';
 import { StatusBadge, describeStatus } from '../ui/StatusBadge';
 import page from '../ui/page.module.css';
 import s from './editor.module.css';
+import { History } from './History';
 import { errorLabel } from './keys';
 import type { DraftEditor, Notice } from './useDraftEditor';
 
@@ -40,11 +41,22 @@ export function EditorShell<D>({ editor, noun, title, back, publicHref, aside, l
 
   return (
     <div className={page.page}>
-      <PageHeader title={title} back={back} actions={live && publicHref ? (
-        <a href={publicHref} className={cx(btn.button, btn.secondary)} target="_blank" rel="noopener">
-          <ExternalLink aria-hidden="true" strokeWidth={1.75} />
-          View on website
-        </a>
+      <PageHeader title={title} back={back} actions={id || (live && publicHref) ? (
+        <>
+          {id && !archived && (
+            <a href={`/preview/${editor.type.toLowerCase()}/${id}`} className={cx(btn.button, btn.secondary)} target="_blank" rel="noopener"
+              title={dirty ? 'The preview shows the last saved draft. Save to include your latest changes.' : undefined}>
+              <Eye aria-hidden="true" strokeWidth={1.75} />
+              Preview draft<span className="a-sr-only"> (opens in a new tab{dirty ? '; shows the last saved draft' : ''})</span>
+            </a>
+          )}
+          {live && publicHref && (
+            <a href={publicHref} className={cx(btn.button, btn.secondary)} target="_blank" rel="noopener">
+              <ExternalLink aria-hidden="true" strokeWidth={1.75} />
+              View on website
+            </a>
+          )}
+        </>
       ) : undefined} />
 
       {editor.notice && <NoticeBox notice={editor.notice} labels={labels} onClose={() => editor.setNotice(null)} />}
@@ -109,6 +121,7 @@ export function EditorShell<D>({ editor, noun, title, back, publicHref, aside, l
               </div>
             )}
           </div>
+          {id && <History noun={noun} load={editor.loadRevisions} onRestore={editor.restoreRevision} disabled={pending || archived} dirty={dirty} unpublished={unpublished} />}
           {aside}
         </aside>
       </form>

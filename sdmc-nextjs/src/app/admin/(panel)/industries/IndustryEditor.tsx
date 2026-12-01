@@ -9,7 +9,7 @@ import type { ContentStatus } from '@/generated/prisma/enums';
 import type { ImagePreview } from '@/server/admin/preview';
 import type { IndustryDraft } from '@/server/content/schemas';
 import { MediaImageField } from '../media/MediaImageField';
-import { lifecycleAction } from '../lifecycle-actions';
+import { lifecycleAction, restoreAction, revisionsAction } from '../lifecycle-actions';
 import { saveIndustryAction } from './actions';
 
 const LABELS = {
@@ -34,7 +34,7 @@ export function IndustryEditor(props: IndustryEditorProps) {
   const editor = useDraftEditor<IndustryDraft>({
     type: 'INDUSTRY', noun: 'industry', basePath: '/admin/industries',
     id: props.id, version: props.version, status: props.status, hasUnpublishedChanges: props.hasUnpublishedChanges, publishedAt: props.publishedAt,
-    initialDraft: props.draft, initialNotice: props.notice, save: saveIndustryAction, lifecycle: lifecycleAction,
+    initialDraft: props.draft, initialNotice: props.notice, save: saveIndustryAction, lifecycle: lifecycleAction, revisions: revisionsAction, restore: restoreAction,
   });
   const { draft: d, set, errors } = editor;
   const image = d.imageMediaId ? props.image : props.image?.placeholder ? props.image : null;

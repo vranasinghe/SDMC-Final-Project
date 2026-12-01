@@ -23,7 +23,10 @@ import { mediaPath } from '../storage/media-url.ts';
 
 type Published<T> = { id: string; snapshot: T; displayOrder: number };
 
-export async function loadPublishedContent(database: Db, env: Env = getEnv()): Promise<Content> {
+/** Admin preview: one item's draft snapshot shown in place of (or in addition to) its published one. */
+export interface PreviewOverride { type: 'SERVICE' | 'INDUSTRY' | 'CONSULTANT' | 'ARTICLE' | 'FAQ'; id: string; snapshot: unknown; displayOrder: number }
+
+export async function loadPublishedContent(database: Db, env: Env = getEnv(), preview?: PreviewOverride): Promise<Content> {
   const { config: base } = loadConfig();
   const published = { status: ContentStatus.PUBLISHED, publishedRevisionId: { not: null } } as const;
   const rev = { publishedRevision: { select: { snapshot: true } } } as const;
@@ -46,11 +49,19 @@ export async function loadPublishedContent(database: Db, env: Env = getEnv()): P
       return [];
     });
 
-  const services = parse(serviceRows, serviceSnapshotSchema, 'service');
-  const industries = parse(industryRows, industrySnapshotSchema, 'industry');
-  const consultants = parse(consultantRows, consultantSnapshotSchema, 'consultant');
-  const faqs = parse(faqRows, faqSnapshotSchema, 'faq');
-  const articles = parse(articleRows, articleSnapshotSchema, 'article');
+  type Row = { id: string; displayOrder?: number; publishedRevision: { snapshot: unknown } | null };
+  const inject = <R extends Row>(rows: R[], type: PreviewOverride['type']): R[] => {
+    if (!preview || preview.type !== type) return rows;
+    const row = { id: preview.id, displayOrder: preview.displayOrder, publishedRevision: { snapshot: preview.snapshot } } as R;
+    const others = rows.filter((r) => r.id !== preview.id);
+    return [...others, row].sort((a, b) => (a.displayOrder ?? 0) - (b.displayOrder ?? 0));
+  };
+
+  const services = parse(inject(serviceRows, 'SERVICE'), serviceSnapshotSchema, 'service');
+  const industries = parse(inject(industryRows, 'INDUSTRY'), industrySnapshotSchema, 'industry');
+  const consultants = parse(inject(consultantRows, 'CONSULTANT'), consultantSnapshotSchema, 'consultant');
+  const faqs = parse(inject(faqRows, 'FAQ'), faqSnapshotSchema, 'faq');
+  const articles = parse(inject(articleRows, 'ARTICLE'), articleSnapshotSchema, 'article');
 
   // Images referenced by published snapshots (one query).
   const mediaIds = new Set<string>();

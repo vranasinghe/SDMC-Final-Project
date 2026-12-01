@@ -29,10 +29,17 @@ function inlineHashes() {
 
 const ADMIN = /^\/admin(?:\/|$)/;
 const PUBLIC_ADMIN = /^\/admin\/login(?:\/|$)/;
+// Draft previews: public styling (site area) but admin-only, never indexed and never cached.
+const PREVIEW = /^\/preview(?:\/|$)/;
 
 export function proxy(request: NextRequest) {
   const { pathname } = request.nextUrl;
   const isAdmin = ADMIN.test(pathname) || pathname.startsWith('/api/admin');
+
+  const isPreview = PREVIEW.test(pathname);
+  if (isPreview && !getSessionCookie(request, { cookiePrefix: SESSION_COOKIE_PREFIX })) {
+    return NextResponse.redirect(new URL('/admin/login', request.url));
+  }
 
   if (isAdmin && !PUBLIC_ADMIN.test(pathname) && !pathname.startsWith('/api/') && !getSessionCookie(request, { cookiePrefix: SESSION_COOKIE_PREFIX })) {
     const login = new URL('/admin/login', request.url);
@@ -50,7 +57,7 @@ export function proxy(request: NextRequest) {
   requestHeaders.set('Content-Security-Policy', csp);
   const response = NextResponse.next({ request: { headers: requestHeaders } });
   response.headers.set('Content-Security-Policy', csp);
-  if (isAdmin) {
+  if (isAdmin || isPreview) {
     response.headers.set('X-Robots-Tag', 'noindex, nofollow, noarchive');
     response.headers.set('Cache-Control', 'no-store');
   }

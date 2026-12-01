@@ -14,7 +14,7 @@ import type { ContentStatus } from '@/generated/prisma/enums';
 import type { ServiceDraft } from '@/server/content/schemas';
 import type { ImagePreview } from '@/server/admin/preview';
 import { MediaImageField } from '../media/MediaImageField';
-import { lifecycleAction } from '../lifecycle-actions';
+import { lifecycleAction, restoreAction, revisionsAction } from '../lifecycle-actions';
 import { saveServiceAction } from './actions';
 
 type Scope = ServiceDraft['scope'];
@@ -44,7 +44,7 @@ export function ServiceEditor(props: ServiceEditorProps) {
   const editor = useDraftEditor<ServiceDraft>({
     type: 'SERVICE', noun: 'service', basePath: '/admin/services',
     id: props.id, version: props.version, status: props.status, hasUnpublishedChanges: props.hasUnpublishedChanges, publishedAt: props.publishedAt,
-    initialDraft: props.draft, initialNotice: props.notice, save: saveServiceAction, lifecycle: lifecycleAction,
+    initialDraft: props.draft, initialNotice: props.notice, save: saveServiceAction, lifecycle: lifecycleAction, revisions: revisionsAction, restore: restoreAction,
   });
   const { draft: d, set, errors } = editor;
   const image = d.imageMediaId ? props.image : props.image?.placeholder ? props.image : null;
