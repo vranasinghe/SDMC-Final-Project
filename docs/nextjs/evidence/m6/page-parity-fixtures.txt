@@ -1,0 +1,22 @@
+ok   structure index.html → /
+ok   structure knowledge-centre.html → /knowledge-centre
+ok   structure articles/fixture-organising-business-records.html → /articles/fixture-organising-business-records
+ok   structure articles/fixture-payroll-records.html → /articles/fixture-payroll-records
+ok   structure articles/fixture-preparing-for-a-consultation.html → /articles/fixture-preparing-for-a-consultation
+FAIL visual index_375: 0.0000% (4 px) 22257→22257px
+ok   visual knowledge-centre_375: 0.0000% (0 px) 3563→3563px
+ok   visual articles_fixture-organising-business-records_375: 0.0000% (0 px) 3950→3950px
+ok   visual articles_fixture-payroll-records_375: 0.0000% (0 px) 3728→3728px
+ok   visual articles_fixture-preparing-for-a-consultation_375: 0.0000% (0 px) 3906→3906px
+ok   visual index_768: 0.0000% (0 px) 17118→17118px
+ok   visual knowledge-centre_768: 0.0000% (0 px) 2630→2630px
+ok   visual articles_fixture-organising-business-records_768: 0.0000% (0 px) 3092→3092px
+ok   visual articles_fixture-payroll-records_768: 0.0000% (0 px) 2825→2825px
+ok   visual articles_fixture-preparing-for-a-consultation_768: 0.0000% (0 px) 2988→2988px
+ok   visual index_1440: 0.0000% (0 px) 12705→12705px
+ok   visual knowledge-centre_1440: 0.0000% (0 px) 2064→2064px
+ok   visual articles_fixture-organising-business-records_1440: 0.0000% (0 px) 2186→2186px
+ok   visual articles_fixture-payroll-records_1440: 0.0000% (0 px) 2212→2212px
+ok   visual articles_fixture-preparing-for-a-consultation_1440: 0.0000% (0 px) 2186→2186px
+
+structure: 5/5 identical; visual: 14/15 pixel-identical

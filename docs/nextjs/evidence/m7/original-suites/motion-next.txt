@@ -1,0 +1,7 @@
+PASS  Default motion: no infinite loops, nothing active > 5 s (21 pages, 20 animations inspected)  
+PASS  Reduced motion: no animation > 50 ms, no hidden scroll-reveal content (21 pages, 0 animations inspected)  
+PASS  Reveal: nothing on screen at load is hidden; below-fold blocks pending; never visibility:hidden  
+PASS  Reveal: keyboard focus inside a pending block reveals it instantly  
+PASS  Reveal: scrolling the page reveals every block  
+
+5/5 checks passed

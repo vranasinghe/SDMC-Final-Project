@@ -1,0 +1,79 @@
+import { render } from '@testing-library/react';
+import { renderServer } from './server';
+import { describe, expect, it } from 'vitest';
+import { getContent } from '@/config';
+import { HomePage } from '@/modules/home';
+
+const { container } = { container: document.createElement('div') };
+function renderHome() {
+  return render(<HomePage />).container;
+}
+
+describe('HomePage (M4)', () => {
+  it('renders the 13 logical sections in the original order (FAQ and form share one container)', () => {
+    const root = renderHome();
+    const sections = [...root.children].map((el) => el.getAttribute('aria-labelledby') ?? el.getAttribute('aria-label'));
+    expect(sections).toEqual([
+      'hero-title', // 01
+      'Core expertise', // 02
+      'about-title', // 03
+      'services-title', // 04
+      'why-title', // 05
+      'principles-title', // 06
+      'industries-title', // 07
+      'process-title', // 08
+      'team-title', // 09
+      'Frequently asked questions and consultation request', // 10 + 11
+      'knowledge-title', // 12
+      'cta-title', // 13
+    ]);
+    const shared = root.querySelector('section.faq-area')!;
+    expect(shared.querySelector('#faq-title')).not.toBeNull();
+    expect(shared.querySelector('#form-title')).not.toBeNull();
+    expect(container).toBeDefined();
+  });
+
+  it('has exactly one H1 (the hero) and no fabricated testimonials or ratings', () => {
+    const root = renderHome();
+    expect(root.querySelectorAll('h1')).toHaveLength(1);
+    expect(root.querySelector('h1')?.textContent).toBe('Expert Guidance.Stronger Businesses.');
+    expect(root.textContent).not.toMatch(/★|rating|testimonial from/i);
+  });
+
+  it('hero image is eager with fetchpriority=high and a mobile <source>; other photographs are lazy', () => {
+    const root = renderHome();
+    const hero = root.querySelector('.sdmc-hero-photo img')!;
+    expect(hero.getAttribute('fetchpriority')).toBe('high');
+    expect(hero.hasAttribute('loading')).toBe(false);
+    expect(root.querySelector('.sdmc-hero-photo source')?.getAttribute('media')).toBe('(max-width: 991.98px)');
+    const others = [...root.querySelectorAll('picture.sdmc-photo img')];
+    expect(others.length).toBeGreaterThan(0);
+    expect(others.every((img) => img.getAttribute('loading') === 'lazy')).toBe(true);
+  });
+
+  it('shows all 6 categories, 6 industries and every FAQ answer', () => {
+    const root = renderHome();
+    expect(root.querySelectorAll('.sdmc-service-card')).toHaveLength(6);
+    expect(root.querySelectorAll('.sdmc-industry-card')).toHaveLength(6);
+    expect(root.querySelectorAll('.sdmc-acc-panel')).toHaveLength(getContent().faqs.length);
+  });
+
+  it('consultation form cannot submit anything: no action, disabled submit (no-JS HTML), empty endpoint', () => {
+    const root = renderServer(<HomePage />);
+    const form = root.querySelector('form#consultation-form')!;
+    expect(form.hasAttribute('action')).toBe(false);
+    expect(form.getAttribute('data-endpoint')).toBe('');
+    expect(form.hasAttribute('novalidate')).toBe(true);
+    expect(root.querySelector('button[type="submit"]')?.hasAttribute('disabled')).toBe(true);
+    expect(root.querySelectorAll('#cf-service option')).toHaveLength(1 + 11 + 1);
+    expect(root.querySelectorAll('#cf-service optgroup')).toHaveLength(6);
+    expect(root.querySelector('option[selected]')).toBeNull();
+  });
+
+  it('Knowledge Centre shows the empty state with the planned topics (no demo articles)', () => {
+    const root = renderHome();
+    expect(root.querySelector('.single-blog-box')).toBeNull();
+    expect(root.querySelector('.sdmc-knowledge-empty h3')?.textContent).toBe(getContent().config.articles.emptyState.title);
+    expect([...root.querySelectorAll('.sdmc-chips li')].map((li) => li.textContent)).toEqual(getContent().config.articles.categories);
+  });
+});

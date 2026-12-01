@@ -1,0 +1,74 @@
+{
+ "interaction/original": {
+  "exit": 0,
+  "passed_lines": 106,
+  "failed_lines": 0,
+  "last_line": "106/106 checks passed",
+  "summary": [
+   [
+    "106",
+    "106"
+   ]
+  ]
+ },
+ "interaction/next": {
+  "exit": 0,
+  "passed_lines": 106,
+  "failed_lines": 0,
+  "last_line": "106/106 checks passed",
+  "summary": [
+   [
+    "106",
+    "106"
+   ]
+  ]
+ },
+ "focus/original": {
+  "exit": 0,
+  "passed_lines": 51,
+  "failed_lines": 0,
+  "last_line": "51/51 checks passed",
+  "summary": [
+   [
+    "51",
+    "51"
+   ]
+  ]
+ },
+ "focus/next": {
+  "exit": 0,
+  "passed_lines": 51,
+  "failed_lines": 0,
+  "last_line": "51/51 checks passed",
+  "summary": [
+   [
+    "51",
+    "51"
+   ]
+  ]
+ },
+ "motion/original": {
+  "exit": 0,
+  "passed_lines": 5,
+  "failed_lines": 0,
+  "last_line": "5/5 checks passed",
+  "summary": [
+   [
+    "5",
+    "5"
+   ]
+  ]
+ },
+ "motion/next": {
+  "exit": 0,
+  "passed_lines": 5,
+  "failed_lines": 0,
+  "last_line": "5/5 checks passed",
+  "summary": [
+   [
+    "5",
+    "5"
+   ]
+  ]
+ }
+}

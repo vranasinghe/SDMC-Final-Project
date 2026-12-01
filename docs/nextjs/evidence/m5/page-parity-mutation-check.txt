@@ -1,0 +1,5 @@
+FAIL structure services/auditing.html → /services/auditing
+       body: body[3] > main#main[1] > section.service-detials-area[0] > div.container[0] > div.row[1] > aside.col-lg-4[0] > nav.widget-categories-box[1] > div.widget-categories-menu[3] > ul[0]<li> attributes differ: class: 'active' ≠ None
+FAIL visual services_auditing_1440: 0.4141% (28342 px) 4753→4753px
+
+structure: 0/1 identical; visual: 0/1 pixel-identical

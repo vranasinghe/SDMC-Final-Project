@@ -1,0 +1,12 @@
+ok   structure index.html → /
+ok   visual index_320: 0.0000% (0 px) 22572→22572px
+ok   visual index_375: 0.0000% (0 px) 22162→22162px
+ok   visual index_390: 0.0000% (0 px) 22030→22030px
+ok   visual index_576: 0.0000% (0 px) 23020→23020px
+ok   visual index_768: 0.0000% (0 px) 17020→17020px
+ok   visual index_992: 0.0000% (0 px) 12763→12763px
+ok   visual index_1024: 0.0000% (0 px) 12765→12765px
+ok   visual index_1440: 0.0000% (0 px) 12866→12866px
+ok   visual index_1920: 0.0000% (0 px) 12866→12866px
+
+structure: 1/1 identical; visual: 9/9 pixel-identical

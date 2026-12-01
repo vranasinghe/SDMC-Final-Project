@@ -1,0 +1,212 @@
+ok   structure 404.html → /this-page-does-not-exist-m6
+ok   structure about.html → /about
+ok   structure consultation.html → /consultation
+ok   structure contact.html → /contact
+ok   structure index.html → /
+ok   structure industries.html → /industries
+ok   structure knowledge-centre.html → /knowledge-centre
+ok   structure privacy-policy.html → /privacy-policy
+ok   structure services.html → /services
+ok   structure services/auditing.html → /services/auditing
+ok   structure services/bookkeeping-accounting.html → /services/bookkeeping-accounting
+ok   structure services/business-consulting.html → /services/business-consulting
+ok   structure services/company-secretarial.html → /services/company-secretarial
+ok   structure services/employee-training.html → /services/employee-training
+ok   structure services/erp-consulting.html → /services/erp-consulting
+ok   structure services/financial-restructuring.html → /services/financial-restructuring
+ok   structure services/investment-analysis.html → /services/investment-analysis
+ok   structure services/payroll-epf-etf.html → /services/payroll-epf-etf
+ok   structure services/project-management.html → /services/project-management
+ok   structure services/tax-advisory.html → /services/tax-advisory
+ok   structure terms.html → /terms
+ok   visual 404_320: 0.0000% (0 px) 2091→2091px
+ok   visual about_320: 0.0000% (0 px) 7868→7868px
+ok   visual consultation_320: 0.0000% (0 px) 7706→7706px
+ok   visual contact_320: 0.0000% (0 px) 6121→6121px
+ok   visual index_320: 0.0000% (0 px) 22572→22572px
+ok   visual industries_320: 0.0000% (0 px) 7412→7412px
+ok   visual knowledge-centre_320: 0.0000% (0 px) 3414→3414px
+ok   visual privacy-policy_320: 0.0000% (0 px) 3946→3946px
+ok   visual services_320: 0.0000% (0 px) 9938→9938px
+ok   visual services_auditing_320: 0.0000% (0 px) 9725→9725px
+ok   visual services_bookkeeping-accounting_320: 0.0000% (0 px) 9504→9504px
+ok   visual services_business-consulting_320: 0.0000% (0 px) 9523→9523px
+ok   visual services_company-secretarial_320: 0.0000% (0 px) 9657→9657px
+ok   visual services_employee-training_320: 0.0000% (0 px) 9238→9238px
+ok   visual services_erp-consulting_320: 0.0000% (0 px) 9459→9459px
+ok   visual services_financial-restructuring_320: 0.0000% (0 px) 9555→9555px
+ok   visual services_investment-analysis_320: 0.0000% (0 px) 9845→9845px
+ok   visual services_payroll-epf-etf_320: 0.0000% (0 px) 9422→9422px
+ok   visual services_project-management_320: 0.0000% (0 px) 9487→9487px
+ok   visual services_tax-advisory_320: 0.0000% (0 px) 9713→9713px
+ok   visual terms_320: 0.0000% (0 px) 3472→3472px
+ok   visual 404_375: 0.0000% (0 px) 2047→2047px
+ok   visual about_375: 0.0000% (0 px) 7374→7374px
+ok   visual consultation_375: 0.0000% (0 px) 7221→7221px
+ok   visual contact_375: 0.0000% (0 px) 5932→5932px
+ok   visual index_375: 0.0000% (0 px) 22162→22162px
+ok   visual industries_375: 0.0000% (0 px) 7307→7307px
+ok   visual knowledge-centre_375: 0.0000% (0 px) 3224→3224px
+ok   visual privacy-policy_375: 0.0000% (0 px) 3659→3659px
+ok   visual services_375: 0.0000% (0 px) 9663→9663px
+ok   visual services_auditing_375: 0.0000% (0 px) 9066→9066px
+ok   visual services_bookkeeping-accounting_375: 0.0000% (0 px) 8896→8896px
+ok   visual services_business-consulting_375: 0.0000% (0 px) 8803→8803px
+ok   visual services_company-secretarial_375: 0.0000% (0 px) 8819→8819px
+ok   visual services_employee-training_375: 0.0000% (0 px) 8728→8728px
+ok   visual services_erp-consulting_375: 0.0000% (0 px) 8903→8903px
+ok   visual services_financial-restructuring_375: 0.0000% (0 px) 8870→8870px
+ok   visual services_investment-analysis_375: 0.0000% (0 px) 9122→9122px
+ok   visual services_payroll-epf-etf_375: 0.0000% (0 px) 8815→8815px
+ok   visual services_project-management_375: 0.0000% (0 px) 8840→8840px
+ok   visual services_tax-advisory_375: 0.0000% (0 px) 9011→9011px
+ok   visual terms_375: 0.0000% (0 px) 3238→3238px
+ok   visual 404_390: 0.0000% (0 px) 2049→2049px
+ok   visual about_390: 0.0000% (0 px) 7401→7401px
+ok   visual consultation_390: 0.0000% (0 px) 7043→7043px
+ok   visual contact_390: 0.0000% (0 px) 5859→5859px
+ok   visual index_390: 0.0000% (0 px) 22030→22030px
+ok   visual industries_390: 0.0000% (0 px) 7269→7269px
+ok   visual knowledge-centre_390: 0.0000% (0 px) 3198→3198px
+ok   visual privacy-policy_390: 0.0000% (0 px) 3606→3606px
+ok   visual services_390: 0.0000% (0 px) 9599→9599px
+ok   visual services_auditing_390: 0.0000% (0 px) 8834→8834px
+ok   visual services_bookkeeping-accounting_390: 0.0000% (0 px) 8663→8663px
+ok   visual services_business-consulting_390: 0.0000% (0 px) 8703→8703px
+ok   visual services_company-secretarial_390: 0.0000% (0 px) 8667→8667px
+ok   visual services_employee-training_390: 0.0000% (0 px) 8550→8550px
+ok   visual services_erp-consulting_390: 0.0000% (0 px) 8749→8749px
+ok   visual services_financial-restructuring_390: 0.0000% (0 px) 8639→8639px
+ok   visual services_investment-analysis_390: 0.0000% (0 px) 8945→8945px
+ok   visual services_payroll-epf-etf_390: 0.0000% (0 px) 8586→8586px
+ok   visual services_project-management_390: 0.0000% (0 px) 8661→8661px
+ok   visual services_tax-advisory_390: 0.0000% (0 px) 8750→8750px
+ok   visual terms_390: 0.0000% (0 px) 3238→3238px
+ok   visual 404_576: 0.0000% (0 px) 2088→2088px
+ok   visual about_576: 0.0000% (0 px) 7318→7318px
+ok   visual consultation_576: 0.0000% (0 px) 6824→6824px
+ok   visual contact_576: 0.0000% (0 px) 5844→5844px
+ok   visual index_576: 0.0000% (0 px) 23020→23020px
+ok   visual industries_576: 0.0000% (0 px) 7489→7489px
+ok   visual knowledge-centre_576: 0.0000% (0 px) 3131→3131px
+ok   visual privacy-policy_576: 0.0000% (0 px) 3306→3306px
+ok   visual services_576: 0.0000% (0 px) 7897→7897px
+ok   visual services_auditing_576: 0.0000% (0 px) 8540→8540px
+ok   visual services_bookkeeping-accounting_576: 0.0000% (0 px) 8363→8363px
+ok   visual services_business-consulting_576: 0.0000% (0 px) 8359→8359px
+ok   visual services_company-secretarial_576: 0.0000% (0 px) 8435→8435px
+ok   visual services_employee-training_576: 0.0000% (0 px) 8281→8281px
+ok   visual services_erp-consulting_576: 0.0000% (0 px) 8363→8363px
+ok   visual services_financial-restructuring_576: 0.0000% (0 px) 8374→8374px
+ok   visual services_investment-analysis_576: 0.0000% (0 px) 8573→8573px
+ok   visual services_payroll-epf-etf_576: 0.0000% (0 px) 8371→8371px
+ok   visual services_project-management_576: 0.0000% (0 px) 8374→8374px
+ok   visual services_tax-advisory_576: 0.0000% (0 px) 8514→8514px
+ok   visual terms_576: 0.0000% (0 px) 3069→3069px
+ok   visual 404_768: 0.0000% (0 px) 1575→1575px
+ok   visual about_768: 0.0000% (0 px) 6069→6069px
+ok   visual consultation_768: 0.0000% (0 px) 5611→5611px
+ok   visual contact_768: 0.0000% (0 px) 4192→4192px
+ok   visual index_768: 0.0000% (0 px) 17020→17020px
+ok   visual industries_768: 0.0000% (0 px) 5660→5660px
+ok   visual knowledge-centre_768: 0.0000% (0 px) 2392→2392px
+ok   visual privacy-policy_768: 0.0000% (0 px) 2703→2703px
+FAIL visual services_768: 0.0004% (19 px) 5806→5806px
+ok   visual services_auditing_768: 0.0000% (0 px) 6803→6803px
+ok   visual services_bookkeeping-accounting_768: 0.0000% (0 px) 6694→6694px
+ok   visual services_business-consulting_768: 0.0000% (0 px) 6606→6606px
+ok   visual services_company-secretarial_768: 0.0000% (0 px) 6696→6696px
+ok   visual services_employee-training_768: 0.0000% (0 px) 6560→6560px
+ok   visual services_erp-consulting_768: 0.0000% (0 px) 6659→6659px
+ok   visual services_financial-restructuring_768: 0.0000% (0 px) 6686→6686px
+ok   visual services_investment-analysis_768: 0.0000% (0 px) 6765→6765px
+ok   visual services_payroll-epf-etf_768: 0.0000% (0 px) 6644→6644px
+ok   visual services_project-management_768: 0.0000% (0 px) 6680→6680px
+ok   visual services_tax-advisory_768: 0.0000% (0 px) 6710→6710px
+ok   visual terms_768: 0.0000% (0 px) 2492→2492px
+ok   visual 404_992: 0.0000% (0 px) 1458→1458px
+ok   visual about_992: 0.0000% (0 px) 4720→4720px
+ok   visual consultation_992: 0.0000% (0 px) 4392→4392px
+ok   visual contact_992: 0.0000% (0 px) 3588→3588px
+ok   visual index_992: 0.0000% (0 px) 12763→12763px
+ok   visual industries_992: 0.0000% (0 px) 5064→5064px
+ok   visual knowledge-centre_992: 0.0000% (0 px) 2280→2280px
+ok   visual privacy-policy_992: 0.0000% (0 px) 2553→2553px
+FAIL visual services_992: 0.0007% (37 px) 5486→5486px
+ok   visual services_auditing_992: 0.0000% (0 px) 4960→4960px
+ok   visual services_bookkeeping-accounting_992: 0.0000% (0 px) 4699→4699px
+ok   visual services_business-consulting_992: 0.0000% (0 px) 4722→4722px
+ok   visual services_company-secretarial_992: 0.0000% (0 px) 4802→4802px
+ok   visual services_employee-training_992: 0.0000% (0 px) 4622→4622px
+ok   visual services_erp-consulting_992: 0.0000% (0 px) 4725→4725px
+ok   visual services_financial-restructuring_992: 0.0000% (0 px) 4745→4745px
+ok   visual services_investment-analysis_992: 0.0000% (0 px) 4887→4887px
+ok   visual services_payroll-epf-etf_992: 0.0000% (0 px) 4674→4674px
+ok   visual services_project-management_992: 0.0000% (0 px) 4725→4725px
+ok   visual services_tax-advisory_992: 0.0000% (0 px) 4874→4874px
+ok   visual terms_992: 0.0000% (0 px) 2342→2342px
+ok   visual 404_1024: 0.0000% (0 px) 1459→1459px
+ok   visual about_1024: 0.0000% (0 px) 4722→4722px
+ok   visual consultation_1024: 0.0000% (0 px) 4392→4392px
+ok   visual contact_1024: 0.0000% (0 px) 3589→3589px
+ok   visual index_1024: 0.0000% (0 px) 12765→12765px
+ok   visual industries_1024: 0.0000% (0 px) 5069→5069px
+ok   visual knowledge-centre_1024: 0.0000% (0 px) 2281→2281px
+ok   visual privacy-policy_1024: 0.0000% (0 px) 2553→2553px
+FAIL visual services_1024: 0.0006% (32 px) 5488→5488px
+ok   visual services_auditing_1024: 0.0000% (0 px) 4961→4961px
+ok   visual services_bookkeeping-accounting_1024: 0.0000% (0 px) 4700→4700px
+ok   visual services_business-consulting_1024: 0.0000% (0 px) 4723→4723px
+ok   visual services_company-secretarial_1024: 0.0000% (0 px) 4803→4803px
+ok   visual services_employee-training_1024: 0.0000% (0 px) 4623→4623px
+ok   visual services_erp-consulting_1024: 0.0000% (0 px) 4727→4727px
+ok   visual services_financial-restructuring_1024: 0.0000% (0 px) 4746→4746px
+ok   visual services_investment-analysis_1024: 0.0000% (0 px) 4888→4888px
+ok   visual services_payroll-epf-etf_1024: 0.0000% (0 px) 4676→4676px
+ok   visual services_project-management_1024: 0.0000% (0 px) 4727→4727px
+ok   visual services_tax-advisory_1024: 0.0000% (0 px) 4875→4875px
+ok   visual terms_1024: 0.0000% (0 px) 2343→2343px
+ok   visual 404_1440: 0.0000% (0 px) 1445→1445px
+ok   visual about_1440: 0.0000% (0 px) 4687→4687px
+ok   visual consultation_1440: 0.0000% (0 px) 4312→4312px
+ok   visual contact_1440: 0.0000% (0 px) 3506→3506px
+ok   visual index_1440: 0.0000% (0 px) 12866→12866px
+ok   visual industries_1440: 0.0000% (0 px) 5076→5076px
+ok   visual knowledge-centre_1440: 0.0000% (0 px) 2222→2222px
+ok   visual privacy-policy_1440: 0.0000% (0 px) 2480→2480px
+ok   visual services_1440: 0.0000% (0 px) 5303→5303px
+ok   visual services_auditing_1440: 0.0000% (0 px) 4753→4753px
+ok   visual services_bookkeeping-accounting_1440: 0.0000% (0 px) 4671→4671px
+ok   visual services_business-consulting_1440: 0.0000% (0 px) 4619→4619px
+ok   visual services_company-secretarial_1440: 0.0000% (0 px) 4581→4581px
+ok   visual services_employee-training_1440: 0.0000% (0 px) 4543→4543px
+ok   visual services_erp-consulting_1440: 0.0000% (0 px) 4619→4619px
+ok   visual services_financial-restructuring_1440: 0.0000% (0 px) 4607→4607px
+ok   visual services_investment-analysis_1440: 0.0000% (0 px) 4754→4754px
+ok   visual services_payroll-epf-etf_1440: 0.0000% (0 px) 4554→4554px
+ok   visual services_project-management_1440: 0.0000% (0 px) 4558→4558px
+ok   visual services_tax-advisory_1440: 0.0000% (0 px) 4685→4685px
+ok   visual terms_1440: 0.0000% (0 px) 2216→2216px
+ok   visual 404_1920: 0.0000% (0 px) 1445→1445px
+ok   visual about_1920: 0.0000% (0 px) 4687→4687px
+ok   visual consultation_1920: 0.0000% (0 px) 4312→4312px
+ok   visual contact_1920: 0.0000% (0 px) 3506→3506px
+ok   visual index_1920: 0.0000% (0 px) 12866→12866px
+ok   visual industries_1920: 0.0000% (0 px) 5076→5076px
+ok   visual knowledge-centre_1920: 0.0000% (0 px) 2222→2222px
+ok   visual privacy-policy_1920: 0.0000% (0 px) 2480→2480px
+ok   visual services_1920: 0.0000% (0 px) 5303→5303px
+ok   visual services_auditing_1920: 0.0000% (0 px) 4753→4753px
+ok   visual services_bookkeeping-accounting_1920: 0.0000% (0 px) 4671→4671px
+ok   visual services_business-consulting_1920: 0.0000% (0 px) 4619→4619px
+ok   visual services_company-secretarial_1920: 0.0000% (0 px) 4581→4581px
+ok   visual services_employee-training_1920: 0.0000% (0 px) 4543→4543px
+ok   visual services_erp-consulting_1920: 0.0000% (0 px) 4619→4619px
+ok   visual services_financial-restructuring_1920: 0.0000% (0 px) 4607→4607px
+ok   visual services_investment-analysis_1920: 0.0000% (0 px) 4754→4754px
+ok   visual services_payroll-epf-etf_1920: 0.0000% (0 px) 4554→4554px
+ok   visual services_project-management_1920: 0.0000% (0 px) 4558→4558px
+ok   visual services_tax-advisory_1920: 0.0000% (0 px) 4685→4685px
+ok   visual terms_1920: 0.0000% (0 px) 2216→2216px
+
+structure: 21/21 identical; visual: 186/189 pixel-identical

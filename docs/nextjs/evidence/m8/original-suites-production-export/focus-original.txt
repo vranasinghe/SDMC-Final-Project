@@ -1,0 +1,53 @@
+PASS  Focus not obscured by sticky header — index.html @1440 (73 stops)                  
+PASS  Focused element scrolled into view — index.html @1440                              
+PASS  Visible focus indicator on every stop — index.html @1440                           
+PASS  No keyboard trap — index.html @1440                                                
+PASS  Focus not obscured by sticky header — services.html @1440 (55 stops)               
+PASS  Focused element scrolled into view — services.html @1440                           
+PASS  Visible focus indicator on every stop — services.html @1440                        
+PASS  No keyboard trap — services.html @1440                                             
+PASS  Focus not obscured by sticky header — services/tax-advisory.html @1440 (59 stops)  
+PASS  Focused element scrolled into view — services/tax-advisory.html @1440              
+PASS  Visible focus indicator on every stop — services/tax-advisory.html @1440           
+PASS  No keyboard trap — services/tax-advisory.html @1440                                
+PASS  Focus not obscured by sticky header — contact.html @1440 (54 stops)                
+PASS  Focused element scrolled into view — contact.html @1440                            
+PASS  Visible focus indicator on every stop — contact.html @1440                         
+PASS  No keyboard trap — contact.html @1440                                              
+PASS  Focus not obscured by sticky header — knowledge-centre.html @1440 (37 stops)       
+PASS  Focused element scrolled into view — knowledge-centre.html @1440                   
+PASS  Visible focus indicator on every stop — knowledge-centre.html @1440                
+PASS  No keyboard trap — knowledge-centre.html @1440                                     
+PASS  Every reachable control accepts focus at load — index.html @1440                   
+PASS  Every reachable control accepts focus at load — services.html @1440                
+PASS  Every reachable control accepts focus at load — services/tax-advisory.html @1440   
+PASS  Every reachable control accepts focus at load — contact.html @1440                 
+PASS  Every reachable control accepts focus at load — knowledge-centre.html @1440        
+PASS  Focus not obscured by sticky header — index.html @375 (59 stops)                   
+PASS  Focused element scrolled into view — index.html @375                               
+PASS  Visible focus indicator on every stop — index.html @375                            
+PASS  No keyboard trap — index.html @375                                                 
+PASS  Focus not obscured by sticky header — services.html @375 (41 stops)                
+PASS  Focused element scrolled into view — services.html @375                            
+PASS  Visible focus indicator on every stop — services.html @375                         
+PASS  No keyboard trap — services.html @375                                              
+PASS  Focus not obscured by sticky header — services/tax-advisory.html @375 (45 stops)   
+PASS  Focused element scrolled into view — services/tax-advisory.html @375               
+PASS  Visible focus indicator on every stop — services/tax-advisory.html @375            
+PASS  No keyboard trap — services/tax-advisory.html @375                                 
+PASS  Focus not obscured by sticky header — contact.html @375 (40 stops)                 
+PASS  Focused element scrolled into view — contact.html @375                             
+PASS  Visible focus indicator on every stop — contact.html @375                          
+PASS  No keyboard trap — contact.html @375                                               
+PASS  Focus not obscured by sticky header — knowledge-centre.html @375 (23 stops)        
+PASS  Focused element scrolled into view — knowledge-centre.html @375                    
+PASS  Visible focus indicator on every stop — knowledge-centre.html @375                 
+PASS  No keyboard trap — knowledge-centre.html @375                                      
+PASS  Every reachable control accepts focus at load — index.html @375                    
+PASS  Every reachable control accepts focus at load — services.html @375                 
+PASS  Every reachable control accepts focus at load — services/tax-advisory.html @375    
+PASS  Every reachable control accepts focus at load — contact.html @375                  
+PASS  Every reachable control accepts focus at load — knowledge-centre.html @375         
+PASS  Mobile menu closes when focus tabs out of it                                       
+
+51/51 checks passed

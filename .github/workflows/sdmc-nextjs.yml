@@ -1,0 +1,92 @@
+# CI for the Next.js migration (sdmc-nextjs/). M9.
+#
+# Verifies what `npm run check` verifies locally, for BOTH environments, plus the e2e suite in
+# Edge, Firefox and WebKit against the static export (decision D-1).
+# It builds and tests only: no deployment, no secrets, read-only repository access.
+#
+# Not covered here (run locally, see docs/nextjs/M9_REPORT.md): the comparison against the original
+# static site (`npm run test:visual`, `npm run test:regression`, SEO checks) and Lighthouse. They need
+# Python tooling and a stable machine for timing-sensitive measurements.
+name: sdmc-nextjs
+
+on:
+  push:
+    paths: ['sdmc-nextjs/**', 'sdmc/src/**', '.github/workflows/sdmc-nextjs.yml']
+  pull_request:
+    paths: ['sdmc-nextjs/**', 'sdmc/src/**', '.github/workflows/sdmc-nextjs.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: sdmc-nextjs-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  NEXT_TELEMETRY_DISABLED: '1' # SECURITY_MIGRATION §2 (6)
+
+defaults:
+  run:
+    working-directory: sdmc-nextjs
+
+jobs:
+  verify:
+    name: verify (${{ matrix.sdmc_env }})
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        sdmc_env: [staging, production]
+    env:
+      SDMC_ENV: ${{ matrix.sdmc_env }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: sdmc-nextjs/.nvmrc
+          cache: npm
+          cache-dependency-path: sdmc-nextjs/package-lock.json
+      # No dependency has an install script (checked in M9), so lifecycle scripts stay disabled.
+      - run: npm ci --ignore-scripts
+      # The production CSS step tests selectors in a browser (Edge if present, else Playwright's Chromium).
+      - run: npx playwright install --with-deps chromium
+      - run: npm run typecheck
+      - run: npm run lint
+      - run: npm run validate:content
+      - run: npm run sync:assets
+      - run: npm run validate:assets
+      - run: npm test
+      - run: npm run build
+      - run: npm run check:build
+      - name: npm audit (runtime dependencies)
+        run: npm audit --omit=dev --audit-level=high
+
+  e2e:
+    name: e2e (staging export, ${{ matrix.project }})
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        project: [edge, firefox, webkit]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: sdmc-nextjs/.nvmrc
+          cache: npm
+          cache-dependency-path: sdmc-nextjs/package-lock.json
+      - run: npm ci --ignore-scripts
+      - name: Install the test browser
+        run: |
+          if [ "${{ matrix.project }}" = "edge" ]; then npx playwright install --with-deps msedge; else npx playwright install --with-deps ${{ matrix.project }}; fi
+      - run: npm run build
+      - run: npx playwright test --project=${{ matrix.project }}
+      - if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: playwright-${{ matrix.project }}
+          path: sdmc-nextjs/test-results/
+          retention-days: 7

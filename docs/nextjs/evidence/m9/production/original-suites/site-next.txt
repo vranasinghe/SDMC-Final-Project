@@ -1,0 +1,66 @@
+(planned pages not built yet: [])
+PASS  Service page tax-advisory                                                        
+PASS  Service FAQ toggles (tax-advisory)                                               
+PASS  Service page auditing                                                            
+PASS  Service FAQ toggles (auditing)                                                   
+PASS  Scope note shown (auditing)                                                      
+PASS  Service page bookkeeping-accounting                                              
+PASS  Service FAQ toggles (bookkeeping-accounting)                                     
+PASS  Service page company-secretarial                                                 
+PASS  Service FAQ toggles (company-secretarial)                                        
+PASS  Service page payroll-epf-etf                                                     
+PASS  Service FAQ toggles (payroll-epf-etf)                                            
+PASS  Service page business-consulting                                                 
+PASS  Service FAQ toggles (business-consulting)                                        
+PASS  Service page investment-analysis                                                 
+PASS  Service FAQ toggles (investment-analysis)                                        
+PASS  Scope note shown (investment-analysis)                                           
+PASS  Service page financial-restructuring                                             
+PASS  Service FAQ toggles (financial-restructuring)                                    
+PASS  Service page erp-consulting                                                      
+PASS  Service FAQ toggles (erp-consulting)                                             
+PASS  Service page project-management                                                  
+PASS  Service FAQ toggles (project-management)                                         
+PASS  Service page employee-training                                                   
+PASS  Service FAQ toggles (employee-training)                                          
+PASS  All 11 service <title>s unique                                                   
+PASS  All 11 service meta descriptions unique                                          
+PASS  No 'guarantee' promise wording (except explicit 'do not guarantee')              
+PASS  Services page lists 6 categories and 11 services                                 
+PASS  Filter revealed by JS                                                            
+PASS  Filter shows only the chosen category + announces count                          
+PASS  Filter aria-pressed reflects selection                                           
+PASS  'All services' restores all categories                                           
+PASS  In-page hash change (#training) selects that category                            
+PASS  Fresh load of services.html#erp pre-selects ERP                                  
+PASS  Every nav dropdown anchor exists on services page                                
+PASS  About: loads with one H1                                                         
+PASS  About: mission + vision + 4 approach steps + 6 expertise links                   
+PASS  About: consultant profile (name + designation, no stock photo)                   
+PASS  About: no unverified claims (years, clients, certified, award)                   
+PASS  Industries: 6 segments, each with 3 service links that resolve                   
+PASS  Industries: no case studies / client logos / project claims                      
+PASS  Knowledge Centre: empty state shown (no approved articles), no fabricated posts  
+PASS  Consultation page: form + 3 next steps + contact alternatives + FAQ              
+PASS  Consultation page: valid submit sends nothing and says not sent                  
+PASS  Contact: verified address, telephone, mobile and email shown                     
+PASS  Contact: click-to-call and mailto links use config values                        
+PASS  Contact: no unverified map embed or opening hours                                
+PASS  Contact: info@sdmc.lk not displayed (unverified)                                 
+FAIL  privacy-policy.html: draft notice shown and noindex                              
+FAIL  terms.html: draft notice shown and noindex                                       
+PASS  Footer does not link legal drafts while unapproved                               
+PASS  404 at a nested URL: status 404, styled (root-absolute assets), 3 working links  
+PASS  Contrast on services/investment-analysis.html (28 elements)                      
+PASS  Contrast on services.html (9 elements)                                           
+PASS  Contrast on about.html (6 elements)                                              
+PASS  Contrast on industries.html (5 elements)                                         
+PASS  Contrast on knowledge-centre.html (3 elements)                                   
+PASS  Contrast on consultation.html (7 elements)                                       
+PASS  Contrast on contact.html (5 elements)                                            
+FAIL  Contrast on privacy-policy.html (4 elements)                                     .sdmc-legal__tag: missing; .sdmc-legal__guide: missing; .sdmc-legal__outline h3: missing; .sdmc-legal__contact a: missing
+PASS  Contrast on 404.html (4 elements)                                                
+PASS  Crawl: 21 pages, 91 unique internal URLs — no broken links/assets                
+PASS  No JavaScript errors across pages                                                
+
+60/63 checks passed

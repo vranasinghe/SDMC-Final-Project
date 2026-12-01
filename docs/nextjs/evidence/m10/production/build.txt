@@ -1,0 +1,106 @@
+
+> sdmc-nextjs@0.1.0 prebuild
+> node scripts/sync-assets.ts
+
+✔ Synced 232 files (8.5 MB) into public/assets
+
+> sdmc-nextjs@0.1.0 build
+> node scripts/build.ts
+
+
+▶ next build (static export, pass 1/2: separate stylesheets)
+▲ Next.js 16.4.6 (Turbopack)
+✓ Running next.config.ts took 26ms
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 329ms
+  Running TypeScript ...
+  Finished TypeScript in 1504ms ...
+  Collecting page data using 16 workers ...
+  Generating static pages using 16 workers (0/25) ...
+  Generating static pages using 16 workers (6/25) 
+  Generating static pages using 16 workers (12/25) 
+  Generating static pages using 16 workers (18/25) 
+✓ Generating static pages using 16 workers (25/25) in 1055ms
+  Finalizing page optimization ...
+
+Route (app)
+┌ ○ /
+├ ○ /_not-found
+├ ○ /about
+├   /articles/[slug]
+│ └ ● /articles/__no-articles__
+├ ○ /consultation
+├ ○ /contact
+├ ○ /industries
+├ ○ /knowledge-centre
+├ ○ /privacy-policy
+├ ○ /robots.txt
+├ ○ /services
+├   /services/[slug]
+│ ├ ● /services/tax-advisory
+│ ├ ● /services/auditing
+│ ├ ● /services/bookkeeping-accounting
+│ └ ● [+8 more paths]
+├ ○ /sitemap.xml
+└ ○ /terms
+
+
+○  (Static)  prerendered as static content
+●  (SSG)     prerendered as static HTML (uses generateStaticParams)
+
+  removed unpublished privacy-policy
+  removed unpublished terms
+
+▶ CSS optimisation: 3250 distinct normalised selectors × 19 pages
+  matched 282, unparseable (kept) 0, unused 2968
+  assets/vendor/bootstrap/bootstrap.min.css: 158 KB -> 6 KB
+  assets/css/consen-base.css: 156 KB -> 28 KB
+  assets/css/consen-responsive.css: 72 KB -> 16 KB
+
+▶ next build (static export, pass 2/2: one optimised stylesheet)
+▲ Next.js 16.4.6 (Turbopack)
+✓ Running next.config.ts took 23ms
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 312ms
+  Running TypeScript ...
+  Finished TypeScript in 1459ms ...
+  Collecting page data using 16 workers ...
+  Generating static pages using 16 workers (0/25) ...
+  Generating static pages using 16 workers (6/25) 
+  Generating static pages using 16 workers (12/25) 
+  Generating static pages using 16 workers (18/25) 
+✓ Generating static pages using 16 workers (25/25) in 1137ms
+  Finalizing page optimization ...
+
+Route (app)
+┌ ○ /
+├ ○ /_not-found
+├ ○ /about
+├   /articles/[slug]
+│ └ ● /articles/__no-articles__
+├ ○ /consultation
+├ ○ /contact
+├ ○ /industries
+├ ○ /knowledge-centre
+├ ○ /privacy-policy
+├ ○ /robots.txt
+├ ○ /services
+├   /services/[slug]
+│ ├ ● /services/tax-advisory
+│ ├ ● /services/auditing
+│ ├ ● /services/bookkeeping-accounting
+│ └ ● [+8 more paths]
+├ ○ /sitemap.xml
+└ ○ /terms
+
+
+○  (Static)  prerendered as static content
+●  (SSG)     prerendered as static HTML (uses generateStaticParams)
+
+  bundled 11 stylesheets -> /assets/css/site.min.css (115 KB); pages load 1 stylesheet
+  removed unpublished privacy-policy
+  removed unpublished terms
+
+✔ static export in out/ (env: production): _headers (20 rules), _redirects (18 redirects), 404 CSP as meta tag

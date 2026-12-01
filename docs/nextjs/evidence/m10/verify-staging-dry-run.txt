@@ -1,0 +1,51 @@
+
+> sdmc-nextjs@0.1.0 verify:staging
+> node scripts/verify-staging.ts http://127.0.0.1:8098 --expect-public
+
+PASS  access protection (skipped: --expect-public)                                                  
+PASS  page /about                                                                                   
+PASS  page /consultation                                                                            
+PASS  page /contact                                                                                 
+PASS  page /                                                                                        
+PASS  page /industries                                                                              
+PASS  page /knowledge-centre                                                                        
+PASS  page /privacy-policy                                                                          
+PASS  page /services                                                                                
+PASS  page /terms                                                                                   
+PASS  page /services/tax-advisory                                                                   
+PASS  page /services/auditing                                                                       
+PASS  page /services/bookkeeping-accounting                                                         
+PASS  page /services/company-secretarial                                                            
+PASS  page /services/payroll-epf-etf                                                                
+PASS  page /services/business-consulting                                                            
+PASS  page /services/investment-analysis                                                            
+PASS  page /services/financial-restructuring                                                        
+PASS  page /services/erp-consulting                                                                 
+PASS  page /services/project-management                                                             
+PASS  page /services/employee-training                                                              
+PASS  unknown URL → 404 with the 404 page and its CSP meta tag                                      
+PASS  paths are case-sensitive (/About → 404)                                                       
+PASS  robots.txt disallows everything (staging)                                                     
+PASS  no sitemap.xml on staging                                                                     
+PASS  legacy /about.html → /about in one hop                                                        
+PASS  legacy /consultation.html → /consultation in one hop                                          
+PASS  legacy /contact.html → /contact in one hop                                                    
+PASS  legacy /index.html → / in one hop                                                             
+PASS  legacy /industries.html → /industries in one hop                                              
+PASS  legacy /knowledge-centre.html → /knowledge-centre in one hop                                  
+PASS  legacy /privacy-policy.html → /privacy-policy in one hop                                      
+PASS  legacy /services.html → /services in one hop                                                  
+PASS  legacy /terms.html → /terms in one hop                                                        
+PASS  legacy /services/tax-advisory.html → /services/tax-advisory in one hop                        
+PASS  legacy /services/auditing.html → /services/auditing in one hop                                
+PASS  legacy /services/bookkeeping-accounting.html → /services/bookkeeping-accounting in one hop    
+PASS  legacy /services/company-secretarial.html → /services/company-secretarial in one hop          
+PASS  legacy /services/payroll-epf-etf.html → /services/payroll-epf-etf in one hop                  
+PASS  legacy /services/business-consulting.html → /services/business-consulting in one hop          
+PASS  legacy /services/investment-analysis.html → /services/investment-analysis in one hop          
+PASS  legacy /services/financial-restructuring.html → /services/financial-restructuring in one hop  
+PASS  legacy /services/erp-consulting.html → /services/erp-consulting in one hop                    
+PASS  legacy /services/project-management.html → /services/project-management in one hop            
+PASS  legacy /services/employee-training.html → /services/employee-training in one hop              
+
+45/45 checks passed

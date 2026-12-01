@@ -1,0 +1,20 @@
+
+> sdmc-nextjs@0.1.0 rollback:package
+> node scripts/rollback-package.ts
+
+▶ git worktree add -q --detach C:\Users\LENOVO\AppData\Local\Temp\sdmc-rollback-GBwyn6\wt b2b0b5523026496bc6d14dddef1119171eaf7d2c
+▶ node build/build.mjs --env=production
+SDMC build — env: production
+  skipped in production (draftOnly): privacy-policy.html, terms.html
+  pages: 19  files in dist: 255
+✔ Build OK in 453 ms (0 warning(s))
+▶ python -I tools/optimise-css.py --base http://127.0.0.1:8092
+3250 distinct normalised selectors to test
+matched 282, unparseable (kept) 0, unused 2968
+assets/vendor/bootstrap/bootstrap.min.css: 158 KB -> 6 KB
+assets/css/consen-base.css: 156 KB -> 28 KB
+assets/css/consen-responsive.css: 72 KB -> 16 KB
+dist/ updated
+bundled 11 stylesheets -> assets/css/site.min.css (115 KB); pages now load 1 stylesheet
+
+✔ rollback package: rollback-package\site (246 files, commit b2b0b55)

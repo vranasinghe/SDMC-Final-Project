@@ -1,0 +1,554 @@
+{
+ "threshold_pct": 0.0,
+ "structure": [
+  {
+   "page": "404.html",
+   "identical": true,
+   "differences": {}
+  },
+  {
+   "page": "about.html",
+   "identical": true,
+   "differences": {}
+  },
+  {
+   "page": "consultation.html",
+   "identical": true,
+   "differences": {}
+  },
+  {
+   "page": "contact.html",
+   "identical": true,
+   "differences": {}
+  },
+  {
+   "page": "index.html",
+   "identical": true,
+   "differences": {}
+  },
+  {
+   "page": "industries.html",
+   "identical": true,
+   "differences": {}
+  },
+  {
+   "page": "knowledge-centre.html",
+   "identical": true,
+   "differences": {}
+  },
+  {
+   "page": "privacy-policy.html",
+   "identical": true,
+   "differences": {}
+  },
+  {
+   "page": "services.html",
+   "identical": true,
+   "differences": {}
+  },
+  {
+   "page": "services/auditing.html",
+   "identical": true,
+   "differences": {}
+  },
+  {
+   "page": "services/bookkeeping-accounting.html",
+   "identical": true,
+   "differences": {}
+  },
+  {
+   "page": "services/business-consulting.html",
+   "identical": true,
+   "differences": {}
+  },
+  {
+   "page": "services/company-secretarial.html",
+   "identical": true,
+   "differences": {}
+  },
+  {
+   "page": "services/employee-training.html",
+   "identical": true,
+   "differences": {}
+  },
+  {
+   "page": "services/erp-consulting.html",
+   "identical": true,
+   "differences": {}
+  },
+  {
+   "page": "services/financial-restructuring.html",
+   "identical": true,
+   "differences": {}
+  },
+  {
+   "page": "services/investment-analysis.html",
+   "identical": true,
+   "differences": {}
+  },
+  {
+   "page": "services/payroll-epf-etf.html",
+   "identical": true,
+   "differences": {}
+  },
+  {
+   "page": "services/project-management.html",
+   "identical": true,
+   "differences": {}
+  },
+  {
+   "page": "services/tax-advisory.html",
+   "identical": true,
+   "differences": {}
+  },
+  {
+   "page": "terms.html",
+   "identical": true,
+   "differences": {}
+  }
+ ],
+ "visual": [
+  {
+   "page": "404.html",
+   "width": 375,
+   "diff_pct": 0.0,
+   "height_original": 2047,
+   "height_next": 2047
+  },
+  {
+   "page": "about.html",
+   "width": 375,
+   "diff_pct": 0.0,
+   "height_original": 7374,
+   "height_next": 7374
+  },
+  {
+   "page": "consultation.html",
+   "width": 375,
+   "diff_pct": 0.0,
+   "height_original": 7221,
+   "height_next": 7221
+  },
+  {
+   "page": "contact.html",
+   "width": 375,
+   "diff_pct": 0.0,
+   "height_original": 5932,
+   "height_next": 5932
+  },
+  {
+   "page": "index.html",
+   "width": 375,
+   "diff_pct": 0.0,
+   "height_original": 22162,
+   "height_next": 22162
+  },
+  {
+   "page": "industries.html",
+   "width": 375,
+   "diff_pct": 0.0,
+   "height_original": 7307,
+   "height_next": 7307
+  },
+  {
+   "page": "knowledge-centre.html",
+   "width": 375,
+   "diff_pct": 0.0,
+   "height_original": 3224,
+   "height_next": 3224
+  },
+  {
+   "page": "privacy-policy.html",
+   "width": 375,
+   "diff_pct": 0.0,
+   "height_original": 3659,
+   "height_next": 3659
+  },
+  {
+   "page": "services.html",
+   "width": 375,
+   "diff_pct": 0.0,
+   "height_original": 9663,
+   "height_next": 9663
+  },
+  {
+   "page": "services/auditing.html",
+   "width": 375,
+   "diff_pct": 0.0,
+   "height_original": 9066,
+   "height_next": 9066
+  },
+  {
+   "page": "services/bookkeeping-accounting.html",
+   "width": 375,
+   "diff_pct": 0.0,
+   "height_original": 8896,
+   "height_next": 8896
+  },
+  {
+   "page": "services/business-consulting.html",
+   "width": 375,
+   "diff_pct": 0.0,
+   "height_original": 8803,
+   "height_next": 8803
+  },
+  {
+   "page": "services/company-secretarial.html",
+   "width": 375,
+   "diff_pct": 0.0,
+   "height_original": 8819,
+   "height_next": 8819
+  },
+  {
+   "page": "services/employee-training.html",
+   "width": 375,
+   "diff_pct": 0.0,
+   "height_original": 8728,
+   "height_next": 8728
+  },
+  {
+   "page": "services/erp-consulting.html",
+   "width": 375,
+   "diff_pct": 0.0,
+   "height_original": 8903,
+   "height_next": 8903
+  },
+  {
+   "page": "services/financial-restructuring.html",
+   "width": 375,
+   "diff_pct": 0.0,
+   "height_original": 8870,
+   "height_next": 8870
+  },
+  {
+   "page": "services/investment-analysis.html",
+   "width": 375,
+   "diff_pct": 0.0,
+   "height_original": 9122,
+   "height_next": 9122
+  },
+  {
+   "page": "services/payroll-epf-etf.html",
+   "width": 375,
+   "diff_pct": 0.0,
+   "height_original": 8815,
+   "height_next": 8815
+  },
+  {
+   "page": "services/project-management.html",
+   "width": 375,
+   "diff_pct": 0.0,
+   "height_original": 8840,
+   "height_next": 8840
+  },
+  {
+   "page": "services/tax-advisory.html",
+   "width": 375,
+   "diff_pct": 0.0,
+   "height_original": 9011,
+   "height_next": 9011
+  },
+  {
+   "page": "terms.html",
+   "width": 375,
+   "diff_pct": 0.0,
+   "height_original": 3238,
+   "height_next": 3238
+  },
+  {
+   "page": "404.html",
+   "width": 768,
+   "diff_pct": 0.0,
+   "height_original": 1575,
+   "height_next": 1575
+  },
+  {
+   "page": "about.html",
+   "width": 768,
+   "diff_pct": 0.0,
+   "height_original": 6069,
+   "height_next": 6069
+  },
+  {
+   "page": "consultation.html",
+   "width": 768,
+   "diff_pct": 0.0,
+   "height_original": 5611,
+   "height_next": 5611
+  },
+  {
+   "page": "contact.html",
+   "width": 768,
+   "diff_pct": 0.0,
+   "height_original": 4192,
+   "height_next": 4192
+  },
+  {
+   "page": "index.html",
+   "width": 768,
+   "diff_pct": 0.0,
+   "height_original": 17020,
+   "height_next": 17020
+  },
+  {
+   "page": "industries.html",
+   "width": 768,
+   "diff_pct": 0.0,
+   "height_original": 5660,
+   "height_next": 5660
+  },
+  {
+   "page": "knowledge-centre.html",
+   "width": 768,
+   "diff_pct": 0.0,
+   "height_original": 2392,
+   "height_next": 2392
+  },
+  {
+   "page": "privacy-policy.html",
+   "width": 768,
+   "diff_pct": 0.0,
+   "height_original": 2703,
+   "height_next": 2703
+  },
+  {
+   "page": "services.html",
+   "width": 768,
+   "diff_pct": 0.0008,
+   "height_original": 5806,
+   "height_next": 5806
+  },
+  {
+   "page": "services/auditing.html",
+   "width": 768,
+   "diff_pct": 0.0,
+   "height_original": 6803,
+   "height_next": 6803
+  },
+  {
+   "page": "services/bookkeeping-accounting.html",
+   "width": 768,
+   "diff_pct": 0.0,
+   "height_original": 6694,
+   "height_next": 6694
+  },
+  {
+   "page": "services/business-consulting.html",
+   "width": 768,
+   "diff_pct": 0.0,
+   "height_original": 6606,
+   "height_next": 6606
+  },
+  {
+   "page": "services/company-secretarial.html",
+   "width": 768,
+   "diff_pct": 0.0,
+   "height_original": 6696,
+   "height_next": 6696
+  },
+  {
+   "page": "services/employee-training.html",
+   "width": 768,
+   "diff_pct": 0.0,
+   "height_original": 6560,
+   "height_next": 6560
+  },
+  {
+   "page": "services/erp-consulting.html",
+   "width": 768,
+   "diff_pct": 0.0,
+   "height_original": 6659,
+   "height_next": 6659
+  },
+  {
+   "page": "services/financial-restructuring.html",
+   "width": 768,
+   "diff_pct": 0.0,
+   "height_original": 6686,
+   "height_next": 6686
+  },
+  {
+   "page": "services/investment-analysis.html",
+   "width": 768,
+   "diff_pct": 0.0,
+   "height_original": 6765,
+   "height_next": 6765
+  },
+  {
+   "page": "services/payroll-epf-etf.html",
+   "width": 768,
+   "diff_pct": 0.0,
+   "height_original": 6644,
+   "height_next": 6644
+  },
+  {
+   "page": "services/project-management.html",
+   "width": 768,
+   "diff_pct": 0.0,
+   "height_original": 6680,
+   "height_next": 6680
+  },
+  {
+   "page": "services/tax-advisory.html",
+   "width": 768,
+   "diff_pct": 0.0,
+   "height_original": 6710,
+   "height_next": 6710
+  },
+  {
+   "page": "terms.html",
+   "width": 768,
+   "diff_pct": 0.0,
+   "height_original": 2492,
+   "height_next": 2492
+  },
+  {
+   "page": "404.html",
+   "width": 1440,
+   "diff_pct": 0.0,
+   "height_original": 1445,
+   "height_next": 1445
+  },
+  {
+   "page": "about.html",
+   "width": 1440,
+   "diff_pct": 0.0,
+   "height_original": 4687,
+   "height_next": 4687
+  },
+  {
+   "page": "consultation.html",
+   "width": 1440,
+   "diff_pct": 0.0,
+   "height_original": 4312,
+   "height_next": 4312
+  },
+  {
+   "page": "contact.html",
+   "width": 1440,
+   "diff_pct": 0.0,
+   "height_original": 3506,
+   "height_next": 3506
+  },
+  {
+   "page": "index.html",
+   "width": 1440,
+   "diff_pct": 0.0,
+   "height_original": 12866,
+   "height_next": 12866
+  },
+  {
+   "page": "industries.html",
+   "width": 1440,
+   "diff_pct": 0.0,
+   "height_original": 5076,
+   "height_next": 5076
+  },
+  {
+   "page": "knowledge-centre.html",
+   "width": 1440,
+   "diff_pct": 0.0,
+   "height_original": 2222,
+   "height_next": 2222
+  },
+  {
+   "page": "privacy-policy.html",
+   "width": 1440,
+   "diff_pct": 0.0,
+   "height_original": 2480,
+   "height_next": 2480
+  },
+  {
+   "page": "services.html",
+   "width": 1440,
+   "diff_pct": 0.0,
+   "height_original": 5303,
+   "height_next": 5303
+  },
+  {
+   "page": "services/auditing.html",
+   "width": 1440,
+   "diff_pct": 0.0,
+   "height_original": 4753,
+   "height_next": 4753
+  },
+  {
+   "page": "services/bookkeeping-accounting.html",
+   "width": 1440,
+   "diff_pct": 0.0,
+   "height_original": 4671,
+   "height_next": 4671
+  },
+  {
+   "page": "services/business-consulting.html",
+   "width": 1440,
+   "diff_pct": 0.0,
+   "height_original": 4619,
+   "height_next": 4619
+  },
+  {
+   "page": "services/company-secretarial.html",
+   "width": 1440,
+   "diff_pct": 0.0,
+   "height_original": 4581,
+   "height_next": 4581
+  },
+  {
+   "page": "services/employee-training.html",
+   "width": 1440,
+   "diff_pct": 0.0,
+   "height_original": 4543,
+   "height_next": 4543
+  },
+  {
+   "page": "services/erp-consulting.html",
+   "width": 1440,
+   "diff_pct": 0.0,
+   "height_original": 4619,
+   "height_next": 4619
+  },
+  {
+   "page": "services/financial-restructuring.html",
+   "width": 1440,
+   "diff_pct": 0.0,
+   "height_original": 4607,
+   "height_next": 4607
+  },
+  {
+   "page": "services/investment-analysis.html",
+   "width": 1440,
+   "diff_pct": 0.0,
+   "height_original": 4754,
+   "height_next": 4754
+  },
+  {
+   "page": "services/payroll-epf-etf.html",
+   "width": 1440,
+   "diff_pct": 0.0,
+   "height_original": 4554,
+   "height_next": 4554
+  },
+  {
+   "page": "services/project-management.html",
+   "width": 1440,
+   "diff_pct": 0.0,
+   "height_original": 4558,
+   "height_next": 4558
+  },
+  {
+   "page": "services/tax-advisory.html",
+   "width": 1440,
+   "diff_pct": 0.0,
+   "height_original": 4685,
+   "height_next": 4685
+  },
+  {
+   "page": "terms.html",
+   "width": 1440,
+   "diff_pct": 0.0,
+   "height_original": 2216,
+   "height_next": 2216
+  }
+ ],
+ "failures": 1
+}

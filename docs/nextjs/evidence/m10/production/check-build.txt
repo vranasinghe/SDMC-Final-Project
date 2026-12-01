@@ -1,0 +1,1 @@
+✔ Build safeguards passed (SDMC_ENV=production): 18 published pages + 404, nothing unpublished; no draft text; sitemap as published; robots.txt exact; 18 redirects; _headers 20 rules within Cloudflare limits, no header repeated across rules; CSP covers all 98 inline scripts on 20 documents (404 via meta tag); one optimised stylesheet

@@ -1,0 +1,11 @@
+SDMC build — env: production
+  skipped in production (draftOnly): privacy-policy.html, terms.html
+  pages: 19  files in dist: 255
+✔ Build OK in 291 ms (0 warning(s))
+3250 distinct normalised selectors to test
+matched 282, unparseable (kept) 0, unused 2968
+assets/vendor/bootstrap/bootstrap.min.css: 158 KB -> 6 KB
+assets/css/consen-base.css: 156 KB -> 28 KB
+assets/css/consen-responsive.css: 72 KB -> 16 KB
+dist/ updated
+bundled 11 stylesheets -> assets/css/site.min.css (115 KB); pages now load 1 stylesheet

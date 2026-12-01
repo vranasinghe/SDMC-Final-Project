@@ -1,0 +1,3 @@
+SDMC build — env: staging
+  pages: 21  files in dist: 256
+✔ Build OK in 297 ms (0 warning(s))

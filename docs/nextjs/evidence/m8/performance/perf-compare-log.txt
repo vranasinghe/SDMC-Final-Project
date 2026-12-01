@@ -1,0 +1,157 @@
+round 1 original: http://127.0.0.1:8090
+index.html                   mobile  perf  97 | a11y 100 | bp 100 | seo 100 | FCP 1.5 s LCP 2.4 s TBT 90 ms CLS 0
+index.html                   desktop perf 100 | a11y 100 | bp 100 | seo 100 | FCP 0.4 s LCP 0.7 s TBT 10 ms CLS 0
+services/tax-advisory.html   mobile  perf  98 | a11y 100 | bp 100 | seo 100 | FCP 1.7 s LCP 2.3 s TBT 0 ms CLS 0
+services/tax-advisory.html   desktop perf 100 | a11y 100 | bp 100 | seo 100 | FCP 0.4 s LCP 0.5 s TBT 0 ms CLS 0
+contact.html                 mobile  perf  98 | a11y 100 | bp 100 | seo 100 | FCP 1.5 s LCP 2.2 s TBT 0 ms CLS 0
+contact.html                 desktop perf 100 | a11y 100 | bp 100 | seo 100 | FCP 0.4 s LCP 0.5 s TBT 0 ms CLS 0
+consultation.html            mobile  perf  98 | a11y 100 | bp 100 | seo 100 | FCP 1.5 s LCP 2.3 s TBT 0 ms CLS 0
+consultation.html            desktop perf 100 | a11y 100 | bp 100 | seo 100 | FCP 0.4 s LCP 0.5 s TBT 0 ms CLS 0
+services.html                mobile  perf  97 | a11y  96 | bp 100 | seo 100 | FCP 1.7 s LCP 2.5 s TBT 0 ms CLS 0
+services.html                desktop perf 100 | a11y  96 | bp 100 | seo 100 | FCP 0.4 s LCP 0.6 s TBT 0 ms CLS 0
+services/auditing.html       mobile  perf  95 | a11y 100 | bp 100 | seo 100 | FCP 2.0 s LCP 2.6 s TBT 0 ms CLS 0
+services/auditing.html       desktop perf 100 | a11y 100 | bp 100 | seo 100 | FCP 0.4 s LCP 0.5 s TBT 0 ms CLS 0
+round 1 server: http://127.0.0.1:3100
+                             mobile  perf  86 | a11y 100 | bp 100 | seo 100 | FCP 1.7 s LCP 4.1 s TBT 10 ms CLS 0
+                             desktop perf  99 | a11y 100 | bp 100 | seo 100 | FCP 0.5 s LCP 0.9 s TBT 0 ms CLS 0
+services/tax-advisory        mobile  perf  87 | a11y 100 | bp 100 | seo 100 | FCP 2.0 s LCP 3.8 s TBT 10 ms CLS 0
+services/tax-advisory        desktop perf 100 | a11y 100 | bp 100 | seo 100 | FCP 0.5 s LCP 0.8 s TBT 0 ms CLS 0
+contact                      mobile  perf  87 | a11y 100 | bp 100 | seo 100 | FCP 2.0 s LCP 3.8 s TBT 10 ms CLS 0
+contact                      desktop perf 100 | a11y 100 | bp 100 | seo 100 | FCP 0.5 s LCP 0.8 s TBT 0 ms CLS 0
+consultation                 mobile  perf  86 | a11y 100 | bp 100 | seo 100 | FCP 2.0 s LCP 3.9 s TBT 20 ms CLS 0
+consultation                 desktop perf 100 | a11y 100 | bp 100 | seo 100 | FCP 0.5 s LCP 0.8 s TBT 0 ms CLS 0
+services                     mobile  perf  85 | a11y  96 | bp 100 | seo 100 | FCP 2.0 s LCP 4.1 s TBT 10 ms CLS 0.033
+services                     desktop perf  99 | a11y  96 | bp 100 | seo 100 | FCP 0.5 s LCP 0.9 s TBT 0 ms CLS 0.017
+services/auditing            mobile  perf  87 | a11y 100 | bp 100 | seo 100 | FCP 2.0 s LCP 3.8 s TBT 10 ms CLS 0
+services/auditing            desktop perf 100 | a11y 100 | bp 100 | seo 100 | FCP 0.5 s LCP 0.8 s TBT 0 ms CLS 0
+round 1 export: http://127.0.0.1:8097
+                             mobile  perf  80 | a11y 100 | bp 100 | seo 100 | FCP 2.4 s LCP 4.6 s TBT 10 ms CLS 0
+                             desktop perf  99 | a11y 100 | bp 100 | seo 100 | FCP 0.5 s LCP 0.9 s TBT 0 ms CLS 0
+services/tax-advisory        mobile  perf  85 | a11y 100 | bp 100 | seo 100 | FCP 2.3 s LCP 4.0 s TBT 30 ms CLS 0
+services/tax-advisory        desktop perf  99 | a11y 100 | bp 100 | seo 100 | FCP 0.6 s LCP 0.9 s TBT 0 ms CLS 0
+contact                      mobile  perf  86 | a11y 100 | bp 100 | seo 100 | FCP 2.3 s LCP 3.8 s TBT 20 ms CLS 0
+contact                      desktop perf  99 | a11y 100 | bp 100 | seo 100 | FCP 0.5 s LCP 0.9 s TBT 0 ms CLS 0
+consultation                 mobile  perf  85 | a11y 100 | bp 100 | seo 100 | FCP 2.3 s LCP 3.9 s TBT 10 ms CLS 0
+consultation                 desktop perf  99 | a11y 100 | bp 100 | seo 100 | FCP 0.5 s LCP 0.9 s TBT 0 ms CLS 0
+services                     mobile  perf  85 | a11y  96 | bp 100 | seo 100 | FCP 1.5 s LCP 4.3 s TBT 10 ms CLS 0.033
+services                     desktop perf  99 | a11y  96 | bp 100 | seo 100 | FCP 0.5 s LCP 0.9 s TBT 0 ms CLS 0.017
+services/auditing            mobile  perf  84 | a11y 100 | bp 100 | seo 100 | FCP 2.3 s LCP 4.1 s TBT 0 ms CLS 0
+services/auditing            desktop perf  99 | a11y 100 | bp 100 | seo 100 | FCP 0.5 s LCP 0.9 s TBT 0 ms CLS 0
+round 2 original: http://127.0.0.1:8090
+index.html                   mobile  perf  94 | a11y 100 | bp 100 | seo 100 | FCP 2.0 s LCP 2.8 s TBT 90 ms CLS 0
+index.html                   desktop perf 100 | a11y 100 | bp 100 | seo 100 | FCP 0.4 s LCP 0.6 s TBT 0 ms CLS 0
+services/tax-advisory.html   mobile  perf  96 | a11y 100 | bp 100 | seo 100 | FCP 2.0 s LCP 2.5 s TBT 0 ms CLS 0
+services/tax-advisory.html   desktop perf 100 | a11y 100 | bp 100 | seo 100 | FCP 0.4 s LCP 0.5 s TBT 0 ms CLS 0
+contact.html                 mobile  perf  96 | a11y 100 | bp 100 | seo 100 | FCP 2.0 s LCP 2.4 s TBT 0 ms CLS 0
+contact.html                 desktop perf 100 | a11y 100 | bp 100 | seo 100 | FCP 0.4 s LCP 0.6 s TBT 0 ms CLS 0
+consultation.html            mobile  perf  96 | a11y 100 | bp 100 | seo 100 | FCP 2.0 s LCP 2.5 s TBT 0 ms CLS 0
+consultation.html            desktop perf 100 | a11y 100 | bp 100 | seo 100 | FCP 0.4 s LCP 0.5 s TBT 0 ms CLS 0
+services.html                mobile  perf  97 | a11y  96 | bp 100 | seo 100 | FCP 1.7 s LCP 2.5 s TBT 0 ms CLS 0
+services.html                desktop perf 100 | a11y  96 | bp 100 | seo 100 | FCP 0.4 s LCP 0.6 s TBT 0 ms CLS 0
+services/auditing.html       mobile  perf  98 | a11y 100 | bp 100 | seo 100 | FCP 1.7 s LCP 2.3 s TBT 0 ms CLS 0
+services/auditing.html       desktop perf 100 | a11y 100 | bp 100 | seo 100 | FCP 0.4 s LCP 0.5 s TBT 0 ms CLS 0
+round 2 server: http://127.0.0.1:3100
+                             mobile  perf  86 | a11y 100 | bp 100 | seo 100 | FCP 2.1 s LCP 3.9 s TBT 40 ms CLS 0
+                             desktop perf  99 | a11y 100 | bp 100 | seo 100 | FCP 0.5 s LCP 0.9 s TBT 0 ms CLS 0
+services/tax-advisory        mobile  perf  87 | a11y 100 | bp 100 | seo 100 | FCP 2.0 s LCP 3.9 s TBT 50 ms CLS 0
+services/tax-advisory        desktop perf 100 | a11y 100 | bp 100 | seo 100 | FCP 0.5 s LCP 0.8 s TBT 0 ms CLS 0
+contact                      mobile  perf  87 | a11y 100 | bp 100 | seo 100 | FCP 2.0 s LCP 3.9 s TBT 20 ms CLS 0
+contact                      desktop perf 100 | a11y 100 | bp 100 | seo 100 | FCP 0.5 s LCP 0.8 s TBT 0 ms CLS 0
+consultation                 mobile  perf  86 | a11y 100 | bp 100 | seo 100 | FCP 2.0 s LCP 3.9 s TBT 20 ms CLS 0
+consultation                 desktop perf 100 | a11y 100 | bp 100 | seo 100 | FCP 0.5 s LCP 0.8 s TBT 0 ms CLS 0
+services                     mobile  perf  85 | a11y  96 | bp 100 | seo 100 | FCP 2.0 s LCP 4.1 s TBT 30 ms CLS 0.033
+services                     desktop perf  99 | a11y  96 | bp 100 | seo 100 | FCP 0.5 s LCP 0.8 s TBT 0 ms CLS 0.017
+services/auditing            mobile  perf  87 | a11y 100 | bp 100 | seo 100 | FCP 2.0 s LCP 3.8 s TBT 40 ms CLS 0
+services/auditing            desktop perf  99 | a11y 100 | bp 100 | seo 100 | FCP 0.5 s LCP 0.8 s TBT 0 ms CLS 0
+round 2 export: http://127.0.0.1:8097
+                             mobile  perf  82 | a11y 100 | bp 100 | seo 100 | FCP 2.0 s LCP 4.7 s TBT 30 ms CLS 0
+                             desktop perf  99 | a11y 100 | bp 100 | seo 100 | FCP 0.5 s LCP 0.9 s TBT 0 ms CLS 0
+services/tax-advisory        mobile  perf  85 | a11y 100 | bp 100 | seo 100 | FCP 2.3 s LCP 4.0 s TBT 30 ms CLS 0
+services/tax-advisory        desktop perf  99 | a11y 100 | bp 100 | seo 100 | FCP 0.6 s LCP 0.9 s TBT 0 ms CLS 0
+contact                      mobile  perf  85 | a11y 100 | bp 100 | seo 100 | FCP 2.3 s LCP 4.0 s TBT 30 ms CLS 0
+contact                      desktop perf  99 | a11y 100 | bp 100 | seo 100 | FCP 0.6 s LCP 1.0 s TBT 0 ms CLS 0
+consultation                 mobile  perf  84 | a11y 100 | bp 100 | seo 100 | FCP 2.3 s LCP 4.0 s TBT 20 ms CLS 0
+consultation                 desktop perf  99 | a11y 100 | bp 100 | seo 100 | FCP 0.6 s LCP 0.9 s TBT 0 ms CLS 0
+services                     mobile  perf  84 | a11y  96 | bp 100 | seo 100 | FCP 1.9 s LCP 4.4 s TBT 20 ms CLS 0.033
+services                     desktop perf  99 | a11y  96 | bp 100 | seo 100 | FCP 0.5 s LCP 1.0 s TBT 0 ms CLS 0.017
+services/auditing            mobile  perf  85 | a11y 100 | bp 100 | seo 100 | FCP 2.3 s LCP 3.9 s TBT 30 ms CLS 0
+services/auditing            desktop perf  99 | a11y 100 | bp 100 | seo 100 | FCP 0.5 s LCP 0.9 s TBT 0 ms CLS 0
+round 3 original: http://127.0.0.1:8090
+index.html                   mobile  perf  97 | a11y 100 | bp 100 | seo 100 | FCP 1.5 s LCP 2.4 s TBT 50 ms CLS 0
+index.html                   desktop perf 100 | a11y 100 | bp 100 | seo 100 | FCP 0.4 s LCP 0.6 s TBT 0 ms CLS 0
+services/tax-advisory.html   mobile  perf  98 | a11y 100 | bp 100 | seo 100 | FCP 1.7 s LCP 2.3 s TBT 0 ms CLS 0
+services/tax-advisory.html   desktop perf 100 | a11y 100 | bp 100 | seo 100 | FCP 0.4 s LCP 0.5 s TBT 0 ms CLS 0
+contact.html                 mobile  perf  98 | a11y 100 | bp 100 | seo 100 | FCP 1.5 s LCP 2.2 s TBT 0 ms CLS 0
+contact.html                 desktop perf 100 | a11y 100 | bp 100 | seo 100 | FCP 0.4 s LCP 0.6 s TBT 0 ms CLS 0
+consultation.html            mobile  perf  98 | a11y 100 | bp 100 | seo 100 | FCP 1.5 s LCP 2.3 s TBT 0 ms CLS 0
+consultation.html            desktop perf 100 | a11y 100 | bp 100 | seo 100 | FCP 0.4 s LCP 0.5 s TBT 0 ms CLS 0
+services.html                mobile  perf  97 | a11y  96 | bp 100 | seo 100 | FCP 1.7 s LCP 2.5 s TBT 0 ms CLS 0
+services.html                desktop perf 100 | a11y  96 | bp 100 | seo 100 | FCP 0.4 s LCP 0.6 s TBT 0 ms CLS 0
+services/auditing.html       mobile  perf  97 | a11y 100 | bp 100 | seo 100 | FCP 1.7 s LCP 2.5 s TBT 0 ms CLS 0
+services/auditing.html       desktop perf 100 | a11y 100 | bp 100 | seo 100 | FCP 0.4 s LCP 0.6 s TBT 0 ms CLS 0
+round 3 server: http://127.0.0.1:3100
+                             mobile  perf  82 | a11y 100 | bp 100 | seo 100 | FCP 2.1 s LCP 4.4 s TBT 10 ms CLS 0
+                             desktop perf  99 | a11y 100 | bp 100 | seo 100 | FCP 0.5 s LCP 0.9 s TBT 0 ms CLS 0
+services/tax-advisory        mobile  perf  87 | a11y 100 | bp 100 | seo 100 | FCP 2.0 s LCP 3.8 s TBT 10 ms CLS 0
+services/tax-advisory        desktop perf 100 | a11y 100 | bp 100 | seo 100 | FCP 0.5 s LCP 0.8 s TBT 0 ms CLS 0
+contact                      mobile  perf  88 | a11y 100 | bp 100 | seo 100 | FCP 2.0 s LCP 3.7 s TBT 20 ms CLS 0
+contact                      desktop perf 100 | a11y 100 | bp 100 | seo 100 | FCP 0.5 s LCP 0.8 s TBT 0 ms CLS 0
+consultation                 mobile  perf  86 | a11y 100 | bp 100 | seo 100 | FCP 2.0 s LCP 3.9 s TBT 20 ms CLS 0
+consultation                 desktop perf 100 | a11y 100 | bp 100 | seo 100 | FCP 0.5 s LCP 0.8 s TBT 0 ms CLS 0
+services                     mobile  perf  86 | a11y  96 | bp 100 | seo 100 | FCP 2.0 s LCP 3.9 s TBT 20 ms CLS 0.033
+services                     desktop perf  99 | a11y  96 | bp 100 | seo 100 | FCP 0.5 s LCP 0.8 s TBT 0 ms CLS 0.017
+services/auditing            mobile  perf  87 | a11y 100 | bp 100 | seo 100 | FCP 2.0 s LCP 3.8 s TBT 20 ms CLS 0
+services/auditing            desktop perf 100 | a11y 100 | bp 100 | seo 100 | FCP 0.5 s LCP 0.8 s TBT 0 ms CLS 0
+round 3 export: http://127.0.0.1:8097
+                             mobile  perf  80 | a11y 100 | bp 100 | seo 100 | FCP 2.4 s LCP 4.6 s TBT 10 ms CLS 0
+                             desktop perf  99 | a11y 100 | bp 100 | seo 100 | FCP 0.5 s LCP 0.9 s TBT 0 ms CLS 0
+services/tax-advisory        mobile  perf  84 | a11y 100 | bp 100 | seo 100 | FCP 2.3 s LCP 4.1 s TBT 0 ms CLS 0
+services/tax-advisory        desktop perf  99 | a11y 100 | bp 100 | seo 100 | FCP 0.5 s LCP 0.9 s TBT 0 ms CLS 0.001
+contact                      mobile  perf  86 | a11y 100 | bp 100 | seo 100 | FCP 2.3 s LCP 3.9 s TBT 10 ms CLS 0
+contact                      desktop perf  99 | a11y 100 | bp 100 | seo 100 | FCP 0.5 s LCP 0.9 s TBT 0 ms CLS 0
+consultation                 mobile  perf  85 | a11y 100 | bp 100 | seo 100 | FCP 2.3 s LCP 3.9 s TBT 10 ms CLS 0
+consultation                 desktop perf  99 | a11y 100 | bp 100 | seo 100 | FCP 0.5 s LCP 0.9 s TBT 0 ms CLS 0
+services                     mobile  perf  85 | a11y  96 | bp 100 | seo 100 | FCP 1.5 s LCP 4.3 s TBT 10 ms CLS 0.033
+services                     desktop perf  99 | a11y  96 | bp 100 | seo 100 | FCP 0.5 s LCP 0.9 s TBT 0 ms CLS 0.017
+services/auditing            mobile  perf  86 | a11y 100 | bp 100 | seo 100 | FCP 2.3 s LCP 3.9 s TBT 10 ms CLS 0
+services/auditing            desktop perf  99 | a11y 100 | bp 100 | seo 100 | FCP 0.5 s LCP 0.9 s TBT 0 ms CLS 0
+
+mobile: target/page  perf a11y bp seo | FCP LCP TBT CLS | JS transfer/decoded KB | total KB (median of runs)
+  home          original   97  100 100 100 | 1.5s 2.4s 92ms 0.000 | 5/18 | 713  perf[97, 94, 97] lcp[2406, 2784, 2404]
+  home          server     86  100 100 100 | 2.1s 4.1s 12ms 0.000 | 148/471 | 960  perf[86, 86, 82] lcp[4066, 3853, 4449]
+  home          export     80  100 100 100 | 2.4s 4.6s 8ms 0.000 | 137/472 | 965  perf[80, 82, 80] lcp[4629, 4652, 4620]
+  tax-advisory  original   98  100 100 100 | 1.7s 2.3s 0ms 0.000 | 5/18 | 275  perf[98, 96, 98] lcp[2331, 2481, 2255]
+  tax-advisory  server     87  100 100 100 | 2.0s 3.8s 12ms 0.000 | 146/463 | 501  perf[87, 87, 87] lcp[3774, 3885, 3768]
+  tax-advisory  export     85  100 100 100 | 2.3s 4.0s 26ms 0.000 | 135/463 | 510  perf[85, 85, 84] lcp[3956, 3962, 4054]
+  contact       original   98  100 100 100 | 1.5s 2.2s 0ms 0.000 | 5/18 | 238  perf[98, 96, 98] lcp[2182, 2405, 2180]
+  contact       server     87  100 100 100 | 2.0s 3.8s 17ms 0.000 | 148/471 | 463  perf[87, 87, 88] lcp[3780, 3852, 3702]
+  contact       export     86  100 100 100 | 2.3s 3.9s 19ms 0.000 | 137/472 | 473  perf[86, 85, 86] lcp[3814, 3962, 3869]
+  consultation  original   98  100 100 100 | 1.5s 2.3s 0ms 0.000 | 5/18 | 284  perf[98, 96, 98] lcp[2255, 2480, 2255]
+  consultation  server     86  100 100 100 | 2.0s 3.9s 18ms 0.000 | 148/471 | 511  perf[86, 86, 86] lcp[3930, 3921, 3930]
+  consultation  export     85  100 100 100 | 2.3s 3.9s 8ms 0.000 | 137/472 | 521  perf[85, 84, 85] lcp[3940, 4027, 3935]
+  services      original   97   96 100 100 | 1.7s 2.5s 0ms 0.000 | 5/18 | 382  perf[97, 97, 97] lcp[2481, 2483, 2481]
+  services      server     85   96 100 100 | 2.0s 4.1s 16ms 0.033 | 146/463 | 608  perf[85, 85, 86] lcp[4068, 4137, 3935]
+  services      export     85   96 100 100 | 1.5s 4.3s 10ms 0.033 | 135/463 | 582  perf[85, 84, 85] lcp[4300, 4354, 4299]
+  auditing      original   97  100 100 100 | 1.7s 2.5s 0ms 0.000 | 5/18 | 280  perf[95, 98, 97] lcp[2632, 2330, 2479]
+  auditing      server     87  100 100 100 | 2.0s 3.8s 16ms 0.000 | 146/463 | 506  perf[87, 87, 87] lcp[3760, 3822, 3777]
+  auditing      export     85  100 100 100 | 2.3s 3.9s 10ms 0.000 | 135/463 | 516  perf[84, 85, 86] lcp[4060, 3933, 3877]
+
+desktop: target/page  perf a11y bp seo | FCP LCP TBT CLS | JS transfer/decoded KB | total KB (median of runs)
+  home          original  100  100 100 100 | 0.4s 0.6s 0ms 0.000 | 5/18 | 807  perf[100, 100, 100] lcp[669, 644, 644]
+  home          server     99  100 100 100 | 0.5s 0.9s 0ms 0.000 | 148/471 | 1062  perf[99, 99, 99] lcp[948, 948, 928]
+  home          export     99  100 100 100 | 0.5s 0.9s 0ms 0.000 | 137/472 | 1065  perf[99, 99, 99] lcp[944, 937, 944]
+  tax-advisory  original  100  100 100 100 | 0.4s 0.5s 0ms 0.000 | 5/18 | 304  perf[100, 100, 100] lcp[488, 487, 487]
+  tax-advisory  server    100  100 100 100 | 0.5s 0.8s 0ms 0.000 | 146/463 | 530  perf[100, 100, 100] lcp[799, 818, 822]
+  tax-advisory  export     99  100 100 100 | 0.6s 0.9s 0ms 0.000 | 135/463 | 539  perf[99, 99, 99] lcp[906, 903, 868]
+  contact       original  100  100 100 100 | 0.4s 0.6s 0ms 0.000 | 5/18 | 345  perf[100, 100, 100] lcp[544, 566, 565]
+  contact       server    100  100 100 100 | 0.5s 0.8s 0ms 0.000 | 148/471 | 536  perf[100, 100, 100] lcp[817, 818, 818]
+  contact       export     99  100 100 100 | 0.5s 0.9s 0ms 0.000 | 137/472 | 546  perf[99, 99, 99] lcp[907, 980, 912]
+  consultation  original  100  100 100 100 | 0.4s 0.5s 0ms 0.000 | 5/18 | 284  perf[100, 100, 100] lcp[486, 547, 504]
+  consultation  server    100  100 100 100 | 0.5s 0.8s 0ms 0.000 | 148/471 | 513  perf[100, 100, 100] lcp[801, 814, 797]
+  consultation  export     99  100 100 100 | 0.5s 0.9s 0ms 0.000 | 137/472 | 522  perf[99, 99, 99] lcp[914, 944, 917]
+  services      original  100   96 100 100 | 0.4s 0.6s 0ms 0.000 | 5/18 | 406  perf[100, 100, 100] lcp[564, 565, 563]
+  services      server     99   96 100 100 | 0.5s 0.8s 0ms 0.017 | 146/463 | 667  perf[99, 99, 99] lcp[899, 832, 839]
+  services      export     99   96 100 100 | 0.5s 0.9s 0ms 0.017 | 135/463 | 640  perf[99, 99, 99] lcp[927, 986, 886]
+  auditing      original  100  100 100 100 | 0.4s 0.5s 0ms 0.000 | 5/18 | 309  perf[100, 100, 100] lcp[507, 506, 565]
+  auditing      server    100  100 100 100 | 0.5s 0.8s 0ms 0.000 | 146/463 | 535  perf[100, 99, 100] lcp[797, 833, 801]
+  auditing      export     99  100 100 100 | 0.5s 0.9s 0ms 0.000 | 135/463 | 545  perf[99, 99, 99] lcp[863, 870, 901]

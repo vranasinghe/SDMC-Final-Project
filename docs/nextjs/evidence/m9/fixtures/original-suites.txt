@@ -1,0 +1,2 @@
+fixture      original exit=0  16/16 checks passed
+fixture      next     exit=0  16/16 checks passed

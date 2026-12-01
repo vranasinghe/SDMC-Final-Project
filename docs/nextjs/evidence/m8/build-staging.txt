@@ -1,0 +1,93 @@
+
+> sdmc-nextjs@0.1.0 prebuild
+> node scripts/sync-assets.ts
+
+✔ Synced 232 files (8.5 MB) into public/assets
+
+> sdmc-nextjs@0.1.0 build
+> node scripts/build.ts
+
+
+▶ next build (pass 1/2, build ID sdmc-e2487c68b2d9)
+▲ Next.js 16.4.6 (Turbopack)
+✓ Running next.config.ts took 59ms
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 2.3s
+  Running TypeScript ...
+  Finished TypeScript in 7.3s ...
+  Collecting page data using 16 workers ...
+  Generating static pages using 16 workers (0/24) ...
+  Generating static pages using 16 workers (6/24) 
+  Generating static pages using 16 workers (12/24) 
+  Generating static pages using 16 workers (18/24) 
+✓ Generating static pages using 16 workers (24/24) in 3.0s
+  Finalizing page optimization ...
+
+Route (app)
+┌ ○ /
+├ ○ /_not-found
+├ ○ /about
+├ ● /articles/[slug]
+├ ○ /consultation
+├ ○ /contact
+├ ○ /industries
+├ ○ /knowledge-centre
+├ ○ /privacy-policy
+├ ○ /robots.txt
+├ ○ /services
+├   /services/[slug]
+│ ├ ● /services/tax-advisory
+│ ├ ● /services/auditing
+│ ├ ● /services/bookkeeping-accounting
+│ └ ● [+8 more paths]
+├ ○ /sitemap.xml
+└ ○ /terms
+
+
+○  (Static)  prerendered as static content
+●  (SSG)     prerendered as static HTML (uses generateStaticParams)
+
+
+▶ next build (pass 2/2, build ID sdmc-e2487c68b2d9)
+▲ Next.js 16.4.6 (Turbopack)
+✓ Running next.config.ts took 49ms
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 709ms
+  Running TypeScript ...
+  Finished TypeScript in 2.9s ...
+  Collecting page data using 16 workers ...
+  Generating static pages using 16 workers (0/24) ...
+  Generating static pages using 16 workers (6/24) 
+  Generating static pages using 16 workers (12/24) 
+  Generating static pages using 16 workers (18/24) 
+✓ Generating static pages using 16 workers (24/24) in 3.5s
+  Finalizing page optimization ...
+
+Route (app)
+┌ ○ /
+├ ○ /_not-found
+├ ○ /about
+├ ● /articles/[slug]
+├ ○ /consultation
+├ ○ /contact
+├ ○ /industries
+├ ○ /knowledge-centre
+├ ○ /privacy-policy
+├ ○ /robots.txt
+├ ○ /services
+├   /services/[slug]
+│ ├ ● /services/tax-advisory
+│ ├ ● /services/auditing
+│ ├ ● /services/bookkeeping-accounting
+│ └ ● [+8 more paths]
+├ ○ /sitemap.xml
+└ ○ /terms
+
+
+○  (Static)  prerendered as static content
+●  (SSG)     prerendered as static HTML (uses generateStaticParams)
+
+
+✔ CSP: 20 routes + 404, 2 style hashes, every inline script covered (env: staging, 20 legacy redirects)

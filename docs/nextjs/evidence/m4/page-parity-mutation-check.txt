@@ -1,0 +1,5 @@
+FAIL structure index.html → /
+       body: body[3] > main#main[4]<section> attributes differ: aria-labelledby: 'why-title' ≠ 'principles-title'; class: 'why-choose-us-area' ≠ 'testimonial-area sdmc-on-dark'
+FAIL visual index_1440: 8.2323% (1525198 px) 12866→12866px
+
+structure: 0/1 identical; visual: 0/1 pixel-identical

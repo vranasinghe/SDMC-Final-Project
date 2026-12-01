@@ -1,0 +1,1 @@
+✔ Build safeguards passed (SDMC_ENV=staging): 21 published pages present; legal drafts published (staging); fixtures absent; browser bundles clean; CSP covers all 103 inline scripts on 20 routes + 404; security headers and 20 legacy redirects as specified

@@ -1,0 +1,23 @@
+FAIL 404_1440: 0.0000% 1445→1445px sheets=≠
+FAIL about_1440: 0.0000% 4687→4687px sheets=≠
+FAIL consultation_1440: 11.3214% 4312→4420px sheets=≠
+FAIL contact_1440: 7.2618% 3506→3615px sheets=≠
+FAIL index_1440: 0.7401% 12866→12866px sheets=≠
+FAIL industries_1440: 0.0000% 5076→5076px sheets=≠
+FAIL knowledge-centre_1440: 0.0000% 2222→2222px sheets=≠
+FAIL privacy-policy_1440: 0.0000% 2480→2480px sheets=≠
+FAIL services_1440: 7.8387% 5303→5279px sheets=≠
+FAIL services_auditing_1440: 0.0000% 4753→4753px sheets=≠
+FAIL services_bookkeeping-accounting_1440: 0.0000% 4671→4671px sheets=≠
+FAIL services_business-consulting_1440: 0.0000% 4619→4619px sheets=≠
+FAIL services_company-secretarial_1440: 0.0000% 4581→4581px sheets=≠
+FAIL services_employee-training_1440: 0.0000% 4543→4543px sheets=≠
+FAIL services_erp-consulting_1440: 0.0000% 4619→4619px sheets=≠
+FAIL services_financial-restructuring_1440: 0.0000% 4607→4607px sheets=≠
+FAIL services_investment-analysis_1440: 0.0000% 4754→4754px sheets=≠
+FAIL services_payroll-epf-etf_1440: 0.0000% 4554→4554px sheets=≠
+FAIL services_project-management_1440: 0.0000% 4558→4558px sheets=≠
+FAIL services_tax-advisory_1440: 0.0000% 4685→4685px sheets=≠
+FAIL terms_1440: 0.0000% 2216→2216px sheets=≠
+
+21 captures, 21 failure(s), worst 11.3214%

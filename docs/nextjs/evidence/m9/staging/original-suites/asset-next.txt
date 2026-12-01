@@ -1,0 +1,6 @@
+Scanned 190 raster images; max orange share 0.00%; total 7790 KB
+CSS hue scan: 0 orange-family colour(s) found
+Loaded font faces: ['Fira Sans 400', 'Fira Sans 500', 'Fira Sans 600', 'Fira Sans 700', 'Rubik 400', 'Rubik 600', 'bootstrap-icons normal']
+h1 → "Fira Sans", "Segoe UI", Arial, sans-serif | p → Rubik, "Segoe UI", Arial, sans-serif
+WARN assets/images/sdmc/categories/category-tax-compliance.webp: 155 KB (optimise in Phase 11)
+asset checks: passed

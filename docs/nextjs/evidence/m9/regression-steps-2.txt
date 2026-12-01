@@ -1,0 +1,41 @@
+=== 16:20:56 staging: original build
+    -> exit 0
+=== 16:20:58 staging: build:export
+    -> exit 0
+=== 16:21:07 staging: check:export
+    -> exit 0
+=== 16:21:10 staging: expertise hover original
+    -> exit 0
+=== 16:21:25 staging: expertise hover next
+    -> exit 1
+=== 16:21:36 staging: no-JS parity 375,1024,1440
+    -> exit 1
+=== 16:27:36 staging: JS parity 9 widths
+    -> exit 0
+=== 16:43:41 fixtures: build:export
+    -> exit 0
+=== 16:43:52 fixtures: check:export
+    -> exit 0
+=== 16:43:56 fixtures: original fixture suite
+    -> exit 0
+=== 16:44:14 fixtures: seo+security edge+webkit
+    -> exit 0
+=== 16:44:57 production: original build + optimise
+    -> exit 0
+=== 16:45:24 production: build:export
+    -> exit 0
+=== 16:46:01 production: check:export
+    -> exit 0
+=== 16:46:11 production: css bundle identity
+    -> exit 0
+=== 16:46:19 production: e2e seo+security edge+webkit
+    -> exit 0
+=== 16:46:53 production: original seo checks
+    -> exit 0
+=== 16:47:08 production: original suites
+    -> exit 1
+=== 16:56:04 production: no-JS parity 375,1024,1440
+    -> exit 0
+=== 17:01:43 production: JS parity 375,1024,1440
+    -> exit 0
+=== 17:06:05 done

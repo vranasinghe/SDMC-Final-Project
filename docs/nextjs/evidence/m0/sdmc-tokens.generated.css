@@ -1,0 +1,31 @@
+/* GENERATED from src/config/brand.json by build/build.mjs — do not edit. */
+:root {
+  --sdmc-navy: #12316B;
+  --sdmc-navy-deep: #0B1F47;
+  --sdmc-blue: #1769C2;
+  --sdmc-blue-hover: #12316B;
+  --sdmc-red: #B82D32;
+  --sdmc-red-hover: #97242A;
+  --sdmc-gold: #C6A15B;
+  --sdmc-grey: #F5F7FA;
+  --sdmc-white: #FFFFFF;
+  --sdmc-text: #1E293B;
+  --sdmc-text-muted: #64748B;
+  --sdmc-text-muted-on-grey: #5A6A80;
+  --sdmc-border: #E2E8F0;
+  --sdmc-heading: var(--sdmc-navy);
+  --sdmc-body: var(--sdmc-text-muted);
+  --sdmc-btn: var(--sdmc-red);
+  --sdmc-btn-hover: var(--sdmc-red-hover);
+  --sdmc-active: var(--sdmc-red);
+  --sdmc-accent: var(--sdmc-blue);
+  --sdmc-accent-on-dark: var(--sdmc-gold);
+  --sdmc-decor: var(--sdmc-gold);
+  --sdmc-band: var(--sdmc-navy);
+  --sdmc-surface-dark: var(--sdmc-navy-deep);
+  --sdmc-link: var(--sdmc-blue);
+  --sdmc-link-hover: var(--sdmc-navy);
+  --sdmc-focus: var(--sdmc-blue);
+  --sdmc-font-heading: 'Fira Sans', 'Segoe UI', Arial, sans-serif;
+  --sdmc-font-body: 'Rubik', 'Segoe UI', Arial, sans-serif;
+}

@@ -1,0 +1,25 @@
+
+> sdmc-nextjs@0.1.0 test:regression
+> node scripts/regression.ts suites --suites site,interaction,focus,motion,responsive
+
+
+▶ git worktree add -q --detach C:\Users\LENOVO\AppData\Local\Temp\sdmc-original-RXOtij HEAD
+
+▶ node build/build.mjs
+SDMC build — env: staging
+  pages: 21  files in dist: 256
+✔ Build OK in 317 ms (0 warning(s))
+
+▶ python -I C:\Users\LENOVO\Downloads\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\sdmc-nextjs\tests\visual\run_original_suites.py C:\Users\LENOVO\AppData\Local\Temp\sdmc-original-RXOtij\sdmc C:\Users\LENOVO\Downloads\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\sdmc-nextjs\test-results\regression\suites-staging --suites site,interaction,focus,motion,responsive --next-server export
+site         original exit=0  63/63 checks passed
+site         next     exit=0  63/63 checks passed
+interaction  original exit=0  106/106 checks passed
+interaction  next     exit=0  106/106 checks passed
+focus        original exit=0  51/51 checks passed
+focus        next     exit=0  51/51 checks passed
+motion       original exit=0  5/5 checks passed
+motion       next     exit=0  5/5 checks passed
+responsive   original exit=0  ADVISORY textAdvisory: 350 unique (see report)
+responsive   next     exit=0  ADVISORY textAdvisory: 350 unique (see report)
+
+✔ regression suites (staging) passed — test-results\regression\suites-staging
