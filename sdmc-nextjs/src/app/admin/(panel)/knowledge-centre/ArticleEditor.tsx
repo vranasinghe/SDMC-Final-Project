@@ -5,7 +5,7 @@ import { Checklist } from '@/components/admin/editor/Checklist';
 import { EditorShell } from '@/components/admin/editor/EditorShell';
 import { useDraftEditor } from '@/components/admin/editor/useDraftEditor';
 import type { Notice } from '@/components/admin/editor/useDraftEditor';
-import { FieldError, FieldShell, Grid, ImageField, Section, SelectField, SlugField, TextField, fieldId } from '@/components/admin/forms/fields';
+import { FieldError, FieldShell, Grid, Section, SelectField, SlugField, TextField, fieldId } from '@/components/admin/forms/fields';
 import type { Errors } from '@/components/admin/forms/fields';
 import f from '@/components/admin/forms/form.module.css';
 import btn from '@/components/admin/ui/button.module.css';
@@ -13,6 +13,7 @@ import { cx } from '@/components/admin/ui/cx';
 import type { ContentStatus } from '@/generated/prisma/enums';
 import type { ImagePreview } from '@/server/admin/preview';
 import type { ArticleDraft } from '@/server/content/schemas';
+import { MediaImageField } from '../media/MediaImageField';
 import { lifecycleAction } from '../lifecycle-actions';
 import { saveArticleAction } from './actions';
 import { BodyField } from './BodyField';
@@ -84,7 +85,8 @@ export function ArticleEditor(props: ArticleEditorProps) {
       </Section>
 
       <Section title="Featured image">
-        <ImageField
+        <MediaImageField mediaId={d.featuredImageMediaId} onPick={(m) => editor.setDraft((x) => ({ ...x, featuredImageMediaId: m.id, featuredImageAlt: x.featuredImageAlt || m.altText }))}
+          
           label="Featured image" name="featuredImageMediaId" altName="featuredImageAlt" preview={d.featuredImageMediaId ? props.image : null} alt={d.featuredImageAlt} errors={errors}
           onAltChange={(v) => set('featuredImageAlt', v)}
           onRemove={() => editor.setDraft((x) => ({ ...x, featuredImageMediaId: null, featuredImageAlt: '' }))}

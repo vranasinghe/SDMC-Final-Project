@@ -6,7 +6,7 @@ import { useActionState, useMemo, useState, useTransition } from 'react';
 import { NoticeBox } from '@/components/admin/editor/EditorShell';
 import type { Notice } from '@/components/admin/editor/useDraftEditor';
 import e from '@/components/admin/editor/editor.module.css';
-import { Grid, IconField, ImageField, Section, SlugField, TextField } from '@/components/admin/forms/fields';
+import { Grid, IconField, Section, SlugField, TextField } from '@/components/admin/forms/fields';
 import f from '@/components/admin/forms/form.module.css';
 import { PageHeader } from '@/components/admin/ui/PageHeader';
 import btn from '@/components/admin/ui/button.module.css';
@@ -16,6 +16,7 @@ import type { ImagePreview } from '@/server/admin/preview';
 import type { CategoryInput } from '@/server/content/schemas';
 import { deleteCategoryAction, saveCategoryAction } from '../actions';
 import type { DeleteState } from '../actions';
+import { MediaImageField } from '../../media/MediaImageField';
 import s from './category.module.css';
 
 // Categories are live records (no draft): saving changes the website at once for published services.
@@ -74,7 +75,8 @@ export function CategoryEditor(props: CategoryEditorProps) {
           </Grid>
         </Section>
         <Section title="Image">
-          <ImageField label="Category image" name="imageMediaId" altName="imageAlt" preview={input.imageMediaId ? props.image : props.image?.placeholder ? props.image : null}
+          <MediaImageField mediaId={input.imageMediaId} onPick={(m) => setInput((x) => ({ ...x, imageMediaId: m.id, imageAlt: x.imageAlt || m.altText }))}
+           label="Category image" name="imageMediaId" altName="imageAlt" preview={input.imageMediaId ? props.image : props.image?.placeholder ? props.image : null}
             alt={input.imageAlt} errors={errors} onAltChange={(v) => set('imageAlt', v)} onRemove={() => setInput((x) => ({ ...x, imageMediaId: null, imageAlt: '' }))} />
         </Section>
         <div className={s.bar}>

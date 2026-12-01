@@ -5,7 +5,7 @@ import { Checklist } from '@/components/admin/editor/Checklist';
 import { EditorShell } from '@/components/admin/editor/EditorShell';
 import { useDraftEditor } from '@/components/admin/editor/useDraftEditor';
 import type { Notice } from '@/components/admin/editor/useDraftEditor';
-import { CheckListField, FieldError, Grid, IconField, ImageField, ListField, Section, SelectField, SlugField, TextField, fieldId } from '@/components/admin/forms/fields';
+import { CheckListField, FieldError, Grid, IconField, ListField, Section, SelectField, SlugField, TextField, fieldId } from '@/components/admin/forms/fields';
 import type { Errors } from '@/components/admin/forms/fields';
 import f from '@/components/admin/forms/form.module.css';
 import btn from '@/components/admin/ui/button.module.css';
@@ -13,6 +13,7 @@ import { cx } from '@/components/admin/ui/cx';
 import type { ContentStatus } from '@/generated/prisma/enums';
 import type { ServiceDraft } from '@/server/content/schemas';
 import type { ImagePreview } from '@/server/admin/preview';
+import { MediaImageField } from '../media/MediaImageField';
 import { lifecycleAction } from '../lifecycle-actions';
 import { saveServiceAction } from './actions';
 
@@ -97,7 +98,8 @@ export function ServiceEditor(props: ServiceEditorProps) {
       </Section>
 
       <Section title="Image">
-        <ImageField
+        <MediaImageField mediaId={d.imageMediaId} onPick={(m) => editor.setDraft((x) => ({ ...x, imageMediaId: m.id, imageAlt: x.imageAlt || m.altText }))}
+          
           label="Service image" name="imageMediaId" altName="imageAlt" preview={image} alt={d.imageAlt} errors={errors}
           onAltChange={(v) => set('imageAlt', v)}
           onRemove={() => editor.setDraft((x) => ({ ...x, imageMediaId: null, imageAlt: '' }))}

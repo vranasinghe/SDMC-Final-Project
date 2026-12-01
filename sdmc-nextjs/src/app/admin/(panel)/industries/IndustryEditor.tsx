@@ -4,10 +4,11 @@ import { Checklist } from '@/components/admin/editor/Checklist';
 import { EditorShell } from '@/components/admin/editor/EditorShell';
 import { useDraftEditor } from '@/components/admin/editor/useDraftEditor';
 import type { Notice } from '@/components/admin/editor/useDraftEditor';
-import { CheckListField, Grid, IconField, ImageField, Section, SelectField, SlugField, TextField } from '@/components/admin/forms/fields';
+import { CheckListField, Grid, IconField, Section, SelectField, SlugField, TextField } from '@/components/admin/forms/fields';
 import type { ContentStatus } from '@/generated/prisma/enums';
 import type { ImagePreview } from '@/server/admin/preview';
 import type { IndustryDraft } from '@/server/content/schemas';
+import { MediaImageField } from '../media/MediaImageField';
 import { lifecycleAction } from '../lifecycle-actions';
 import { saveIndustryAction } from './actions';
 
@@ -70,7 +71,8 @@ export function IndustryEditor(props: IndustryEditorProps) {
       </Section>
 
       <Section title="Image">
-        <ImageField
+        <MediaImageField mediaId={d.imageMediaId} onPick={(m) => editor.setDraft((x) => ({ ...x, imageMediaId: m.id, imageAlt: x.imageAlt || m.altText }))}
+          
           label="Industry image" name="imageMediaId" altName="imageAlt" preview={image} alt={d.imageAlt} errors={errors}
           onAltChange={(v) => set('imageAlt', v)}
           onRemove={() => editor.setDraft((x) => ({ ...x, imageMediaId: null, imageAlt: '' }))}

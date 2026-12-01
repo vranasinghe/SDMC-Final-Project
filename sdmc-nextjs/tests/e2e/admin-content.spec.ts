@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import { expect, test } from '@playwright/test';
+import sharp from 'sharp';
 import type { Browser, Cookie, Page } from '@playwright/test';
 
 // Services, Industries, Consultants, Knowledge Centre and FAQ management on the production build. These tests only
@@ -181,5 +182,56 @@ test.describe('content management', () => {
     await panel.getByRole('button', { name: 'Archive…' }).click();
     await panel.getByRole('group', { name: 'Confirm archive' }).getByRole('button', { name: 'Archive' }).click();
     await expect(page.locator('#editor-notice')).toContainText('Archived');
+  });
+
+  test('an image is uploaded, stays private, is chosen in an editor and is deleted', async ({ page, browser }, info) => {
+    // A unique image per run, so the duplicate check never returns an older upload.
+    const shade = Date.now() % 200;
+    const png = await sharp({ create: { width: 640, height: 400, channels: 3, background: { r: shade, g: 90, b: 140 } } }).png().toBuffer();
+    const filename = `e2e-${info.project.name}-${Date.now()}.png`;
+
+    await signInTo(page, '/admin/media');
+    await page.getByLabel('Image file').setInputFiles({ name: filename, mimeType: 'image/png', buffer: png });
+    await page.getByLabel(/^Alternative text/).fill('A test image');
+    await page.getByRole('button', { name: 'Upload', exact: true }).click();
+    await expect(page).toHaveURL(/\/admin\/media\/[^/]+\?uploaded=1$/, { timeout: 20_000 });
+    await expect(page.getByRole('heading', { level: 1, name: filename })).toBeVisible();
+    await expect(page.getByText('Admin only')).toBeVisible();
+
+    // The file is served to the Owner, and is a 404 for everyone else.
+    const src = (await page.locator('main img').first().getAttribute('src'))!;
+    expect(src).toMatch(/^\/media\/[a-z0-9]+\/e2e-/);
+    const own = await page.request.get(src);
+    expect(own.status()).toBe(200);
+    expect(own.headers()['content-type']).toBe('image/png');
+    expect(own.headers()['cache-control']).toBe('private, no-store');
+    const anonymous = await browser.newContext({ ignoreHTTPSErrors: true, baseURL: info.project.use.baseURL });
+    expect((await anonymous.request.get(src)).status()).toBe(404);
+    await anonymous.close();
+    const detail = page.url();
+
+    // A non-image is refused with a clear message.
+    await page.goto('/admin/media');
+    await page.getByLabel('Image file').setInputFiles({ name: 'notes.png', mimeType: 'image/png', buffer: Buffer.from('not an image') });
+    await page.getByRole('button', { name: 'Upload', exact: true }).click();
+    await expect(page.locator('#upload-error')).toContainText('not a readable image');
+
+    // Chosen in a new industry (never saved): preview and alternative text come from the library.
+    await page.goto('/admin/industries/new');
+    await page.getByRole('button', { name: 'Choose from Media Library' }).click();
+    const dialog = page.getByRole('dialog', { name: 'Choose an image' });
+    await dialog.getByRole('searchbox').fill(filename);
+    await dialog.getByRole('button', { name: 'Search' }).click();
+    await dialog.getByRole('button', { name: filename }).click();
+    await expect(dialog).toBeHidden();
+    await expect(page.getByRole('group', { name: 'Industry image' })).toContainText(filename);
+    await expect(page.getByLabel('Alternative text', { exact: true })).toHaveValue('A test image');
+
+    // Unused, so it can be deleted.
+    await page.goto(detail);
+    await page.getByLabel('I understand that the image is deleted permanently.').check();
+    await page.getByRole('button', { name: 'Delete image' }).click();
+    await expect(page).toHaveURL(/\/admin\/media\?deleted=1$/);
+    expect((await page.request.get(src)).status()).toBe(404);
   });
 });

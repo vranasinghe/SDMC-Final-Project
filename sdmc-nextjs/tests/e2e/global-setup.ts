@@ -35,6 +35,9 @@ export default async function globalSetup(): Promise<() => Promise<void>> {
       BETTER_AUTH_SECRET: crypto.randomBytes(32).toString('base64url'),
       BETTER_AUTH_URL: ORIGIN,
       SDMC_CLIENT_IP_HEADER: 'x-e2e-client',
+      // Uploaded images go to a folder of their own, never the development Media Library.
+      MEDIA_STORAGE: 'fs',
+      MEDIA_STORAGE_DIR: path.join(process.cwd(), '.data', 'e2e-media'),
     },
     stdio: ['ignore', 'ignore', 'inherit'],
     shell: false,

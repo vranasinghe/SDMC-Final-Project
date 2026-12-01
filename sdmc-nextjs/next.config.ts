@@ -24,9 +24,15 @@ const nextConfig: NextConfig = {
   outputFileTracingRoot: path.join(import.meta.dirname, '..'),
   outputFileTracingIncludes: {
     '/**': ['../sdmc/src/config/**/*.json', '../sdmc/src/pages/**/*.html', '../sdmc/tests/fixtures/articles.json'],
+    // sharp's native libraries (libvips DLLs / .so files) sit beside the .node binary but are not
+    // detected by tracing; without them every image upload fails in the standalone server.
+    '/admin/**': ['./node_modules/@img/**/*'],
+    '/media/**': ['./node_modules/@img/**/*'],
   },
   turbopack: { root: path.join(import.meta.dirname, '..') },
   serverExternalPackages: ['sharp'],
+  // Media Library uploads (images up to 10 MB, validated again on the server).
+  experimental: { serverActions: { bodySizeLimit: '11mb' }, proxyClientMaxBodySize: '11mb' },
   // headers() and redirects() are fixed at build time, so a build serves one environment only.
   // src/instrumentation.ts refuses to start the server under a different SDMC_ENV.
   env: { SDMC_BUILD_ENV: isProduction ? 'production' : 'staging' },

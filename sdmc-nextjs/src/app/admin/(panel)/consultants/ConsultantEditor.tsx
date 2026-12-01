@@ -5,10 +5,11 @@ import { Checklist } from '@/components/admin/editor/Checklist';
 import { EditorShell } from '@/components/admin/editor/EditorShell';
 import { useDraftEditor } from '@/components/admin/editor/useDraftEditor';
 import type { Notice } from '@/components/admin/editor/useDraftEditor';
-import { Grid, ImageField, ListField, Section, SlugField, TextField } from '@/components/admin/forms/fields';
+import { Grid, ListField, Section, SlugField, TextField } from '@/components/admin/forms/fields';
 import type { ContentStatus } from '@/generated/prisma/enums';
 import type { ImagePreview } from '@/server/admin/preview';
 import type { ConsultantDraft } from '@/server/content/schemas';
+import { MediaImageField } from '../media/MediaImageField';
 import { lifecycleAction } from '../lifecycle-actions';
 import { saveConsultantAction } from './actions';
 import s from './consultant.module.css';
@@ -75,7 +76,8 @@ export function ConsultantEditor(props: ConsultantEditorProps) {
       </Section>
 
       <Section title="Portrait" description="Without an approved photograph, the website shows a neutral placeholder with the initials.">
-        <ImageField
+        <MediaImageField mediaId={d.portraitMediaId} onPick={(m) => editor.setDraft((x) => ({ ...x, portraitMediaId: m.id, portraitAlt: x.portraitAlt || m.altText }))}
+          
           label="Portrait" name="portraitMediaId" altName="portraitAlt" preview={portrait} alt={d.portraitAlt} errors={errors}
           onAltChange={(v) => set('portraitAlt', v)}
           onRemove={() => editor.setDraft((x) => ({ ...x, portraitMediaId: null, portraitAlt: '' }))}
