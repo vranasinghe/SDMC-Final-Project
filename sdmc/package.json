@@ -1,0 +1,16 @@
+{
+  "name": "sdmc-website",
+  "version": "0.1.0",
+  "private": true,
+  "description": "S&D Management Consultants website — static build from the customised Consen template.",
+  "type": "module",
+  "license": "UNLICENSED",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "build": "node build/build.mjs",
+    "build:prod": "node build/build.mjs --env=production",
+    "serve": "node build/serve.mjs",
+    "refactor-css": "node tools/refactor-template-css.mjs",
+    "test:visual": "python -I tests/visual_capture.py"
+  }
+}

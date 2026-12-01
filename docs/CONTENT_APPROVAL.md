@@ -62,6 +62,9 @@ The expanded text on each page (overview, audience, scope, benefits, process, FA
 | Service principles (replaces testimonials) | To be drafted | 🟡 |
 | Industries: 6 segments | Individuals & Professionals; SMEs; Startups & Entrepreneurs; Established Companies; Service-Based Businesses; Trading & Commercial Businesses | 🟡 |
 | Consultation process (3 steps) | Wording from the brief | 🟡 |
+| Industry one-line summaries (Phase 1, `industries.json`) | e.g. "Support for personal tax and financial matters." (6 lines) | 🟡 Drafted by developer |
+| FAQ answers (Phase 1, `faqs.json`) | 7 answers built only from confirmed facts; contact details pulled from `contact.json` | 🟡 Drafted by developer |
+| Short category labels (`services.json → short`) | e.g. "Tax & Compliance", "Accounting & Finance" | 🟡 |
 | FAQ: 7 questions | Answers drafted only from confirmed facts | 🟡 |
 | Mission and vision (About page) | To be drafted as proposals | 🟡 |
 | Form preview-mode notice and privacy acknowledgement wording | Drafted in SECURITY_BASELINE.md §2 | 🟡 |
@@ -78,9 +81,9 @@ Draft Knowledge Centre topics (not to be published without client review and off
 
 | Asset | Temporary placeholder (Phase 2) | Replace with | Where it's referenced | Status |
 |---|---|---|---|---|
-| Primary logo | Text wordmark "SDMC" + "S&D Management Consultants" in Navy/Red SVG (`assets/images/brand/sdmc-logo.svg`), clearly a placeholder | Client's original digital logo (SVG preferred, else ≥1000px transparent PNG) | `brand.json → logo` | ⛔ |
-| Light logo (dark backgrounds) | White/Gold variant (`sdmc-logo-light.svg`) | Client's light/reversed logo | `brand.json → logoLight` | ⛔ |
-| Icon / favicon | "S&D" monogram (`sdmc-icon.svg`, `favicon.png` 32/180/512) | Derived from approved logo | `brand.json → icon, favicon` | ⛔ |
+| Primary logo | **Created (Phase 1):** "S&D" navy monogram + "SDMC" wordmark + "S&D Management Consultants", red underline, gold base bar (`sdmc/src/assets/images/brand/sdmc-logo.svg`, 200×50). Marked as a placeholder inside the file | Client's original digital logo (SVG preferred, else ≥1000px transparent PNG) | `brand.json → logo.src` | ⛔ |
+| Light logo (dark backgrounds) | **Created:** white/gold variant (`sdmc-logo-light.svg`) | Client's light/reversed logo | `brand.json → logo.light` | ⛔ |
+| Icon / favicon | **Created:** "S&D" monogram (`sdmc-icon.svg`, `favicon.png` 32px, `apple-touch-icon.png` 180px, `icon-512.png`) | Derived from approved logo | `brand.json → logo.icon, favicon, appleTouchIcon` | ⛔ |
 | Consultant photograph | Initials "SS" on a Navy tile (`assets/images/consultants/sachith-sandamanna.svg`), with name and designation | Client-approved professional photograph (portrait, ≥740×800) | `consultants.json → photo` | ⛔ |
 | Open Graph share image | Wordmark on navy, 1200×630 | Approved branded image | `seo.json → ogImage` | ⛔ |
 

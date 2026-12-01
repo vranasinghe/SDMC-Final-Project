@@ -1,6 +1,22 @@
 # SDMC Frontend Architecture
 
-**Status:** Phase 0 definition, approved in principle by the client on 2026-11-28. Not yet implemented.
+**Status:** approved 2026-11-28. **Foundation implemented in Phase 1** (build, engine, config, CSS architecture, shared layout).
+
+## Phase 1 implementation notes (changes to the original definition)
+
+| Planned | Implemented | Why |
+|---|---|---|
+| Tokens written into `sdmc-theme.css` | Separate generated `assets/css/sdmc-tokens.css` from `brand.json` | Keeps generated and hand-written CSS apart. The theme never needs regenerating |
+| Two layouts (`base`, `inner`) | One `base` layout. The breadcrumb banner renders when a page defines `breadcrumb` | Less duplication |
+| `sdmc-responsive.css` = refactored template responsive.css + SDMC fixes | `consen-responsive.css` (refactored template) + `sdmc-responsive.css` (SDMC additions only) | Keeps template-derived and SDMC rules separate |
+| MeanMenu with ARIA patches | MeanMenu **removed**. Own accessible disclosure menu (`sdmc.js`) | MeanMenu clones the menu and lacks `aria-expanded`/Escape handling |
+| jQuery kept | **jQuery not shipped**. `sdmc.js` is plain JavaScript | No retained plugin needs it yet (WOW.js is standalone) |
+| Role tokens | Semantic roles (`--sdmc-btn`, `--sdmc-active`, `--sdmc-accent`, `--sdmc-accent-on-dark`, `--sdmc-decor`, `--sdmc-band`, `--sdmc-surface-dark`, `--sdmc-heading`, `--sdmc-body`, `--sdmc-focus`) mapped to brand colours in `brand.json → roles` | Changing what a role looks like is a one-line config edit |
+| — | `tools/refactor-template-css.mjs` regenerates `consen-base.css` / `consen-responsive.css` from the untouched template and writes `docs/CSS_REFACTOR_MAP.md` | The orange-to-token mapping is reviewable and reproducible |
+| Global `a.active` template rule | Scoped to `.accordion a.active` | The template rule applied `!important` orange box styles to *any* link with class `active` |
+| Template `a:focus { outline:none }` | Overridden by equal-specificity `:focus-visible` rules in `sdmc-theme.css` | Restores visible keyboard focus |
+
+Local preview: `.claude/launch.json` defines `sdmc-preview` (`node sdmc/build/serve.mjs --port=8080`).
 **Constraints:** static HTML/CSS/jQuery/Bootstrap from the Consen template. No React, Next.js or Tailwind. The build uses only built-in Node.js modules (zero npm dependencies).
 
 ## 1. Repository layout

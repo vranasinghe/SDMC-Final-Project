@@ -1,0 +1,77 @@
+<header class="sdmc-site-header">
+		<!-- Desktop header (Consen Landing 2 floating white bar) -->
+		<div id="sticky-header" class="consen_nav_manu style-two landing">
+			<div class="container">
+				<div class="row header-bg align-items-center">
+					<div class="col-lg-3">
+						{{> logo }}
+					</div>
+					<div class="col-lg-9 d-flex align-items-center justify-content-end">
+						<nav class="consen_menu" aria-label="Main">
+							<ul class="nav_scroll">
+								{{#each nav}}
+								<li{{#if active}} class="is-current"{{/if}}>
+									<a href="{{ root }}{{ href }}"{{#if active}} aria-current="page"{{/if}}>{{ label }}{{#if hasChildren}} <i class="bi bi-chevron-down" aria-hidden="true"></i>{{/if}}</a>
+									{{#if hasChildren}}
+									<ul class="sub-menu">
+										{{#each children}}
+										<li><a href="{{ root }}{{ href }}">{{ label }}</a></li>
+										{{/each}}
+									</ul>
+									{{/if}}
+								</li>
+								{{/each}}
+							</ul>
+						</nav>
+						<div class="header-button sdmc-header-cta">
+							<a href="{{ root }}{{ navigation.cta.href }}"{{#if ctaActive}} aria-current="page"{{/if}}>{{ navigation.cta.label }}</a>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<!-- Mobile header (< 992px): accessible disclosure menu -->
+		<div class="sdmc-mobile-header">
+			<div class="container">
+				<div class="sdmc-mobile-bar">
+					{{> logo }}
+					<button type="button" class="sdmc-menu-toggle" aria-expanded="false" aria-controls="sdmc-mobile-panel">
+						<i class="bi bi-list" aria-hidden="true"></i><i class="bi bi-x-lg" aria-hidden="true"></i>
+						<span class="sdmc-visually-hidden">Menu</span>
+					</button>
+				</div>
+			</div>
+			<div class="sdmc-mobile-panel" id="sdmc-mobile-panel" hidden>
+				<div class="container">
+					<nav aria-label="Main (mobile)">
+						<ul class="sdmc-mobile-nav">
+							{{#each nav}}
+							{{#if hasChildren}}
+							<li class="sdmc-has-sub">
+								<a href="{{ root }}{{ href }}"{{#if active}} aria-current="page"{{/if}}>{{ label }}</a>
+								<button type="button" class="sdmc-subnav-toggle" aria-expanded="false" aria-controls="sdmc-subnav-{{ id }}">
+									<i class="bi bi-chevron-down" aria-hidden="true"></i><span class="sdmc-visually-hidden">Show {{ label }} submenu</span>
+								</button>
+								<ul class="sdmc-mobile-subnav" id="sdmc-subnav-{{ id }}" hidden>
+									{{#each children}}
+									<li><a href="{{ root }}{{ href }}">{{ label }}</a></li>
+									{{/each}}
+								</ul>
+							</li>
+							{{else}}
+							<li><a href="{{ root }}{{ href }}"{{#if active}} aria-current="page"{{/if}}>{{ label }}</a></li>
+							{{/if}}
+							{{/each}}
+						</ul>
+						<a class="sdmc-btn" href="{{ root }}{{ navigation.cta.href }}"{{#if ctaActive}} aria-current="page"{{/if}}>{{ navigation.cta.label }}</a>
+						<ul class="sdmc-mobile-contact">
+							<li><i class="bi bi-telephone" aria-hidden="true"></i><a href="{{ contact.telephone.href }}">{{ contact.telephone.display }}</a></li>
+							<li><i class="bi bi-phone" aria-hidden="true"></i><a href="{{ contact.mobile.href }}">{{ contact.mobile.display }}</a></li>
+							<li><i class="bi bi-envelope" aria-hidden="true"></i><a href="{{ contact.email.href }}">{{ contact.email.display }}</a></li>
+						</ul>
+					</nav>
+				</div>
+			</div>
+		</div>
+	</header>

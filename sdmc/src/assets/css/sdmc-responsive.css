@@ -1,0 +1,24 @@
+/*!
+ * SDMC responsive additions — loaded last, after consen-responsive.css
+ * (the refactored template responsive.css). Breakpoints follow Bootstrap 5:
+ * 576 / 768 / 992 / 1200 / 1400.
+ */
+
+/* Very small phones (320–374px): tighten gutters and type so nothing clips. */
+@media (max-width: 374.98px) {
+  .container { padding-left: 16px; padding-right: 16px; }
+  .sdmc-mobile-bar .sdmc-logo img { width: 140px; height: 35px; }
+  .sdmc-btn { padding: 12px 22px; }
+}
+
+/* Footer columns: comfortable spacing when stacked. */
+@media (max-width: 991.98px) {
+  .footer-middle .footer-bg { padding: 64px 0 48px; }
+  .footer-middle .widget { margin-bottom: 16px; }
+}
+
+/* Top bar: wrap neatly on tablets (top bar is hidden below 992px by sdmc-theme.css). */
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  .sdmc-topbar { gap: 6px 18px; }
+  .sdmc-topbar li { font-size: 0.875rem; }
+}

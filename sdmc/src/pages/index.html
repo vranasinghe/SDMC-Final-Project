@@ -1,0 +1,177 @@
+<!--@page {
+  "fullTitle": "Design System Preview | S&D Management Consultants",
+  "description": "Temporary SDMC design-system preview used during development. Replaced by the homepage in Phase 3.",
+  "nav": "home",
+  "sitemap": false,
+  "robots": "noindex,nofollow",
+  "bodyClass": "sdmc-specimen"
+} -->
+	<!-- PHASE 1 DESIGN-SYSTEM SPECIMEN — replaced by the real homepage in Phase 3. -->
+	<section class="sdmc-page-banner sdmc-on-dark">
+		<div class="container">
+			<span class="sdmc-eyebrow">Phase 1 · Development preview</span>
+			<h1>SDMC Design System</h1>
+			<p class="mb-0">Temporary page showing the shared header, footer, colours, type and components before the homepage is built.</p>
+		</div>
+	</section>
+
+	<!-- Colours -->
+	<section class="py-5" aria-labelledby="sp-colours">
+		<div class="container py-lg-4">
+			<div class="consen-section-title pb-4">
+				<h5>Brand colours</h5>
+				<h2 id="sp-colours">Navy &amp; Blue lead, <span>Red</span> for action</h2>
+				<p>Approximate share: neutral surfaces 60%, navy and blue 30%, red 8%, gold 2%. Gold is decorative only and never used for text on white.</p>
+			</div>
+			<ul class="sdmc-swatches">
+				<li class="sw-navy"><span>Corporate Navy</span><code>#12316B</code></li>
+				<li class="sw-navy-deep"><span>Deep Navy</span><code>#0B1F47</code></li>
+				<li class="sw-blue"><span>Royal Blue</span><code>#1769C2</code></li>
+				<li class="sw-red"><span>Brand Red</span><code>#B82D32</code></li>
+				<li class="sw-red-hover"><span>Red hover</span><code>#97242A</code></li>
+				<li class="sw-gold"><span>Premium Gold</span><code>#C6A15B</code></li>
+				<li class="sw-grey is-light"><span>Soft Grey</span><code>#F5F7FA</code></li>
+				<li class="sw-white is-light"><span>White</span><code>#FFFFFF</code></li>
+			</ul>
+		</div>
+	</section>
+
+	<!-- Typography -->
+	<section class="py-5 sdmc-surface-grey" aria-labelledby="sp-type">
+		<div class="container py-lg-4">
+			<div class="row g-5">
+				<div class="col-lg-6">
+					<div class="consen-section-title">
+						<h5>Typography</h5>
+						<h2 id="sp-type">Fira Sans headings, <span>Rubik</span> body</h2>
+					</div>
+					<p class="sdmc-type-display" aria-hidden="true">Expert Guidance.<br><span>Stronger Businesses.</span></p>
+					<p class="h3">Heading level 3 — Professional advice</p>
+					<p>Body text in Rubik at 16px with 1.65 line height. S&amp;D Management Consultants provides professional tax, accounting and business advisory solutions for individuals and organisations in Sri Lanka. <a href="#sp-forms">Inline link example</a>.</p>
+					<p class="mb-0"><strong>Strong text</strong> uses the main text colour.</p>
+				</div>
+				<div class="col-lg-6">
+					<div class="consen-section-title">
+						<h5>Buttons &amp; links</h5>
+						<h2>Calls to action</h2>
+					</div>
+					<div class="d-flex flex-wrap gap-3 align-items-center mb-4">
+						<a class="sdmc-btn" href="#sp-forms">Book a Consultation</a>
+						<a class="sdmc-btn sdmc-btn--outline" href="#sp-cards">Explore Our Services</a>
+					</div>
+					<div class="d-flex flex-wrap gap-4 align-items-center mb-4">
+						<div class="consen-button"><a href="#sp-cards">Template pill button <i class="bi bi-arrow-right" aria-hidden="true"></i></a></div>
+						<a class="sdmc-link-arrow" href="#sp-cards">Explore Services <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+					</div>
+					<div class="sdmc-notice">
+						<i class="bi bi-info-circle" aria-hidden="true"></i>
+						<p>Notice component — used for the consultation form's preview-mode message and draft-content labels.</p>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- Cards -->
+	<section class="py-5" id="sp-cards" aria-labelledby="sp-cards-title">
+		<div class="container py-lg-4">
+			<div class="consen-section-title text-center pb-4">
+				<h2 id="sp-cards-title">Service category <span>cards</span></h2>
+			</div>
+			<div class="row g-4">
+				{{#each serviceCategories}}
+				<div class="col-lg-4 col-md-6">
+					<article class="sdmc-card">
+						<span class="sdmc-card__icon"><i class="bi {{ icon }}" aria-hidden="true"></i></span>
+						<h3>{{ title }}</h3>
+						<p>{{ summary }}</p>
+						<a class="sdmc-link-arrow" href="{{ root }}{{ href }}">Explore Services <span class="sdmc-visually-hidden">— {{ title }}</span> <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+					</article>
+				</div>
+				{{/each}}
+			</div>
+		</div>
+	</section>
+
+	<!-- Dark surface -->
+	<section class="py-5 sdmc-surface-deep sdmc-on-dark" aria-labelledby="sp-dark">
+		<div class="container py-lg-4">
+			<div class="row g-5 align-items-center">
+				<div class="col-lg-7">
+					<div class="consen-section-title white">
+						<h5>Dark sections</h5>
+						<h2 id="sp-dark">Professional Advice. <span>Practical Solutions.</span></h2>
+						<p>On navy surfaces the eyebrow and highlight switch to gold, which passes contrast on navy (5.2:1), while text stays white.</p>
+					</div>
+					<hr class="sdmc-gold-rule">
+					<div class="d-flex flex-wrap gap-3">
+						<a class="sdmc-btn" href="#sp-forms">Request a Consultation</a>
+						<a class="sdmc-btn sdmc-btn--outline" href="{{ contact.telephone.href }}">Call {{ contact.telephone.display }}</a>
+					</div>
+				</div>
+				<div class="col-lg-5">
+					<div class="sdmc-empty-state">
+						<i class="bi bi-journal-text" aria-hidden="true"></i>
+						<h3>{{ articles.emptyState.title }}</h3>
+						<p class="mb-0">{{ articles.emptyState.text }}</p>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- Forms -->
+	<section class="py-5" id="sp-forms" aria-labelledby="sp-forms-title">
+		<div class="container py-lg-4">
+			<div class="row justify-content-center">
+				<div class="col-lg-8">
+					<div class="consen-section-title pb-4">
+						<h5>Form controls</h5>
+						<h2 id="sp-forms-title">Inputs, errors and focus</h2>
+						<p>Static preview only — this specimen form has no submit action and sends nothing. Validation logic arrives in Phase 6.</p>
+					</div>
+					<div class="sdmc-form" role="group" aria-label="Form control examples">
+						<div class="sdmc-form__row sdmc-form__row--2">
+							<div class="sdmc-field">
+								<label for="sp-name">Full name</label>
+								<input class="sdmc-input" id="sp-name" type="text" autocomplete="name">
+							</div>
+							<div class="sdmc-field sdmc-field--invalid">
+								<label for="sp-email">Email address</label>
+								<input class="sdmc-input" id="sp-email" type="email" value="name@" aria-invalid="true" aria-describedby="sp-email-error">
+								<p class="sdmc-field__error" id="sp-email-error"><i class="bi bi-exclamation-circle" aria-hidden="true"></i> Enter a valid email address, for example name@company.lk</p>
+							</div>
+						</div>
+						<div class="sdmc-form__row sdmc-form__row--2">
+							<div class="sdmc-field">
+								<label for="sp-service">Service required</label>
+								<select class="sdmc-select" id="sp-service">
+									<option value="">Select a service</option>
+									{{#each allServices}}
+									<option value="{{ slug }}">{{ title }}</option>
+									{{/each}}
+								</select>
+							</div>
+							<div class="sdmc-field">
+								<label for="sp-company">Company name <span class="sdmc-optional">(optional)</span></label>
+								<input class="sdmc-input" id="sp-company" type="text" autocomplete="organization">
+							</div>
+						</div>
+						<div class="sdmc-field">
+							<label for="sp-msg">Additional message <span class="sdmc-optional">(optional)</span></label>
+							<textarea class="sdmc-textarea" id="sp-msg"></textarea>
+							<p class="sdmc-field__hint">Please do not include tax file numbers, NIC numbers or bank details.</p>
+						</div>
+						<div class="sdmc-check">
+							<input type="checkbox" id="sp-privacy">
+							<label for="sp-privacy">{{ forms.consultation.privacyLabel }}</label>
+						</div>
+						<div class="sdmc-notice sdmc-notice--warning">
+							<i class="bi bi-exclamation-triangle" aria-hidden="true"></i>
+							<p>{{ forms.consultation.previewNotice }}</p>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>

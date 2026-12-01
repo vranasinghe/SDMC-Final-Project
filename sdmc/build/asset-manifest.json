@@ -1,0 +1,42 @@
+{
+  "_comment": "Only these files are copied from the original template (consenbuyerfile/consen) into dist/. Anything not listed can never be deployed. Paths are relative to the template folder; 'to' is relative to dist/.",
+  "templateRoot": "../consenbuyerfile/consen",
+  "files": [
+    {
+      "from": "assets/css/bootstrap.min.css",
+      "to": "assets/vendor/bootstrap/bootstrap.min.css"
+    },
+    {
+      "from": "assets/css/bootstrap-icons.css",
+      "to": "assets/vendor/bootstrap-icons/bootstrap-icons.css"
+    },
+    {
+      "from": "assets/css/fonts/bootstrap-icons.woff2",
+      "to": "assets/vendor/bootstrap-icons/fonts/bootstrap-icons.woff2"
+    },
+    {
+      "from": "assets/css/fonts/bootstrap-icons.woff",
+      "to": "assets/vendor/bootstrap-icons/fonts/bootstrap-icons.woff"
+    },
+    {
+      "from": "assets/css/animate.css",
+      "to": "assets/vendor/animate/animate.css"
+    },
+    {
+      "from": "assets/js/wow.js",
+      "to": "assets/vendor/wow/wow.js"
+    }
+  ],
+  "images": {
+    "_comment": "Neutral (non-orange) template decorations reused as-is. Orange decorations are recoloured in Phase 2.",
+    "files": [
+      {
+        "from": "assets/images/resource/footer-bg.jpg",
+        "to": "assets/images/resource/footer-bg.jpg"
+      }
+    ]
+  },
+  "_notes": [
+    "jQuery is intentionally not copied: sdmc.js is plain JavaScript. Re-add assets/js/vendor/jquery-3.6.2.min.js only if a retained plugin needs it."
+  ]
+}

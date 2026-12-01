@@ -7,3 +7,5 @@ Thumbs.db
 
 # SDMC generated build output (deploy artefact, regenerated)
 sdmc/dist/
+sdmc/build/missing-css-assets.txt
+__pycache__/

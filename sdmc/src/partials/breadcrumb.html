@@ -1,0 +1,12 @@
+<section class="sdmc-page-banner sdmc-on-dark">
+		<div class="container">
+			<h1>{{ page.heading }}</h1>
+			<nav class="sdmc-breadcrumb" aria-label="Breadcrumb">
+				<ol>
+					{{#each page.breadcrumb}}
+					<li>{{#if isLast}}<span aria-current="page">{{ label }}</span>{{else}}<a href="{{ root }}{{ href }}">{{ label }}</a>{{/if}}</li>
+					{{/each}}
+				</ol>
+			</nav>
+		</div>
+	</section>

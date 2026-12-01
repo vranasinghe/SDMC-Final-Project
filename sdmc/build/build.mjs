@@ -1,0 +1,351 @@
+#!/usr/bin/env node
+// SDMC static site build — uses only Node.js built-in modules.
+//
+//   node build/build.mjs                 → staging build (noindex, Disallow: /)
+//   node build/build.mjs --env=production → production build (canonical + sitemap, strict checks)
+//
+// Output: sdmc/dist/ (deleted and regenerated every run). Exit code 1 on any error.
+
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { createEngine, splitFrontMatter, TemplateError } from './template.mjs';
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const SRC = path.join(ROOT, 'src');
+const DIST = path.join(ROOT, 'dist');
+const argEnv = process.argv.find((a) => a.startsWith('--env='));
+const ENV = (argEnv ? argEnv.split('=')[1] : process.env.SDMC_ENV) || 'staging';
+if (!['staging', 'production'].includes(ENV)) fail(`Unknown env "${ENV}"`);
+const PROD = ENV === 'production';
+
+const errors = [];
+const warnings = [];
+const log = (...a) => console.log(...a);
+function fail(msg) { console.error(`\n✖ ${msg}`); process.exit(1); }
+
+// ---------------------------------------------------------------- helpers
+const read = (p) => fs.readFileSync(p, 'utf8');
+const toPosix = (p) => p.split(path.sep).join('/');
+function walk(dir) {
+  if (!fs.existsSync(dir)) return [];
+  return fs.readdirSync(dir, { withFileTypes: true }).flatMap((e) =>
+    e.isDirectory() ? walk(path.join(dir, e.name)) : [path.join(dir, e.name)]);
+}
+function writeFile(rel, content) {
+  const out = path.join(DIST, rel);
+  fs.mkdirSync(path.dirname(out), { recursive: true });
+  fs.writeFileSync(out, content);
+}
+function copyFile(from, toRel) {
+  const out = path.join(DIST, toRel);
+  fs.mkdirSync(path.dirname(out), { recursive: true });
+  fs.copyFileSync(from, out);
+}
+
+// ---------------------------------------------------------------- config
+function loadConfig() {
+  const cfg = {};
+  for (const f of fs.readdirSync(path.join(SRC, 'config'))) {
+    if (!f.endsWith('.json')) continue;
+    try {
+      cfg[f.replace(/\.json$/, '')] = JSON.parse(read(path.join(SRC, 'config', f)));
+    } catch (e) {
+      errors.push(`config/${f}: invalid JSON — ${e.message}`);
+    }
+  }
+  return cfg;
+}
+
+const BANNED = [
+  /formspree/i, /myyleorq/i, /dreamitsolution/i, /example\s?@/i, /123-456/, /\(\+001\)/,
+  /\+98 376/, /09837393403/, /lorem ipsum/i, /melborne/i,
+];
+
+function validateConfig(cfg) {
+  const need = ['site', 'contact', 'brand', 'navigation', 'services', 'consultants', 'faqs', 'industries', 'articles', 'seo', 'forms'];
+  for (const n of need) if (!cfg[n]) errors.push(`config/${n}.json is missing`);
+  if (errors.length) return;
+  const { categories, services, excluded } = cfg.services;
+  if (categories.length !== 6) errors.push(`services.json: expected 6 categories, found ${categories.length}`);
+  if (services.length !== 11) errors.push(`services.json: expected 11 services, found ${services.length}`);
+  const catIds = new Set(categories.map((c) => c.id));
+  const slugs = new Set();
+  for (const s of services) {
+    if (!catIds.has(s.categoryId)) errors.push(`services.json: ${s.slug} has unknown category ${s.categoryId}`);
+    if (slugs.has(s.slug)) errors.push(`services.json: duplicate slug ${s.slug}`);
+    if (!/^[a-z0-9-]+$/.test(s.slug)) errors.push(`services.json: bad slug ${s.slug}`);
+    slugs.add(s.slug);
+  }
+  for (const c of categories) if (!services.some((s) => s.categoryId === c.id)) errors.push(`services.json: category ${c.id} has no services`);
+  for (const x of excluded || []) if (services.some((s) => s.title === x.title)) errors.push(`services.json: excluded service "${x.title}" is present`);
+  const endpoint = cfg.forms.consultation.endpoint;
+  if (endpoint !== null && !/^\/api\//.test(endpoint)) errors.push(`forms.json: endpoint must be null or an approved same-origin /api/ path, got ${endpoint}`);
+  const denied = cfg.forms.consultation.deniedFieldNames;
+  if (!Array.isArray(denied) || denied.length === 0) errors.push('forms.json: deniedFieldNames must be a non-empty list');
+  if (cfg.contact.openingHours) warnings.push('contact.json: openingHours is set — make sure it is client-verified');
+  if (cfg.contact.futureEmail.enabled) warnings.push('contact.json: futureEmail is enabled — make sure info@sdmc.lk is verified');
+  const all = JSON.stringify(cfg);
+  for (const re of BANNED) if (re.test(all)) errors.push(`config contains banned demo/unsafe text matching ${re}`);
+}
+
+// ---------------------------------------------------------------- derived data
+function derive(cfg) {
+  const services = cfg.services.services.map((s) => ({ ...s, href: `services/${s.slug}.html` }));
+  const categories = [...cfg.services.categories]
+    .sort((a, b) => a.order - b.order)
+    .map((c) => ({ ...c, href: `services.html#${c.id}`, services: services.filter((s) => s.categoryId === c.id) }));
+  for (const s of services) s.category = categories.find((c) => c.id === s.categoryId);
+  return {
+    ...cfg,
+    year: new Date().getFullYear(),
+    env: ENV,
+    isProduction: PROD,
+    allServices: services,
+    serviceCategories: categories,
+    consultantList: cfg.consultants.consultants,
+    industryList: cfg.industries.industries,
+    articleList: cfg.articles.articles,
+  };
+}
+
+function tokensCss(brand) {
+  const lines = ['/* GENERATED from src/config/brand.json by build/build.mjs — do not edit. */', ':root {'];
+  for (const [k, v] of Object.entries(brand.colors)) lines.push(`  --sdmc-${k}: ${v};`);
+  for (const [k, v] of Object.entries(brand.roles)) lines.push(`  --sdmc-${k}: ${v};`);
+  lines.push(`  --sdmc-font-heading: ${brand.fonts.heading};`);
+  lines.push(`  --sdmc-font-body: ${brand.fonts.body};`);
+  lines.push('}', '');
+  return lines.join('\n');
+}
+
+// ---------------------------------------------------------------- rendering
+const partialCache = new Map();
+const engine = createEngine({
+  loadPartial(name) {
+    if (!/^[a-z0-9/-]+$/.test(name)) throw new TemplateError(`bad partial name ${name}`);
+    if (!partialCache.has(name)) {
+      const p = path.join(SRC, 'partials', `${name}.html`);
+      if (!fs.existsSync(p)) throw new TemplateError(`partial not found: ${name}`);
+      partialCache.set(name, read(p));
+    }
+    return partialCache.get(name);
+  },
+});
+
+const ALLOWED_META = new Set(['title', 'fullTitle', 'description', 'layout', 'nav', 'breadcrumb', 'sitemap', 'bodyClass', 'robots', 'heading', 'ogImage']);
+
+function pageContext(data, meta, outRel) {
+  const depth = outRel.split('/').length - 1;
+  const root = depth === 0 ? '' : '../'.repeat(depth);
+  const urlPath = outRel === 'index.html' ? '/' : `/${outRel}`;
+  const title = meta.fullTitle || (meta.title ? meta.title + data.seo.titleSuffix : data.seo.homeTitle);
+  const nav = data.navigation.main.map((item) => {
+    const children = item.dropdown ? data[item.dropdown].map((c) => ({ label: c.title, href: c.href })) : [];
+    return { ...item, children, hasChildren: children.length > 0, active: meta.nav === item.id };
+  });
+  const breadcrumb = (meta.breadcrumb || []).map(([label, href], i, arr) => ({
+    label, href, isLast: i === arr.length - 1, position: i + 1,
+  }));
+  return {
+    ...data,
+    root,
+    nav,
+    ctaActive: meta.nav === data.navigation.cta.id,
+    page: {
+      ...meta,
+      title,
+      heading: meta.heading || meta.title || data.site.name,
+      description: meta.description || data.seo.defaultDescription,
+      path: outRel,
+      canonical: data.site.domain + urlPath,
+      ogImageUrl: `${data.site.domain}/${meta.ogImage || data.seo.ogImage}`,
+      robots: PROD ? (meta.robots || 'index,follow') : 'noindex,nofollow',
+      bodyClass: meta.bodyClass || '',
+      breadcrumb,
+      hasBreadcrumb: breadcrumb.length > 0,
+    },
+  };
+}
+
+function renderPage(srcName, src, data, outRel, extra = {}) {
+  const { meta, body } = splitFrontMatter(src, srcName);
+  for (const k of Object.keys(meta)) if (!ALLOWED_META.has(k)) throw new TemplateError(`${srcName}: unknown front-matter key "${k}"`);
+  const ctx = { ...pageContext(data, meta, outRel), ...extra };
+  const content = engine.render(body, ctx, srcName);
+  const layoutName = meta.layout || 'base';
+  const layoutPath = path.join(SRC, 'layouts', `${layoutName}.html`);
+  if (!fs.existsSync(layoutPath)) throw new TemplateError(`${srcName}: layout "${layoutName}" not found`);
+  return engine.render(read(layoutPath), { ...ctx, content }, `layout:${layoutName}`);
+}
+
+// ---------------------------------------------------------------- checks
+function stripToText(html) {
+  return html
+    .replace(/<script[\s\S]*?<\/script>/gi, ' ')
+    .replace(/<style[\s\S]*?<\/style>/gi, ' ')
+    .replace(/<!--[\s\S]*?-->/g, ' ')
+    .replace(/<[^>]+>/g, ' ');
+}
+
+function checkDist(plannedPages) {
+  const files = walk(DIST);
+  const htmlFiles = files.filter((f) => f.endsWith('.html'));
+  const textFiles = files.filter((f) => /\.(html|css|js|json|xml|txt|svg)$/.test(f));
+  const pendingTargets = new Map();
+  const missingCss = new Set();
+
+  for (const f of textFiles) {
+    const rel = toPosix(path.relative(DIST, f));
+    const s = read(f);
+    for (const re of BANNED) if (re.test(s)) errors.push(`${rel}: contains banned text matching ${re}`);
+  }
+
+  for (const f of htmlFiles) {
+    const rel = toPosix(path.relative(DIST, f));
+    const html = read(f);
+    const text = stripToText(html);
+    if (/\bconsen\b/i.test(text)) errors.push(`${rel}: visible text mentions "Consen"`);
+    const attrText = [...html.matchAll(/\b(?:alt|title|aria-label|content)="([^"]*)"/gi)].map((m) => m[1]).join(' ');
+    if (/\bconsen\b/i.test(attrText)) errors.push(`${rel}: an alt/title/aria-label/meta mentions "Consen"`);
+    const h1 = (html.match(/<h1[\s>]/gi) || []).length;
+    if (h1 !== 1) errors.push(`${rel}: expected exactly one <h1>, found ${h1}`);
+    if (!/<html[^>]+lang="/.test(html)) errors.push(`${rel}: <html> has no lang`);
+    if (!/<title>[^<]+<\/title>/.test(html)) errors.push(`${rel}: missing <title>`);
+    if (!/<meta name="description" content="[^"]+"/.test(html)) errors.push(`${rel}: missing meta description`);
+    if (/<form[^>]+action="https?:/i.test(html)) errors.push(`${rel}: a form posts to an external URL`);
+    const imgsNoAlt = [...html.matchAll(/<img\b(?![^>]*\balt=)[^>]*>/gi)].length;
+    if (imgsNoAlt) errors.push(`${rel}: ${imgsNoAlt} <img> without alt attribute`);
+
+    for (const m of html.matchAll(/\b(?:href|src)="([^"]+)"/g)) {
+      const ref = m[1];
+      if (/^(https?:|mailto:|tel:|data:|#|\/\/)/.test(ref)) continue;
+      const clean = ref.split('#')[0].split('?')[0];
+      if (!clean) continue;
+      const target = path.resolve(path.dirname(f), clean);
+      if (!target.startsWith(DIST)) { errors.push(`${rel}: link escapes site root: ${ref}`); continue; }
+      if (fs.existsSync(target)) continue;
+      const targetRel = toPosix(path.relative(DIST, target));
+      if (plannedPages.has(targetRel)) {
+        pendingTargets.set(targetRel, (pendingTargets.get(targetRel) || 0) + 1);
+      } else {
+        errors.push(`${rel}: broken link/asset ${ref}`);
+      }
+    }
+  }
+
+  for (const f of files.filter((x) => x.endsWith('.css'))) {
+    const rel = toPosix(path.relative(DIST, f));
+    for (const m of read(f).matchAll(/url\(\s*["']?([^"')]+)["']?\s*\)/g)) {
+      const ref = m[1];
+      if (/^(data:|https?:|#)/.test(ref)) continue;
+      const target = path.resolve(path.dirname(f), ref.split('?')[0].split('#')[0]);
+      if (!fs.existsSync(target)) missingCss.add(`${rel} → ${ref}`);
+    }
+  }
+
+  if (pendingTargets.size) {
+    const msg = `${pendingTargets.size} linked page(s) not built yet (planned): ${[...pendingTargets.keys()].sort().join(', ')}`;
+    (PROD ? errors : warnings).push(msg);
+  }
+  if (missingCss.size) {
+    const msg = `${missingCss.size} CSS url() reference(s) point to images not in dist/ (template decorations not yet migrated)`;
+    (PROD ? errors : warnings).push(msg);
+    fs.writeFileSync(path.join(ROOT, 'build', 'missing-css-assets.txt'), [...missingCss].sort().join('\n') + '\n');
+  }
+  return { html: htmlFiles.length, files: files.length };
+}
+
+// ---------------------------------------------------------------- main
+function main() {
+  const started = Date.now();
+  log(`SDMC build — env: ${ENV}`);
+  const cfg = loadConfig();
+  validateConfig(cfg);
+  if (errors.length) return finish(started);
+
+  const data = derive(cfg);
+  // FAQ answers may reference contact details from config (single source of truth).
+  data.faqList = cfg.faqs.faqs.map((q) => ({ ...q, answer: engine.render(q.answer, data, `faq:${q.id}`) }));
+
+  fs.rmSync(DIST, { recursive: true, force: true });
+  fs.mkdirSync(DIST, { recursive: true });
+
+  // Pages
+  const pagesDir = path.join(SRC, 'pages');
+  const built = [];
+  for (const file of fs.readdirSync(pagesDir).filter((f) => f.endsWith('.html') && !f.startsWith('_'))) {
+    try {
+      const html = renderPage(`pages/${file}`, read(path.join(pagesDir, file)), data, file);
+      writeFile(file, html);
+      const { meta } = splitFrontMatter(read(path.join(pagesDir, file)), file);
+      built.push({ rel: file, sitemap: meta.sitemap !== false && file !== '404.html' });
+    } catch (e) {
+      errors.push(e instanceof TemplateError ? e.message : `${file}: ${e.stack}`);
+    }
+  }
+  const serviceTpl = path.join(pagesDir, '_service.html');
+  if (fs.existsSync(serviceTpl)) {
+    const src = read(serviceTpl);
+    for (const service of data.allServices) {
+      const rel = `services/${service.slug}.html`;
+      try {
+        writeFile(rel, renderPage('pages/_service.html', src, data, rel, { service }));
+        built.push({ rel, sitemap: true });
+      } catch (e) {
+        errors.push(e instanceof TemplateError ? `${rel}: ${e.message}` : `${rel}: ${e.stack}`);
+      }
+    }
+  }
+
+  // Assets: SDMC-owned
+  const assetsDir = path.join(SRC, 'assets');
+  for (const f of walk(assetsDir)) copyFile(f, toPosix(path.join('assets', path.relative(assetsDir, f))));
+  writeFile('assets/css/sdmc-tokens.css', tokensCss(cfg.brand));
+
+  // Assets: whitelisted template files
+  const manifest = JSON.parse(read(path.join(ROOT, 'build', 'asset-manifest.json')));
+  const tplRoot = path.resolve(ROOT, manifest.templateRoot);
+  for (const entry of [...manifest.files, ...(manifest.images.files || [])]) {
+    const from = path.join(tplRoot, entry.from);
+    if (!fs.existsSync(from)) { errors.push(`asset-manifest: missing template file ${entry.from}`); continue; }
+    copyFile(from, entry.to);
+  }
+
+  // robots.txt + sitemap.xml
+  if (PROD) {
+    writeFile('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${data.site.domain}/sitemap.xml\n`);
+    const urls = built.filter((b) => b.sitemap).map((b) => {
+      const loc = b.rel === 'index.html' ? `${data.site.domain}/` : `${data.site.domain}/${b.rel}`;
+      return `  <url><loc>${loc}</loc></url>`;
+    });
+    writeFile('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.join('\n')}\n</urlset>\n`);
+  } else {
+    writeFile('robots.txt', 'User-agent: *\nDisallow: /\n');
+  }
+
+  // Post-build checks
+  const planned = new Set([
+    ...data.navigation.main.map((n) => n.href),
+    data.navigation.cta.href,
+    ...data.navigation.footerQuickLinks.map((n) => n.href),
+    ...data.navigation.legalLinks.map((n) => n.href),
+    'services.html', '404.html',
+    ...data.allServices.map((s) => s.href),
+  ]);
+  const stats = checkDist(planned);
+  log(`  pages: ${built.length}  files in dist: ${stats.files}`);
+  finish(started);
+}
+
+function finish(started) {
+  for (const w of warnings) console.warn(`  ⚠ ${w}`);
+  if (errors.length) {
+    console.error(`\n✖ Build failed with ${errors.length} error(s):`);
+    for (const e of errors) console.error(`  • ${e}`);
+    process.exit(1);
+  }
+  log(`✔ Build OK in ${Date.now() - started} ms (${warnings.length} warning(s))`);
+}
+
+main();

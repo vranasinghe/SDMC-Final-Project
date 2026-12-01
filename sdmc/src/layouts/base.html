@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="{{ site.language }}">
+<head>
+	{{> head }}
+</head>
+<body class="{{ page.bodyClass }}">
+	<a class="sdmc-skip-link" href="#main">Skip to main content</a>
+	{{> topbar }}
+	{{> header }}
+
+	<main id="main" tabindex="-1">
+		{{#if page.hasBreadcrumb}}
+		{{> breadcrumb }}
+		{{/if}}
+		{{{ content }}}
+	</main>
+
+	{{> footer }}
+	{{> scripts }}
+</body>
+</html>

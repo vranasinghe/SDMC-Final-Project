@@ -1,0 +1,40 @@
+<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>{{ page.title }}</title>
+	<meta name="description" content="{{ page.description }}">
+	<meta name="robots" content="{{ page.robots }}">
+	<link rel="canonical" href="{{ page.canonical }}">
+	<meta name="theme-color" content="{{ seo.themeColor }}">
+
+	<!-- Open Graph / Twitter -->
+	<meta property="og:type" content="website">
+	<meta property="og:site_name" content="{{ site.name }}">
+	<meta property="og:locale" content="{{ site.locale }}">
+	<meta property="og:title" content="{{ page.title }}">
+	<meta property="og:description" content="{{ page.description }}">
+	<meta property="og:url" content="{{ page.canonical }}">
+	<meta property="og:image" content="{{ page.ogImageUrl }}">
+	<meta name="twitter:card" content="{{ seo.twitterCard }}">
+	<meta name="twitter:title" content="{{ page.title }}">
+	<meta name="twitter:description" content="{{ page.description }}">
+	<meta name="twitter:image" content="{{ page.ogImageUrl }}">
+
+	<!-- Icons -->
+	<link rel="icon" type="image/svg+xml" href="{{ root }}{{ brand.logo.icon }}">
+	<link rel="icon" type="image/png" sizes="32x32" href="{{ root }}{{ brand.logo.favicon }}">
+	<link rel="apple-touch-icon" href="{{ root }}{{ brand.logo.appleTouchIcon }}">
+
+	<!-- Fonts: Fira Sans (headings) + Rubik (body), only the weights in use -->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link rel="stylesheet" href="{{ brand.fonts.googleFontsHref }}">
+
+	<!-- Styles: vendor → tokens → refactored template → SDMC theme → responsive -->
+	<link rel="stylesheet" href="{{ root }}assets/vendor/bootstrap/bootstrap.min.css">
+	<link rel="stylesheet" href="{{ root }}assets/vendor/bootstrap-icons/bootstrap-icons.css">
+	<link rel="stylesheet" href="{{ root }}assets/vendor/animate/animate.css">
+	<link rel="stylesheet" href="{{ root }}assets/css/sdmc-tokens.css">
+	<link rel="stylesheet" href="{{ root }}assets/css/consen-base.css">
+	<link rel="stylesheet" href="{{ root }}assets/css/sdmc-theme.css">
+	<link rel="stylesheet" href="{{ root }}assets/css/consen-responsive.css">
+	<link rel="stylesheet" href="{{ root }}assets/css/sdmc-responsive.css">
