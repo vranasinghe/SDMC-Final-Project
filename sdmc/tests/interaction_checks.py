@@ -47,13 +47,26 @@ CONTRAST_JS = r"""
 DESKTOP_CONTRAST = [
     ".sdmc-topbar li", ".sdmc-topbar a", ".sdmc-topbar-tagline",
     ".consen_menu .nav_scroll > li:nth-child(2) > a", ".consen_menu .nav_scroll > li > a[aria-current]",
-    ".sdmc-header-cta a", ".sdmc-page-banner h1", ".sdmc-page-banner p",
-    ".consen-section-title h5", ".consen-section-title h2", ".consen-section-title h2 span", ".consen-section-title p",
-    ".sdmc-surface-grey p:not(.h3):not(.sdmc-type-display)",
-    ".sdmc-card p", ".sdmc-card .sdmc-link-arrow", ".sdmc-btn", ".sdmc-btn--outline",
-    ".consen-section-title.white h5", ".consen-section-title.white p", ".consen-section-title.white h2 span",
-    ".sdmc-empty-state p", ".sdmc-field label", ".sdmc-field__hint", ".sdmc-field__error", ".sdmc-notice p",
-    ".sdmc-optional", ".company-info-desc p", "ul.footer-menu li a", ".sdmc-footer-contact a",
+    ".sdmc-header-cta a",
+    ".sdmc-hero__eyebrow", ".sdmc-hero h1", ".sdmc-hero__highlight", ".sdmc-hero .slider-content p:not(.sdmc-eyebrow)",
+    ".sdmc-hero__actions .sdmc-btn", ".sdmc-hero__actions .sdmc-btn--outline",
+    ".feature-title h3", ".feature-text p",
+    ".about-area .sdmc-kicker", ".about-area .consen-section-title h2", ".about-area .consen-section-title h2 span",
+    ".about-area .about-text1", ".dreamit-icon-list li span",
+    ".service-area .sdmc-kicker", ".service-area .consen-section-title h2", ".service-area .consen-section-title h2 span",
+    ".service-area .sdmc-section-lead", ".sdmc-service-card h3", ".sdmc-service-card .em-service-text p",
+    ".sdmc-service-card .service-button a", ".service-bottom-text p",
+    ".sdmc-commitments h3", ".sdmc-commitments p",
+    ".sdmc-principle h3", ".sdmc-principle p", ".testimonial-area .sdmc-section-lead",
+    ".case-study-area .consen-section-title p", ".sdmc-industry-card__body h3", ".sdmc-industry-card__body p",
+    ".process-text p", ".sdmc-step-number", ".style-two .process-title h3", ".style-two .process-title p",
+    ".sdmc-consultant .team-title h3", ".sdmc-consultant .team-title span",
+    ".sdmc-acc-btn", ".sdmc-acc-btn[aria-expanded=true]", ".sdmc-acc-panel p",
+    ".sdmc-form-card .contact-form-title h2", ".sdmc-form-card .contact-form-title p",
+    ".sdmc-form__note", ".sdmc-field label", ".sdmc-optional", ".sdmc-field__hint", ".sdmc-required", ".sdmc-notice p",
+    ".sdmc-empty-state h3", ".sdmc-empty-state p", ".sdmc-chips li", ".sdmc-knowledge-empty__label",
+    ".sdmc-cta .subscribe-title h2", ".sdmc-cta .subscribe-title p",
+    ".company-info-desc p", "ul.footer-menu li a", ".sdmc-footer-contact a",
     ".footer-middle .widget-title", ".footer-bottom-content-copy p",
 ]
 
@@ -117,7 +130,53 @@ with sync_playwright() as p:
     cur = page.evaluate("[...document.querySelectorAll('.consen_menu [aria-current=page]')].map(a => a.textContent.trim())")
     check("Exactly one desktop nav item has aria-current=page", len(cur) == 1, str(cur))
 
-    # contrast
+    # FAQ accordion
+    btns = page.locator(".sdmc-acc-btn")
+    n = btns.count()
+    check("FAQ has 7 questions", n == 7, str(n))
+    check("FAQ: first answer open, others collapsed", btns.nth(0).get_attribute("aria-expanded") == "true"
+          and page.is_visible("#faq-panel-services") and not page.is_visible("#faq-panel-request"))
+    btns.nth(1).focus(); page.keyboard.press("Enter")
+    check("FAQ: Enter opens the focused question and closes the previous one",
+          btns.nth(1).get_attribute("aria-expanded") == "true" and btns.nth(0).get_attribute("aria-expanded") == "false"
+          and page.is_visible("#faq-panel-request") and not page.is_visible("#faq-panel-services"))
+    page.keyboard.press("Space")
+    check("FAQ: Space toggles it closed", btns.nth(1).get_attribute("aria-expanded") == "false" and not page.is_visible("#faq-panel-request"))
+    check("FAQ answers use contact details from config", "+94 11 259 1359" in page.inner_text("#faq-panel-request", timeout=2000) if False else
+          "+94 11 259 1359" in page.evaluate("document.getElementById('faq-panel-request').textContent"))
+
+    # Consultation form — validation, and NO transmission / NO storage
+    sent = []
+    page.on("request", lambda r: r.method not in ("GET", "HEAD") and sent.append(f"{r.method} {r.url}"))
+    page.evaluate("localStorage.clear(); sessionStorage.clear()")
+    submit = page.locator("[data-sdmc-submit]")
+    check("Form submit enabled by JS", submit.is_enabled())
+    submit.click()
+    page.wait_for_timeout(300)
+    summary_visible = page.is_visible("#cf-error-summary")
+    n_err = page.evaluate("document.querySelectorAll('#cf-error-summary li').length")
+    check("Empty submit shows error summary with 5 required-field errors", summary_visible and n_err == 5, str(n_err))
+    check("Error summary receives focus", page.evaluate("document.activeElement.id") == "cf-error-summary")
+    check("Invalid fields marked aria-invalid", page.evaluate("document.querySelectorAll('#consultation-form [aria-invalid=true]').length") == 5)
+    page.fill("#cf-name", "Test Person"); page.fill("#cf-email", "not-an-email"); page.fill("#cf-phone", "12")
+    submit.click(); page.wait_for_timeout(900)
+    msgs = page.evaluate("[...document.querySelectorAll('#cf-error-summary li')].map(l => l.textContent)")
+    check("Invalid email and phone are reported", any("email" in m.lower() for m in msgs) and any("telephone" in m.lower() for m in msgs), str(msgs))
+    page.fill("#cf-email", "test@example.lk"); page.fill("#cf-phone", "077 123 4567")
+    page.select_option("#cf-service", "tax-advisory")
+    page.wait_for_timeout(900)  # let smooth scrolling from the error-summary focus settle
+    page.check("#cf-privacy")
+    submit.click(); page.wait_for_timeout(600)
+    status = page.evaluate("document.getElementById('cf-status').textContent")
+    check("Valid submit: summary hidden, not-sent status shown", not page.is_visible("#cf-error-summary") and "not been sent" in status, status[:80])
+    check("Valid submit: preview notice focused (phone/email alternatives)", page.evaluate("document.activeElement.id") == "cf-preview-notice")
+    check("Valid submit: NO non-GET network request made", not sent, str(sent))
+    check("Valid submit: nothing stored in localStorage/sessionStorage",
+          page.evaluate("localStorage.length + sessionStorage.length") == 0)
+    check("No success/confirmation wording shown", not any(w in status.lower() for w in ("thank you", "confirmed", "success")))
+
+    # contrast (re-open the first FAQ so the expanded state is measured too)
+    btns.nth(0).click()
     page.evaluate("window.scrollTo(0,0)")
     for r in page.evaluate(CONTRAST_JS, DESKTOP_CONTRAST):
         if r.get("missing"):
@@ -158,6 +217,15 @@ with sync_playwright() as p:
     check("Mobile menu links/buttons >= 44px tall", not small, str(small))
     check("No horizontal overflow at 375px", page.evaluate("document.documentElement.scrollWidth <= window.innerWidth"))
     check("No JavaScript errors (mobile)", not errors, "; ".join(errors))
+    ctx.close()
+
+    # ---------------- no JavaScript
+    ctx = browser.new_context(viewport={"width": 1440, "height": 900}, java_script_enabled=False)
+    page = ctx.new_page()
+    page.goto(URL, wait_until="load")
+    check("No-JS: submit button stays disabled (form cannot post)", page.locator("[data-sdmc-submit]").is_disabled())
+    check("No-JS: all FAQ answers readable", page.evaluate("[...document.querySelectorAll('.sdmc-acc-panel')].every(p => p.offsetHeight > 0)"))
+    check("No-JS: form has no action attribute", page.evaluate("!document.getElementById('consultation-form').hasAttribute('action')"))
     ctx.close()
 
     # ---------------- reduced motion

@@ -173,7 +173,7 @@ hr {
 }
 
 hr.style-2 {
-    border-bottom: 1px dashed #f10;
+    border-bottom: 1px dashed var(--sdmc-accent);
 }
 
 hr.mp-0 {
@@ -2172,7 +2172,10 @@ ul.sub-menu li:hover a span{
 }
 
 /*style two*/
-.consen-section-title h5 {
+.consen-section-title h5 ,
+
+/*style two*/
+.consen-section-title .sdmc-kicker {
     font-size: 18px;
     text-transform: capitalize;
     font-weight: 500;
@@ -2183,7 +2186,9 @@ ul.sub-menu li:hover a span{
     display: inline-block;
 }
 
-.consen-section-title h5:before {
+.consen-section-title h5:before ,
+
+.consen-section-title .sdmc-kicker:before {
     position: absolute;
     content: "";
     top: 10px;
@@ -2194,12 +2199,17 @@ ul.sub-menu li:hover a span{
 }
 
 /*center before after*/
-.upper.consen-section-title h5 {
+.upper.consen-section-title h5 ,
+
+/*center before after*/
+.upper.consen-section-title .sdmc-kicker {
     left: 0px;
     margin-left: 0;
 }
 
-.upper.consen-section-title h5::before {
+.upper.consen-section-title h5::before ,
+
+.upper.consen-section-title .sdmc-kicker::before {
     position: absolute;
     content: "";
     top: 10px;
@@ -2210,7 +2220,9 @@ ul.sub-menu li:hover a span{
     background: var(--sdmc-accent);
 }
 
-.upper.consen-section-title h5:after {
+.upper.consen-section-title h5:after ,
+
+.upper.consen-section-title .sdmc-kicker:after {
     position: absolute;
     content: "";
     top: 10px;
@@ -2574,7 +2586,7 @@ ul.sub-menu li:hover a span{
 }
 
 .style-three .dreamit-service-box:hover .em-service-icon1:after {
-    background: #FF784E;
+    background: var(--sdmc-band);
 }
 
 .style-three .dreamit-service-box:hover .service-bar:before {
@@ -4442,7 +4454,7 @@ p.choose-text1 {
     top: 11px;
     height: 2px;
     width: 22px;
-    background: #f00;
+    background: var(--sdmc-accent-on-dark);
 }
 
 
@@ -4556,7 +4568,7 @@ p.choose-text1 {
 
 .process-title h3 {
     font-size: 22px;
-    color: #f83d04;
+    color: var(--sdmc-accent);
     font-weight: 600;
     font-family: "Fira Sans";
     transition: .5s;
@@ -4665,7 +4677,7 @@ p.choose-text1 {
     margin: auto;
     height: 62px;
     width: 62px;
-    background: #fe6637;
+    background: var(--sdmc-decor);
     transition: .5s;
     z-index: -1;
     border-radius: 100%;
@@ -5297,7 +5309,7 @@ p.choose-text1 {
 .form_box textarea:focus {
     border-color: var(--sdmc-focus);
     outline: 0;
-    box-shadow: 0 0 6px rgb(204, 48, 0, 0.6);
+    box-shadow: 0 0 6px color-mix(in srgb, var(--sdmc-focus) 60.0%, transparent);
 }
 
 /*form button*/
@@ -7148,7 +7160,7 @@ span.fill {
     z-index: 1;
     margin-bottom: 30px;
     overflow: hidden;
-    border-top: 5px solid #FF3D00;
+    border-top: 5px solid var(--sdmc-accent);
     transition: .5s;
     background: #fff;
     box-shadow: 0px 5px 30px 0px rgb(137 139 143 / 10%);
@@ -7558,7 +7570,7 @@ ul.tabs-inner-list li i {
 }
 
 .btn-common.pc-btn a {
-    color: #EE3C00;
+    color: var(--sdmc-btn);
     background: #fff;
     font-size: 18px;
     font-weight: 500;
@@ -8020,12 +8032,12 @@ ul.tabs-inner-list li i {
 }
 
 element.style {
-    background-color: rgb(255, 60, 0);
+    background-color: var(--sdmc-accent);
     color: rgb(255, 255, 255);
 }
 
 .all-date li.monthdate:hover {
-    background-color: #FB3B01;
+    background-color: var(--sdmc-accent);
     color: #fff;
 }
 
@@ -8151,7 +8163,7 @@ label {
 #comment-msg-box:focus {
     border-color: var(--sdmc-focus);
     outline: 0;
-    box-shadow: 0 0 6px rgb(204, 48, 0, 0.6);
+    box-shadow: 0 0 6px color-mix(in srgb, var(--sdmc-focus) 60.0%, transparent);
 }
 
 /*form button*/
@@ -8341,7 +8353,7 @@ label {
 }
 
 .error-content h2 span {
-    color: #fe4e5b;
+    color: var(--sdmc-accent);
 }
 
 .error-content p {
@@ -8370,7 +8382,7 @@ label {
 
 .error-search input:focus {
     outline: 0;
-    box-shadow: 0 0 6px rgb(204, 48, 0, 0.6);
+    box-shadow: 0 0 6px color-mix(in srgb, var(--sdmc-focus) 60.0%, transparent);
 }
 
 .error-search button {
@@ -8691,7 +8703,7 @@ ul.social-box li a:hover {
     border-radius: 50%;
     transition: all 1s 1s ease;
     border: 3px solid transparent;
-    border-top-color: #9A241C;
+    border-top-color: var(--sdmc-band);
     -webkit-animation: spin 1.5s linear infinite;
     -moz-animation: spin 1.5s linear infinite;
     -o-animation: spin 1.5s linear infinite;
@@ -8707,7 +8719,7 @@ ul.social-box li a:hover {
     bottom: 6px;
     border-radius: 50%;
     border: 3px solid transparent;
-    border-left-color: var(--sdmc-accent);
+    border-left-color: var(--sdmc-band);
     -webkit-animation: spin 2s linear infinite;
     -moz-animation: spin 2s linear infinite;
     -o-animation: spin 2s linear infinite;

@@ -19,7 +19,7 @@ const TPL = path.resolve(ROOT, '../consenbuyerfile/consen/assets/css');
 const OUT = path.join(ROOT, 'src/assets/css');
 const DOC = path.resolve(ROOT, '../docs/CSS_REFACTOR_MAP.md');
 
-const ORANGE = /#ff3[a-c]00(?:[0-9a-f]{2})?\b|#f16722\b|#d1651a\b|#c1282a\b|#fb8a42\b|rgba\(\s*255\s*,\s*(?:59|60)\s*,\s*0\s*,\s*[\d.]+\s*\)/gi;
+const ORANGE = /#ff3[a-d]00(?:[0-9a-f]{2})?\b|#f16722\b|#d1651a\b|#c1282a\b|#fb8a42\b|#ee3c00\b|#f83d04\b|#fb3b01\b|#fe6637\b|#ff784e\b|#fe4e5b\b|#9a241c\b|#f10\b|#f00\b|rgba?\(\s*(?:255\s*,\s*(?:59|60)|204\s*,\s*48)\s*,\s*0\s*(?:,\s*[\d.]+\s*)?\)/gi;
 const DARK = /#10102e\b|#11112e\b|#11102f\b|#131323(?:[0-9a-f]{2})?\b|#00132b\b|#141323\b|#211e3b\b|#050a1e\b|#001d23\b|#14212a\b|#1f2932\b|#373644\b|rgba\(\s*3\s*,\s*4\s*,\s*34\s*,\s*[\d.]+\s*\)/gi;
 const HEADING_TEXT = /#232323\b|#0d0e14\b/gi;
 const BODY_TEXT = /#686868\b|#616161\b/gi;
@@ -34,6 +34,9 @@ function classify(sel, prop, kind) {
   const s = sel.toLowerCase().replace(/\s+/g, ' ').trim();
   if (/:focus/.test(s)) return 'focus';
   if (kind === 'dark' && prop === 'color') return 'heading';
+  if (/process-icon-thumb:before/.test(s)) return 'decor';          // circle behind process icons on the navy band
+  if (/dreamit-service-box:hover \.em-service-icon1:after/.test(s)) return 'band'; // icon circle on blue hover card
+  if (/^\.loader(?![\w-])/.test(s)) return 'band';   // loader spinner
   if (BTN.test(s)) {
     if (kind === 'dark') return /^\/\*form button\*\/ \.quote_button button$|^\.quote_button button$/.test(s) ? 'btn' : 'btn-hover';
     if (/quote_button button:hover/.test(s)) return 'btn-hover';
@@ -48,11 +51,15 @@ function classify(sel, prop, kind) {
 }
 
 function tokenFor(value, role) {
-  const m = value.match(/^#[0-9a-f]{6}([0-9a-f]{2})$/i) || value.match(/rgba\([^)]*,\s*([\d.]+)\s*\)$/i);
-  if (m) {
-    const alpha = m[1].includes('.') || m[1].length < 2 ? parseFloat(m[1]) : parseInt(m[1], 16) / 255;
-    if (alpha < 0.999) return `color-mix(in srgb, var(--sdmc-${role}) ${(alpha * 100).toFixed(1)}%, transparent)`;
+  let alpha = 1;
+  const hex8 = value.match(/^#[0-9a-f]{6}([0-9a-f]{2})$/i);
+  if (hex8) alpha = parseInt(hex8[1], 16) / 255;
+  const fn = value.match(/^rgba?\(([^)]*)\)$/i);
+  if (fn) {
+    const parts = fn[1].split(',').map((x) => x.trim());
+    if (parts.length === 4) alpha = parseFloat(parts[3]);
   }
+  if (alpha < 0.999) return `color-mix(in srgb, var(--sdmc-${role}) ${(alpha * 100).toFixed(1)}%, transparent)`;
   return `var(--sdmc-${role})`;
 }
 
@@ -73,6 +80,13 @@ function refactor(css, file) {
     if (/^(\s*\/\*[^*]*\*\/)?\s*a\.active\s*$/.test(sel)) {
       report.push({ file, sel: 'a.active', prop: 'selector', from: 'a.active', to: '.accordion a.active (scoped)' });
       sel = sel.replace(/a\.active/, '.accordion a.active');
+    }
+    // Mirror every `.consen-section-title h5` selector onto `.sdmc-kicker` so eyebrows can be
+    // <p class="sdmc-kicker"> (not a heading) while looking identical to the template's h5.
+    if (/consen-section-title[^,{]*\bh5\b/.test(sel)) {
+      const parts = sel.split(',');
+      const extra = parts.filter((x) => /consen-section-title[^,]*\bh5\b/.test(x)).map((x) => x.replace(/\bh5\b/, '.sdmc-kicker'));
+      sel = parts.concat(extra).join(',');
     }
     const newBody = body.split(';').map((decl) => {
       const idx = decl.indexOf(':');

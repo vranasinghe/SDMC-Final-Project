@@ -36,6 +36,18 @@
 | Valid + endpoint `null` | Submission blocked. A preview-mode notice is shown in an `aria-live="polite"` region with phone/email links. Field values are kept on screen only |
 | Valid + endpoint set (future) | Loading state on the button, POST to the approved endpoint, a success message that reads "request received", never "appointment confirmed" |
 
+### 3.1 Implementation status (Phase 3)
+
+The homepage form (`src/partials/consultation-form.html` + `sdmc.js → consultationForms`) is implemented as follows, and each behaviour is verified by `tests/interaction_checks.py`:
+
+- **No action attribute, and the submit button is disabled in HTML.** Without JavaScript the form cannot post; the call/e-mail alternatives stay visible.
+- **With JavaScript and `endpoint: null`:**
+  - submitting runs validation with an error summary and `aria-invalid`
+  - a valid submit shows "Your request has not been sent…" and moves focus to the phone/e-mail notice
+  - **zero non-GET requests and zero Web Storage writes**, both measured
+- The future endpoint code path (POST JSON, loading state, "request received — not a confirmed appointment") exists but is **untested**. It can only run once `forms.json.endpoint` is set to a same-origin `/api/` path, which the build enforces.
+- The form asks for none of the sensitive fields listed in §2.4, and its hint text warns against sharing them.
+
 ## 4. Recommended HTTP headers (for the future host)
 
 ```

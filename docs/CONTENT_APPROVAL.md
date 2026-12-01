@@ -65,6 +65,12 @@ The expanded text on each page (overview, audience, scope, benefits, process, FA
 | Industry one-line summaries (Phase 1, `industries.json`) | e.g. "Support for personal tax and financial matters." (6 lines) | 🟡 Drafted by developer |
 | FAQ answers (Phase 1, `faqs.json`) | 7 answers built only from confirmed facts; contact details pulled from `contact.json` | 🟡 Drafted by developer |
 | Short category labels (`services.json → short`) | e.g. "Tax & Compliance", "Accounting & Finance" | 🟡 |
+| Homepage copy (`src/config/home.json`) | All section text in one file. Wording from the brief, except where marked "developer draft" | 🟡 |
+| Service principles (replaces testimonials) | Confidentiality · Clear communication · Care and accuracy, each with one line (`home.json → principles`) | 🟡 Developer draft |
+| About-section bullet points | Taxation and compliance guidance · Accounting, bookkeeping and auditing · Company secretarial and payroll support · Business, ERP and project consultancy | 🟡 Developer draft (derived from the confirmed service list) |
+| Why-choose one-line explanations | One sentence under each of the 4 commitments | 🟡 Developer draft |
+| Consultation form: extra service option | "Not sure yet — general enquiry" added after the 11 services | 🟡 Confirm (the brief listed 11 options) |
+| Consultation form: preferred time options | No preference / Morning / Afternoon (no clock times, so no unverified opening hours are implied) | 🟡 |
 | FAQ: 7 questions | Answers drafted only from confirmed facts | 🟡 |
 | Mission and vision (About page) | To be drafted as proposals | 🟡 |
 | Form preview-mode notice and privacy acknowledgement wording | Drafted in SECURITY_BASELINE.md §2 | 🟡 |

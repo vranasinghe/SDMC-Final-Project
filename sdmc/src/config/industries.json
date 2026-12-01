@@ -21,7 +21,7 @@
     {
       "id": "startups",
       "title": "Startups & Entrepreneurs",
-      "icon": "bi-rocket-takeoff",
+      "icon": "bi-lightbulb",
       "summary": "Guidance on setting up records, compliance and planning.",
       "image": "assets/images/industries/startups.svg",
       "imageIsPlaceholder": true
@@ -29,7 +29,7 @@
     {
       "id": "established",
       "title": "Established Companies",
-      "icon": "bi-buildings",
+      "icon": "bi-bank",
       "summary": "Corporate, payroll and management consultancy support.",
       "image": "assets/images/industries/established.svg",
       "imageIsPlaceholder": true

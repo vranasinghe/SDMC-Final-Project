@@ -75,3 +75,46 @@ Screenshots: `docs/phase-screenshots/phase-1/`. One defect was found and fixed d
 Screenshots: `docs/phase-screenshots/phase-2/`.
 
 **Not tested yet:** Firefox, WebKit, real devices, screen readers, Lighthouse.
+
+## Phase 3: homepage (2026-11-28)
+
+**Environment:** Edge 158 via Playwright (Python), Node 24, served by `build/serve.mjs`.
+
+| Test | Result |
+|---|---|
+| Staging build | ✅ passes; 1 expected warning (6 pages planned for Phases 4–5) |
+| Production build | ❌ fails as intended, only on the 6 unbuilt pages |
+| Build checks | ✅ one `<h1>`, no image without alt, no banned/demo strings, **new: every icon class exists in the bundled set** |
+| Visual capture at 1440 / 1024 / 768 / 375 / 320 | ✅ 0 console errors, 0 failed requests, 0 non-allow-listed hosts, **0 non-GET requests**, 0 overflow, 0 broken images |
+| Interaction checks (`tests/interaction_checks.py`) | ✅ **106/106**. See the breakdown below |
+| Asset checks (`tests/asset_checks.py`) | ✅ 71 rasters, 0.00% orange; all SVGs valid; **new CSS hue scan: 0 orange-family colours**; all 7 font faces load; h1 is Fira Sans, body is Rubik |
+| Design preservation | ✅ side-by-side with the Landing 2 demo at 1440px (`docs/phase-screenshots/phase-3/compare-landing2-vs-sdmc-1440.jpg`): same section order, the header overlaps the hero, the cards overlap the hero edge, and the dark/light rhythm, process band, form card overlap and CTA band over the footer are all kept |
+
+**Interaction checks (106/106):**
+- **Header and navigation (unchanged from Phase 1):** skip link, focus ring, keyboard dropdown and Escape, sticky header, back-to-top, `aria-current`, the mobile menu, and reduced motion.
+- **FAQ (5):** 7 questions; the first is open; Enter opens a question and closes the previous one; Space toggles; answers pull contact details from config.
+- **Consultation form (11):**
+  - The submit button is enabled by JS.
+  - An empty submit gives 5 errors in a focused summary, with `aria-invalid` set.
+  - Invalid email and phone are reported.
+  - A valid submit shows "not been sent" and focuses the call/e-mail notice.
+  - **No non-GET request and nothing in local/session storage.**
+  - No "thank you", "confirmed" or "success" wording appears.
+- **No-JS (3):** the submit button stays disabled, all FAQ answers are readable, and the form has no `action`.
+- **Measured contrast (63 elements):** all pass. The lowest is 4.76:1 for secondary text on white.
+
+**Defects found and fixed during Phase 3:**
+1. **Invisible step labels:** the template's `.process-title span` rule coloured "Step 1/2/3" navy on the navy band. The contrast check caught it.
+2. **Missed orange variants:** 10 values the Phase 0 regex didn't cover (`#FF3D00` feature card border, `#fe6637` process circle, and others). Found by hue scan, mapped by purpose, and now permanently checked.
+3. **Engine bug:** `{{ this }}` in a string loop printed the scope object.
+4. **Missing icons:** 2 icon names don't exist in the bundled icon set, so their circles rendered empty. Replaced, and a build check was added.
+5. **Hidden FAQ answer:** the first answer was hidden by a more specific template rule (`.accordion li p`).
+6. **Hero colours:** the hero H1 inherited blue from the template's `.slider-content span` rule, and the eyebrow inherited the hero paragraph's left border.
+7. **Placeholder used as decoration:** `case-shape.png`, a grey "250 X 251" placeholder, appeared as a why-choose decoration. Removed.
+8. **Testimonial watermarks:** quote-mark watermarks behind the principles section implied testimonials. Removed.
+9. **Form layout shift:** after a failed submit, blur-time validation shifted the layout mid-click, so clicking the checkbox could miss. The form now re-validates on input/change.
+
+**Not tested yet:**
+- Firefox, WebKit, real devices and screen readers
+- Lighthouse
+- the future endpoint code path, which can't run until a backend exists

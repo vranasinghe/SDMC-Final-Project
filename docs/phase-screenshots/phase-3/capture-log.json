@@ -1,0 +1,52 @@
+{
+  "browser": "msedge",
+  "base": "http://localhost:8080",
+  "results": {
+    "index.html@1440": {
+      "console_errors": [],
+      "failed_requests": [],
+      "disallowed_hosts": [],
+      "post_requests": [],
+      "overflow_px": 0,
+      "broken_images": [],
+      "page_height": 10368
+    },
+    "index.html@1024": {
+      "console_errors": [],
+      "failed_requests": [],
+      "disallowed_hosts": [],
+      "post_requests": [],
+      "overflow_px": 0,
+      "broken_images": [],
+      "page_height": 10408
+    },
+    "index.html@768": {
+      "console_errors": [],
+      "failed_requests": [],
+      "disallowed_hosts": [],
+      "post_requests": [],
+      "overflow_px": 0,
+      "broken_images": [],
+      "page_height": 13599
+    },
+    "index.html@375": {
+      "console_errors": [],
+      "failed_requests": [],
+      "disallowed_hosts": [],
+      "post_requests": [],
+      "overflow_px": 0,
+      "broken_images": [],
+      "page_height": 18200
+    },
+    "index.html@320": {
+      "console_errors": [],
+      "failed_requests": [],
+      "disallowed_hosts": [],
+      "post_requests": [],
+      "overflow_px": 0,
+      "broken_images": [],
+      "page_height": 18875
+    }
+  },
+  "failures": []
+}

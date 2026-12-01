@@ -55,12 +55,18 @@ img { max-width: 100%; height: auto; }
 .consen-section-title.white h2,
 .sdmc-on-dark .consen-section-title h2 { color: var(--sdmc-white); }
 .consen-section-title.white h5,
+.consen-section-title.white .sdmc-kicker,
+.sdmc-on-dark .consen-section-title .sdmc-kicker,
 .sdmc-on-dark .consen-section-title h5,
 .consen-section-title.white span,
 .sdmc-on-dark .consen-section-title span { color: var(--sdmc-accent-on-dark); }
 .consen-section-title.white h5::before,
+.consen-section-title.white .sdmc-kicker::before,
 .consen-section-title.white h5::after,
+.consen-section-title.white .sdmc-kicker::after,
+.sdmc-on-dark .consen-section-title .sdmc-kicker::before,
 .sdmc-on-dark .consen-section-title h5::before,
+.sdmc-on-dark .consen-section-title .sdmc-kicker::after,
 .sdmc-on-dark .consen-section-title h5::after { background: var(--sdmc-accent-on-dark); }
 .consen-section-title.white p,
 .sdmc-on-dark .consen-section-title p { color: rgb(255 255 255 / 85%); }
@@ -418,7 +424,6 @@ input:focus-visible, select:focus-visible, textarea:focus-visible, button:focus-
     url(../images/resource/footer-bg.jpg);
   background-size: cover;
   background-position: center;
-  padding-top: 0;
 }
 .sdmc-footer-brand strong { font-family: var(--sdmc-font-heading); font-weight: 600; }
 .style-two .footer-bottom-area { border-top: 1px solid rgb(255 255 255 / 15%); height: auto; }

@@ -1,0 +1,232 @@
+/*!
+ * SDMC section adaptations — how the Consen Landing 2 sections carry SDMC content.
+ * Loaded after sdmc-theme.css. Each block names the template section it adapts.
+ */
+
+/* Eyebrows rendered as <p class="sdmc-kicker"> (template used <h5>): remove paragraph spacing. */
+.consen-section-title .sdmc-kicker { padding: 0; line-height: 1.3; font-family: var(--sdmc-font-heading); }
+.consen-section-title .sdmc-kicker + h2 { margin-top: 0; }
+.sdmc-section-lead { margin: 0 0 8px; font-size: 1.0625rem; }
+.sdmc-on-dark .sdmc-section-lead { color: rgb(255 255 255 / 85%); }
+.sdmc-section-actions { margin-top: 32px; display: flex; flex-wrap: wrap; gap: 14px; }
+
+/* Shared: Bootstrap Icon inside the template's grey icon circle (was a raster icon). */
+.sdmc-icon-badge { width: 74px; height: 74px; display: inline-grid; place-items: center; }
+.sdmc-icon-badge::after { top: 0 !important; left: 0 !important; width: 100% !important; height: 100% !important; }
+.sdmc-icon-badge i { font-size: 34px; line-height: 1; color: var(--sdmc-accent); transition: color var(--sdmc-transition); }
+
+/* ------------------------------------------------ 01 Hero (slider-area slider2) */
+.slider2.sdmc-hero {
+  height: auto;
+  min-height: clamp(640px, 92vh, 890px);
+  padding: 210px 0 150px;          /* room for the floating desktop header */
+  overflow: hidden;
+  background-position: center;
+}
+.sdmc-hero .slider-content h1 {
+  font-size: var(--sdmc-fs-display);
+  line-height: 1.08;
+  color: var(--sdmc-white);
+  margin: 14px 0 26px;
+}
+.sdmc-hero__highlight { color: var(--sdmc-accent-on-dark); }
+.sdmc-hero__eyebrow { margin: 0; letter-spacing: 0.16em; }
+.sdmc-hero .slider-content p:not(.sdmc-eyebrow) { font-size: 1.125rem; line-height: 1.7; max-inline-size: 46ch; color: rgb(255 255 255 / 90%); }
+.sdmc-hero__actions { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 40px; }
+.sdmc-hero .slider-shape-thumb2 { opacity: 0.55; }
+.sdmc-hero .slider-shape img { max-width: none; }
+@media (max-width: 991.98px) {
+  .slider2.sdmc-hero { min-height: 0; padding: 88px 0 120px; }
+  .sdmc-hero .slider-shape-thumb4, .sdmc-hero .slider-shape-thumb9, .sdmc-hero .slider-shape-thumb6, .sdmc-hero .slider-shape-thumb8 { display: none; }
+  .sdmc-hero .slider-shape-thumb2 { left: -220px; opacity: 0.35; }
+}
+@media (max-width: 575.98px) {
+  .slider2.sdmc-hero { padding: 64px 0 96px; }
+  .sdmc-hero__actions .sdmc-btn { width: 100%; }
+  .sdmc-hero .slider-shape-thumb5, .sdmc-hero .slider-shape-thumb7 { display: none; }
+}
+
+/* ------------------------------------------------ 02 Expertise cards (feature-area) */
+.feature-area .row.feature-bg { margin-top: -72px; }
+.single-feature-box { border-top-color: var(--sdmc-accent); height: calc(100% - 30px); }
+.single-feature-box:focus-within .feature-box-inner { opacity: 0; }
+.single-feature-box:focus-within .consen-feature-back { transform: perspective(500px) rotateX(0deg); }
+.single-feature-box:focus-within::before { width: 100%; height: 100%; opacity: 1; }
+.feature-title h3 { color: var(--sdmc-heading); }
+.sdmc-feature-back__label { display: block; font-family: var(--sdmc-font-heading); font-size: 0.875rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--sdmc-accent-on-dark); margin-bottom: 8px; }
+.sdmc-feature-back__title { display: block; font-family: var(--sdmc-font-heading); font-size: 1.625rem; font-weight: 600; line-height: 1.25; color: var(--sdmc-white); }
+.feature-back-icon a:focus-visible { outline-color: var(--sdmc-accent-on-dark); }
+@media (max-width: 991.98px) { .feature-area .row.feature-bg { margin-top: -56px; } }
+
+/* ------------------------------------------------ 03 About (about-area style-three) */
+.style-three.about-area .about-text1 { margin-bottom: 0; }
+.about-shape-thumb1 img { width: min(420px, 80vw); height: auto; }
+
+/* ------------------------------------------------ 04 Services (service-area style-three) */
+.style-three.service-area:before { background-color: color-mix(in srgb, var(--sdmc-navy-deep) 92%, transparent); }
+.sdmc-service-card { height: 100%; margin-bottom: 0; padding: 40px 28px 32px; display: flex; flex-direction: column; }
+.sdmc-service-card .service-box-inner { display: flex; flex-direction: column; height: 100%; align-items: center; }
+.sdmc-service-card .em-service-icon1 { width: 64px; height: 64px; }
+.sdmc-service-card .em-service-title h3 { margin: 6px 0 16px; color: var(--sdmc-heading); }
+.sdmc-service-card .em-service-text { flex: 1; }
+.sdmc-service-card .em-service-text p { color: var(--sdmc-text-muted); }
+.sdmc-service-card .service-button a { font-family: var(--sdmc-font-heading); font-weight: 500; color: var(--sdmc-accent); display: inline-flex; align-items: center; gap: 8px; }
+.style-three .sdmc-service-card:hover .em-service-text p,
+.style-three .sdmc-service-card:hover .service-button a,
+.style-three .sdmc-service-card:focus-within .em-service-text p,
+.style-three .sdmc-service-card:focus-within .service-button a { color: var(--sdmc-white); }
+.style-three .sdmc-service-card:hover .sdmc-icon-badge i,
+.style-three .sdmc-service-card:focus-within .sdmc-icon-badge i { color: var(--sdmc-white); }
+.style-three .sdmc-service-card:focus-within::before { opacity: 1; height: 100%; width: 100%; }
+.style-three .sdmc-service-card:focus-within .em-service-title h3 { color: var(--sdmc-white); }
+.service-bottom-text { margin-top: 36px; }
+.service-bottom-text p { color: rgb(255 255 255 / 90%); }
+.service-bottom-text p a { color: var(--sdmc-white); }
+
+/* ------------------------------------------------ 05 Why choose (why-choose-us-area) */
+.sdmc-commitments { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 18px; }
+.sdmc-commitments li { display: flex; gap: 14px; align-items: flex-start; }
+.sdmc-commitments i { color: var(--sdmc-accent); font-size: 1.375rem; line-height: 1.3; }
+.sdmc-commitments h3 { font-size: 1.125rem; margin: 0 0 2px; }
+.sdmc-commitments p { margin: 0; }
+
+/* ------------------------------------------------ 06 Principles (testimonial-area) */
+.testimonial-area { background-color: var(--sdmc-navy-deep); }
+.sdmc-principle { height: calc(100% - 30px); padding: 34px 30px 30px; }
+.sdmc-principle::before { opacity: 0.25; }
+.sdmc-principle__icon { display: inline-grid; place-items: center; width: 60px; height: 60px; border-radius: 50%; background: var(--sdmc-grey); color: var(--sdmc-accent); font-size: 26px; margin-bottom: 18px; transition: background-color var(--sdmc-transition), color var(--sdmc-transition); }
+.sdmc-principle h3 { font-size: 1.375rem; margin: 0 0 10px; color: var(--sdmc-heading); transition: color var(--sdmc-transition); }
+.sdmc-principle p { margin: 0; color: var(--sdmc-text-muted); transition: color var(--sdmc-transition); }
+.sdmc-principle:hover h3, .sdmc-principle:hover p { color: var(--sdmc-white); }
+.sdmc-principle:hover .sdmc-principle__icon { background: var(--sdmc-white); }
+
+/* ------------------------------------------------ 07 Industries (case-study-area style-three) */
+.case-study-area.style-three .consen-section-title p { max-width: 640px; margin: 0 auto; }
+.sdmc-industry-card { height: 100%; background: var(--sdmc-white); border: 1px solid var(--sdmc-border); border-radius: var(--sdmc-radius); overflow: hidden; box-shadow: var(--sdmc-shadow-sm); transition: box-shadow var(--sdmc-transition), transform var(--sdmc-transition); }
+.sdmc-industry-card:hover { box-shadow: var(--sdmc-shadow-md); transform: translateY(-4px); }
+.sdmc-industry-card__media { position: relative; aspect-ratio: 371 / 230; overflow: hidden; background: var(--sdmc-navy-deep); }
+.sdmc-industry-card__media img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.sdmc-industry-card__icon { position: absolute; inset: 0; margin: auto; width: 76px; height: 76px; display: grid; place-items: center; border-radius: 50%; background: var(--sdmc-white); color: var(--sdmc-accent); font-size: 32px; box-shadow: 0 0 0 8px rgb(255 255 255 / 12%); }
+.sdmc-industry-card__body { padding: 24px 26px 28px; border-top: 4px solid var(--sdmc-accent); }
+.sdmc-industry-card__body h3 { font-size: 1.25rem; margin: 0 0 8px; }
+.sdmc-industry-card__body p { margin: 0; }
+
+/* ------------------------------------------------ 08 Process (process-area style-two + process-extra-area) */
+.style-two.process-area { background-color: var(--sdmc-navy-deep); }
+.process-text p { color: rgb(255 255 255 / 85%); }
+.sdmc-steps { list-style: none; margin: 0 auto; padding-left: 0; }
+.sdmc-step-icon { display: inline-grid; place-items: center; width: 74px; height: 74px; border-radius: 50%; background: var(--sdmc-white); color: var(--sdmc-accent); font-size: 30px; position: relative; z-index: 1; }
+.style-two .process-icon-thumb { margin-bottom: 26px; }
+.sdmc-step-number { display: block; font-family: var(--sdmc-font-heading); font-size: 0.8125rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--sdmc-accent-on-dark); margin-bottom: 6px; }
+.style-two .process-title h3 { color: var(--sdmc-white); font-family: var(--sdmc-font-heading); }
+.style-two .process-title p { color: rgb(255 255 255 / 88%); }
+@media (max-width: 991.98px) { .style-two .process-icon-thumb::after { display: none; } }
+
+/* ------------------------------------------------ 09 Consultants (team_area) */
+.sdmc-consultant .single_team_thumb1 img { border-radius: var(--sdmc-radius); display: block; }
+.sdmc-consultant .single_team_content { bottom: -28px; }
+.sdmc-consultant .team-title { transform: none; width: 100%; left: 0; padding: 16px 12px 18px; border-radius: var(--sdmc-radius); box-shadow: var(--sdmc-shadow-md); }
+.sdmc-consultant .team-title h3 { font-size: 1.375rem; font-weight: 500; color: var(--sdmc-white); margin: 0 0 4px; }
+.sdmc-consultant .team-title span { color: var(--sdmc-accent-on-dark); font-size: 0.9375rem; }
+.sdmc-consultant { margin-bottom: 58px; }
+
+/* ------------------------------------------------ 10 + 11 FAQ + consultation form (faq-area) */
+.faq-area { background-color: var(--sdmc-navy-deep); }
+.sdmc-accordion { padding: 0; margin: 0; }
+.sdmc-accordion li { padding: 0 0 14px; }
+.sdmc-accordion li::before { display: none; }
+.sdmc-accordion__heading { margin: 0; font-size: inherit; }
+.sdmc-acc-btn {
+  position: relative;
+  display: block;
+  width: 100%;
+  min-height: 54px;
+  padding: 14px 64px 14px 26px;
+  text-align: left;
+  font-family: var(--sdmc-font-heading);
+  font-size: 1.0625rem;
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--sdmc-white);
+  background: rgb(255 255 255 / 5%);
+  border: 1px solid rgb(255 255 255 / 30%);
+  border-radius: var(--sdmc-radius-pill);
+  cursor: pointer;
+  transition: background-color var(--sdmc-transition), border-color var(--sdmc-transition);
+}
+.sdmc-acc-btn::before, .sdmc-acc-btn::after { content: ""; position: absolute; right: 28px; top: 50%; background: var(--sdmc-accent-on-dark); transition: transform var(--sdmc-transition), opacity var(--sdmc-transition); }
+.sdmc-acc-btn::before { width: 2px; height: 12px; margin-top: -6px; right: 33px; }
+.sdmc-acc-btn::after { width: 12px; height: 2px; margin-top: -1px; }
+.sdmc-acc-btn:hover { border-color: var(--sdmc-accent-on-dark); }
+.sdmc-acc-btn[aria-expanded="true"] { background: var(--sdmc-blue); border-color: var(--sdmc-blue); }
+.sdmc-acc-btn[aria-expanded="true"]::before { transform: rotate(90deg); opacity: 0; }
+.sdmc-acc-btn[aria-expanded="true"]::after { background: var(--sdmc-white); }
+.sdmc-acc-btn:focus-visible { outline: 3px solid var(--sdmc-accent-on-dark); outline-offset: 3px; }
+.sdmc-acc-panel p { display: block; margin: 0; padding: 18px 26px 8px; font-size: 1rem; color: rgb(255 255 255 / 85%); }
+.sdmc-acc-panel[hidden] { display: none; }
+
+.sdmc-form-card.contract-form-bg { width: auto; left: 0; margin-top: -170px; padding: 18px 36px 40px; box-shadow: 0 20px 50px rgb(11 31 71 / 35%); }
+.sdmc-form-card.contract-form-bg::before { height: 150px; }
+.sdmc-form-card.contract-form-bg::after { top: 140px; height: 22px; background-size: auto 100%; background-repeat: repeat-x; }
+.sdmc-form-card .contact-form-title { padding: 18px 0 58px; }
+.sdmc-form-card .contact-form-title h2 { font-size: 1.875rem; font-weight: 600; color: var(--sdmc-white); margin: 0; }
+.sdmc-form-card .contact-form-title p { color: rgb(255 255 255 / 90%); font-size: 1rem; margin: 8px 0 0; padding: 0; }
+.sdmc-form-card, .sdmc-form-card p { color: var(--sdmc-text-muted); }
+.sdmc-form-card .contact-form-title p { color: rgb(255 255 255 / 90%); }
+.sdmc-form-card .sdmc-notice p { color: var(--sdmc-text); }
+@media (max-width: 991.98px) { .sdmc-form-card.contract-form-bg { margin-top: 0; } }
+@media (max-width: 575.98px) { .sdmc-form-card.contract-form-bg { padding: 12px 20px 28px; } }
+
+.sdmc-form__row--3 { grid-template-columns: 1fr; }
+@media (min-width: 768px) { .sdmc-form__row--3 { grid-template-columns: repeat(3, 1fr); } }
+.sdmc-form__note { font-size: var(--sdmc-fs-small); margin: 0; }
+.sdmc-required { color: var(--sdmc-red); font-weight: 600; }
+.sdmc-form__summary { border: 2px solid var(--sdmc-red); border-radius: var(--sdmc-radius); padding: 14px 18px; background: #FDF2F2; color: var(--sdmc-text); }
+.sdmc-form__summary p { margin: 0 0 6px; color: var(--sdmc-text); }
+.sdmc-form__summary ul { margin: 0; padding-left: 18px; }
+.sdmc-form__summary a { color: var(--sdmc-red); text-decoration: underline; }
+.sdmc-form__preview p a { color: var(--sdmc-link); text-decoration: underline; }
+.sdmc-form__status:empty { display: none; }
+
+/* ------------------------------------------------ 12 Knowledge Centre (blog-area style-two) */
+.blog-area.style-two { background-color: var(--sdmc-grey); }
+.sdmc-knowledge-empty { max-width: 860px; margin: 0 auto; }
+.sdmc-knowledge-empty__label { margin: 24px 0 10px; font-family: var(--sdmc-font-heading); font-weight: 600; font-size: var(--sdmc-fs-small); letter-spacing: 0.1em; text-transform: uppercase; color: var(--sdmc-text); }
+.sdmc-chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+.sdmc-chips li { padding: 6px 16px; border: 1px solid var(--sdmc-border); border-radius: var(--sdmc-radius-pill); background: var(--sdmc-grey); color: var(--sdmc-text); font-size: 0.9375rem; }
+
+/* ------------------------------------------------ 13 Final CTA (subscribe-area style-two) */
+.sdmc-cta .subscribe { padding: 56px 48px; }
+.sdmc-cta .subscribe-title h2 { color: var(--sdmc-white); font-size: clamp(1.625rem, 1.2rem + 1.4vw, 2.25rem); line-height: 1.25; margin: 0 0 10px; }
+.sdmc-cta .subscribe-title p { color: rgb(255 255 255 / 88%); }
+.sdmc-cta__actions { display: flex; flex-wrap: wrap; gap: 14px; justify-content: flex-end; }
+@media (max-width: 991.98px) { .sdmc-cta__actions { justify-content: flex-start; } }
+@media (max-width: 575.98px) { .sdmc-cta .subscribe { padding: 40px 24px; } .sdmc-cta__actions .sdmc-btn { width: 100%; } }
+.sdmc-form__preview.is-highlighted { box-shadow: 0 0 0 3px rgb(184 45 50 / 25%); }
+.sdmc-form__status { font-weight: 500; color: var(--sdmc-text); }
+
+/* ---- Phase 3 review fixes ---- */
+/* Template `.slider-content span` colours every span; keep the H1 white with only the highlight in gold. */
+.sdmc-hero .slider-content h1 span { color: inherit; }
+.sdmc-hero .slider-content h1 .sdmc-hero__highlight { color: var(--sdmc-accent-on-dark); }
+/* Template hero paragraph style (gold left border) must not apply to the eyebrow. */
+.sdmc-hero .slider-content p.sdmc-hero__eyebrow { border: 0; padding: 0; max-inline-size: none; font-size: 0.875rem; line-height: 1.5; color: var(--sdmc-accent-on-dark); }
+.sdmc-hero .slider-shape-thumb7 { display: none; }   /* sat on top of the primary CTA */
+/* Principles: no quote-mark watermarks (they imply testimonials). */
+.testimonial-area.sdmc-on-dark { background-image: none; }
+.sdmc-principle::before { display: none; }
+/* FAQ: template `.accordion li p { display:none }` is more specific than the panel rule. */
+.sdmc-accordion .sdmc-acc-panel p { display: block; }
+/* Date / time / mode: two columns inside the form card, mode spans the row. */
+@media (min-width: 768px) {
+  .sdmc-form__row--3 { grid-template-columns: 1fr 1fr; }
+  .sdmc-form__row--3 > :last-child { grid-column: 1 / -1; }
+}
+/* Solid fallbacks behind background images (also what contrast is measured against). */
+.slider2.sdmc-hero { background-color: var(--sdmc-navy-deep); }
+.style-three.service-area { background-color: var(--sdmc-navy-deep); }
+.style-two .row.process-bg { background-color: var(--sdmc-band); }
+.sdmc-cta .subscribe { background-color: var(--sdmc-band); }
+.sdmc-form-card .contact-form-title { background-color: var(--sdmc-band); }
+/* Template `.process-title span` (navy) otherwise hides the step label on the navy band. */
+.style-two .process-title .sdmc-step-number { color: var(--sdmc-accent-on-dark); }

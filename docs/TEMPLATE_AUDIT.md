@@ -102,6 +102,9 @@ Observations:
 | App store badges | google-play.png, app-store.png | Footers |
 | Filler copy | "Appropriately enhance principle-cent…", "Holisticly pursue…", "Dramatically cultivate…" | Everywhere |
 | Text baked into images | `about/about-shpe.png`, a circular badge reading "BUSINESS IT SOFT IS THE BEST FINANCE CONSULTING" (*corrected in Phase 2: Phase 0 wrongly named `case-shape2.png`, which is only a curve line*) | Landing 2 about section |
+| Placeholder hidden as decoration | `resource/case-shape.png` is a grey "250 X 251" photo placeholder used as a rotating why-choose decoration (*found in Phase 3; removed*) | Landing 2 why-choose |
+| Quote-mark watermarks | `resource/earth.png` and `testimonial-bg.png` contain quote glyphs that imply testimonials (*found in Phase 3; not used behind the principles section*) | Landing 2 testimonials |
+| Orange variants missed in Phase 0 | `#FF3D00` (feature card border), `#fe6637` (process icon circle), `#ff784e`, `#ee3c00`, `#f83d04`, `#fb3b01`, `#fe4e5b`, `#9a241c`, `rgb(204,48,0)` glow (*found in Phase 3 by hue scan; all mapped to roles*) | style.css |
 | Photo fragments baked into decorations | `resource/all-shape4.png`, `all-shape6.png`: the corner chevron stacks mask blurred demo photography (*found in Phase 2*) | Landing 2 decorations |
 | Demo map | Google Maps embed of **New York, NY, USA** | contact.html |
 

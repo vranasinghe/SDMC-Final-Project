@@ -1,0 +1,95 @@
+<form class="sdmc-form sdmc-consultation-form" id="consultation-form" novalidate data-sdmc-form="consultation" data-endpoint="{{#if forms.consultation.endpoint}}{{ forms.consultation.endpoint }}{{/if}}" aria-describedby="cf-intro-note">
+	<p class="sdmc-form__note" id="cf-intro-note">Fields marked <span aria-hidden="true">*</span><span class="sdmc-visually-hidden">with an asterisk</span> are required. {{ forms.consultation.notAppointmentNote }}</p>
+
+	<div class="sdmc-form__summary" id="cf-error-summary" role="alert" tabindex="-1" hidden>
+		<p><strong>Please correct the highlighted fields:</strong></p>
+		<ul></ul>
+	</div>
+
+	<div class="sdmc-form__row sdmc-form__row--2">
+		<div class="sdmc-field">
+			<label for="cf-name">Full name <span class="sdmc-required" aria-hidden="true">*</span></label>
+			<input class="sdmc-input" id="cf-name" name="fullName" type="text" autocomplete="name" required maxlength="120" aria-describedby="cf-name-error">
+			<p class="sdmc-field__error" id="cf-name-error"></p>
+		</div>
+		<div class="sdmc-field">
+			<label for="cf-email">Email address <span class="sdmc-required" aria-hidden="true">*</span></label>
+			<input class="sdmc-input" id="cf-email" name="email" type="email" autocomplete="email" required maxlength="160" aria-describedby="cf-email-error">
+			<p class="sdmc-field__error" id="cf-email-error"></p>
+		</div>
+	</div>
+	<div class="sdmc-form__row sdmc-form__row--2">
+		<div class="sdmc-field">
+			<label for="cf-phone">Telephone number <span class="sdmc-required" aria-hidden="true">*</span></label>
+			<input class="sdmc-input" id="cf-phone" name="phone" type="tel" autocomplete="tel" required maxlength="20" inputmode="tel" aria-describedby="cf-phone-hint cf-phone-error">
+			<p class="sdmc-field__hint" id="cf-phone-hint">For example 077 123 4567 or +94 11 234 5678</p>
+			<p class="sdmc-field__error" id="cf-phone-error"></p>
+		</div>
+		<div class="sdmc-field">
+			<label for="cf-company">Company name <span class="sdmc-optional">(optional)</span></label>
+			<input class="sdmc-input" id="cf-company" name="company" type="text" autocomplete="organization" maxlength="120">
+		</div>
+	</div>
+	<div class="sdmc-field">
+		<label for="cf-service">Service required <span class="sdmc-required" aria-hidden="true">*</span></label>
+		<select class="sdmc-select" id="cf-service" name="service" required aria-describedby="cf-service-error">
+			<option value="">Select a service</option>
+			{{#each serviceCategories}}
+			<optgroup label="{{ title }}">
+				{{#each services}}
+				<option value="{{ slug }}">{{ title }}</option>
+				{{/each}}
+			</optgroup>
+			{{/each}}
+			<option value="not-sure">Not sure yet — general enquiry</option>
+		</select>
+		<p class="sdmc-field__error" id="cf-service-error"></p>
+	</div>
+	<div class="sdmc-form__row sdmc-form__row--3">
+		<div class="sdmc-field">
+			<label for="cf-date">Preferred date <span class="sdmc-optional">(optional)</span></label>
+			<input class="sdmc-input" id="cf-date" name="preferredDate" type="date" aria-describedby="cf-date-error">
+			<p class="sdmc-field__error" id="cf-date-error"></p>
+		</div>
+		<div class="sdmc-field">
+			<label for="cf-time">Preferred time <span class="sdmc-optional">(optional)</span></label>
+			<select class="sdmc-select" id="cf-time" name="preferredTime">
+				<option value="">No preference</option>
+				<option value="morning">Morning</option>
+				<option value="afternoon">Afternoon</option>
+			</select>
+		</div>
+		<div class="sdmc-field">
+			<label for="cf-mode">Consultation mode <span class="sdmc-optional">(optional)</span></label>
+			<select class="sdmc-select" id="cf-mode" name="mode" aria-describedby="cf-mode-hint">
+				<option value="">No preference</option>
+				{{#each forms.consultation.modes}}
+				<option>{{ this }}</option>
+				{{/each}}
+			</select>
+			<p class="sdmc-field__hint" id="cf-mode-hint">Subject to availability</p>
+		</div>
+	</div>
+	<div class="sdmc-field">
+		<label for="cf-message">Additional message <span class="sdmc-optional">(optional)</span></label>
+		<textarea class="sdmc-textarea" id="cf-message" name="message" maxlength="2000" aria-describedby="cf-message-hint"></textarea>
+		<p class="sdmc-field__hint" id="cf-message-hint">Briefly describe what you need help with. Please do not include tax file numbers, NIC numbers, bank details, passwords or financial documents.</p>
+	</div>
+	<div class="sdmc-field">
+		<div class="sdmc-check">
+			<input type="checkbox" id="cf-privacy" name="privacyAcknowledged" required aria-describedby="cf-privacy-error">
+			<label for="cf-privacy">{{ forms.consultation.privacyLabel }} <span class="sdmc-required" aria-hidden="true">*</span></label>
+		</div>
+		<p class="sdmc-field__error" id="cf-privacy-error"></p>
+	</div>
+
+	<div class="sdmc-notice sdmc-notice--warning sdmc-form__preview" id="cf-preview-notice" tabindex="-1">
+		<i class="bi bi-info-circle" aria-hidden="true"></i>
+		<p><strong>Preview:</strong> {{ forms.consultation.previewNotice }} Call <a href="{{ contact.telephone.href }}">{{ contact.telephone.display }}</a> or <a href="{{ contact.mobile.href }}">{{ contact.mobile.display }}</a>, or e-mail <a href="{{ contact.email.href }}">{{ contact.email.display }}</a>.</p>
+	</div>
+	<div class="sdmc-form__status" id="cf-status" role="status" aria-live="polite"></div>
+
+	<div>
+		<button type="submit" class="sdmc-btn" disabled data-sdmc-submit><i class="bi bi-send" aria-hidden="true"></i> Request a Consultation</button>
+	</div>
+</form>

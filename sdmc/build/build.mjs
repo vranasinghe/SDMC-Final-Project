@@ -234,6 +234,17 @@ function checkDist(plannedPages) {
     }
   }
 
+  // every Bootstrap Icons class used in HTML must exist in the shipped icon font
+  const iconCss = path.join(DIST, 'assets/vendor/bootstrap-icons/bootstrap-icons.css');
+  if (fs.existsSync(iconCss)) {
+    const known = new Set([...read(iconCss).matchAll(/\.bi-([a-z0-9-]+)::before/g)].map((m) => m[1]));
+    for (const f of htmlFiles) {
+      const rel = toPosix(path.relative(DIST, f));
+      const used = new Set([...read(f).matchAll(/(?<![\w-])bi-([a-z0-9-]+)/g)].map((m) => m[1]));
+      for (const name of used) if (!known.has(name)) errors.push(`${rel}: icon "bi-${name}" does not exist in the bundled Bootstrap Icons`);
+    }
+  }
+
   for (const f of files.filter((x) => x.endsWith('.css'))) {
     const rel = toPosix(path.relative(DIST, f));
     for (const m of read(f).matchAll(/url\(\s*["']?([^"')]+)["']?\s*\)/g)) {

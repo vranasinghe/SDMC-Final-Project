@@ -14,7 +14,7 @@ Role tokens resolve to brand colours in `sdmc-tokens.css` (from `src/config/bran
 | `--sdmc-surface-dark` | Deep navy #0B1F47 | Former near-black section/background colours |
 | `--sdmc-focus` | Royal Blue | Focus borders/outlines |
 
-**Totals:** focus: 7 · dark→surface-dark: 26 · dark→heading: 5 · active: 15 · decor: 11 · dark→band: 1 · btn: 56 · dark→btn-hover: 10 · accent: 64 · band: 31 · accent-on-dark: 9 · dark→btn: 1 · btn-hover: 1 · **orange remaining: 0**
+**Totals:** focus: 10 · accent: 69 · dark→surface-dark: 26 · dark→heading: 5 · active: 15 · decor: 12 · dark→band: 1 · btn: 57 · dark→btn-hover: 10 · band: 34 · accent-on-dark: 10 · dark→btn: 1 · btn-hover: 1 · **orange remaining: 0**
 
 | File | Selector | Property | From | To |
 |---|---|---|---|---|
@@ -24,6 +24,7 @@ Role tokens resolve to brand colours in `sdmc-tokens.css` (from `src/config/bran
 | theme-default.css | `input:focus, button:focus` | border | `#FF3C00` | `var(--sdmc-focus)` |
 | theme-default.css | `textarea:focus` | border-color | `#F16722` | `var(--sdmc-focus)` |
 | theme-default.css | `textarea:focus` | outline-color | `#F16722` | `var(--sdmc-focus)` |
+| theme-default.css | `hr.style-2` | border-bottom | `#f10` | `var(--sdmc-accent)` |
 | theme-default.css | `.bg_color2` | background | `#211e3b` | `var(--sdmc-surface-dark)` |
 | theme-default.css | `/* Contact Area */ .counter_area ::-moz-selection` | color | `#001d23` | `var(--sdmc-heading)` |
 | theme-default.css | `.contact_area ::-moz-selection` | color | `#001d23` | `var(--sdmc-heading)` |
@@ -86,6 +87,7 @@ Role tokens resolve to brand colours in `sdmc-tokens.css` (from `src/config/bran
 | style.css | `.consen-button a:hover i` | background | `#FF3B00` | `var(--sdmc-btn)` |
 | style.css | `.dreamit-service-box:hover .em-service-icon` | background | `#ff3c00` | `var(--sdmc-accent)` |
 | style.css | `/*service bar*/ .style-three .service-bar` | background | `#ff3c00` | `var(--sdmc-accent)` |
+| style.css | `.style-three .dreamit-service-box:hover .em-service-icon1:after` | background | `#FF784E` | `var(--sdmc-band)` |
 | style.css | `.style-three .dreamit-service-box:hover .service-bar:before` | background | `#ff3c00` | `var(--sdmc-accent)` |
 | style.css | `.service-bottom-text p a` | border | `#FF3C00` | `var(--sdmc-btn)` |
 | style.css | `.service-bottom-text p a` | background | `#FF3C00` | `var(--sdmc-btn)` |
@@ -143,7 +145,10 @@ Role tokens resolve to brand colours in `sdmc-tokens.css` (from `src/config/bran
 | style.css | `.testimonial-area.style-two .owl-dot` | background-color | `#131323` | `var(--sdmc-surface-dark)` |
 | style.css | `.testimonial-area.style-two .owl-dot.active` | background-color | `#ff3c00` | `var(--sdmc-active)` |
 | style.css | `.testimonial-ratting i` | color | `#FF3C00` | `var(--sdmc-accent-on-dark)` |
+| style.css | `.testimonial-content span:before` | background | `#f00` | `var(--sdmc-accent-on-dark)` |
+| style.css | `.process-title h3` | color | `#f83d04` | `var(--sdmc-accent)` |
 | style.css | `.dreamit-smart-title span` | color | `#FF3C00` | `var(--sdmc-accent)` |
+| style.css | `.style-two .process-icon-thumb:before` | background | `#fe6637` | `var(--sdmc-decor)` |
 | style.css | `/*team title*/ .team-title` | background | `#FF3C00` | `var(--sdmc-band)` |
 | style.css | `/*team icon*/ .single_team_icon` | background | `#131323` | `var(--sdmc-surface-dark)` |
 | style.css | `.single_team_icon a` | background-color | `#373644` | `var(--sdmc-surface-dark)` |
@@ -164,6 +169,7 @@ Role tokens resolve to brand colours in `sdmc-tokens.css` (from `src/config/bran
 | style.css | `.video-icon-cda a` | color | `#FF3C00` | `var(--sdmc-accent)` |
 | style.css | `.contract-form-bg:before` | background | `#FF3C00` | `var(--sdmc-band)` |
 | style.css | `.form_box input:focus, .form_box textarea:focus` | border-color | `#FF3C00` | `var(--sdmc-focus)` |
+| style.css | `.form_box input:focus, .form_box textarea:focus` | box-shadow | `rgb(204, 48, 0, 0.6)` | `color-mix(in srgb, var(--sdmc-focus) 60.0%, transparent)` |
 | style.css | `/*form button*/ .quote_button button` | background | `#10102E` | `var(--sdmc-btn)` |
 | style.css | `.quote_button button i` | color | `#FF3C00` | `var(--sdmc-btn)` |
 | style.css | `.quote_button button:hover` | background | `#FF3C00` | `var(--sdmc-btn-hover)` |
@@ -211,6 +217,7 @@ Role tokens resolve to brand colours in `sdmc-tokens.css` (from `src/config/bran
 | style.css | `.abouts_titles h3` | background | `#FF3A00` | `var(--sdmc-accent)` |
 | style.css | `.abouts_icons i` | color | `#FF3A00` | `var(--sdmc-accent)` |
 | style.css | `/*about inner all hover*/ .abouts_titles h3:hover` | background | `#10102E` | `var(--sdmc-surface-dark)` |
+| style.css | `.single-feature-box` | border-top | `#FF3D00` | `var(--sdmc-accent)` |
 | style.css | `/*serivece ber*/ .feature-bar` | background | `#ff3c00` | `var(--sdmc-accent)` |
 | style.css | `/*feature back title*/ .consen-feature-back` | background | `#131323ed` | `color-mix(in srgb, var(--sdmc-surface-dark) 92.9%, transparent)` |
 | style.css | `.feature-back-title h3` | color | `#ff3c00` | `var(--sdmc-accent)` |
@@ -221,6 +228,7 @@ Role tokens resolve to brand colours in `sdmc-tokens.css` (from `src/config/bran
 | style.css | `li.current a` | background | `#FF3C00` | `var(--sdmc-active)` |
 | style.css | `ul.tabs-inner-list li i` | color | `#FF3C00` | `var(--sdmc-accent)` |
 | style.css | `.feture-area .dreamit-icon-list ul li i` | color | `#ff3c00` | `var(--sdmc-accent)` |
+| style.css | `.btn-common.pc-btn a` | color | `#EE3C00` | `var(--sdmc-btn)` |
 | style.css | `.pricing-single-items:hover .btn-common.pc-btn a` | background | `#FF3C00` | `var(--sdmc-btn)` |
 | style.css | `.pricing-single-items.style-2` | background | `#FF3C00` | `var(--sdmc-band)` |
 | style.css | `.pricing-single-items.style-2:hover .btn-common.pc-btn a` | color | `#ff3c00` | `var(--sdmc-btn)` |
@@ -236,10 +244,13 @@ Role tokens resolve to brand colours in `sdmc-tokens.css` (from `src/config/bran
 | style.css | `.catagory-item ul li:hover a` | color | `#FF3C00` | `var(--sdmc-active)` |
 | style.css | `.rpost-title h4:hover` | color | `#FF3C00` | `var(--sdmc-accent)` |
 | style.css | `.tag-item a:hover` | background | `#FF3C00` | `var(--sdmc-active)` |
+| style.css | `element.style` | background-color | `rgb(255, 60, 0)` | `var(--sdmc-accent)` |
+| style.css | `.all-date li.monthdate:hover` | background-color | `#FB3B01` | `var(--sdmc-accent)` |
 | style.css | `.blog-meta span a:hover` | color | `#ff3c00` | `var(--sdmc-accent)` |
 | style.css | `/*quote*/ .block-quote` | border-left | `#FF3C00` | `var(--sdmc-decor)` |
 | style.css | `.single-blog-social-icon ul li:hover i` | background | `#FF3C00` | `var(--sdmc-accent)` |
 | style.css | `.comment-box:focus, #comment-msg-box:focus` | border-color | `#FF3C00` | `var(--sdmc-focus)` |
+| style.css | `.comment-box:focus, #comment-msg-box:focus` | box-shadow | `rgb(204, 48, 0, 0.6)` | `color-mix(in srgb, var(--sdmc-focus) 60.0%, transparent)` |
 | style.css | `/*form button*/ .comment-form .submit-comment` | background | `#FF3C00` | `var(--sdmc-btn)` |
 | style.css | `/*form button*/ .comment-form .submit-comment` | border | `#FF3C00` | `var(--sdmc-btn)` |
 | style.css | `.comment-form .submit-comment` | background | `#FF3C00` | `var(--sdmc-btn)` |
@@ -247,6 +258,8 @@ Role tokens resolve to brand colours in `sdmc-tokens.css` (from `src/config/bran
 | style.css | `.comment-form .submit-comment:hover` | color | `#FF3C00` | `var(--sdmc-btn)` |
 | style.css | `.csd-social-icon li i` | background | `#FF3C00` | `var(--sdmc-band)` |
 | style.css | `.csd-social-icon li i:hover` | background | `#11102F` | `var(--sdmc-surface-dark)` |
+| style.css | `.error-content h2 span` | color | `#fe4e5b` | `var(--sdmc-accent)` |
+| style.css | `.error-search input:focus` | box-shadow | `rgb(204, 48, 0, 0.6)` | `color-mix(in srgb, var(--sdmc-focus) 60.0%, transparent)` |
 | style.css | `.error-button a` | background | `#FF3B00` | `var(--sdmc-btn)` |
 | style.css | `.error-button a` | border | `#FF3B00` | `var(--sdmc-btn)` |
 | style.css | `.error-button a:before` | background | `#10102E` | `var(--sdmc-btn-hover)` |
@@ -258,7 +271,8 @@ Role tokens resolve to brand colours in `sdmc-tokens.css` (from `src/config/bran
 | style.css | `ul.list-style-one li span` | color | `#ff3c00` | `var(--sdmc-accent)` |
 | style.css | `ul.social-box li a` | color | `#ff3c00` | `var(--sdmc-accent)` |
 | style.css | `ul.social-box li a:hover` | background | `#ff3c00` | `var(--sdmc-accent)` |
-| style.css | `.loader:before` | border-left-color | `#FF3C00` | `var(--sdmc-accent)` |
+| style.css | `.loader` | border-top-color | `#9A241C` | `var(--sdmc-band)` |
+| style.css | `.loader:before` | border-left-color | `#FF3C00` | `var(--sdmc-band)` |
 | responsive.css | `.style-two .row.process-bg` | background | `#FF3C00` | `var(--sdmc-band)` |
 | responsive.css | `.style-two .row.process-bg` | background | `#FF3C00` | `var(--sdmc-band)` |
 | responsive.css | `.style-two .row.process-bg` | background | `#FF3C00` | `var(--sdmc-band)` |

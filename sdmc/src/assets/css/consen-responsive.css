@@ -1648,7 +1648,9 @@
         font-size: 16px;
     }
 
-    .style-two.process-area .consen-section-title h5:before {
+    .style-two.process-area .consen-section-title h5:before ,
+
+    .style-two.process-area .consen-section-title .sdmc-kicker:before {
         left: -124px;
     }
 
@@ -1674,11 +1676,15 @@
         padding: 0 0 21px;
     }
 
-    .consen-section-title h5 {
+    .consen-section-title h5 ,
+
+    .consen-section-title .sdmc-kicker {
         margin-left: 0;
     }
 
-    .consen-section-title h5::before {
+    .consen-section-title h5::before ,
+
+    .consen-section-title .sdmc-kicker::before {
         display: none;
     }
 
@@ -1702,7 +1708,9 @@
         text-align: center;
     }
 
-    .upper.consen-section-title h5::after {
+    .upper.consen-section-title h5::after ,
+
+    .upper.consen-section-title .sdmc-kicker::after {
         display: none;
     }
 
@@ -1748,7 +1756,9 @@
         padding: 75px 0 80px;
     }
 
-    .faq-area .consen-section-title h5:before {
+    .faq-area .consen-section-title h5:before ,
+
+    .faq-area .consen-section-title .sdmc-kicker:before {
         left: -92px;
     }
 
@@ -2397,13 +2407,17 @@
         width: 75%;
     }
 
-    .consen-section-title h5 {
+    .consen-section-title h5 ,
+
+    .consen-section-title .sdmc-kicker {
         margin: 40px 0 20px;
         left: 0;
         text-align: center;
     }
 
-    .consen-section-title h5:before {
+    .consen-section-title h5:before ,
+
+    .consen-section-title .sdmc-kicker:before {
         display: none;
     }
 
@@ -2671,7 +2685,9 @@
         text-align: left;
     }
 
-    .upper.consen-section-title h5::after {
+    .upper.consen-section-title h5::after ,
+
+    .upper.consen-section-title .sdmc-kicker::after {
         display: none;
     }
 
@@ -3348,11 +3364,15 @@
         text-align: left;
     }
 
-    .consen-section-title h5::before {
+    .consen-section-title h5::before ,
+
+    .consen-section-title .sdmc-kicker::before {
         display: none;
     }
 
-    .consen-section-title h5::after {
+    .consen-section-title h5::after ,
+
+    .consen-section-title .sdmc-kicker::after {
         display: none;
     }
 
@@ -3519,7 +3539,10 @@
     }
 
 
-    .consen-section-title h5 {
+    .consen-section-title h5 ,
+
+
+    .consen-section-title .sdmc-kicker {
         margin: 35px 0 20px;
         text-align: center;
     }
@@ -3944,7 +3967,9 @@
         width: 100%;
     }
 
-    .consen-section-title h5 {
+    .consen-section-title h5 ,
+
+    .consen-section-title .sdmc-kicker {
         font-size: 16px;
     }
 

@@ -1,0 +1,12 @@
+<ul class="accordion sdmc-accordion" data-sdmc-accordion>
+	{{#each faqList}}
+	<li>
+		<h3 class="sdmc-accordion__heading">
+			<button type="button" class="sdmc-acc-btn" id="faq-btn-{{ id }}" aria-expanded="{{#if @first}}true{{else}}false{{/if}}" aria-controls="faq-panel-{{ id }}"><span>{{ question }}</span></button>
+		</h3>
+		<div class="sdmc-acc-panel" id="faq-panel-{{ id }}" role="region" aria-labelledby="faq-btn-{{ id }}"{{#unless @first}} data-collapsed{{/unless}}>
+			<p>{{ answer }}</p>
+		</div>
+	</li>
+	{{/each}}
+</ul>

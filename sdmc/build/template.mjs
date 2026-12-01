@@ -64,8 +64,14 @@ const ESC = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;
 export const escapeHtml = (v) => String(v).replace(/[&<>"']/g, (c) => ESC[c]);
 
 function lookup(scopes, path, name, strict) {
-  if (path === 'this') return scopes[scopes.length - 1];
   const parts = path.split('.');
+  if (parts[0] === 'this') {
+    // innermost loop item (each-scopes carry the original item under `this`)
+    const top = scopes[scopes.length - 1];
+    let v = top !== null && typeof top === 'object' && 'this' in top ? top.this : top;
+    for (const p of parts.slice(1)) v = v == null ? v : v[p];
+    return v;
+  }
   for (let i = scopes.length - 1; i >= 0; i--) {
     const scope = scopes[i];
     if (scope !== null && typeof scope === 'object' && parts[0] in scope) {

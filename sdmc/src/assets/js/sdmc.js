@@ -103,11 +103,162 @@
     try { new window.WOW({ mobile: false, live: false }).init(); } catch (e) { /* content stays visible */ }
   }
 
+  /* ---------------------------------------------------------- FAQ accordion
+     Server-rendered with every answer visible (works without JS). Here we
+     collapse all but the first and keep one panel open at a time, like the template. */
+  function accordions() {
+    document.querySelectorAll('[data-sdmc-accordion]').forEach(function (list) {
+      var buttons = Array.prototype.slice.call(list.querySelectorAll('.sdmc-acc-btn'));
+      function set(btn, open) {
+        var panel = document.getElementById(btn.getAttribute('aria-controls'));
+        btn.setAttribute('aria-expanded', String(open));
+        if (panel) panel.hidden = !open;
+      }
+      buttons.forEach(function (btn) {
+        set(btn, btn.getAttribute('aria-expanded') === 'true');
+        btn.addEventListener('click', function () {
+          var open = btn.getAttribute('aria-expanded') !== 'true';
+          buttons.forEach(function (b) { if (b !== btn) set(b, false); });
+          set(btn, open);
+        });
+      });
+    });
+  }
+
+  /* ---------------------------------------------------------- consultation form
+     Frontend-only phase: validates input and NEVER transmits data while the
+     form has no approved endpoint (data-endpoint=""). Nothing is stored.
+     Future contract: POST {endpoint} JSON → 202 { reference } | 400 { errors }. */
+  var EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+  var PHONE_RE = /^\+?[0-9 ()-]{9,20}$/;
+
+  function consultationForms() {
+    document.querySelectorAll('form[data-sdmc-form]').forEach(function (form) {
+      var submit = form.querySelector('[data-sdmc-submit]');
+      var summary = form.querySelector('.sdmc-form__summary');
+      var status = form.querySelector('.sdmc-form__status');
+      var preview = form.querySelector('.sdmc-form__preview');
+      var endpoint = form.getAttribute('data-endpoint') || '';
+      var attempted = false;
+      if (submit) submit.disabled = false;               // disabled in HTML so no-JS users cannot post
+
+      var date = form.querySelector('input[type="date"]');
+      if (date) {
+        var d = new Date();
+        date.min = d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+      }
+
+      function labelText(field) {
+        var label = form.querySelector('label[for="' + field.id + '"]');
+        return label ? label.textContent.replace('*', '').replace(/\(optional\)/i, '').trim() : field.name;
+      }
+      function check(field) {
+        var v = (field.value || '').trim();
+        if (field.type === 'checkbox') return field.required && !field.checked ? 'Please confirm you agree before sending your request.' : '';
+        if (field.required && !v) {
+          return field.tagName === 'SELECT' ? 'Please select ' + labelText(field).toLowerCase() + '.' : 'Please enter your ' + labelText(field).toLowerCase() + '.';
+        }
+        if (!v) return '';
+        if (field.name === 'fullName' && v.length < 2) return 'Please enter your full name.';
+        if (field.type === 'email' && !EMAIL_RE.test(v)) return 'Enter a valid email address, for example name@company.lk.';
+        if (field.type === 'tel' && (!PHONE_RE.test(v) || v.replace(/\D/g, '').length < 9)) return 'Enter a valid telephone number, for example 077 123 4567.';
+        if (field.type === 'date' && field.min && v < field.min) return 'Please choose today or a future date.';
+        return '';
+      }
+      function show(field, msg) {
+        var err = document.getElementById(field.id + '-error');
+        var wrap = field.closest('.sdmc-field');
+        field.setAttribute('aria-invalid', msg ? 'true' : 'false');
+        if (wrap) wrap.classList.toggle('sdmc-field--invalid', !!msg);
+        if (err) err.innerHTML = msg ? '<i class="bi bi-exclamation-circle" aria-hidden="true"></i> ' + msg.replace(/</g, '&lt;') : '';
+      }
+      var fields = Array.prototype.slice.call(form.querySelectorAll('input, select, textarea')).filter(function (f) { return f.id; });
+
+      // After a failed submit, re-check each field as the user edits it (input/change), not on blur:
+      // blur-time validation shifts the layout mid-click when an error message disappears.
+      fields.forEach(function (f) {
+        var evt = f.type === 'checkbox' || f.tagName === 'SELECT' || f.type === 'date' ? 'change' : 'input';
+        f.addEventListener(evt, function () {
+          if (!attempted) return;
+          var msg = check(f);
+          // while typing, only clear errors; new errors are shown on the next submit
+          if (!msg || f.getAttribute('aria-invalid') === 'true') show(f, msg);
+        });
+      });
+
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        attempted = true;
+        var problems = [];
+        fields.forEach(function (f) {
+          var msg = check(f);
+          show(f, msg);
+          if (msg) problems.push({ field: f, msg: msg });
+        });
+        if (status) status.textContent = '';
+        if (problems.length) {
+          if (summary) {
+            var ul = summary.querySelector('ul');
+            ul.innerHTML = '';
+            problems.forEach(function (p) {
+              var li = document.createElement('li');
+              var a = document.createElement('a');
+              a.href = '#' + p.field.id;
+              a.textContent = p.msg;
+              a.addEventListener('click', function (ev) { ev.preventDefault(); p.field.focus(); });
+              li.appendChild(a);
+              ul.appendChild(li);
+            });
+            summary.hidden = false;
+            summary.focus();
+          } else {
+            problems[0].field.focus();
+          }
+          return;
+        }
+        if (summary) summary.hidden = true;
+
+        if (!endpoint) {
+          // No approved backend: do not send, do not pretend.
+          if (status) status.textContent = 'Your request has not been sent. Online consultation requests are not connected yet — please call or e-mail us using the details shown.';
+          if (preview) { preview.classList.add('is-highlighted'); preview.focus(); }
+          return;
+        }
+        sendToEndpoint(form, endpoint, submit, status);
+      });
+    });
+  }
+
+  // Only reachable once an approved same-origin endpoint is configured (build-enforced).
+  function sendToEndpoint(form, endpoint, submit, status) {
+    var data = {};
+    new FormData(form).forEach(function (v, k) { data[k] = typeof v === 'string' ? v.trim() : v; });
+    data.privacyAcknowledged = !!form.querySelector('[name="privacyAcknowledged"]:checked');
+    data.source = 'web';
+    submit.disabled = true;
+    submit.setAttribute('aria-busy', 'true');
+    status.textContent = 'Sending your request…';
+    fetch(endpoint, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(data), credentials: 'same-origin' })
+      .then(function (res) { return res.json().catch(function () { return {}; }).then(function (body) { return { ok: res.ok, body: body }; }); })
+      .then(function (r) {
+        if (r.ok) {
+          form.reset();
+          status.textContent = 'Thank you. Your request has been received' + (r.body.reference ? ' (reference ' + r.body.reference + ')' : '') + '. This is not a confirmed appointment — our team will contact you to arrange a suitable time.';
+        } else {
+          status.textContent = 'Sorry, your request could not be sent. Please try again or contact us by phone or e-mail.';
+        }
+      })
+      .catch(function () { status.textContent = 'Sorry, your request could not be sent. Please check your connection or contact us by phone or e-mail.'; })
+      .then(function () { submit.disabled = false; submit.removeAttribute('aria-busy'); });
+  }
+
   function init() {
     stickyHeader();
     mobileNav();
     desktopDropdowns();
     backToTop();
+    accordions();
+    consultationForms();
     reveal();
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();

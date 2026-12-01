@@ -39,20 +39,12 @@
         "to": "assets/images/about/about-bg2.jpg"
       },
       {
-        "from": "assets/images/resource/case-shape.png",
-        "to": "assets/images/resource/case-shape.png"
-      },
-      {
         "from": "assets/images/resource/earth.png",
         "to": "assets/images/resource/earth.png"
       },
       {
         "from": "assets/images/resource/testi-bg.jpg",
         "to": "assets/images/resource/testi-bg.jpg"
-      },
-      {
-        "from": "assets/images/resource/testimonial-map.png",
-        "to": "assets/images/resource/testimonial-map.png"
       },
       {
         "from": "assets/images/resource/why-choose-bg.png",

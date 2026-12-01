@@ -16,6 +16,15 @@
 | Global `a.active` template rule | Scoped to `.accordion a.active` | The template rule applied `!important` orange box styles to *any* link with class `active` |
 | Template `a:focus { outline:none }` | Overridden by equal-specificity `:focus-visible` rules in `sdmc-theme.css` | Restores visible keyboard focus |
 
+### Phase 3 additions
+
+- `src/config/home.json` holds all homepage copy. Sections render from config, so the brief's wording stays traceable and other pages can reuse it.
+- `src/assets/css/sdmc-sections.css` adapts each Landing 2 section to SDMC content. It loads after the theme, and each block names the template section it adapts.
+- New partials: `consultation-form.html`, `faq-list.html` and `cta.html`, shared with later pages.
+- Eyebrows render as `<p class="sdmc-kicker">`, not `<h5>`. `refactor-template-css.mjs` mirrors every `.consen-section-title h5` rule onto `.sdmc-kicker`, so the look is unchanged and the heading outline stays valid.
+- **Template engine fix:** `{{ this }}` in loops over strings returned the scope object.
+- **New build check:** every `bi-*` icon class used must exist in the bundled Bootstrap Icons. `rocket-takeoff` and `buildings` were missing.
+
 Local preview: `.claude/launch.json` defines `sdmc-preview` (`node sdmc/build/serve.mjs --port=8080`).
 **Constraints:** static HTML/CSS/jQuery/Bootstrap from the Consen template. No React, Next.js or Tailwind. The build uses only built-in Node.js modules (zero npm dependencies).
 
