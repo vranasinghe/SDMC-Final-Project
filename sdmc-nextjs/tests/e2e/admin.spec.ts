@@ -36,7 +36,9 @@ test.describe('admin authentication', () => {
     expect(response?.headers()['x-robots-tag']).toContain('noindex');
     expect(response?.headers()['cache-control']).toContain('no-store');
     await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', /noindex/);
-    await expect(page.locator('link[href*="bootstrap"]')).toHaveCount(0);
+    // Only the icon-font subset (used by the icon pickers) is shared with the public site.
+    await expect(page.locator('link[href$="bootstrap.min.css"]')).toHaveCount(0);
+    await expect(page.locator('link[href*="/assets/css/sdmc-"]')).toHaveCount(0);
     await expect(page.getByRole('heading', { level: 1, name: 'Sign in' })).toBeVisible();
     // No registration and no fake reset flow.
     await expect(page.getByRole('link', { name: /register|sign up|create account|forgot/i })).toHaveCount(0);

@@ -3,7 +3,7 @@ import { headers } from 'next/headers';
 import type { ReactNode } from 'react';
 import { getStaticConfig } from '@/config';
 import { getEnv } from '@/lib/env';
-import { FONT_PRELOADS, FONT_STYLESHEET, STYLESHEETS } from '@/config/assets';
+import { FONT_PRELOADS, FONT_STYLESHEET, ICON_STYLESHEET, STYLESHEETS } from '@/config/assets';
 import { robotsFor } from '@/lib/seo/pageMetadata';
 
 // Root layout. M2 adds the static site's <head> asset loading, unchanged:
@@ -51,6 +51,8 @@ export default async function RootLayout({ children }: { children: ReactNode }) 
       <html lang={site.language}>
         <head>
           <link rel="stylesheet" href={FONT_STYLESHEET} />
+          {/* The website's icon subset (scoped to .bi classes), so icon pickers show the real glyphs. */}
+          <link rel="stylesheet" href={ICON_STYLESHEET} />
         </head>
         <body>{children}</body>
       </html>

@@ -38,6 +38,9 @@ export const STYLESHEETS = [
   '/assets/css/sdmc-photography.css',
 ] as const;
 
+/** The icon-font subset (also loaded by the admin panel, whose pickers show these glyphs). */
+export const ICON_STYLESHEET = STYLESHEETS[1];
+
 /** Fonts preloaded on every page (head.html). */
 export const FONT_PRELOADS = ['/assets/fonts/rubik-var-latin.woff2', '/assets/fonts/fira-sans-700-latin.woff2'] as const;
 
