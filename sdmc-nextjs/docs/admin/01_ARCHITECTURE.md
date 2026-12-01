@@ -23,7 +23,7 @@ Browser ──HTTPS──▶ Next.js server (standalone Node.js)
 | `src/app/` | Routes only: page components, metadata, route handlers, Server Actions entry points | everything below |
 | `src/modules/` | Public page features (home, services, knowledge centre …) | components, config, lib |
 | `src/components/` | Shared public UI (shell, cards, `RichText`) | config, lib |
-| `src/admin/` (M3+) | Admin UI: shell, forms, tables; isolated CSS Modules | server types, lib |
+| `src/app/admin/`, `src/components/admin/` | Admin routes and admin UI (shell, editor, forms, tables); isolated CSS Modules | server, lib |
 | `src/config/` | Static configuration schemas, loader, the `Content` model and its query helpers | lib |
 | `src/lib/` | Framework-free helpers: env, routing, SEO, security headers, content rules (slugs, icons, article blocks) | — |
 | `src/server/` | **Server-only**: database client, content repositories, publishing engine, activity log, configuration import, storage, authentication | config, lib |
