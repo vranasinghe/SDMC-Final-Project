@@ -1,6 +1,6 @@
 # SDMC Implementation Plan
 
-**Date:** 2026-11-28 · **Current status:** Phases 0–1 ✅ approved. Phases 0–4 ✅ approved. Phase 5 ✅ complete, awaiting client review; **the production build now passes**. **Phase 6 (forms and interactions) does not start until Phase 5 is approved.**
+**Date:** 2026-11-28 · **Current status:** Phases 0–1 ✅ approved. Phases 0–5 ✅ approved. Phase 6 ✅ complete, awaiting client review. **Phase 7 (responsive pass) does not start until Phase 6 is approved.**
 
 ## 1. Milestones
 
@@ -14,7 +14,7 @@ Each milestone ends with a Git commit, a written report (files changed, features
 | 3 | Homepage transformation ✅ | `index.html`: Landing 2 Sections 01–14, accessible FAQ, safe consultation form |
 | 4 | Service catalogue ✅ | `services.html` (filterable) + 11 `services/<slug>.html` from one template, breadcrumbs, JSON-LD |
 | 5 | Remaining pages ✅ | About (incl. consultant profile; no separate consultants page), Industries, Knowledge Centre + article template, Consultation, Contact, Privacy/Terms drafts (staging only), 404 |
-| 6 | Forms + interactions | Validation, preview mode, accessible accordion/menu, trimmed `sdmc.js`, reduced motion |
+| 6 | Forms + interactions ✅ | Finite decorative motion (WCAG 2.2.2), animate.css subset, focus-not-obscured (2.4.11), mobile-menu focus handling, forbidden-script build guard, BACKEND_INTEGRATION_PLAN.md |
 | 7 | Responsive pass | 320 → 1920 checks and fixes |
 | 8 | SEO + performance | Metadata, schema, sitemap, robots, image optimisation, script/CSS trimming, Lighthouse measurements |
 | 9 | Accessibility + QA | WCAG 2.2 AA checks, Playwright smoke suite, final docs (TEST_REPORT, BRAND_GUIDELINES, FRONTEND_ARCHITECTURE, BACKEND_INTEGRATION_PLAN, DEPLOYMENT_GUIDE) |

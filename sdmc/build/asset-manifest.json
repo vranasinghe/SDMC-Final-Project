@@ -19,10 +19,6 @@
       "to": "assets/vendor/bootstrap-icons/fonts/bootstrap-icons.woff"
     },
     {
-      "from": "assets/css/animate.css",
-      "to": "assets/vendor/animate/animate.css"
-    },
-    {
       "from": "assets/js/wow.js",
       "to": "assets/vendor/wow/wow.js"
     }
@@ -65,6 +61,7 @@
     ]
   },
   "_notes": [
-    "jQuery is intentionally not copied: sdmc.js is plain JavaScript. Re-add assets/js/vendor/jquery-3.6.2.min.js only if a retained plugin needs it."
+    "jQuery is intentionally not copied: sdmc.js is plain JavaScript. Re-add assets/js/vendor/jquery-3.6.2.min.js only if a retained plugin needs it.",
+    "animate.css is not copied: src/assets/css/animate-subset.css (tools/subset-animate.mjs) contains only the 4 effects in use."
   ]
 }

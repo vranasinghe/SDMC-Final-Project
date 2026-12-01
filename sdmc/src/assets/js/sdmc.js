@@ -46,6 +46,14 @@
         toggle.focus();
       }
     });
+    // If keyboard focus leaves the mobile header (e.g. Tab past the last link), close the menu so
+    // focus never lands on page content hidden behind the open panel (WCAG 2.4.11).
+    var header = toggle.closest('.sdmc-mobile-header');
+    if (header) {
+      header.addEventListener('focusout', function (e) {
+        if (toggle.getAttribute('aria-expanded') === 'true' && e.relatedTarget && !header.contains(e.relatedTarget)) setOpen(false);
+      });
+    }
     // Close when the viewport grows to desktop so the panel never lingers hidden-open.
     var mq = window.matchMedia('(min-width: 992px)');
     var onChange = function (ev) { if (ev.matches) setOpen(false); };

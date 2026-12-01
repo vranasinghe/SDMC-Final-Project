@@ -36,6 +36,7 @@ See `../docs/` for the audit, architecture, security baseline, content approvals
 | Command | Does |
 |---|---|
 | `python -I tools/recolour-images.py` | Recolours template decorations into the SDMC palette, keeping their shapes, and generates branded placeholder panels. Driven by `tools/image-plan.json` |
+| `node tools/subset-animate.mjs [effects…]` | Regenerates `animate-subset.css` with only the scroll-reveal effects in use |
 | `python -I tools/make-placeholders.py` | Generates the consultant initials tile(s), industry panels and the social share image from the config files |
 | `python -I tests/asset_checks.py` | Scans `dist/` images for leftover template orange, validates SVGs and checks that the web fonts load |
 
@@ -48,3 +49,5 @@ See `../docs/` for the audit, architecture, security baseline, content approvals
 | `python -I tests/site_checks.py` | All pages: service pages, filter, About/Industries/Contact/legal/404, contrast, link crawl |
 | `python -I tests/fixture_checks.py` | Knowledge Centre search/filter + article template using test fixtures (rebuilds dist/ clean afterwards) |
 | `python -I tests/asset_checks.py` | No template orange in images/CSS, valid SVGs, fonts |
+| `python -I tests/motion_checks.py` | No infinite or >5 s animations; nothing moves under reduced motion |
+| `python -I tests/focus_checks.py` | Full Tab traversal: focus never hidden by the sticky header, always visible, no traps |

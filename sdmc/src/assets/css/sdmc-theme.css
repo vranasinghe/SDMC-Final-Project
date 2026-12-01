@@ -503,26 +503,26 @@ input:focus-visible, select:focus-visible, textarea:focus-visible, button:focus-
   .sdmc-card:hover, .sdmc-card:focus-within { transform: none; }
 }
 
-/* ------------------------------------------------------------------ 14. Specimen page (Phase 1 only — remove with the specimen) */
-.sdmc-swatches { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 16px; list-style: none; margin: 0; padding: 0; }
-.sdmc-swatches li { border: 1px solid var(--sdmc-border); border-radius: var(--sdmc-radius); overflow: hidden; background: var(--sdmc-white); }
-.sdmc-swatches li::before { content: ""; display: block; height: 84px; background: var(--sw); }
-.sdmc-swatches li.is-light::before { border-bottom: 1px solid var(--sdmc-border); }
-.sdmc-swatches span, .sdmc-swatches code { display: block; padding: 0 14px; }
-.sdmc-swatches span { padding-top: 12px; font-family: var(--sdmc-font-heading); font-weight: 600; color: var(--sdmc-text); }
-.sdmc-swatches code { padding-bottom: 12px; color: var(--sdmc-text-muted); font-size: var(--sdmc-fs-small); }
-.sw-navy { --sw: var(--sdmc-navy); } .sw-navy-deep { --sw: var(--sdmc-navy-deep); } .sw-blue { --sw: var(--sdmc-blue); }
-.sw-red { --sw: var(--sdmc-red); } .sw-red-hover { --sw: var(--sdmc-red-hover); } .sw-gold { --sw: var(--sdmc-gold); }
-.sw-grey { --sw: var(--sdmc-grey); } .sw-white { --sw: var(--sdmc-white); }
-.sdmc-type-display { font-family: var(--sdmc-font-heading); font-size: var(--sdmc-fs-display); font-weight: 700; line-height: 1.1; color: var(--sdmc-heading); margin: 8px 0 24px; }
-.sdmc-type-display span { color: var(--sdmc-accent); }
-.sdmc-asset { margin: 0; height: 100%; display: flex; flex-direction: column; gap: 10px; }
-.sdmc-asset__stage { background: var(--sdmc-white); border: 1px solid var(--sdmc-border); border-radius: var(--sdmc-radius); padding: 20px; display: grid; place-items: center; min-height: 96px; }
-.sdmc-asset__stage--dark { background: var(--sdmc-navy-deep); border-color: var(--sdmc-navy-deep); }
-.sdmc-asset__stage--flush { padding: 0; overflow: hidden; }
-.sdmc-asset__stage--flush img { width: 100%; height: auto; display: block; }
-.sdmc-asset__decor { display: flex; gap: 16px; align-items: center; justify-content: center; }
-.sdmc-asset .sdmc-asset__decor img { height: 96px; width: auto; max-width: none; }
-.sdmc-asset img { max-width: 100%; height: auto; }
-.sdmc-asset--tight img { border-radius: var(--sdmc-radius); display: block; width: 100%; }
-.sdmc-asset figcaption { font-size: var(--sdmc-fs-small); color: var(--sdmc-text-muted-on-grey); }
+/* ------------------------------------------------------------------ 15. Finite decorative motion (WCAG 2.2.2)
+   The template loops its decorative animations forever. Moving content that starts
+   automatically and lasts more than 5 s must be pausable, so every decoration now plays
+   briefly on load (<= 5 s) and then rests in its natural position. Reduced-motion users
+   get no decorative motion at all (section 13). */
+.bounce-animate,  .bounce-animate3 { animation-iteration-count: 2; }   /* float-bob 2 s / 3 s */
+.bounce-animate2                   { animation-iteration-count: 1; }   /* float-bob2 3 s */
+.bounce-animate4                   { animation-iteration-count: 1; }   /* float-bob4 5 s */
+.dance                             { animation-iteration-count: 2; }   /* 2 s alternate: returns to start */
+.rotateme                          { animation: none; }                /* was a 20 s continuous spin */
+.slider-shape-thumb, .slider-shape-thumb2, .slider-shape-thumb4,
+.service-shape, .why-choose-us-shape-thumb4, .testi-shape-thumb,
+.process-thumb1, .footer-thumb img, .subscribe-thumb1 { animation-iteration-count: 1; }   /* moveLeftBounce 3–4 s */
+.feature-bar::before               { animation-iteration-count: 1; }   /* MOVIE-BG 4 s dot on card accent bars */
+.bounce-animate-3, .bounce-animate-slow, .bounce-animate5,
+.dance2, .dance3, .watermark-animate { animation-iteration-count: 1; } /* not used today; kept finite if reused */
+.lines .line::after, .video-icon-cda a, .widget-title h2::after,
+.loader, .loader::before, .loader::after,
+.top-wrap .go-top-button::after    { animation: none; }                /* unused template loops */
+@media print { .wow { visibility: visible !important; animation: none !important; } }
+
+/* Date inputs: moving between day/month/year segments drops :focus on the input in Chromium; keep the ring. */
+.sdmc-input[type="date"]:focus-within { border-color: var(--sdmc-focus); box-shadow: 0 0 0 3px rgb(23 105 194 / 20%); outline: 3px solid var(--sdmc-focus); outline-offset: 1px; }

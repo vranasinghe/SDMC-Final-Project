@@ -330,6 +330,18 @@ function checkDist(plannedPages) {
   const pendingTargets = new Map();
   const missingCss = new Set();
 
+  // Template scripts/plugins removed from SDMC must never reappear in the deployable output.
+  const FORBIDDEN_FILES = /(venobox|ajax-mail|owl\.carousel|meanmenu|modernizr|magnific|isotope|imagesloaded|counterup|waypoints|barfiller|animated-text|particls|jquery\.nav|jquery\.scrollUp|theme\.js$|jquery-\d)/i;
+  for (const f of files) {
+    const rel = toPosix(path.relative(DIST, f));
+    if (FORBIDDEN_FILES.test(path.basename(f))) errors.push(`${rel}: removed template script/plugin must not be deployed`);
+  }
+  for (const f of htmlFiles) {
+    for (const m of read(f).matchAll(/<script\b[^>]*\bsrc="([^"]+)"/g)) {
+      if (FORBIDDEN_FILES.test(m[1])) errors.push(`${toPosix(path.relative(DIST, f))}: references removed template script ${m[1]}`);
+    }
+  }
+
   for (const f of textFiles) {
     const rel = toPosix(path.relative(DIST, f));
     const s = read(f);
@@ -369,6 +381,17 @@ function checkDist(plannedPages) {
         pendingTargets.set(targetRel, (pendingTargets.get(targetRel) || 0) + 1);
       } else {
         errors.push(`${rel}: broken link/asset ${ref}`);
+      }
+    }
+  }
+
+  // every WOW.js effect used must exist in the animate subset
+  const animCss = path.join(DIST, 'assets/css/animate-subset.css');
+  if (fs.existsSync(animCss)) {
+    const have = read(animCss);
+    for (const f of htmlFiles) {
+      for (const m of read(f).matchAll(/class="[^"]*\bwow\s+([a-zA-Z]+)/g)) {
+        if (!have.includes(`.${m[1]} {`)) errors.push(`${toPosix(path.relative(DIST, f))}: WOW effect "${m[1]}" is not in animate-subset.css (run tools/subset-animate.mjs ${m[1]} …)`);
       }
     }
   }

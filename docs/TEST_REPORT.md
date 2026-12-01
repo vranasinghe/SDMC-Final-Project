@@ -206,3 +206,28 @@ Screenshots: `docs/phase-screenshots/phase-2/`.
 5. **Sitemap order:** the sitemap now lists the homepage first.
 
 **Not tested yet:** Firefox, WebKit, real devices, screen readers, Lighthouse.
+
+## Phase 6: forms and interactions (2026-11-28)
+
+**Environment:** Edge 158 via Playwright (Python), Node 24.
+
+| Test | Result |
+|---|---|
+| Production build | ✅ 19 pages, 0 warnings |
+| **Motion checks (`tests/motion_checks.py`, new)** | ✅ 2/2. All 21 pages scrolled top to bottom. **Default motion:** 24 running animations inspected, none infinite, none active longer than 5 s. **Reduced motion:** 0 animations and no hidden scroll-reveal content |
+| **Focus checks (`tests/focus_checks.py`, new)** | ✅ **41/41**. Full Tab traversal of 5 pages at 1440px and 375px. No focused element hidden behind the sticky header (WCAG 2.4.11), a visible indicator on every stop (2.4.7), focus scrolled into view, no keyboard traps (2.1.2), and the mobile menu closes when focus tabs out |
+| Interaction checks | ✅ 106/106 |
+| Site checks | ✅ 63/63 |
+| Fixture checks | ✅ 16/16 |
+| Asset checks | ✅ passed on 4 of 5 runs. **One run failed and the next 3 consecutive runs passed.** Confirmed cause: intermittent DNS failures for `fonts.googleapis.com` on this machine (see the visual capture row). Self-hosting fonts in Phase 11 removes the dependency |
+| New build guards (negative-tested) | ✅ a planted `venobox.min.js` and a page referencing `jquery.meanmenu.js` both failed the build; a page using an unsubset `wow zoomIn` failed the build |
+| Visual capture: all 21 pages × 1440 / 375 (42 captures, run twice) | ⚠ **Environment issue, not a site defect.** In both runs, this machine's DNS intermittently failed to resolve `fonts.googleapis.com` (`net::ERR_NAME_NOT_RESOLVED`). Run 1 failed 16 captures and run 2 failed 8, on *different* pages, so every page has at least one fully clean capture. Across all captures: **0 non-font failures**, 0 overflow, 0 broken images, 0 non-GET requests, 0 non-allow-listed hosts. With the font CSS unavailable, pages fall back to Segoe UI/Arial and stay readable. **Action: self-host Fira Sans and Rubik in Phase 11**, which removes the last third-party runtime request (and this flakiness) |
+
+**Defects found and fixed during Phase 6:**
+1. **Infinite motion:** 33 template selectors animate forever (WCAG 2.2.2 risk), and the new motion check found one I had missed, `MOVIE-BG` on the feature-card bars. All are now finite.
+2. **Date field focus ring:** in Chromium the ring disappeared when moving between the day, month and year segments.
+3. **Focus behind the mobile menu:** with the menu open, Tab could move focus onto page content hidden behind the panel.
+4. **Test-tool false positives corrected:** the skip link was flagged as "covered" because the probe compared rectangles only (it now checks what is painted on top); smooth scrolling made elements look off-screen (the probe now waits for it to settle).
+5. **Escaping slips:** backspace characters inserted by shell escaping in two new build-check regexes were caught and fixed. Every text source was scanned for stray control characters afterwards: none remain.
+
+**Not tested yet:** Firefox, WebKit, real devices, screen readers (NVDA/VoiceOver), Lighthouse.
