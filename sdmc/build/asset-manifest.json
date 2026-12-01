@@ -28,11 +28,47 @@
     }
   ],
   "images": {
-    "_comment": "Neutral (non-orange) template decorations reused as-is. Orange decorations are recoloured in Phase 2.",
+    "_comment": "Neutral (non-orange) template images reused unchanged. Orange/near-black ones are recoloured by tools/recolour-images.py into src/assets/images/.",
     "files": [
       {
         "from": "assets/images/resource/footer-bg.jpg",
         "to": "assets/images/resource/footer-bg.jpg"
+      },
+      {
+        "from": "assets/images/about/about-bg2.jpg",
+        "to": "assets/images/about/about-bg2.jpg"
+      },
+      {
+        "from": "assets/images/resource/case-shape.png",
+        "to": "assets/images/resource/case-shape.png"
+      },
+      {
+        "from": "assets/images/resource/earth.png",
+        "to": "assets/images/resource/earth.png"
+      },
+      {
+        "from": "assets/images/resource/testi-bg.jpg",
+        "to": "assets/images/resource/testi-bg.jpg"
+      },
+      {
+        "from": "assets/images/resource/testimonial-map.png",
+        "to": "assets/images/resource/testimonial-map.png"
+      },
+      {
+        "from": "assets/images/resource/why-choose-bg.png",
+        "to": "assets/images/resource/why-choose-bg.png"
+      },
+      {
+        "from": "assets/images/slider/white-dot.png",
+        "to": "assets/images/slider/white-dot.png"
+      },
+      {
+        "from": "assets/images/resource/line-shape.png",
+        "to": "assets/images/resource/line-shape.png"
+      },
+      {
+        "from": "assets/images/resource/question.png",
+        "to": "assets/images/resource/question.png"
       }
     ]
   },

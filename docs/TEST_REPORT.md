@@ -55,3 +55,23 @@ Screenshots: `docs/phase-screenshots/phase-1/`. One defect was found and fixed d
 - Lighthouse.
 - axe-core.
 - Widths 390, 414, 1280 and 1920 (planned for the responsive milestone).
+
+## Phase 2: logo, images and typography (2026-11-28)
+
+**Environment:** same as Phase 1 (Edge 158, Node 24, Python 3.14 + Playwright, Pillow 12.3, numpy 2.4).
+
+| Test | Result |
+|---|---|
+| Staging build | ✅ passes with 1 expected warning (6 pages planned for later phases). **CSS image warnings went from 45 to 0.** Every `url()` in the stylesheets now resolves |
+| Production build | ❌ fails as intended, now **only** on the 6 unbuilt pages |
+| Orange scan of every raster in `dist/` (`tests/asset_checks.py`) | ✅ 73 images; highest orange share **0.00%** (limit 0.5%) |
+| SVG checks | ✅ all SVGs parse as XML; none contain template orange. **Defect found and fixed:** 3 industry SVGs had an unescaped `&` in `<title>`, so the browser refused to render them. Visual capture caught it as broken images, and the generator now escapes XML |
+| Fonts | ✅ exactly 7 faces load: Fira Sans 400/500/600/700, Rubik 400/500/600 (plus Bootstrap Icons). Computed fonts: h1 is Fira Sans, body text is Rubik |
+| Image weight | ⚠ 3 inherited template files are over 150 KB (`footer-bg.jpg` 304 KB, `testi-bg.jpg` 201 KB, `about-bg2.jpg` 187 KB). These are scheduled for WebP/compression in Phase 11. Recoloured PNGs are palette-quantised where that is ≥10% smaller (1,372 KB → 607 KB total) |
+| Visual capture at 1440 / 1024 / 768 / 375 / 320 | ✅ 0 console errors, 0 failed requests, 0 non-allow-listed hosts, 0 overflow, 0 broken images |
+| Interaction checks | ✅ 56/56 (no regressions) |
+| Manual visual review | ✅ before/after sheet for all 48 recoloured images shows identical shapes. **Two template issues found and fixed:** demo wording baked into `about-shpe.png` (redrawn as SVG), and blurred demo photo fragments inside the chevron decorations `all-shape4/6` (flattened to navy) |
+
+Screenshots: `docs/phase-screenshots/phase-2/`.
+
+**Not tested yet:** Firefox, WebKit, real devices, screen readers, Lighthouse.

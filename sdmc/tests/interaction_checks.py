@@ -9,6 +9,7 @@ reduced-motion handling, and measured WCAG contrast of key text elements.
 Exits 1 on any failure. Prints a result table.
 """
 import argparse, sys
+sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 from playwright.sync_api import sync_playwright
 
 ap = argparse.ArgumentParser()

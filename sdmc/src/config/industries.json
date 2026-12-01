@@ -2,11 +2,53 @@
   "approval": "draft",
   "note": "Audience segments proposed for client approval; not presented as established areas of expertise until approved.",
   "industries": [
-    { "id": "individuals", "title": "Individuals & Professionals", "icon": "bi-person-badge", "summary": "Support for personal tax and financial matters." },
-    { "id": "sme", "title": "Small and Medium Enterprises", "icon": "bi-shop", "summary": "Accounting, tax and advisory support for growing businesses." },
-    { "id": "startups", "title": "Startups & Entrepreneurs", "icon": "bi-rocket-takeoff", "summary": "Guidance on setting up records, compliance and planning." },
-    { "id": "established", "title": "Established Companies", "icon": "bi-buildings", "summary": "Corporate, payroll and management consultancy support." },
-    { "id": "services", "title": "Service-Based Businesses", "icon": "bi-briefcase", "summary": "Practical financial and operational guidance." },
-    { "id": "trading", "title": "Trading & Commercial Businesses", "icon": "bi-truck", "summary": "Bookkeeping, reporting and business advisory support." }
+    {
+      "id": "individuals",
+      "title": "Individuals & Professionals",
+      "icon": "bi-person-badge",
+      "summary": "Support for personal tax and financial matters.",
+      "image": "assets/images/industries/individuals.svg",
+      "imageIsPlaceholder": true
+    },
+    {
+      "id": "sme",
+      "title": "Small and Medium Enterprises",
+      "icon": "bi-shop",
+      "summary": "Accounting, tax and advisory support for growing businesses.",
+      "image": "assets/images/industries/sme.svg",
+      "imageIsPlaceholder": true
+    },
+    {
+      "id": "startups",
+      "title": "Startups & Entrepreneurs",
+      "icon": "bi-rocket-takeoff",
+      "summary": "Guidance on setting up records, compliance and planning.",
+      "image": "assets/images/industries/startups.svg",
+      "imageIsPlaceholder": true
+    },
+    {
+      "id": "established",
+      "title": "Established Companies",
+      "icon": "bi-buildings",
+      "summary": "Corporate, payroll and management consultancy support.",
+      "image": "assets/images/industries/established.svg",
+      "imageIsPlaceholder": true
+    },
+    {
+      "id": "services",
+      "title": "Service-Based Businesses",
+      "icon": "bi-briefcase",
+      "summary": "Practical financial and operational guidance.",
+      "image": "assets/images/industries/services.svg",
+      "imageIsPlaceholder": true
+    },
+    {
+      "id": "trading",
+      "title": "Trading & Commercial Businesses",
+      "icon": "bi-truck",
+      "summary": "Bookkeeping, reporting and business advisory support.",
+      "image": "assets/images/industries/trading.svg",
+      "imageIsPlaceholder": true
+    }
   ]
 }

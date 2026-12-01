@@ -101,7 +101,8 @@ Observations:
 | Social links | Facebook, Twitter, Instagram, LinkedIn, Pinterest, Dribbble, YouTube all `href="#"` | All pages |
 | App store badges | google-play.png, app-store.png | Footers |
 | Filler copy | "Appropriately enhance principle-cent…", "Holisticly pursue…", "Dramatically cultivate…" | Everywhere |
-| Text baked into images | `case-shape2.png`, a circular badge reading "BUSINESS IT SOFT IS THE BEST FINANCE CONSULTING" | Landing 2 why-choose section |
+| Text baked into images | `about/about-shpe.png`, a circular badge reading "BUSINESS IT SOFT IS THE BEST FINANCE CONSULTING" (*corrected in Phase 2: Phase 0 wrongly named `case-shape2.png`, which is only a curve line*) | Landing 2 about section |
+| Photo fragments baked into decorations | `resource/all-shape4.png`, `all-shape6.png`: the corner chevron stacks mask blurred demo photography (*found in Phase 2*) | Landing 2 decorations |
 | Demo map | Google Maps embed of **New York, NY, USA** | contact.html |
 
 ## 4. CSS colour audit
@@ -241,7 +242,8 @@ The images referenced by the 10 pages that matter for SDMC (130 references, appr
 | resource/all-shape.png, all-shape2–6.png | various | Section corner decorations (all pages) |
 | resource/red-dot.png | 174×174 | Dot grid (all pages) |
 | about/about-shpe.png, about-shape4.png | 499×254, 101×100 | About collage frame, light-bulb badge |
-| resource/case-shape2.png | 476×213 | Curve line + **text badge with demo wording** (must be replaced, not recoloured) |
+| resource/case-shape2.png | 476×213 | Curve line only (recoloured gold in Phase 2) |
+| about/about-shpe.png | 499×254 | Curve line + **text badge with demo wording**. Redrawn as `about/about-badge.svg` in Phase 2 |
 | resource/box-bg3.png, box-bg4.png, port.png, call-bg.png, counter-bg23.jpg, process-bg2.jpg, sub-bg.jpg, subscribe-bg.png, square-line.png | CSS backgrounds | Card hovers, process band, subscribe band |
 | resource/date.png, hand.png, quote1.png, process-i2.png | small icons | Blog date, misc |
 | resource/main1–3.png, service-icon5–8.png, service-icon/2/3.png, a/b/c.png, blog-icon.png | 50–70px | Raster icons with orange accents |

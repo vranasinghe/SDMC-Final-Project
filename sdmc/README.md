@@ -30,3 +30,11 @@ no visible "Consen" text, exactly one `<h1>` per page, no `<img>` without `alt`,
 no forms posting to external URLs.
 
 See `../docs/` for the audit, architecture, security baseline, content approvals and test reports.
+
+**Image tools (dev-time, Python 3 + Pillow + numpy; not needed to build):**
+
+| Command | Does |
+|---|---|
+| `python -I tools/recolour-images.py` | Recolours template decorations into the SDMC palette, keeping their shapes, and generates branded placeholder panels. Driven by `tools/image-plan.json` |
+| `python -I tools/make-placeholders.py` | Generates the consultant initials tile(s), industry panels and the social share image from the config files |
+| `python -I tests/asset_checks.py` | Scans `dist/` images for leftover template orange, validates SVGs and checks that the web fonts load |

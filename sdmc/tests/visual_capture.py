@@ -13,6 +13,7 @@ For each page and width it:
 Writes <out>/capture-log.json and exits 1 if any check fails.
 """
 import argparse, json, pathlib, sys
+sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 from urllib.parse import urlparse
 from playwright.sync_api import sync_playwright
 

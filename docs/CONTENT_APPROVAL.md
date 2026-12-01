@@ -84,8 +84,10 @@ Draft Knowledge Centre topics (not to be published without client review and off
 | Primary logo | **Created (Phase 1):** "S&D" navy monogram + "SDMC" wordmark + "S&D Management Consultants", red underline, gold base bar (`sdmc/src/assets/images/brand/sdmc-logo.svg`, 200×50). Marked as a placeholder inside the file | Client's original digital logo (SVG preferred, else ≥1000px transparent PNG) | `brand.json → logo.src` | ⛔ |
 | Light logo (dark backgrounds) | **Created:** white/gold variant (`sdmc-logo-light.svg`) | Client's light/reversed logo | `brand.json → logo.light` | ⛔ |
 | Icon / favicon | **Created:** "S&D" monogram (`sdmc-icon.svg`, `favicon.png` 32px, `apple-touch-icon.png` 180px, `icon-512.png`) | Derived from approved logo | `brand.json → logo.icon, favicon, appleTouchIcon` | ⛔ |
-| Consultant photograph | Initials "SS" on a Navy tile (`assets/images/consultants/sachith-sandamanna.svg`), with name and designation | Client-approved professional photograph (portrait, ≥740×800) | `consultants.json → photo` | ⛔ |
-| Open Graph share image | Wordmark on navy, 1200×630 | Approved branded image | `seo.json → ogImage` | ⛔ |
+| Consultant photograph | **Created (Phase 2):** "SS" initials in a gold-ringed navy circle on a deep-navy textured tile, 370×400 (`assets/images/consultants/sachith-sandamanna.svg`). Name and designation shown as page text | Client-approved professional photograph (portrait, ≥740×800) | `consultants.json → photo` | ⛔ |
+| Open Graph share image | **Created (Phase 2):** monogram, name, tagline, "Tax · Accounting · Business Advisory", Colombo 05, 1200×630 (`brand/og-default.png`) | Approved branded image | `seo.json → ogImage` | ⛔ |
+| Industry card images (6) | **Created (Phase 2):** branded navy texture panels, 371×330 (`assets/images/industries/<id>.svg`) | Approved photography per segment | `industries.json → image` | ⛔ |
+| About-section badge | **Redrawn (Phase 2):** tagline "EXPERT GUIDANCE • STRONGER BUSINESSES" around an S&D monogram (`about/about-badge.svg`). Replaces the template badge that had demo wording | Keep, or the client's own seal if they have one | page markup (Phase 3) | 🟡 |
 
 All placeholders sit in fixed-size slots, so a real file can replace them by changing one config path without any layout change. No stock photograph will ever be attached to Sachith Sandamanna's name.
 
@@ -103,6 +105,8 @@ The purchased template contains **no real photos**, only grey "1920 X 890"-style
 | Service detail headers (11) | 770×450 | Per service (or branded illustrated headers) |
 
 **Options:** (a) the client supplies licensed or own photography; (b) the client approves purchase from a stock library; (c) branded navy/blue graphic panels with SVG illustrations in place of photos. Until decided, the build uses option (c) placeholders so no unlicensed images are used.
+
+**Phase 2 status:** option (c) panels are in place for every photo slot: hero background, why-choose image, CSS background slots (`tools/image-plan.json → panels`), six industry panels, and the consultant tile. Each sits at the template's slot size, so photos can replace them one by one.
 
 ## 7. Template licence confirmation
 

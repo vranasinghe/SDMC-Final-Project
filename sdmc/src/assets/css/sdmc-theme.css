@@ -511,3 +511,13 @@ input:focus-visible, select:focus-visible, textarea:focus-visible, button:focus-
 .sw-grey { --sw: var(--sdmc-grey); } .sw-white { --sw: var(--sdmc-white); }
 .sdmc-type-display { font-family: var(--sdmc-font-heading); font-size: var(--sdmc-fs-display); font-weight: 700; line-height: 1.1; color: var(--sdmc-heading); margin: 8px 0 24px; }
 .sdmc-type-display span { color: var(--sdmc-accent); }
+.sdmc-asset { margin: 0; height: 100%; display: flex; flex-direction: column; gap: 10px; }
+.sdmc-asset__stage { background: var(--sdmc-white); border: 1px solid var(--sdmc-border); border-radius: var(--sdmc-radius); padding: 20px; display: grid; place-items: center; min-height: 96px; }
+.sdmc-asset__stage--dark { background: var(--sdmc-navy-deep); border-color: var(--sdmc-navy-deep); }
+.sdmc-asset__stage--flush { padding: 0; overflow: hidden; }
+.sdmc-asset__stage--flush img { width: 100%; height: auto; display: block; }
+.sdmc-asset__decor { display: flex; gap: 16px; align-items: center; justify-content: center; }
+.sdmc-asset .sdmc-asset__decor img { height: 96px; width: auto; max-width: none; }
+.sdmc-asset img { max-width: 100%; height: auto; }
+.sdmc-asset--tight img { border-radius: var(--sdmc-radius); display: block; width: 100%; }
+.sdmc-asset figcaption { font-size: var(--sdmc-fs-small); color: var(--sdmc-text-muted-on-grey); }

@@ -9,7 +9,7 @@
 	<!-- PHASE 1 DESIGN-SYSTEM SPECIMEN — replaced by the real homepage in Phase 3. -->
 	<section class="sdmc-page-banner sdmc-on-dark">
 		<div class="container">
-			<span class="sdmc-eyebrow">Phase 1 · Development preview</span>
+			<span class="sdmc-eyebrow">Phase 2 · Development preview</span>
 			<h1>SDMC Design System</h1>
 			<p class="mb-0">Temporary page showing the shared header, footer, colours, type and components before the homepage is built.</p>
 		</div>
@@ -33,6 +33,56 @@
 				<li class="sw-grey is-light"><span>Soft Grey</span><code>#F5F7FA</code></li>
 				<li class="sw-white is-light"><span>White</span><code>#FFFFFF</code></li>
 			</ul>
+		</div>
+	</section>
+
+	<!-- Brand assets (Phase 2) -->
+	<section class="py-5 sdmc-surface-grey" aria-labelledby="sp-assets">
+		<div class="container py-lg-4">
+			<div class="consen-section-title pb-4">
+				<h5>Brand assets</h5>
+				<h2 id="sp-assets">Temporary logo, placeholders and <span>recoloured decorations</span></h2>
+				<p>Everything on this row is a placeholder until the client supplies the original logo and approved photography. Each file is referenced only through config, so it can be replaced without layout changes.</p>
+			</div>
+			<div class="row g-4 align-items-stretch">
+				<div class="col-lg-4 col-md-6">
+					<figure class="sdmc-asset">
+						<div class="sdmc-asset__stage"><img src="{{ root }}{{ brand.logo.src }}" alt="Temporary SDMC wordmark on white" width="200" height="50"></div>
+						<div class="sdmc-asset__stage sdmc-asset__stage--dark"><img src="{{ root }}{{ brand.logo.light }}" alt="Temporary SDMC wordmark for dark backgrounds" width="200" height="50"></div>
+						<figcaption>Wordmark (light + dark) · <code>brand.json → logo</code></figcaption>
+					</figure>
+				</div>
+				<div class="col-lg-4 col-md-6">
+					<figure class="sdmc-asset">
+						{{#each consultantList}}
+						<div class="sdmc-asset__stage sdmc-asset__stage--flush"><img src="{{ root }}{{ placeholder }}" alt="{{ photoAlt }} (initials placeholder)" width="370" height="400" loading="lazy"></div>
+						<figcaption>{{ name }} · {{ designation }}<br><code>consultants.json → photo</code> (pending)</figcaption>
+						{{/each}}
+					</figure>
+				</div>
+				<div class="col-lg-4 col-md-12">
+					<figure class="sdmc-asset">
+						<div class="sdmc-asset__stage"><img src="{{ root }}assets/images/about/about-badge.svg" alt="Redrawn about-section badge with the SDMC tagline" width="499" height="254" loading="lazy"></div>
+						<div class="sdmc-asset__stage sdmc-asset__stage--dark sdmc-asset__decor">
+							<img src="{{ root }}assets/images/slider/shape2.png" alt="Recoloured hero blob" width="481" height="460" loading="lazy">
+							<img src="{{ root }}assets/images/resource/all-shape4.png" alt="Recoloured corner chevrons" width="133" height="280" loading="lazy">
+							<img src="{{ root }}assets/images/resource/dot-grid.png" alt="Recoloured dot grid" width="174" height="174" loading="lazy">
+						</div>
+						<figcaption>Redrawn badge (demo wording removed) and recoloured template decorations</figcaption>
+					</figure>
+				</div>
+			</div>
+			<h3 class="h5 mt-5 mb-3">Industry panels (photography placeholders)</h3>
+			<div class="row g-3">
+				{{#each industryList}}
+				<div class="col-lg-2 col-md-4 col-6">
+					<figure class="sdmc-asset sdmc-asset--tight">
+						<img src="{{ root }}{{ image }}" alt="{{ title }} placeholder panel" width="371" height="330" loading="lazy">
+						<figcaption>{{ title }}</figcaption>
+					</figure>
+				</div>
+				{{/each}}
+			</div>
 		</div>
 	</section>
 

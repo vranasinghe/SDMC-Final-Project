@@ -1,0 +1,344 @@
+{
+  "_comment": "Treatment for each template image the SDMC site uses. Run: python -I tools/recolour-images.py. Outputs go to src/assets/images/<same path> so template CSS url()s keep working. 'copy' entries are NOT duplicated here \u2014 they live in build/asset-manifest.json.",
+  "palette": {
+    "blue": "#1769C2",
+    "navy": "#12316B",
+    "navyDeep": "#0B1F47",
+    "red": "#B82D32",
+    "gold": "#C6A15B"
+  },
+  "templateDark": "#050A1C",
+  "recolour": [
+    {
+      "src": "slider/shape2.png",
+      "orange": "blue",
+      "note": "hero blob top-left"
+    },
+    {
+      "src": "slider/shape3.png",
+      "orange": "blue",
+      "note": "hero blob right"
+    },
+    {
+      "src": "slider/line.png",
+      "orange": "gold",
+      "note": "hero curve line"
+    },
+    {
+      "src": "slider/circle1.png",
+      "orange": "red",
+      "note": "hero ring accent"
+    },
+    {
+      "src": "slider/circle2.png",
+      "orange": "gold",
+      "note": "hero dot"
+    },
+    {
+      "src": "slider/circle3.png",
+      "orange": "gold",
+      "note": "hero small ring"
+    },
+    {
+      "src": "resource/all-shape.png",
+      "orange": "blue",
+      "dark": true,
+      "note": "corner chevrons (footer/pages)"
+    },
+    {
+      "src": "resource/all-shape2.png",
+      "orange": "blue",
+      "dark": true
+    },
+    {
+      "src": "resource/all-shape3.png",
+      "orange": "blue",
+      "dark": true
+    },
+    {
+      "src": "resource/all-shape4.png",
+      "orange": "blue",
+      "dark": false,
+      "flatten": "navy",
+      "note": "corner chevrons \u2014 template had demo photo fragments inside; flattened to navy"
+    },
+    {
+      "src": "resource/all-shape5.png",
+      "orange": "blue",
+      "dark": true
+    },
+    {
+      "src": "resource/all-shape6.png",
+      "orange": "blue",
+      "dark": false,
+      "flatten": "navy",
+      "note": "corner chevrons \u2014 template had demo photo fragments inside; flattened to navy"
+    },
+    {
+      "src": "resource/red-dot.png",
+      "orange": "blue",
+      "rename": "resource/dot-grid.png",
+      "note": "dot grid (renamed: no longer red)"
+    },
+    {
+      "src": "about/about-shape4.png",
+      "orange": "blue",
+      "note": "about badge"
+    },
+    {
+      "src": "about/about-2.png",
+      "dark": true,
+      "note": "about geometric frame"
+    },
+    {
+      "src": "resource/a.png",
+      "orange": "blue",
+      "note": "process icon 1"
+    },
+    {
+      "src": "resource/b.png",
+      "orange": "blue",
+      "note": "process icon 2"
+    },
+    {
+      "src": "resource/c.png",
+      "orange": "blue",
+      "note": "process icon 3"
+    },
+    {
+      "src": "resource/box-bg3.png",
+      "orange": "blue",
+      "dark": true
+    },
+    {
+      "src": "resource/box-bg4.png",
+      "orange": "blue",
+      "dark": true
+    },
+    {
+      "src": "resource/box-bg.png",
+      "orange": "blue",
+      "dark": true
+    },
+    {
+      "src": "resource/bx-bg.png",
+      "orange": "blue",
+      "dark": true
+    },
+    {
+      "src": "resource/port.png",
+      "orange": "navy"
+    },
+    {
+      "src": "resource/call-bg.png",
+      "orange": "navy"
+    },
+    {
+      "src": "resource/counter-bg23.jpg",
+      "orange": "navy"
+    },
+    {
+      "src": "resource/process-bg2.jpg",
+      "orange": "navy",
+      "note": "process band (Landing 2)"
+    },
+    {
+      "src": "resource/sub-bg.jpg",
+      "orange": "navy",
+      "note": "subscribe/CTA band (Landing 2)"
+    },
+    {
+      "src": "resource/subscribe-bg.png",
+      "orange": "navy"
+    },
+    {
+      "src": "resource/square-line.png",
+      "orange": "gold"
+    },
+    {
+      "src": "resource/date.png",
+      "orange": "blue"
+    },
+    {
+      "src": "resource/hand.png",
+      "orange": "blue"
+    },
+    {
+      "src": "resource/quote1.png",
+      "orange": "blue"
+    },
+    {
+      "src": "resource/process-i2.png",
+      "orange": "blue"
+    },
+    {
+      "src": "resource/process-i1.png",
+      "dark": true
+    },
+    {
+      "src": "about/about-bg.png",
+      "dark": true
+    },
+    {
+      "src": "about/ceo-bg.png",
+      "dark": true,
+      "quantize": false
+    },
+    {
+      "src": "resource/blog-bg.png",
+      "dark": true,
+      "quantize": false
+    },
+    {
+      "src": "resource/feature-bg.jpg",
+      "dark": true
+    },
+    {
+      "src": "resource/braitcam.png",
+      "orange": "gold",
+      "dark": true
+    },
+    {
+      "src": "resource/footer-bg.png",
+      "orange": "gold",
+      "dark": true
+    },
+    {
+      "src": "resource/process-bg.png",
+      "orange": "gold",
+      "dark": true
+    },
+    {
+      "src": "resource/service-bg.png",
+      "orange": "gold",
+      "dark": true
+    },
+    {
+      "src": "resource/skill-bg.png",
+      "orange": "gold",
+      "dark": true
+    },
+    {
+      "src": "resource/skill-bg2.jpg",
+      "dark": true
+    },
+    {
+      "src": "resource/srd3.jpg",
+      "orange": "gold",
+      "dark": true
+    },
+    {
+      "src": "resource/testimonial-bg.png",
+      "dark": true
+    },
+    {
+      "src": "resource/work-process-bg.png",
+      "dark": true,
+      "quantize": false
+    },
+    {
+      "src": "resource/case-shape2.png",
+      "orange": "gold",
+      "note": "why-choose curve line"
+    }
+  ],
+  "panels": [
+    {
+      "out": "slider/hero-bg2.jpg",
+      "size": [
+        1920,
+        890
+      ],
+      "variant": "hero",
+      "note": "replaces grey '1920 X 890' placeholder; swap for licensed photo later"
+    },
+    {
+      "out": "slider/hero-bg.png",
+      "size": [
+        1920,
+        900
+      ],
+      "variant": "hero"
+    },
+    {
+      "out": "slider/banner.jpg",
+      "size": [
+        1920,
+        870
+      ],
+      "variant": "plain"
+    },
+    {
+      "out": "slider/banner2.jpg",
+      "size": [
+        1920,
+        870
+      ],
+      "variant": "plain"
+    },
+    {
+      "out": "resource/cda1.jpg",
+      "size": [
+        1920,
+        622
+      ],
+      "variant": "plain"
+    },
+    {
+      "out": "resource/faq-bg.jpg",
+      "size": [
+        1920,
+        722
+      ],
+      "variant": "plain"
+    },
+    {
+      "out": "resource/faq-bg2.jpg",
+      "size": [
+        1920,
+        789
+      ],
+      "variant": "plain"
+    },
+    {
+      "out": "resource/service-bg2.jpg",
+      "size": [
+        1920,
+        886
+      ],
+      "variant": "plain"
+    },
+    {
+      "out": "resource/call-bg2.jpg",
+      "size": [
+        1920,
+        450
+      ],
+      "variant": "plain"
+    },
+    {
+      "out": "resource/box-bg2.png",
+      "size": [
+        370,
+        363
+      ],
+      "variant": "card"
+    },
+    {
+      "out": "resource/why-choose.png",
+      "size": [
+        570,
+        605
+      ],
+      "variant": "card",
+      "note": "why-choose image slot"
+    }
+  ],
+  "redrawn": [
+    {
+      "src": "about/about-shpe.png",
+      "out": "about/about-badge.svg",
+      "reason": "template image contained demo wording ('IT SOFT IS THE BEST FINANCE CONSULTING BUSINESS'); redrawn as SVG with the approved tagline"
+    }
+  ]
+}
