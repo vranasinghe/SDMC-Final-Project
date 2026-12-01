@@ -1,9 +1,10 @@
 # 03 — Content dependency matrix
 
-Every public consumer reads content through `getContent()` (`src/config/index.ts`) and the query
-helpers in `src/config/repositories.ts`. After the migration, `getContent()` builds the same
-`Content` object from **published database revisions** plus the developer-controlled static
-configuration (`src/server/publishing/public-content.ts`). The components keep their props.
+Every public route reads content through `getContent()` (`src/server/publishing/content.ts`, one
+database read per request) and the query helpers in `src/config/repositories.ts`. `getContent()`
+builds the same `Content` object the static build produced, from **published database revisions**
+plus the developer-controlled static configuration (`src/server/publishing/public-content.ts`).
+The components keep their props.
 
 | Existing component | Existing data source | Database source (published revision) | Admin editor | Affected public routes |
 |---|---|---|---|---|
