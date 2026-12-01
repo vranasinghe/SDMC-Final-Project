@@ -22,7 +22,7 @@
     "test:unit": "vitest run --project unit",
     "test:component": "vitest run --project component",
     "test:db": "vitest run --project db",
-    "test:e2e": "playwright test --project=edge",
+    "test:e2e": "playwright test --project=edge --project=journeys",
     "test:e2e:all": "playwright test",
     "test:seo": "playwright test --project=edge seo security",
     "test:visual": "node scripts/regression.ts visual",

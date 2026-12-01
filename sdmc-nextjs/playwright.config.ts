@@ -24,9 +24,11 @@ export default defineConfig({
     trace: 'retain-on-failure',
     screenshot: 'only-on-failure',
   },
+  // `journeys` (acceptance journeys 1–20) publishes content, so it runs alone after the edge suite.
   projects: [
-    { name: 'edge', use: { browserName: 'chromium', channel: 'msedge' } },
-    { name: 'firefox', use: { browserName: 'firefox' } },
-    { name: 'webkit', use: { browserName: 'webkit' } },
+    { name: 'edge', use: { browserName: 'chromium', channel: 'msedge' }, testIgnore: /journeys\.spec\.ts/ },
+    { name: 'firefox', use: { browserName: 'firefox' }, testIgnore: /journeys\.spec\.ts/ },
+    { name: 'webkit', use: { browserName: 'webkit' }, testIgnore: /journeys\.spec\.ts/ },
+    { name: 'journeys', use: { browserName: 'chromium', channel: 'msedge' }, testMatch: /journeys\.spec\.ts/, dependencies: ['edge'] },
   ],
 });

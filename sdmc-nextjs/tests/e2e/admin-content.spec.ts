@@ -277,4 +277,33 @@ test.describe('content management', () => {
     await page.getByRole('link', { name: 'Clear filters' }).click();
     await expect(page).toHaveURL(/\/admin\/activity$/);
   });
+  test('My Account shows the profile and sessions, and checks a new password before sending it', async ({ page }) => {
+    const csp = watchCsp(page);
+    await signInTo(page, '/admin/account');
+    await expect(page.getByRole('heading', { level: 1, name: 'My Account' })).toBeVisible();
+    await expect(page.getByRole('main').getByRole('definition')).toHaveText(owner().email);
+    await expect(page.getByRole('list', { name: 'Sessions' }).getByText('This browser')).toBeVisible();
+    // A mismatch is refused before the current password is checked, so no sign-in attempt is used up.
+    await page.getByLabel('Current password').fill('not-checked-in-this-test');
+    await page.getByLabel('New password', { exact: true }).fill('copper-meadow-signal-58');
+    await page.getByLabel('Repeat the new password').fill('copper-meadow-signal-59');
+    await page.getByRole('button', { name: 'Change password' }).click();
+    await expect(page.locator('#account-confirmPassword-error')).toHaveText('The two new passwords do not match.');
+    await expect(page.getByLabel('Current password')).toHaveAttribute('autocomplete', 'current-password');
+    expect(csp).toEqual([]);
+  });
+  test('every admin page fits phone, tablet and desktop widths without sideways scrolling', async ({ page }) => {
+    test.setTimeout(90_000);
+    const pages = ['/admin', '/admin/services', '/admin/services/new', '/admin/industries', '/admin/consultants', '/admin/knowledge-centre', '/admin/knowledge-centre/new', '/admin/faqs', '/admin/media', '/admin/activity', '/admin/account'];
+    await signInTo(page, '/admin');
+    for (const width of [375, 768, 1440]) {
+      await page.setViewportSize({ width, height: 900 });
+      for (const path of pages) {
+        await page.goto(path);
+        await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
+        const overflow = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
+        expect(overflow, `${path} at ${width}px`).toBeLessThanOrEqual(0);
+      }
+    }
+  });
 });
