@@ -261,3 +261,51 @@ Screenshots: `docs/phase-screenshots/phase-2/`.
 9. **Checker errors corrected:** the nav-wrap check first compared top edges (the taller CTA is naturally offset); it now compares vertical centres. Each new check was proven by re-injecting the original defect.
 
 **Not tested yet:** real iOS/Android devices, Firefox, WebKit, screen readers, Lighthouse.
+
+## Phase 8: SEO and performance (2026-11-28)
+
+**Environment:** Edge 158 via Playwright (Python), Node 24, Lighthouse 12.6.0 (npx, headless Edge). All numbers are from the local preview server on this machine (Lighthouse mobile = simulated slow 4G + 4× CPU slowdown). They are lab measurements, not field data from real visitors. Final figures were measured with Brotli enabled on the preview server, which matches the required production hosting setting.
+
+### Lighthouse (production build)
+
+| Page | Before: mobile / desktop perf | After: mobile / desktop perf | Accessibility · Best practices · SEO |
+|---|---|---|---|
+| Home | 62 / 91 | **97 / 100** | 100 · 100 · 100 |
+| Tax Advisory | 67 / 96 | **98 / 100** | 100 · 100 · 100 |
+| Contact | 67 / 95 | **96 / 100** | 100 · 100 · 100 |
+
+Final mobile timings: FCP 1.7–2.0 s, LCP 2.1–2.4 s, TBT 0–100 ms, CLS 0. Score summaries are committed as `docs/perf/lighthouse/summary-{baseline,after,final}.json` (`after` = purged but not yet bundled or compressed). The full JSON reports (about 700 KB each) are git-ignored and regenerated with `tests/lighthouse_run.py <label>`.
+
+### Page weight (`tests/perf_measure.py`, all 19 production pages, decoded sizes)
+
+| | Before | After |
+|---|---|---|
+| Average per page | ~1,201 KB, ~25 requests | **~408 KB, ~17 requests** |
+| CSS | 558 KB in 10 files | 112 KB in **1 file** (about 19 KB over the wire with Brotli) |
+| Fonts | 248 KB, from Google Fonts | ~160 KB, self-hosted |
+| Images | 349 KB | 88 KB |
+| Third-party requests | Google Fonts (2 hosts) | **none** |
+| Worst LCP / CLS (local, unthrottled) | — | 256 ms / 0.001 |
+
+Data: `docs/perf/perf-baseline.json`, `perf-after.json`, `perf-final.json`.
+
+### Checks
+
+| Test | Result |
+|---|---|
+| SEO checks (`tests/seo_checks.py`, new) | ✅ **24/24** on the production build. Covers title and description length, canonical, robots, OG and Twitter tags, lang/viewport/favicon, one H1 and no skipped heading levels, image alts, link names, valid JSON-LD with no ratings, and sitemap and robots.txt matching the indexable pages. The homepage title is allowed up to 75 characters (a documented exception: it is the brief's verbatim title) |
+| Visual regression (`tests/visual_diff.py`, 19 pages × 375/1024/1440, full page) | ✅ Before → after optimisation: worst page 0.178% of pixels, no height changes. The cause is icon anti-aliasing from the subset font. Purged → bundled: **0.000%** on all 57 captures |
+| Interaction / site / motion / focus / responsive / fixture / asset checks (optimised and bundled staging build) | ✅ 106/106 · 63/63 · 5/5 · 51/51 · 189/189 · 16/16 · passed |
+| Production build | ✅ 0 warnings; new self-hosting guard passes (no third-party `<link>`/`<script>`/CSS `url()`) |
+
+**Defects found and fixed during Phase 8:**
+1. **Lighthouse hung on every run.** Chrome-launcher could not find `taskkill`, so headless Edge never closed. The runner now puts System32 on PATH and kills the whole process tree on timeout. 24 orphaned headless processes were cleaned up; the user's own browser was not touched.
+2. **Bundle minifier:** a naive minifier would merge `.x :focus` into `.x:focus`. `safe_minify` keeps the space before `:`, and the 0.000% bundled-vs-purged pixel diff confirms no rule changed meaning.
+3. **Asset hue check:** after bundling, Bootstrap's stock palette variables (`--orange`, `--warning`) appeared inside `site.min.css`. No SDMC rule uses them (verified: 0 `var(--orange|yellow|warning)` references). The check now skips the unmodified vendor section of the bundle, as it skipped the separate vendor file before.
+4. **One SEO title too long:** "Financial Restructuring" was shortened to "Financial Restructuring Support".
+
+**Remaining Lighthouse suggestions (not needed to reach the targets, left for later):**
+- WebP/AVIF versions of the large JPEGs (about 85 KB on the homepage)
+- lazy-loading some below-the-fold background images (about 140 KB)
+
+**Not tested yet:** real devices and networks, Firefox and WebKit, field data (needs the live site), and compression and caching headers on the real host.

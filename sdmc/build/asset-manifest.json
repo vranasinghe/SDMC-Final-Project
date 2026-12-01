@@ -5,60 +5,16 @@
     {
       "from": "assets/css/bootstrap.min.css",
       "to": "assets/vendor/bootstrap/bootstrap.min.css"
-    },
-    {
-      "from": "assets/css/bootstrap-icons.css",
-      "to": "assets/vendor/bootstrap-icons/bootstrap-icons.css"
-    },
-    {
-      "from": "assets/css/fonts/bootstrap-icons.woff2",
-      "to": "assets/vendor/bootstrap-icons/fonts/bootstrap-icons.woff2"
-    },
-    {
-      "from": "assets/css/fonts/bootstrap-icons.woff",
-      "to": "assets/vendor/bootstrap-icons/fonts/bootstrap-icons.woff"
     }
   ],
   "images": {
-    "_comment": "Neutral (non-orange) template images reused unchanged. Orange/near-black ones are recoloured by tools/recolour-images.py into src/assets/images/.",
-    "files": [
-      {
-        "from": "assets/images/resource/footer-bg.jpg",
-        "to": "assets/images/resource/footer-bg.jpg"
-      },
-      {
-        "from": "assets/images/about/about-bg2.jpg",
-        "to": "assets/images/about/about-bg2.jpg"
-      },
-      {
-        "from": "assets/images/resource/earth.png",
-        "to": "assets/images/resource/earth.png"
-      },
-      {
-        "from": "assets/images/resource/testi-bg.jpg",
-        "to": "assets/images/resource/testi-bg.jpg"
-      },
-      {
-        "from": "assets/images/resource/why-choose-bg.png",
-        "to": "assets/images/resource/why-choose-bg.png"
-      },
-      {
-        "from": "assets/images/slider/white-dot.png",
-        "to": "assets/images/slider/white-dot.png"
-      },
-      {
-        "from": "assets/images/resource/line-shape.png",
-        "to": "assets/images/resource/line-shape.png"
-      },
-      {
-        "from": "assets/images/resource/question.png",
-        "to": "assets/images/resource/question.png"
-      }
-    ]
+    "_comment": "Neutral (non-orange) template images reused unchanged. Orange/near-black ones are recoloured by tools/recolour-images.py into src/assets/images/. Optimised copies now live in src/assets/images (tools/compress-images.py).",
+    "files": []
   },
   "_notes": [
     "jQuery is intentionally not copied: sdmc.js is plain JavaScript. Re-add assets/js/vendor/jquery-3.6.2.min.js only if a retained plugin needs it.",
     "animate.css is not copied: src/assets/css/animate-subset.css (tools/subset-animate.mjs) contains only the 4 effects in use.",
-    "wow.js is not shipped: sdmc.js has an accessible IntersectionObserver reveal (opacity only, focusable, reduced-motion aware)."
+    "wow.js is not shipped: sdmc.js has an accessible IntersectionObserver reveal (opacity only, focusable, reduced-motion aware).",
+    "Bootstrap Icons are not copied: tools/subset-icons.py writes src/assets/fonts/bootstrap-icons-subset.woff2 + src/assets/css/bootstrap-icons-subset.css with only the icons in use."
   ]
 }

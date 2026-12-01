@@ -17,7 +17,7 @@ sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 from urllib.parse import urlparse
 from playwright.sync_api import sync_playwright
 
-ALLOWED_HOSTS = {"localhost", "127.0.0.1", "fonts.googleapis.com", "fonts.gstatic.com"}
+ALLOWED_HOSTS = {"localhost", "127.0.0.1"}  # fonts are self-hosted since Phase 8: no third-party hosts at all
 HEIGHTS = {320: 640, 375: 812, 390: 844, 414: 896, 768: 1024, 1024: 768, 1280: 800, 1440: 900, 1920: 1080}
 
 ap = argparse.ArgumentParser()

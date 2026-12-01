@@ -48,7 +48,7 @@ The colours are defined once in `sdmc/src/config/brand.json`. Components use **r
 | Body text | **Rubik** | 400, 500, 600 | 16px, line-height 1.65 |
 | Fallbacks | Segoe UI, Arial, sans-serif | — | — |
 
-Fonts load once from Google Fonts with `display=swap` and preconnect. That is 7 font faces, down from the template's 45+. Poppins, Saira Condensed, Roboto and italics have been dropped. Weight 300 appears only in unused template components and falls back to 400.
+Fonts are **self-hosted** (Phase 8) from `assets/fonts/` as WOFF2, latin + latin-ext subsets only, with `font-display: swap`; Rubik is one variable file covering 400–600. The two faces used above the fold (Rubik, Fira Sans 700) are preloaded. Both families are SIL Open Font Licence 1.1 (licence files ship beside the fonts). That is 5 families-weights in use, down from the template's 45+ files. Poppins, Saira Condensed, Roboto and italics have been dropped. Weight 300 appears only in unused template components and falls back to 400.
 
 ## 4. Logo
 

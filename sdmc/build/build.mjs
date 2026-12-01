@@ -208,7 +208,7 @@ const engine = createEngine({
   },
 });
 
-const ALLOWED_META = new Set(['title', 'fullTitle', 'description', 'layout', 'nav', 'breadcrumb', 'sitemap', 'bodyClass', 'robots', 'heading', 'ogImage', 'absoluteRoot', 'draftOnly']);
+const ALLOWED_META = new Set(['title', 'fullTitle', 'description', 'layout', 'nav', 'breadcrumb', 'sitemap', 'bodyClass', 'robots', 'heading', 'ogImage', 'absoluteRoot', 'draftOnly', 'preloadImage']);
 
 function pageContext(data, meta, outRel) {
   const depth = outRel.split('/').length - 1;
@@ -385,6 +385,18 @@ function checkDist(plannedPages) {
     }
   }
 
+  // self-hosting: no third-party stylesheets, scripts, fonts or CSS url()s (canonical/OG links to sdmc.lk are fine)
+  for (const f of htmlFiles) {
+    const rel = toPosix(path.relative(DIST, f));
+    for (const m of read(f).matchAll(/<(link|script)\b[^>]*\b(href|src)="(https?:\/\/[^"]+)"/g)) {
+      if (/rel="canonical"/.test(m[0]) || /^https:\/\/sdmc\.lk\//.test(m[3])) continue;
+      errors.push(`${rel}: third-party ${m[1]} ${m[3]} (assets must be self-hosted)`);
+    }
+  }
+  for (const f of files.filter((x) => x.endsWith('.css'))) {
+    for (const m of read(f).matchAll(/url\(\s*["']?(https?:\/\/[^"')]+)/g)) errors.push(`${toPosix(path.relative(DIST, f))}: third-party url() ${m[1]}`);
+  }
+
   // every WOW.js effect used must exist in the animate subset
   const animCss = path.join(DIST, 'assets/css/animate-subset.css');
   if (fs.existsSync(animCss)) {
@@ -397,13 +409,13 @@ function checkDist(plannedPages) {
   }
 
   // every Bootstrap Icons class used in HTML must exist in the shipped icon font
-  const iconCss = path.join(DIST, 'assets/vendor/bootstrap-icons/bootstrap-icons.css');
+  const iconCss = path.join(DIST, 'assets/css/bootstrap-icons-subset.css');
   if (fs.existsSync(iconCss)) {
     const known = new Set([...read(iconCss).matchAll(/\.bi-([a-z0-9-]+)::before/g)].map((m) => m[1]));
     for (const f of htmlFiles) {
       const rel = toPosix(path.relative(DIST, f));
       const used = new Set([...read(f).matchAll(/(?<![\w-])bi-([a-z0-9-]+)/g)].map((m) => m[1]));
-      for (const name of used) if (!known.has(name)) errors.push(`${rel}: icon "bi-${name}" does not exist in the bundled Bootstrap Icons`);
+      for (const name of used) if (!known.has(name)) errors.push(`${rel}: icon "bi-${name}" is not in the icon subset — run: python -I tools/subset-icons.py`);
     }
   }
 

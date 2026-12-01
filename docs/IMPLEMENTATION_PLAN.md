@@ -1,6 +1,6 @@
 # SDMC Implementation Plan
 
-**Date:** 2026-11-28 · **Current status:** Phases 0–6 ✅ approved. Phase 7 ✅ complete, awaiting client review. **Phase 8 (SEO + performance) does not start until Phase 7 is approved.**
+**Date:** 2026-11-28 · **Current status:** Phases 0–7 ✅ approved. Phase 8 ✅ complete, awaiting client review. **Phase 9 (accessibility + QA) does not start until Phase 8 is approved.**
 
 ## 1. Milestones
 
@@ -16,7 +16,7 @@ Each milestone ends with a Git commit, a written report (files changed, features
 | 5 | Remaining pages ✅ | About (incl. consultant profile; no separate consultants page), Industries, Knowledge Centre + article template, Consultation, Contact, Privacy/Terms drafts (staging only), 404 |
 | 6 | Forms + interactions ✅ | Finite decorative motion (WCAG 2.2.2), animate.css subset, focus-not-obscured (2.4.11), mobile-menu focus handling, forbidden-script build guard, BACKEND_INTEGRATION_PLAN.md |
 | 7 | Responsive pass ✅ | All 21 pages × 9 widths measured (0 failures); touch targets, header fit, CTA visibility, hero decorations, accessible scroll reveal (WOW.js removed) |
-| 8 | SEO + performance | Metadata, schema, sitemap, robots, image optimisation, script/CSS trimming, Lighthouse measurements |
+| 8 | SEO + performance ✅ | SEO checker (24/24), self-hosted fonts, icon subset, image recompression, CSS purge + single bundle, compression, Lighthouse before/after |
 | 9 | Accessibility + QA | WCAG 2.2 AA checks, Playwright smoke suite, final docs (TEST_REPORT, BRAND_GUIDELINES, FRONTEND_ARCHITECTURE, BACKEND_INTEGRATION_PLAN, DEPLOYMENT_GUIDE) |
 
 Milestones 1–9 correspond to brief Phases 1–12 (several brief phases are combined where they touch the same files).

@@ -5,12 +5,20 @@
   "description": "S&D Management Consultants website — static build from the customised Consen template.",
   "type": "module",
   "license": "UNLICENSED",
-  "engines": { "node": ">=18" },
+  "engines": {
+    "node": ">=18"
+  },
   "scripts": {
     "build": "node build/build.mjs",
     "build:prod": "node build/build.mjs --env=production",
     "serve": "node build/serve.mjs",
     "refactor-css": "node tools/refactor-template-css.mjs",
-    "test:visual": "python -I tests/visual_capture.py"
+    "test:visual": "python -I tests/visual_capture.py",
+    "optimise": "python -I tools/optimise-css.py",
+    "test:seo": "python -I tests/seo_checks.py",
+    "test:perf": "python -I tests/perf_measure.py --label current",
+    "test:lighthouse": "python -I tests/lighthouse_run.py current",
+    "test:visual-capture": "python -I tests/visual_diff.py capture",
+    "test:visual-compare": "python -I tests/visual_diff.py compare"
   }
 }

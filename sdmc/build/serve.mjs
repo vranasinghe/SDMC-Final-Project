@@ -1,9 +1,12 @@
 #!/usr/bin/env node
 // Local preview server for sdmc/dist — built-in modules only. Not for production hosting.
+// Text responses are Brotli/gzip-compressed (per Accept-Encoding) so local measurements reflect
+// production hosting, where compression is a REQUIRED setting (see docs/DEPLOYMENT notes).
 //   node build/serve.mjs [--port=8080]
 import http from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
+import zlib from 'node:zlib';
 import { fileURLToPath } from 'node:url';
 
 const DIST = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', 'dist');
@@ -32,13 +35,25 @@ http.createServer((req, res) => {
   const file = path.resolve(DIST, '.' + urlPath);
   if (!file.startsWith(DIST + path.sep)) { res.writeHead(403).end('Forbidden'); return; }
   const send = (status, f) => {
-    res.writeHead(status, {
-      'Content-Type': TYPES[path.extname(f).toLowerCase()] || 'application/octet-stream',
+    const ext = path.extname(f).toLowerCase();
+    const type = TYPES[ext] || 'application/octet-stream';
+    const compressible = /^(text\/|application\/(json|xml)|image\/svg)/.test(type);
+    const ae = String(req.headers['accept-encoding'] || '');
+    const enc = !compressible ? null : /\bbr\b/.test(ae) ? 'br' : /\bgzip\b/.test(ae) ? 'gzip' : null;
+    const headers = {
+      'Content-Type': type,
       'Cache-Control': 'no-store',
       'X-Content-Type-Options': 'nosniff',
       'Referrer-Policy': 'strict-origin-when-cross-origin',
-    });
-    if (req.method === 'HEAD') res.end(); else fs.createReadStream(f).pipe(res);
+    };
+    if (compressible) headers.Vary = 'Accept-Encoding';
+    if (enc) headers['Content-Encoding'] = enc;
+    res.writeHead(status, headers);
+    if (req.method === 'HEAD') { res.end(); return; }
+    const src = fs.createReadStream(f);
+    if (enc === 'br') src.pipe(zlib.createBrotliCompress({ params: { [zlib.constants.BROTLI_PARAM_QUALITY]: 9 } })).pipe(res);
+    else if (enc === 'gzip') src.pipe(zlib.createGzip({ level: 9 })).pipe(res);
+    else src.pipe(res);
   };
   fs.stat(file, (err, st) => {
     if (!err && st.isFile()) return send(200, file);

@@ -79,6 +79,22 @@
 - **Header:** columns are sized to content at 992px and up (the template's 3/9 split made the nav wrap at 1200px and above). The template's rule hiding the header CTA at 992–1199px is overridden.
 - **Touch targets** (`sdmc-responsive.css`): at least 24px everywhere (WCAG 2.5.8), and 44px on touch devices for footer links, contact links, breadcrumbs and arrow links.
 
+### Phase 8 additions
+
+- **Production workflow** (order matters):
+  1. `npm run build:prod`
+  2. `npm run serve` (another terminal)
+  3. `npm run optimise` — purge + bundle CSS in `dist/` (needs the server; uses a real browser)
+  4. run the test suites (`test:seo`, behaviour suites, `test:visual-compare` against a previous capture)
+  5. deploy `dist/` (only after client approval)
+- **Self-hosted fonts** (`tools/selfhost-fonts.py`, run once): Fira Sans 400/500/600/700 and Rubik variable, latin + latin-ext WOFF2 in `src/assets/fonts/`, `@font-face` in `src/assets/css/fonts.css`, OFL licence files alongside. `head.html` preloads Rubik latin and Fira Sans 700 latin.
+- **Icon subset** (`tools/subset-icons.py`): Bootstrap Icons cut from about 2,000 glyphs to the 76 in use (font 7 KB, CSS 4 KB). The build fails if a page uses an icon missing from the subset; re-run the tool after adding icons.
+- **Images** (`tools/compress-images.py --apply`): 8 heavy template images are recompressed into `src/assets/images/` and dropped from the asset manifest (1,460 KB → 742 KB on disk). The homepage hero image is preloaded with `fetchpriority="high"` (page front-matter `preloadImage`).
+- **CSS optimiser** (`tools/optimise-css.py`, post-build): tests every selector of Bootstrap 4.6, `consen-base.css` and `consen-responsive.css` in a real browser against all built pages, after stripping pseudo-classes, attribute selectors and JS-added state classes (so interactive states are kept). Unused rules are removed (158→6 KB, 156→28 KB, 72→16 KB). It then concatenates all stylesheets, in their `<head>` order, into one minified `assets/css/site.min.css`, rewrites every page to link only that file and deletes the bundled sources from `dist/`.
+- **Self-hosting guard** in `build.mjs`: any third-party `<link>`/`<script>` or CSS `url(http…)` fails the build.
+- **Preview server** compresses text responses with Brotli/gzip so local measurements resemble real hosting. Compression on the production host is a **required** deployment setting.
+- **Measurement tools:** `tests/seo_checks.py` (metadata, headings, JSON-LD, sitemap, robots; production builds only), `tests/perf_measure.py` (bytes/requests/LCP/CLS), `tests/lighthouse_run.py` (Lighthouse 12.6 via npx with installed Edge; one audit at a time, hard timeout, kills the whole process tree), `tests/visual_diff.py` (full-page pixel comparison between two builds).
+
 Local preview: `.claude/launch.json` defines `sdmc-preview` (`node sdmc/build/serve.mjs --port=8080`).
 **Constraints:** static HTML/CSS/jQuery/Bootstrap from the Consen template. No React, Next.js or Tailwind. The build uses only built-in Node.js modules (zero npm dependencies).
 
@@ -197,7 +213,7 @@ Load order in `<head>`:
 4. `sdmc-theme.css`: `:root` tokens (generated from `brand.json`), typography scale with `clamp()`, buttons, links, cards, forms, focus rings, accordion, empty states, skip link, `prefers-reduced-motion`
 5. `sdmc-responsive.css`: template `responsive.css` (refactored the same way) + SDMC breakpoint fixes
 
-Fonts: `<link rel="preconnect">` + one Google Fonts `<link>` for **Fira Sans 400/500/600/700 + Rubik 400/500** with `display=swap`. Self-hosting is evaluated in Phase 11.
+Fonts: originally one Google Fonts `<link>`. **Since Phase 8 they are self-hosted** (see Phase 8 additions), and in production the stylesheets above are purged and bundled into one `site.min.css`.
 
 Why refactor a copy rather than layer overrides: about 175 orange declarations would otherwise need about 175 overriding selectors with matching specificity, and many would need `!important`. Editing a copy keeps one declaration per property and leaves the original template intact for reference.
 
@@ -222,7 +238,7 @@ Scripts load at the end of `<body>` with `defer` where order allows. Removed fro
 
 - **Tooling:** Python Playwright (already installed on the dev machine) driving installed **Microsoft Edge (Chromium)**. Chrome is added where available, and Firefox/WebKit when Playwright browsers are installed. This keeps the Node build dependency-free.
 - **Location:** `sdmc/tests/` (`smoke_test.py`, `visual_capture.py`), run against `node build/serve.mjs` serving `dist/`.
-- **Coverage:** the 13 smoke checks from the brief (§18), plus a network guard that fails the run if any request goes to `formspree.io`, `dreamitsolution.net` or any host not on an allow-list (`fonts.googleapis.com`, `fonts.gstatic.com`).
+- **Coverage:** the 13 smoke checks from the brief (§18), plus a network guard that fails the run if any request goes to a host other than the local preview server (since Phase 8 there are no third-party hosts at all).
 - **Visual regression:** compare against `docs/baseline-screenshots/` at 1440/768/375 to check that section composition is preserved. Comparison is by section layout, not pixels, since colours and content intentionally change.
 - **Build checks:** the post-build checks in §2 run on every build.
 

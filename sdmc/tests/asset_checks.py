@@ -60,6 +60,9 @@ CSS_ALLOW = {"#f70102", "#e04b85", "#f3593d",  # removed social widgets
 warm = set()
 for css in (DIST / "assets" / "css").glob("*.css"):
     text = css.read_text(encoding="utf-8")
+    # In the production bundle (site.min.css, Phase 8) skip the unmodified Bootstrap section: its
+    # stock palette variables (--orange, --warning…) are vendor defaults no SDMC rule uses.
+    text = re.sub(r"/\* ---- assets/vendor/[^*]*\*/[\s\S]*?(?=/\* ---- |\Z)", "", text)
     for m in re.finditer(r"#([0-9a-fA-F]{6})\b|#([0-9a-fA-F]{3})\b|rgba?\(\s*(\d+)\s*,\s*(\d+)\s*,\s*(\d+)", text):
         if m.group(1):
             hx = m.group(1); r, g, b = (int(hx[i:i + 2], 16) for i in (0, 2, 4))

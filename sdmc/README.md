@@ -6,8 +6,13 @@ No frameworks and no npm dependencies; requires Node.js 18+ (tested on Node 24).
 ```powershell
 npm run build          # staging build → dist/ (noindex, robots Disallow)
 npm run build:prod     # production build (strict: fails on unbuilt pages / missing assets)
-npm run serve          # preview dist/ at http://localhost:8080
+npm run serve          # preview dist/ at http://localhost:8080 (Brotli/gzip like real hosting)
+npm run optimise       # after a build, with the server running: purge + bundle CSS into one file
 ```
+
+**Production workflow:** `npm run build:prod` → `npm run serve` → `npm run optimise` → run the tests
+(`npm run test:seo` plus the suites below) → deploy `dist/` (only after client approval).
+The host **must** compress text responses (Brotli or gzip).
 
 | Folder | Purpose |
 |---|---|
@@ -16,7 +21,7 @@ npm run serve          # preview dist/ at http://localhost:8080
 | `src/partials/`, `src/layouts/` | Shared head, top bar, header/nav, footer, breadcrumb, scripts. |
 | `src/assets/` | SDMC-owned CSS/JS/images. `consen-base.css` / `consen-responsive.css` are the refactored template CSS. |
 | `build/` | `build.mjs` (generator + safety checks), `template.mjs` (engine), `serve.mjs`, `asset-manifest.json` (the only template files allowed into `dist/`). |
-| `tools/` | `refactor-template-css.mjs` — regenerates the refactored template CSS (overwrites hand edits). |
+| `tools/` | Dev-time tools: CSS refactor, image/font/icon/CSS optimisers (see the tables below). |
 | `tests/` | Python Playwright checks: `visual_capture.py`, `interaction_checks.py`. |
 | `dist/` | Generated, git-ignored. **The only folder ever deployed.** |
 
@@ -52,3 +57,16 @@ See `../docs/` for the audit, architecture, security baseline, content approvals
 | `python -I tests/motion_checks.py` | No infinite or >5 s animations; nothing moves under reduced motion |
 | `python -I tests/responsive_checks.py [--shots]` | All pages × 9 widths: overflow, clipping, overlap, touch targets, text size, header fit, CTA visibility |
 | `python -I tests/focus_checks.py` | Full Tab traversal: focus never hidden by the sticky header, always visible, no traps |
+
+**Performance tools (Phase 8; Python 3 + Playwright / Pillow / fontTools):**
+
+| Command | Does |
+|---|---|
+| `python -I tools/optimise-css.py` (`npm run optimise`) | Post-build: removes unused Bootstrap/template CSS rules (tested in a real browser on every page), then bundles all stylesheets into `assets/css/site.min.css` |
+| `python -I tools/subset-icons.py` | Rebuilds the Bootstrap Icons subset (font + CSS). **Run after using a new `bi-*` icon** — the build fails until you do |
+| `python -I tools/compress-images.py --apply` | Recompresses the heavy template images into `src/assets/images/` |
+| `python -I tools/selfhost-fonts.py` | One-off: downloads Fira Sans + Rubik WOFF2 (latin, latin-ext) and writes `fonts.css` |
+| `python -I tests/seo_checks.py` (`npm run test:seo`) | Titles, descriptions, canonical, OG/Twitter, headings, alts, JSON-LD, sitemap, robots (production build) |
+| `python -I tests/perf_measure.py --label <name>` | Bytes by type, requests, LCP, CLS per page (mobile + desktop) → `docs/perf/` |
+| `python -I tests/lighthouse_run.py <label>` | Lighthouse 12.6 (npx, installed Edge), mobile + desktop → `docs/perf/lighthouse/` |
+| `python -I tests/visual_diff.py capture <dir>` / `compare <a> <b>` | Full-page screenshots of every page, and pixel comparison between two builds |

@@ -32,7 +32,7 @@
   "fonts": {
     "heading": "'Fira Sans', 'Segoe UI', Arial, sans-serif",
     "body": "'Rubik', 'Segoe UI', Arial, sans-serif",
-    "googleFontsHref": "https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600;700&family=Rubik:wght@400;500;600&display=swap"
+    "files": "Self-hosted: src/assets/fonts (tools/selfhost-fonts.py), loaded by assets/css/fonts.css"
   },
   "logo": {
     "src": "assets/images/brand/sdmc-logo.svg",

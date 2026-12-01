@@ -9,3 +9,9 @@ Thumbs.db
 sdmc/dist/
 sdmc/build/missing-css-assets.txt
 __pycache__/
+sdmc/build/css-optimise-report.json
+sdmc/*.log
+
+# Full Lighthouse reports (~700 KB each, embedded screenshots) stay local; summaries are committed
+docs/perf/lighthouse/*.json
+!docs/perf/lighthouse/summary-*.json

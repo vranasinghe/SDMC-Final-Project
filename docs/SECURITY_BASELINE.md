@@ -13,7 +13,7 @@
 | S5 | Low | 35 YouTube links (`youtu.be/BS4TUd7FJSg`) opened in VenoBox | landing-2, portfolio… | Removed with the portfolio section and VenoBox |
 | S6 | Low | Fake social links (`href="#"`) | all pages | Removed until real profiles are confirmed |
 | S7 | Low | Inline `<script>` blocks on every page | all pages | Moved into `sdmc.js` so a strict CSP is possible |
-| S8 | Info | Render-blocking third-party font `@import` (Google Fonts), the only external request at runtime | theme-default.css, style.css | Reduced to one `<link>`. Self-hosting considered in Phase 11 (removes the third-party request) |
+| S8 | Info | Render-blocking third-party font `@import` (Google Fonts), the only external request at runtime | theme-default.css, style.css | Reduced to one `<link>` in Phase 2. **Phase 8: fonts self-hosted; the site now makes no third-party requests at all** |
 | S9 | Info | No analytics, tag managers, pixels or chat widgets found | — | None to be added without approval and a privacy notice |
 
 ## 2. Rules for the SDMC build
@@ -23,7 +23,7 @@
 3. **No storage of personal data:** no `localStorage`, `sessionStorage`, IndexedDB or cookies for form fields.
 4. **No sensitive fields:** the form must not ask for TIN, NIC, tax returns, bank details, passwords or financial statements. The build validates the form config against a deny-list of field names.
 5. **No secrets in the repository.** No API keys exist in this phase. `.gitignore` excludes `.env*`.
-6. **External request allow-list** (enforced by the network guard in the smoke tests): `fonts.googleapis.com`, `fonts.gstatic.com`. Anything else fails the test run.
+6. **No third-party requests** (Phase 8). Fonts and icons are self-hosted. The build fails on any `<link>`/`<script>` to another host (canonical/`sdmc.lk` links excepted) and on any CSS `url(http…)`; the test network guards allow only `localhost`/`127.0.0.1`.
 7. **Repository stays private** (the template licence does not permit public source distribution). No Git remote has been configured.
 8. **The `info@sdmc.lk` address stays inactive** (`contact.json.futureEmail.enabled = false`) until the mailbox is verified.
 9. **Deployment only from `sdmc/dist/`.** The original template, docs and sources are never uploaded.
@@ -51,8 +51,8 @@ The homepage form (`src/partials/consultation-form.html` + `sdmc.js → consulta
 ## 4. Recommended HTTP headers (for the future host)
 
 ```
-Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com;
-  font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; frame-ancestors 'none';
+Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self';
+  font-src 'self'; img-src 'self' data:; connect-src 'self'; frame-ancestors 'none';
   form-action 'self'; base-uri 'self'
 Strict-Transport-Security: max-age=31536000; includeSubDomains
 X-Content-Type-Options: nosniff
@@ -61,6 +61,10 @@ Permissions-Policy: camera=(), microphone=(), geolocation=()
 ```
 
 `form-action 'self'` gives defence in depth: even a stray template form could not post to Formspree.
+
+Since Phase 8 the policy needs no external origins: fonts are self-hosted and pages use one same-origin stylesheet. JSON-LD blocks (`type="application/ld+json"`) are data, not script, and are not blocked by `script-src 'self'`.
+
+**Also required on the host (performance, not security):** Brotli or gzip compression for HTML/CSS/JS/SVG/XML/JSON, and long cache lifetimes for `/assets/fonts/` and `/assets/images/`.
 
 ## 5. Verification
 
