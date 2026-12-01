@@ -1,0 +1,16 @@
+{
+  "browser": "msedge",
+  "base": "http://localhost:8080",
+  "results": {
+    "404.html@1440": {
+      "console_errors": [],
+      "failed_requests": [],
+      "disallowed_hosts": [],
+      "post_requests": [],
+      "overflow_px": 0,
+      "broken_images": [],
+      "page_height": 1403
+    }
+  },
+  "failures": []
+}

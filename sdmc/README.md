@@ -38,3 +38,13 @@ See `../docs/` for the audit, architecture, security baseline, content approvals
 | `python -I tools/recolour-images.py` | Recolours template decorations into the SDMC palette, keeping their shapes, and generates branded placeholder panels. Driven by `tools/image-plan.json` |
 | `python -I tools/make-placeholders.py` | Generates the consultant initials tile(s), industry panels and the social share image from the config files |
 | `python -I tests/asset_checks.py` | Scans `dist/` images for leftover template orange, validates SVGs and checks that the web fonts load |
+
+**Test suites** (run `npm run serve` first; Python 3 + Playwright, uses installed Edge/Chrome):
+
+| Command | Covers |
+|---|---|
+| `python -I tests/visual_capture.py --pages <pages> --widths 1440,768,375` | Screenshots, console errors, network allow-list, overflow, broken images |
+| `python -I tests/interaction_checks.py` | Homepage: keyboard, menus, FAQ, form (no transmission/storage), no-JS, contrast |
+| `python -I tests/site_checks.py` | All pages: service pages, filter, About/Industries/Contact/legal/404, contrast, link crawl |
+| `python -I tests/fixture_checks.py` | Knowledge Centre search/filter + article template using test fixtures (rebuilds dist/ clean afterwards) |
+| `python -I tests/asset_checks.py` | No template orange in images/CSS, valid SVGs, fonts |

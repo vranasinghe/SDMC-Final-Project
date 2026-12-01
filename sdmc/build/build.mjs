@@ -18,6 +18,9 @@ const argEnv = process.argv.find((a) => a.startsWith('--env='));
 const ENV = (argEnv ? argEnv.split('=')[1] : process.env.SDMC_ENV) || 'staging';
 if (!['staging', 'production'].includes(ENV)) fail(`Unknown env "${ENV}"`);
 const PROD = ENV === 'production';
+// Test fixtures (e.g. sample articles to exercise the article template). Staging only.
+const FIXTURES = process.argv.includes('--fixtures') || process.env.SDMC_FIXTURES === '1';
+if (FIXTURES && PROD) { console.error('\n✖ --fixtures is not allowed in production builds'); process.exit(1); }
 
 const errors = [];
 const warnings = [];
@@ -63,7 +66,7 @@ const BANNED = [
 ];
 
 function validateConfig(cfg) {
-  const need = ['site', 'contact', 'brand', 'navigation', 'services', 'service-details', 'consultants', 'faqs', 'industries', 'articles', 'seo', 'forms', 'home'];
+  const need = ['site', 'contact', 'brand', 'navigation', 'services', 'service-details', 'consultants', 'faqs', 'industries', 'articles', 'seo', 'forms', 'home', 'about', 'legal'];
   for (const n of need) if (!cfg[n]) errors.push(`config/${n}.json is missing`);
   if (errors.length) return;
   const { categories, services, excluded } = cfg.services;
@@ -92,6 +95,13 @@ function validateConfig(cfg) {
   if (new Set(descs).size !== descs.length) errors.push('service-details.json: duplicate SEO descriptions');
   for (const c of categories) if (!services.some((s) => s.categoryId === c.id)) errors.push(`services.json: category ${c.id} has no services`);
   for (const x of excluded || []) if (services.some((s) => s.title === x.title)) errors.push(`services.json: excluded service "${x.title}" is present`);
+  const cats = new Set(cfg.articles.categories);
+  for (const a of cfg.articles.articles) {
+    for (const k of ['slug', 'title', 'category', 'excerpt', 'date', 'reviewedDate', 'body']) if (!a[k]) errors.push(`articles.json: article "${a.slug || a.title}" is missing "${k}"`);
+    if (a.category && !cats.has(a.category)) errors.push(`articles.json: unknown category "${a.category}"`);
+    if (a.approved !== true) errors.push(`articles.json: article "${a.slug}" is not marked approved:true — unapproved articles must not be published`);
+    for (const r of a.references || []) if (!/^https:\/\//.test(r.url)) errors.push(`articles.json: reference for "${a.slug}" must be an https URL`);
+  }
   const endpoint = cfg.forms.consultation.endpoint;
   if (endpoint !== null && !/^\/api\//.test(endpoint)) errors.push(`forms.json: endpoint must be null or an approved same-origin /api/ path, got ${endpoint}`);
   const denied = cfg.forms.consultation.deniedFieldNames;
@@ -132,9 +142,46 @@ function derive(cfg) {
     allServices: services,
     serviceCategories: categories,
     consultantList: cfg.consultants.consultants,
-    industryList: cfg.industries.industries,
-    articleList: cfg.articles.articles,
+    industryList: cfg.industries.industries.map((i) => ({
+      ...i,
+      relatedServices: (i.serviceSlugs || []).map((slug) => {
+        const sv = services.find((x) => x.slug === slug);
+        if (!sv) throw new TemplateError(`industries.json: unknown service "${slug}" for ${i.id}`);
+        return { title: sv.title, href: sv.href };
+      }),
+    })),
+    articleList: deriveArticles(cfg),
   };
+}
+
+function fmtDate(iso) {
+  if (!iso) return null;
+  const d = new Date(`${iso}T00:00:00Z`);
+  return d.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+}
+
+function deriveArticles(cfg) {
+  let list = [...cfg.articles.articles];
+  if (FIXTURES) {
+    const fx = path.join(ROOT, 'tests', 'fixtures', 'articles.json');
+    if (fs.existsSync(fx)) list = list.concat(JSON.parse(read(fx)).articles.map((a) => ({ ...a, isFixture: true })));
+  }
+  list = list
+    .map((a) => ({
+      ...a,
+      href: `articles/${a.slug}.html`,
+      dateDisplay: fmtDate(a.date),
+      reviewedDisplay: fmtDate(a.reviewedDate),
+      categorySlug: a.category.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, ''),
+      hasReferences: Array.isArray(a.references) && a.references.length > 0,
+    }))
+    .sort((a, b) => (a.date < b.date ? 1 : -1));
+  for (const a of list) {
+    a.related = list.filter((o) => o.slug !== a.slug && o.category === a.category).slice(0, 3)
+      .concat(list.filter((o) => o.slug !== a.slug && o.category !== a.category)).slice(0, 3)
+      .map((o) => ({ title: o.title, href: o.href, category: o.category, dateDisplay: o.dateDisplay, date: o.date }));
+  }
+  return list;
 }
 
 function tokensCss(brand) {
@@ -161,11 +208,12 @@ const engine = createEngine({
   },
 });
 
-const ALLOWED_META = new Set(['title', 'fullTitle', 'description', 'layout', 'nav', 'breadcrumb', 'sitemap', 'bodyClass', 'robots', 'heading', 'ogImage']);
+const ALLOWED_META = new Set(['title', 'fullTitle', 'description', 'layout', 'nav', 'breadcrumb', 'sitemap', 'bodyClass', 'robots', 'heading', 'ogImage', 'absoluteRoot', 'draftOnly']);
 
 function pageContext(data, meta, outRel) {
   const depth = outRel.split('/').length - 1;
-  const root = depth === 0 ? '' : '../'.repeat(depth);
+  // 404 is served at arbitrary URLs, so it uses root-absolute paths.
+  const root = meta.absoluteRoot ? '/' : (depth === 0 ? '' : '../'.repeat(depth));
   const urlPath = outRel === 'index.html' ? '/' : `/${outRel}`;
   const title = meta.fullTitle || (meta.title ? meta.title + data.seo.titleSuffix : data.seo.homeTitle);
   const nav = data.navigation.main.map((item) => {
@@ -188,7 +236,7 @@ function pageContext(data, meta, outRel) {
       path: outRel,
       canonical: data.site.domain + urlPath,
       ogImageUrl: `${data.site.domain}/${meta.ogImage || data.seo.ogImage}`,
-      robots: PROD ? (meta.robots || 'index,follow') : 'noindex,nofollow',
+      robots: PROD && !meta.draftOnly ? (meta.robots || 'index,follow') : 'noindex,nofollow',
       bodyClass: meta.bodyClass || '',
       breadcrumb,
       hasBreadcrumb: breadcrumb.length > 0,
@@ -196,9 +244,15 @@ function pageContext(data, meta, outRel) {
   };
 }
 
+const unescapeHtml = (v) => v.replace(/&(amp|lt|gt|quot|#39);/g, (m, e) => ({ amp: '&', lt: '<', gt: '>', quot: '"', '#39': "'" })[e]);
+
 function renderPage(srcName, src, data, outRel, extra = {}, metaOverride = {}) {
   const parsed = splitFrontMatter(src, srcName);
   const meta = { ...parsed.meta, ...metaOverride };
+  // front-matter text may reference config, e.g. "{{ contact.telephone.display }}"
+  for (const k of ['title', 'fullTitle', 'description', 'heading']) {
+    if (typeof meta[k] === 'string' && meta[k].includes('{{')) meta[k] = unescapeHtml(engine.render(meta[k], data, `${srcName}:${k}`));  // plain text: escaped again where printed
+  }
   const body = parsed.body;
   for (const k of Object.keys(meta)) if (!ALLOWED_META.has(k)) throw new TemplateError(`${srcName}: unknown front-matter key "${k}"`);
   const ctx = { ...pageContext(data, meta, outRel), ...extra };
@@ -307,7 +361,7 @@ function checkDist(plannedPages) {
       if (/^(https?:|mailto:|tel:|data:|#|\/\/)/.test(ref)) continue;
       const clean = ref.split('#')[0].split('?')[0];
       if (!clean) continue;
-      const target = path.resolve(path.dirname(f), clean);
+      const target = clean.startsWith('/') ? path.join(DIST, clean) : path.resolve(path.dirname(f), clean);
       if (!target.startsWith(DIST)) { errors.push(`${rel}: link escapes site root: ${ref}`); continue; }
       if (fs.existsSync(target)) continue;
       const targetRel = toPosix(path.relative(DIST, target));
@@ -370,12 +424,14 @@ function main() {
   // Pages
   const pagesDir = path.join(SRC, 'pages');
   const built = [];
+  const skipped = [];
   for (const file of fs.readdirSync(pagesDir).filter((f) => f.endsWith('.html') && !f.startsWith('_'))) {
     try {
+      const { meta } = splitFrontMatter(read(path.join(pagesDir, file)), file);
+      if (meta.draftOnly && PROD) { skipped.push(file); continue; }   // e.g. unapproved legal pages
       const html = renderPage(`pages/${file}`, read(path.join(pagesDir, file)), data, file);
       writeFile(file, html);
-      const { meta } = splitFrontMatter(read(path.join(pagesDir, file)), file);
-      built.push({ rel: file, sitemap: meta.sitemap !== false && file !== '404.html' });
+      built.push({ rel: file, sitemap: meta.sitemap !== false && !meta.draftOnly && file !== '404.html' });
     } catch (e) {
       errors.push(e instanceof TemplateError ? e.message : `${file}: ${e.stack}`);
     }
@@ -403,6 +459,28 @@ function main() {
     }
   }
 
+  const articleTpl = path.join(pagesDir, '_article.html');
+  if (fs.existsSync(articleTpl)) {
+    const src = read(articleTpl);
+    for (const article of data.articleList) {
+      const rel = article.href;
+      try {
+        const metaOverride = {
+          title: article.title,
+          description: article.excerpt,
+          heading: article.title,
+          breadcrumb: [['Home', 'index.html'], ['Knowledge Centre', 'knowledge-centre.html'], [article.title, null]],
+          ...(article.isFixture ? { robots: 'noindex,nofollow', sitemap: false } : {}),
+        };
+        writeFile(rel, renderPage('pages/_article.html', src, data, rel, { article }, metaOverride));
+        built.push({ rel, sitemap: !article.isFixture });
+      } catch (e) {
+        errors.push(e instanceof TemplateError ? `${rel}: ${e.message}` : `${rel}: ${e.stack}`);
+      }
+    }
+  }
+  if (skipped.length) log(`  skipped in production (draftOnly): ${skipped.join(', ')}`);
+
   // Assets: SDMC-owned
   const assetsDir = path.join(SRC, 'assets');
   for (const f of walk(assetsDir)) copyFile(f, toPosix(path.join('assets', path.relative(assetsDir, f))));
@@ -420,7 +498,8 @@ function main() {
   // robots.txt + sitemap.xml
   if (PROD) {
     writeFile('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${data.site.domain}/sitemap.xml\n`);
-    const urls = built.filter((b) => b.sitemap).map((b) => {
+    const order = (r) => (r === 'index.html' ? '0' : r.includes('/') ? `2${r}` : `1${r}`);
+    const urls = built.filter((b) => b.sitemap).sort((a, b) => (order(a.rel) < order(b.rel) ? -1 : 1)).map((b) => {
       const loc = b.rel === 'index.html' ? `${data.site.domain}/` : `${data.site.domain}/${b.rel}`;
       return `  <url><loc>${loc}</loc></url>`;
     });

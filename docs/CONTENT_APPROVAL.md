@@ -95,7 +95,16 @@ Rules followed in the drafting: no fees, deadlines, legal requirements, qualific
 | Mission and vision (About page) | To be drafted as proposals | 🟡 |
 | Form preview-mode notice and privacy acknowledgement wording | Drafted in SECURITY_BASELINE.md §2 | 🟡 |
 | Consultation mode options (e.g. in person / phone / online) | "Subject to availability" | 🟡 Confirm which modes are offered |
-| Privacy Policy, Terms of Use | Draft structures only, not legally binding | ⛔ Needs client/legal review |
+| Privacy Policy, Terms of Use | **Phase 5:** draft *outlines* (`src/config/legal.json`): section headings plus guidance on what each must cover. Each page shows a "Draft — not legally binding" notice and is `noindex`. **Excluded from production builds** and from the footer until `site.json → legalPagesApproved` is true | ⛔ Needs client/legal review (incl. Sri Lanka Personal Data Protection Act obligations) |
+| About: proposed mission | "To provide individuals and businesses in Sri Lanka with clear, practical and responsible professional guidance on tax, accounting and business matters." | 🟡 Proposed |
+| About: proposed vision | "To be a trusted advisory partner that helps our clients make informed decisions and build stronger businesses." | 🟡 Proposed |
+| About: approach (4 steps) | Listen first · Explain clearly · Agree next steps · Handle with care | 🟡 Developer draft |
+| About: intro paragraph 2 | Mentions the Fife Road, Colombo 05 location and an approach of understanding requirements first | 🟡 |
+| Industries: per-segment text and service mapping | One paragraph per segment plus 3 relevant services each (`industries.json → text, serviceSlugs`) | 🟡 Developer draft |
+| Knowledge Centre intro | "Every article is reviewed before publication and lists its official references" — a **process commitment** the client must be willing to keep | 🟡 Confirm |
+| Article disclaimer | "General information only and not professional advice for your specific situation…" on every article | 🟡 Confirm wording |
+| Contact page | "Please contact us before visiting so we can arrange a suitable time" (no opening hours shown) | 🟡 Confirm |
+| Consultant page | No separate `consultants.html`: the profile sits on About (`about.html#consultants`) and the homepage | 🟡 Confirm (the brief listed `consultants.html` as a proposed structure) |
 | Knowledge Centre articles | None published. Empty state shown | ⛔ Draft topics below |
 
 Draft Knowledge Centre topics (not to be published without client review and official Sri Lankan sources such as the Inland Revenue Department, the Department of Labour/EPF and the Registrar of Companies):

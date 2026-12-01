@@ -285,7 +285,42 @@
     });
   }
 
+  /* ---------------------------------------------------------- Knowledge Centre search + category filter */
+  function knowledgeCentre() {
+    var tools = document.querySelector('[data-sdmc-kc]');
+    if (!tools) return;
+    var input = tools.querySelector('input[type="search"]');
+    var buttons = Array.prototype.slice.call(tools.querySelectorAll('[data-kc-cat]'));
+    var items = Array.prototype.slice.call(document.querySelectorAll('[data-kc-item]'));
+    var empty = document.querySelector('[data-kc-empty]');
+    var status = tools.querySelector('[role="status"]');
+    var category = 'all';
+    tools.hidden = false;
+    function update() {
+      var q = (input.value || '').trim().toLowerCase();
+      var shown = 0;
+      items.forEach(function (it) {
+        var ok = (category === 'all' || it.getAttribute('data-category') === category) &&
+                 (!q || it.getAttribute('data-text').toLowerCase().indexOf(q) !== -1);
+        it.hidden = !ok;
+        if (ok) shown++;
+      });
+      if (empty) empty.hidden = shown !== 0;
+      if (status) status.textContent = shown + (shown === 1 ? ' article' : ' articles') + ' shown.';
+    }
+    var t;
+    input.addEventListener('input', function () { clearTimeout(t); t = setTimeout(update, 150); });
+    buttons.forEach(function (b) {
+      b.addEventListener('click', function () {
+        category = b.getAttribute('data-kc-cat');
+        buttons.forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); });
+        update();
+      });
+    });
+  }
+
   function init() {
+    knowledgeCentre();
     categoryFilters();
     stickyHeader();
     mobileNav();

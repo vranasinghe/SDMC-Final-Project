@@ -158,3 +158,51 @@ Screenshots: `docs/phase-screenshots/phase-2/`.
 6. **Label mismatch:** the "Accounting & Finance" filter label didn't match the "Accounting & Auditing" category.
 
 **Not tested yet:** Firefox, WebKit, real devices, screen readers, Lighthouse. JSON-LD has not been run through Google's Rich Results Test, because that is an external service.
+
+## Phase 5: remaining pages (2026-11-28)
+
+**Environment:** Edge 158 via Playwright (Python), Node 24.
+
+| Test | Result |
+|---|---|
+| Staging build | ✅ 21 pages, **0 warnings** |
+| **Production build** | ✅ **passes for the first time**: 19 pages (legal drafts excluded), `sitemap.xml` with 18 URLs (homepage first), `robots.txt` with the sitemap, `index,follow` on public pages |
+| Site checks (`tests/site_checks.py`) | ✅ **63/63**: all Phase 4 checks plus the Phase 5 page checks below; contrast on 9 page types (77 elements); crawl of 21 pages with no broken links or assets |
+| Fixture checks (`tests/fixture_checks.py`, new) | ✅ **16/16**. See below |
+| Interaction checks (homepage) | ✅ 106/106 |
+| Asset checks | ✅ 0 orange in images and CSS; fonts load |
+| Visual capture: 8 new pages × 1440 / 768 / 375 | ✅ 0 console errors, 0 failed requests, 0 non-allow-listed hosts, 0 non-GET requests, 0 overflow, 0 broken images |
+
+**Phase 5 page checks:**
+- **About:** one H1, mission and vision, 4 approach steps, 6 expertise links, and the consultant profile using the placeholder (not a stock photo). No year, client-count, "certified" or "award" claims.
+- **Industries:** 6 segments, each with 3 working service links. No case-study, client or project claims.
+- **Knowledge Centre:** shows the empty state with no invented posts.
+- **Consultation:** the form, 3 next steps, contact alternatives and the FAQ are present. A valid submit sends nothing and says the request was not sent.
+- **Contact:**
+  - the address, telephone, mobile and email match config, and the `tel:`/`mailto:` links use config values
+  - no map iframe and no opening hours
+  - `info@sdmc.lk` is not shown
+- **Legal pages:** both show the draft notice and are `noindex`; the footer doesn't link them while unapproved.
+- **404:** at a nested URL it returns status 404, is fully styled, and has 3 working links.
+
+**Fixture checks (16/16):**
+- **Production guard:** a production build with fixtures is refused.
+- **Knowledge Centre:**
+  - the tools appear when articles exist, and articles show newest first
+  - keyword search filters and announces the count
+  - no match shows the empty state, and the category filter sets `aria-pressed`
+- **Article page:**
+  - one H1 and a breadcrumb
+  - published date, last-reviewed date, tax year and reviewer
+  - related articles and the disclaimer
+  - official references open in a new tab with `rel="noopener"`
+- **Clean-up:** fixture pages are `noindex` and labelled, `dist/` is rebuilt clean afterwards, and no fixture page is left behind.
+
+**Defects found and fixed during Phase 5:**
+1. **Unverified claim in my own draft:** the About team line said "experienced professionals". Replaced with a factual line.
+2. **Contact initials:** the person card printed the full name in the initials circle.
+3. **Double escaping:** front-matter templating double-escaped "S&D" (`S&amp;amp;D`). Output is now decoded and escaped once.
+4. **404 code colour:** the "404" was grey instead of gold (a specificity clash).
+5. **Sitemap order:** the sitemap now lists the homepage first.
+
+**Not tested yet:** Firefox, WebKit, real devices, screen readers, Lighthouse.

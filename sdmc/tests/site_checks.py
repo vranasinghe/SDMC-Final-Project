@@ -24,13 +24,15 @@ ap = argparse.ArgumentParser()
 ap.add_argument("--base", default="http://localhost:8080")
 args = ap.parse_args()
 BASE = args.base.rstrip("/") + "/"
-PLANNED = {"about.html", "consultation.html", "contact.html", "industries.html", "knowledge-centre.html",
-           "privacy-policy.html", "terms.html"}
+PLANNED = set()  # all pages exist from Phase 5
 results = []
 def check(name, ok, detail=""):
     results.append((name, bool(ok), detail))
 
 services = json.load(open("src/config/services.json", encoding="utf-8"))
+contact = json.load(open("src/config/contact.json", encoding="utf-8"))
+industries = json.load(open("src/config/industries.json", encoding="utf-8"))["industries"]
+consultants = json.load(open("src/config/consultants.json", encoding="utf-8"))["consultants"]
 cats = {c["id"]: c for c in services["categories"]}
 
 with sync_playwright() as p:
@@ -105,6 +107,72 @@ with sync_playwright() as p:
     ids = page.eval_on_selector_all("[data-category]", "els => els.map(e => e.id)")
     check("Every nav dropdown anchor exists on services page", all(h.split("#")[1] in ids for h in dropdown), str(dropdown))
 
+    # ---------------- Phase 5 pages
+    def h1_and_status(rel):
+        r = page.goto(BASE + rel, wait_until="networkidle")
+        return r.status, page.locator("h1").count(), page.locator("h1").first.inner_text().strip()
+
+    st, n, h = h1_and_status("about.html")
+    check("About: loads with one H1", st == 200 and n == 1 and h == "About Us", f"{st} {n} {h}")
+    check("About: mission + vision + 4 approach steps + 6 expertise links",
+          page.locator(".sdmc-mission__card").count() == 2 and page.locator(".sdmc-approach__list li").count() == 4
+          and page.locator(".sdmc-expertise-list a").count() == 6)
+    check("About: consultant profile (name + designation, no stock photo)",
+          page.locator("#consultants").count() == 1 and consultants[0]["name"] in page.inner_text("#consultants")
+          and consultants[0]["designation"] in page.inner_text("#consultants")
+          and page.locator("#consultants img[src*='consultants/']").count() == 1)
+    check("About: no unverified claims (years, clients, certified, award)",
+          not re.search(r"\b\d+\+?\s*(years|clients|companies)\b|certified|award", page.inner_text("main"), re.I))
+
+    st, n, h = h1_and_status("industries.html")
+    rows = page.locator(".sdmc-industry-row").count()
+    links = page.eval_on_selector_all(".sdmc-industry-row__services a", "els => els.map(e => e.getAttribute('href'))")
+    check("Industries: 6 segments, each with 3 service links that resolve", st == 200 and n == 1 and rows == 6 and len(links) == 18
+          and all(ctx.request.get(urljoin(BASE + "industries.html", l)).status == 200 for l in set(links)), f"rows={rows} links={len(links)}")
+    check("Industries: no case studies / client logos / project claims",
+          not re.search(r"case stud|our clients include|completed project", page.inner_text("main"), re.I))
+
+    st, n, h = h1_and_status("knowledge-centre.html")
+    check("Knowledge Centre: empty state shown (no approved articles), no fabricated posts",
+          st == 200 and n == 1 and page.locator(".sdmc-knowledge-empty").count() == 1 and page.locator("[data-kc-item]").count() == 0)
+
+    st, n, h = h1_and_status("consultation.html")
+    check("Consultation page: form + 3 next steps + contact alternatives + FAQ",
+          st == 200 and n == 1 and page.locator("#consultation-form").count() == 1 and page.locator(".sdmc-next-steps li").count() == 3
+          and page.locator(".sdmc-acc-btn").count() == 7)
+    sent = []
+    page.on("request", lambda r: r.method not in ("GET", "HEAD") and sent.append(r.url))
+    page.fill("#cf-name", "Test Person"); page.fill("#cf-email", "test@example.lk"); page.fill("#cf-phone", "0771234567")
+    page.select_option("#cf-service", "auditing"); page.check("#cf-privacy"); page.click("[data-sdmc-submit]"); page.wait_for_timeout(500)
+    check("Consultation page: valid submit sends nothing and says not sent",
+          not sent and "not been sent" in page.inner_text("#cf-status"))
+
+    st, n, h = h1_and_status("contact.html")
+    txt = page.inner_text("main")
+    check("Contact: verified address, telephone, mobile and email shown",
+          all(x in txt for x in (contact["address"]["lines"][0], contact["telephone"]["display"], contact["mobile"]["display"], contact["email"]["display"])))
+    hrefs = page.eval_on_selector_all("main a[href^='tel:'], main a[href^='mailto:']", "els => els.map(e => e.getAttribute('href'))")
+    check("Contact: click-to-call and mailto links use config values",
+          contact["telephone"]["href"] in hrefs and contact["mobile"]["href"] in hrefs and contact["email"]["href"] in hrefs)
+    check("Contact: no unverified map embed or opening hours",
+          page.locator("iframe").count() == 0 and not re.search(r"opening hours|\b\d{1,2}[.:]\d{2}\s*(am|pm)?\s*(to|-)", txt, re.I))
+    check("Contact: info@sdmc.lk not displayed (unverified)", "info@sdmc.lk" not in page.content())
+
+    for rel in ("privacy-policy.html", "terms.html"):
+        st, n, h = h1_and_status(rel)
+        robots = page.eval_on_selector('meta[name="robots"]', "e => e.content")
+        check(f"{rel}: draft notice shown and noindex", st == 200 and "Draft" in page.inner_text(".sdmc-notice") and "noindex" in robots)
+    check("Footer does not link legal drafts while unapproved",
+          page.locator("footer a[href$='privacy-policy.html'], footer a[href$='terms.html']").count() == 0)
+
+    r = page.goto(BASE + "services/does-not-exist/page.html", wait_until="networkidle")
+    broken_404 = page.evaluate("[...document.querySelectorAll('link[rel=stylesheet][href^=\"/\"]')].length")
+    css_ok = page.evaluate("getComputedStyle(document.body).fontFamily.includes('Rubik')")
+    links404 = page.eval_on_selector_all(".sdmc-404__actions a", "els => els.map(e => e.getAttribute('href'))")
+    check("404 at a nested URL: status 404, styled (root-absolute assets), 3 working links",
+          r.status == 404 and broken_404 > 0 and css_ok and len(links404) == 3
+          and all(ctx.request.get(urljoin(BASE, l)).status == 200 for l in links404), f"status={r.status} links={links404}")
+
     # Contrast on inner pages
     INNER = {
         "services/investment-analysis.html": [".sdmc-crumbs a", ".sdmc-crumbs [aria-current]", ".breadcumb-content h1",
@@ -119,6 +187,16 @@ with sync_playwright() as p:
             ".sdmc-service-category__count", ".sdmc-service-category__head h2", ".sdmc-service-category__head p:last-child",
             ".sdmc-service-category:nth-of-type(even) .sdmc-service-category__head p:last-child", ".sdmc-service-tile h3",
             ".sdmc-service-tile p", ".sdmc-service-tile .sdmc-link-arrow"],
+        "about.html": [".sdmc-mission__card h2", ".sdmc-mission__card p", ".sdmc-approach .sdmc-card p",
+            ".sdmc-expertise-list strong", ".sdmc-expertise-list small", ".about-area .about-text1"],
+        "industries.html": [".sdmc-industry-row__body h2", ".sdmc-industry-row__lead", ".sdmc-industry-row__body p:not(.sdmc-industry-row__lead)",
+            ".sdmc-industry-row__label", ".sdmc-industry-row__services a"],
+        "knowledge-centre.html": [".sdmc-knowledge-empty h3", ".sdmc-knowledge-empty p", ".sdmc-chips li"],
+        "consultation.html": [".sdmc-next-steps h3", ".sdmc-next-steps p", ".sdmc-next-steps__num", ".sdmc-contact-card .sdmc-sidebar-contact a",
+            ".sdmc-faq-band .sdmc-acc-btn", ".sdmc-faq-band .sdmc-acc-panel p", ".sdmc-form-panel label"],
+        "contact.html": [".sdmc-contact-box h3", ".sdmc-contact-box address", ".sdmc-contact-box a", ".sdmc-person p", ".sdmc-person__initials"],
+        "privacy-policy.html": [".sdmc-legal__tag", ".sdmc-legal__guide", ".sdmc-legal__outline h3", ".sdmc-legal__contact a"],
+        "404.html": [".sdmc-404__code", ".sdmc-404 h1", ".sdmc-404__text", ".sdmc-404__actions .sdmc-btn--outline"],
     }
     for rel, sels in INNER.items():
         page.goto(BASE + rel, wait_until="networkidle")
@@ -130,7 +208,8 @@ with sync_playwright() as p:
 
     # Crawl internal links/assets
     seen, pending, broken = set(), set(), []
-    queue = ["index.html", "services.html"] + [f"services/{s['slug']}.html" for s in services["services"]]
+    queue = ["index.html", "services.html", "about.html", "industries.html", "knowledge-centre.html",
+             "consultation.html", "contact.html", "privacy-policy.html", "terms.html", "404.html"] + [f"services/{s['slug']}.html" for s in services["services"]]
     pages_crawled = 0
     for rel in queue:
         page.goto(BASE + rel, wait_until="domcontentloaded")

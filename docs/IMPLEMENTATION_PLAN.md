@@ -1,6 +1,6 @@
 # SDMC Implementation Plan
 
-**Date:** 2026-11-28 · **Current status:** Phases 0–1 ✅ approved. Phases 0–3 ✅ approved. Phase 4 ✅ complete, awaiting client review. **Phase 5 (remaining pages) does not start until Phase 4 is approved.**
+**Date:** 2026-11-28 · **Current status:** Phases 0–1 ✅ approved. Phases 0–4 ✅ approved. Phase 5 ✅ complete, awaiting client review; **the production build now passes**. **Phase 6 (forms and interactions) does not start until Phase 5 is approved.**
 
 ## 1. Milestones
 
@@ -13,7 +13,7 @@ Each milestone ends with a Git commit, a written report (files changed, features
 | 2 | Logo, images, typography ✅ | Placeholder SVG wordmark/icon/favicon, recoloured decorations, initials avatar, font loading, OG image, industry panels, BRAND_GUIDELINES.md |
 | 3 | Homepage transformation ✅ | `index.html`: Landing 2 Sections 01–14, accessible FAQ, safe consultation form |
 | 4 | Service catalogue ✅ | `services.html` (filterable) + 11 `services/<slug>.html` from one template, breadcrumbs, JSON-LD |
-| 5 | Remaining pages | About, Industries, Consultants, Knowledge Centre (+ article template), Consultation, Contact, Privacy/Terms drafts, 404 |
+| 5 | Remaining pages ✅ | About (incl. consultant profile; no separate consultants page), Industries, Knowledge Centre + article template, Consultation, Contact, Privacy/Terms drafts (staging only), 404 |
 | 6 | Forms + interactions | Validation, preview mode, accessible accordion/menu, trimmed `sdmc.js`, reduced motion |
 | 7 | Responsive pass | 320 → 1920 checks and fixes |
 | 8 | SEO + performance | Metadata, schema, sitemap, robots, image optimisation, script/CSS trimming, Lighthouse measurements |

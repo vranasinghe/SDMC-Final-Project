@@ -37,6 +37,20 @@
 - **JSON-LD safety:** `<` is escaped as `\u003c` so the data can never close the script tag. The build validates that the JSON parses and rejects any rating or review markup.
 - **Services page filter:** buttons are hidden in the HTML and revealed by JS, so without JS every category shows. `#category` links pre-select a category, both on a fresh load and on an in-page hash change.
 
+### Phase 5 additions
+
+- **Front-matter flags:**
+  - `draftOnly` pages (the legal drafts) are built in staging but skipped in production, always `noindex`, and never in the sitemap.
+  - `absoluteRoot` (the 404 page) switches asset and link paths to root-absolute, so the page renders at any missing URL. The link checker resolves `/…` paths against `dist/`.
+- **Front-matter templating:** values may use `{{ … }}` config references, for example the contact page's meta description pulls phone numbers from `contact.json`. The output is plain text, escaped once where printed.
+- **Articles:** `articles.json → articles[]`, rendered by `pages/_article.html` to `articles/<slug>.html`.
+  - Required fields: `slug`, `title`, `category`, `excerpt`, `date`, `reviewedDate`, `body[]` (`{heading?, text?}`) and `approved: true`.
+  - Optional fields: `taxYear`, `reviewer`, `references[]` (https only).
+  - The build **refuses** unapproved articles, unknown categories and non-https references.
+- **Test fixtures:** `--fixtures` (staging only; production refuses) adds `tests/fixtures/articles.json` to exercise the Knowledge Centre search and filter and the article template. Fixture pages are `noindex`, labelled, and removed when `tests/fixture_checks.py` finishes.
+- **Industries** link each segment to 3 services (`serviceSlugs`); the build fails on an unknown slug.
+- **Production build:** passes with 18 sitemap URLs (homepage first), and `robots.txt` points to the sitemap. A staging build emits `Disallow: /` and `noindex`.
+
 Local preview: `.claude/launch.json` defines `sdmc-preview` (`node sdmc/build/serve.mjs --port=8080`).
 **Constraints:** static HTML/CSS/jQuery/Bootstrap from the Consen template. No React, Next.js or Tailwind. The build uses only built-in Node.js modules (zero npm dependencies).
 

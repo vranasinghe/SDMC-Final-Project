@@ -8,7 +8,13 @@
       "icon": "bi-person-badge",
       "summary": "Support for personal tax and financial matters.",
       "image": "assets/images/industries/individuals.svg",
-      "imageIsPlaceholder": true
+      "imageIsPlaceholder": true,
+      "text": "Personal tax questions and financial records can be confusing. We help individuals and professionals understand their position and organise what is needed.",
+      "serviceSlugs": [
+        "tax-advisory",
+        "bookkeeping-accounting",
+        "investment-analysis"
+      ]
     },
     {
       "id": "sme",
@@ -16,7 +22,13 @@
       "icon": "bi-shop",
       "summary": "Accounting, tax and advisory support for growing businesses.",
       "image": "assets/images/industries/sme.svg",
-      "imageIsPlaceholder": true
+      "imageIsPlaceholder": true,
+      "text": "Small and medium enterprises often need dependable support without a large in-house team. We help with records, tax, payroll and planning.",
+      "serviceSlugs": [
+        "bookkeeping-accounting",
+        "payroll-epf-etf",
+        "tax-advisory"
+      ]
     },
     {
       "id": "startups",
@@ -24,7 +36,13 @@
       "icon": "bi-lightbulb",
       "summary": "Guidance on setting up records, compliance and planning.",
       "image": "assets/images/industries/startups.svg",
-      "imageIsPlaceholder": true
+      "imageIsPlaceholder": true,
+      "text": "New ventures benefit from good foundations. We help entrepreneurs set up records, understand obligations and plan the next stage.",
+      "serviceSlugs": [
+        "business-consulting",
+        "company-secretarial",
+        "bookkeeping-accounting"
+      ]
     },
     {
       "id": "established",
@@ -32,7 +50,13 @@
       "icon": "bi-bank",
       "summary": "Corporate, payroll and management consultancy support.",
       "image": "assets/images/industries/established.svg",
-      "imageIsPlaceholder": true
+      "imageIsPlaceholder": true,
+      "text": "Established companies face growing corporate, reporting and operational requirements. We provide professional support across these areas.",
+      "serviceSlugs": [
+        "company-secretarial",
+        "auditing",
+        "financial-restructuring"
+      ]
     },
     {
       "id": "services",
@@ -40,7 +64,13 @@
       "icon": "bi-briefcase",
       "summary": "Practical financial and operational guidance.",
       "image": "assets/images/industries/services.svg",
-      "imageIsPlaceholder": true
+      "imageIsPlaceholder": true,
+      "text": "Service-based businesses depend on people and processes. We help with payroll, operations and the financial information behind decisions.",
+      "serviceSlugs": [
+        "payroll-epf-etf",
+        "business-consulting",
+        "employee-training"
+      ]
     },
     {
       "id": "trading",
@@ -48,7 +78,13 @@
       "icon": "bi-truck",
       "summary": "Bookkeeping, reporting and business advisory support.",
       "image": "assets/images/industries/trading.svg",
-      "imageIsPlaceholder": true
+      "imageIsPlaceholder": true,
+      "text": "Trading and commercial businesses handle many transactions. We help keep records organised and support reporting and planning.",
+      "serviceSlugs": [
+        "bookkeeping-accounting",
+        "erp-consulting",
+        "project-management"
+      ]
     }
   ]
 }
