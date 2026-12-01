@@ -104,11 +104,42 @@
     });
   }
 
-  /* ---------------------------------------------------------- scroll reveal (WOW.js)
-     Only when the user has not asked for reduced motion. */
+  /* ---------------------------------------------------------- scroll reveal (replaces WOW.js)
+     WOW.js hid every `.wow` block with visibility:hidden until scrolled into view, which made
+     links inside those blocks unfocusable and removed them from the accessibility tree
+     (WCAG 2.1.1). This version:
+       * only defers blocks that start BELOW the fold (nothing visible on load is hidden);
+       * hides them with opacity only, so they stay focusable and readable by screen readers;
+       * reveals a block instantly when keyboard focus enters it;
+       * does nothing at all under prefers-reduced-motion or without IntersectionObserver.
+     Effects (fadeInUp, …) come from animate-subset.css via the `.animated` class. */
   function reveal() {
-    if (reduceMotion || typeof window.WOW !== 'function') return;
-    try { new window.WOW({ mobile: false, live: false }).init(); } catch (e) { /* content stays visible */ }
+    var blocks = Array.prototype.slice.call(document.querySelectorAll('.wow'));
+    if (!blocks.length || reduceMotion || !('IntersectionObserver' in window)) return;
+    var vh = window.innerHeight || document.documentElement.clientHeight;
+    function show(el, animate) {
+      if (!el.classList.contains('sdmc-reveal-pending')) return;
+      el.classList.remove('sdmc-reveal-pending');
+      if (animate) {
+        var delay = el.getAttribute('data-wow-delay');
+        if (delay) el.style.animationDelay = delay;
+        el.classList.add('animated');
+      }
+    }
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) { show(en.target, true); io.unobserve(en.target); }
+      });
+    }, { rootMargin: '0px 0px -8% 0px' });
+    blocks.forEach(function (el) {
+      if (el.getBoundingClientRect().top < vh) return;   // already on screen: leave untouched
+      el.classList.add('sdmc-reveal-pending');
+      io.observe(el);
+    });
+    document.addEventListener('focusin', function (e) {
+      var pending = e.target.closest && e.target.closest('.sdmc-reveal-pending');
+      if (pending) { show(pending, false); io.unobserve(pending); }
+    });
   }
 
   /* ---------------------------------------------------------- FAQ accordion

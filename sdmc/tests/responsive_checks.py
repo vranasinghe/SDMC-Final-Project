@@ -127,6 +127,15 @@ PROBE = r"""() => {
     if (off.length) res.overlap.push('desktop nav wraps: ' + off.map(label).join(', ') + ' not on the first line');
     for (const a of items) { const r = a.getBoundingClientRect(); if (r.bottom > br.bottom + 1 || r.right > br.right + 1 || r.top < br.top - 1) res.overflow.push(label(a) + ' falls outside the header box'); }
   }
+  // the primary call to action must be reachable at every width (desktop CTA, or mobile menu button)
+  const deskHdr = document.getElementById('sticky-header');
+  if (deskHdr && visible(deskHdr)) {
+    const cta = document.querySelector('.sdmc-header-cta a');
+    if (!cta || !visible(cta)) res.overlap.push('header "Book a Consultation" button is not visible');
+  } else {
+    const tog = document.querySelector('.sdmc-menu-toggle');
+    if (!tog || !visible(tog)) res.overlap.push('neither the desktop header nor the mobile menu button is visible');
+  }
   // decorations must not sit on top of hero text
   const heroText = [...document.querySelectorAll('.sdmc-hero h1, .sdmc-hero .slider-content p, .sdmc-hero__actions a')].filter(visible);
   for (const d of document.querySelectorAll('.sdmc-hero .slider-shape img')) {

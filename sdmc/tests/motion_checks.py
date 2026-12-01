@@ -57,12 +57,29 @@ with sync_playwright() as p:
                 if inf or (a["active"] or 0) > limit:
                     offenders.append(f"{rel}: {a['name']} on '{a['el']}' iterations={a['iterations']} active={a['active']}ms")
             if mode == "reduce":
-                hidden = page.evaluate("[...document.querySelectorAll('.wow')].filter(e => getComputedStyle(e).visibility === 'hidden').length")
+                hidden = page.evaluate("[...document.querySelectorAll('.wow')].filter(e => getComputedStyle(e).visibility === 'hidden' || e.classList.contains('sdmc-reveal-pending') || +getComputedStyle(e).opacity === 0).length")
                 if hidden:
                     offenders.append(f"{rel}: {hidden} .wow element(s) hidden under reduced motion")
         label = "Default motion: no infinite loops, nothing active > 5 s" if mode == "default" else "Reduced motion: no animation > 50 ms, no hidden scroll-reveal content"
         check(f"{label} ({len(pages)} pages, {total} animations inspected)", not offenders, "; ".join(offenders[:6]))
         ctx.close()
+    # Scroll reveal behaviour (default motion)
+    ctx = browser.new_context(viewport={"width": 1440, "height": 900})
+    page = ctx.new_page()
+    page.goto(BASE + "index.html", wait_until="networkidle")
+    above = page.evaluate("[...document.querySelectorAll('.wow')].filter(e => e.getBoundingClientRect().top < innerHeight && e.classList.contains('sdmc-reveal-pending')).length")
+    pending = page.evaluate("document.querySelectorAll('.sdmc-reveal-pending').length")
+    vis_hidden = page.evaluate("[...document.querySelectorAll('.wow')].filter(e => getComputedStyle(e).visibility === 'hidden').length")
+    check("Reveal: nothing on screen at load is hidden; below-fold blocks pending; never visibility:hidden", above == 0 and pending > 0 and vis_hidden == 0,
+          f"above-fold pending={above} pending={pending} visibility-hidden={vis_hidden}")
+    page.evaluate("document.querySelector('.why-choose-us-area .sdmc-section-actions a').focus()")
+    page.wait_for_timeout(100)
+    revealed = page.evaluate("!document.activeElement.closest('.sdmc-reveal-pending') && +getComputedStyle(document.activeElement).opacity === 1")
+    check("Reveal: keyboard focus inside a pending block reveals it instantly", revealed)
+    scroll_through(page); page.wait_for_timeout(1500)
+    left = page.evaluate("document.querySelectorAll('.sdmc-reveal-pending').length")
+    check("Reveal: scrolling the page reveals every block", left == 0, f"still pending={left}")
+    ctx.close()
     browser.close()
 
 for n, ok, d in results:

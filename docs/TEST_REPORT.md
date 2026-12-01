@@ -231,3 +231,33 @@ Screenshots: `docs/phase-screenshots/phase-2/`.
 5. **Escaping slips:** backspace characters inserted by shell escaping in two new build-check regexes were caught and fixed. Every text source was scanned for stray control characters afterwards: none remain.
 
 **Not tested yet:** Firefox, WebKit, real devices, screen readers (NVDA/VoiceOver), Lighthouse.
+
+## Phase 7: responsive pass (2026-11-28)
+
+**Environment:** Edge 158 via Playwright (Python), Node 24. Widths 320, 375, 390, 414, 768, 1024, 1280, 1440 and 1920px; below 768px pages run as a touch device (mobile user agent, coarse pointer).
+
+| Test | Result |
+|---|---|
+| **Responsive checks (`tests/responsive_checks.py`, new)** | ✅ **21 pages × 9 widths = 189 checks, 0 failures** after fixes (baseline: 2,787 touch-target failures plus the header, CTA, hero and 404 issues below). The Google Fonts CSS loaded on every request in the final runs |
+| Focus checks | ✅ **51/51, two consecutive runs**. New: every link and control outside intentionally closed menus accepts focus at load (5 pages × 2 widths). The settle-wait now polls until scrolling stops, replacing a fixed 700 ms wait that caused intermittent failures |
+| Motion checks | ✅ **5/5**. New reveal checks: nothing on screen at load is hidden; below-fold blocks are pending with opacity only and never `visibility: hidden`; keyboard focus reveals a block instantly; scrolling reveals every block |
+| Interaction / site / fixture / asset checks | ✅ 106/106 · 63/63 · 16/16 · passed |
+| Production build | ✅ 19 pages, 0 warnings |
+| Screenshots | 189 above-the-fold JPEGs in `docs/phase-screenshots/phase-7/` (`<page>_<width>.jpg`) |
+
+**Advisories (not failures):**
+- **Text:** small uppercase labels set at 13px (category labels, step numbers, the draft tag) are above the 12px floor and kept by design.
+- **Touch targets:** on touch devices, footer links and arrow links now measure 44px or more. The mobile logo link is 35–40px tall, which meets the 24px minimum.
+
+**Defects found and fixed during Phase 7:**
+1. **Touch targets:** 2,787 failures under 24px (WCAG 2.5.8) from footer, contact, top-bar, breadcrumb and service-category links plus the privacy checkbox. Now 0.
+2. **Desktop header wrap:** at 1280px and above, "Contact Us" fell outside the white header box and the CTA dropped down (the template's 3/9 column split). Columns are now sized to content.
+3. **Header CTA hidden:** the template hides "Book a Consultation" between 992 and 1199px. Restored in a compact size, and a new check enforces CTA visibility at every width.
+4. **Hero ring:** the decorative ring overlapped the headline or eyebrow between 768 and 1599px. Hidden in that range, and the checker now detects decoration-over-text.
+5. **404 page:** the background texture's marks landed on the text below 992px. The texture is removed there.
+6. **Bootstrap version mismatch:** the template ships Bootstrap 4.6. The BS5 utilities `g-4`, `g-5`, `gy-5` and `text-md-end` had silently done nothing since Phase 1, so grid rows had no vertical gaps. Equivalents added.
+7. **WOW.js accessibility defect:** `visibility: hidden` on unrevealed blocks made 8–10 homepage links unfocusable and hid them from screen readers. WOW.js was replaced by an accessible reveal and the 7 KB script removed.
+8. **Design-hook triage:** removed my own side accent bars (service scope boxes, mission and vision cards) and squared the top corners where a top accent bar meets a rounded card. The status left-rule on notice callouts is kept as designed (pending client decision).
+9. **Checker errors corrected:** the nav-wrap check first compared top edges (the taller CTA is naturally offset); it now compares vertical centres. Each new check was proven by re-injecting the original defect.
+
+**Not tested yet:** real iOS/Android devices, Firefox, WebKit, screen readers, Lighthouse.

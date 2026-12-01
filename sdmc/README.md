@@ -50,4 +50,5 @@ See `../docs/` for the audit, architecture, security baseline, content approvals
 | `python -I tests/fixture_checks.py` | Knowledge Centre search/filter + article template using test fixtures (rebuilds dist/ clean afterwards) |
 | `python -I tests/asset_checks.py` | No template orange in images/CSS, valid SVGs, fonts |
 | `python -I tests/motion_checks.py` | No infinite or >5 s animations; nothing moves under reduced motion |
+| `python -I tests/responsive_checks.py [--shots]` | All pages × 9 widths: overflow, clipping, overlap, touch targets, text size, header fit, CTA visibility |
 | `python -I tests/focus_checks.py` | Full Tab traversal: focus never hidden by the sticky header, always visible, no traps |

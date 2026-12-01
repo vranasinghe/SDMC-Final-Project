@@ -61,3 +61,11 @@
 
 /* 404: the texture's decorative marks landed on the text on narrow screens. */
 @media (max-width: 991.98px) { .sdmc-404 { background-image: none; } }
+
+/* The template hides the header CTA between 992 and 1199px; SDMC keeps "Book a Consultation"
+   visible at every width (the mobile menu carries it below 992px). Compact sizing so it fits. */
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  .sdmc-header-cta.header-button a { display: inline-block; padding: 9px 14px; font-size: 14px; }
+  .style-two .consen_menu > ul > li > a { margin: 27px 5px; padding: 3px 0; font-size: 14px; }
+  .style-two.consen_nav_manu { padding: 0 15px; }
+}

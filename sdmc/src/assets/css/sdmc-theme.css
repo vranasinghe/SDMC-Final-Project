@@ -522,7 +522,9 @@ input:focus-visible, select:focus-visible, textarea:focus-visible, button:focus-
 .lines .line::after, .video-icon-cda a, .widget-title h2::after,
 .loader, .loader::before, .loader::after,
 .top-wrap .go-top-button::after    { animation: none; }                /* unused template loops */
-@media print { .wow { visibility: visible !important; animation: none !important; } }
+/* Scroll reveal (sdmc.js): pending blocks are transparent but stay focusable and in the a11y tree. */
+.sdmc-reveal-pending { opacity: 0; }
+@media print { .wow, .sdmc-reveal-pending { opacity: 1 !important; visibility: visible !important; animation: none !important; } }
 
 /* Date inputs: moving between day/month/year segments drops :focus on the input in Chromium; keep the ring. */
 .sdmc-input[type="date"]:focus-within { border-color: var(--sdmc-focus); box-shadow: 0 0 0 3px rgb(23 105 194 / 20%); outline: 3px solid var(--sdmc-focus); outline-offset: 1px; }

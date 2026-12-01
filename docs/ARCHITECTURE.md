@@ -64,6 +64,21 @@
 - **Shipped JavaScript:** `wow.js` (7 KB, MIT) and `sdmc.js` only. There is no preloader: the template's preloader hid all content until JS ran and delayed first paint, so it was intentionally not carried over.
 - **Specimen page CSS** removed from `sdmc-theme.css`.
 
+### Phase 7 additions
+
+- **Responsive checker** (`tests/responsive_checks.py`): measures all 21 pages at 320, 375, 390, 414, 768, 1024, 1280, 1440 and 1920px, with phones and tablets below 768px emulated as touch devices. It checks:
+  - **Layout:** overflow (including content hidden by the template's `overflow-x: hidden`), clipped text, sibling overlap and broken or oversized images.
+  - **Usability:** touch targets (WCAG 2.5.8), text size and sticky header height.
+  - **Header and hero:** the desktop nav stays on one line inside the header box; the "Book a Consultation" CTA (or the mobile menu button) is visible at every width; no decoration covers hero text.
+- **Scroll reveal:** WOW.js has been **removed**. `sdmc.js → reveal()` uses IntersectionObserver.
+  - Only blocks below the fold are deferred, and they are hidden with **opacity only**, so they stay focusable and in the accessibility tree.
+  - Keyboard focus reveals a block instantly; under reduced motion nothing is deferred.
+  - WOW.js had used `visibility: hidden`, which made 8–10 homepage links unfocusable until scrolled into view (a WCAG 2.1.1 defect).
+- **Shipped JavaScript:** `sdmc.js` only.
+- **Bootstrap version:** the template ships **Bootstrap 4.6.2**. Bootstrap 5 utilities used in SDMC markup (`g-4`, `g-5`, `gy-5`, `text-md-end`) are defined in `sdmc-theme.css`. Check the Bootstrap version before using any utility class.
+- **Header:** columns are sized to content at 992px and up (the template's 3/9 split made the nav wrap at 1200px and above). The template's rule hiding the header CTA at 992–1199px is overridden.
+- **Touch targets** (`sdmc-responsive.css`): at least 24px everywhere (WCAG 2.5.8), and 44px on touch devices for footer links, contact links, breadcrumbs and arrow links.
+
 Local preview: `.claude/launch.json` defines `sdmc-preview` (`node sdmc/build/serve.mjs --port=8080`).
 **Constraints:** static HTML/CSS/jQuery/Bootstrap from the Consen template. No React, Next.js or Tailwind. The build uses only built-in Node.js modules (zero npm dependencies).
 

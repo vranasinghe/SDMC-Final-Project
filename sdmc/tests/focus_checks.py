@@ -68,7 +68,15 @@ with sync_playwright() as p:
                 if info is None:
                     break
                 if not info["visibleOnScreen"] or info["covered"] or not info["indicator"]:
-                    page.wait_for_timeout(700)          # let smooth scrolling / focus transitions settle
+                    # wait until smooth scrolling has actually stopped (long jumps can take > 700 ms)
+                    prev_y = None
+                    for _ in range(30):
+                        page.wait_for_timeout(100)
+                        y = page.evaluate("scrollY")
+                        if y == prev_y:
+                            break
+                        prev_y = y
+                    page.wait_for_timeout(150)
                     info = page.evaluate(PROBE)
                 key = (info["label"], info["top"])
                 stuck = stuck + 1 if key == last else 0
@@ -89,6 +97,23 @@ with sync_playwright() as p:
             check(f"Focused element scrolled into view — {tag}", not invisible, "; ".join(invisible[:4]))
             check(f"Visible focus indicator on every stop — {tag}", not no_ring, "; ".join(no_ring[:4]))
             check(f"No keyboard trap — {tag}", stuck <= 3 and stops > 10, f"stops={stops}")
+        # Everything a keyboard user should reach must accept focus at load — nothing may be
+        # made unfocusable by scroll-reveal styling (the WOW.js visibility:hidden defect).
+        for rel in PAGES:
+            page.goto(BASE + rel, wait_until="networkidle")
+            bad = page.evaluate("""() => {
+              const skip = el => el.closest('[hidden], .sub-menu, #sdmc-mobile-panel, .sdmc-mobile-header, #sticky-header, .sdmc-skip-link')
+                || getComputedStyle(el).display === 'none' || el.offsetParent === null && getComputedStyle(el).position !== 'fixed';
+              const out = [];
+              for (const el of document.querySelectorAll('main a[href], main button, main input, main select, main textarea, footer a[href]')) {
+                if (skip(el) || el.disabled) continue;
+                el.focus({ preventScroll: true });
+                if (document.activeElement !== el) out.push((el.textContent || el.id || el.tagName).trim().slice(0, 40));
+              }
+              return out;
+            }""")
+            check(f"Every reachable control accepts focus at load — {rel} @{width}", not bad, "; ".join(bad[:5]))
+
         if width == 375:
             page.goto(BASE + "index.html", wait_until="networkidle")
             page.click(".sdmc-menu-toggle")
