@@ -1,3 +1,5 @@
+import { fromLegacyBody } from '../lib/content/article-body.ts';
+import type { ArticleBlock } from '../lib/content/article-body.ts';
 import { toRoute } from '../lib/routing/legacy.ts';
 import type { Env } from '../lib/env.ts';
 import type { Article, Photo, SdmcConfig } from './schemas/index.ts';
@@ -52,7 +54,12 @@ export interface Industry extends Omit<SdmcConfig['industries']['industries'][nu
   readonly relatedServices: ReadonlyArray<{ slug: string; title: string; href: string }>;
 }
 
-export interface PublishedArticle extends Required<Pick<Article, 'slug' | 'title' | 'category' | 'excerpt' | 'date' | 'reviewedDate' | 'body'>> {
+export interface PublishedArticle extends Required<Pick<Article, 'slug' | 'title' | 'category' | 'excerpt' | 'date' | 'reviewedDate'>> {
+  /** Structured blocks (legacy { heading?, text } bodies are converted). */
+  readonly body: readonly ArticleBlock[];
+  readonly image: PhotoRef | null;
+  readonly seoTitle?: string;
+  readonly seoDescription?: string;
   readonly taxYear?: string;
   readonly reviewer?: string;
   readonly references: NonNullable<Article['references']>;
@@ -83,6 +90,27 @@ export interface Content {
   readonly faqs: readonly FaqItem[];
 }
 
+/**
+ * Database-derived additions (src/server/publishing/public-content.ts). All optional: without them
+ * buildContent reproduces the static build exactly (tests/integration/parity.test.ts).
+ */
+export interface ContentExtras {
+  /** service slug → owner-selected photograph (replaces photography.json `service-<slug>`). */
+  readonly servicePhotos?: ReadonlyMap<string, PhotoRef>;
+  /** category id → owner-selected photograph. */
+  readonly categoryPhotos?: ReadonlyMap<string, PhotoRef>;
+  /** service slug → published FAQs for that service page (replaces service-details faqs). */
+  readonly serviceFaqs?: ReadonlyMap<string, readonly FaqItem[]>;
+  /** service slug → owner-chosen related service slugs (empty/absent: the automatic rule). */
+  readonly relatedOverrides?: ReadonlyMap<string, readonly string[]>;
+  /** service slug → icon override (default: the category icon). */
+  readonly serviceIcons?: ReadonlyMap<string, string>;
+  /** article slug → structured body / featured image / SEO overrides. */
+  readonly articleBodies?: ReadonlyMap<string, readonly ArticleBlock[]>;
+  readonly articleImages?: ReadonlyMap<string, PhotoRef>;
+  readonly articleSeo?: ReadonlyMap<string, { title?: string; description?: string }>;
+}
+
 const SERVICE_PHOTO_SIZES = '(min-width: 1200px) 736px, (min-width: 992px) 62vw, 100vw';
 const CATEGORY_PHOTO_SIZES = '(min-width: 1200px) 360px, (min-width: 768px) 45vw, 100vw';
 export const EXPERTISE_PHOTO_SIZES = '(min-width: 1200px) 350px, (min-width: 768px) 45vw, 100vw';
@@ -93,7 +121,7 @@ export function photoRef(cfg: SdmcConfig, id: string, sizes?: string): PhotoRef 
   return p ? { ...p, sizes: sizes ?? p.sizes } : null;
 }
 
-export function buildContent(config: SdmcConfig, env: Env, fixtureArticles: readonly Article[] = []): Content {
+export function buildContent(config: SdmcConfig, env: Env, fixtureArticles: readonly Article[] = [], extras: ContentExtras = {}): Content {
   if (fixtureArticles.length && env.isProduction) throw new Error('Fixture articles must never be loaded in production.');
   const details = config['service-details'].details;
 
@@ -104,7 +132,7 @@ export function buildContent(config: SdmcConfig, env: Env, fixtureArticles: read
       return {
         ...c,
         href: toRoute(`services.html#${c.id}`),
-        photo: photoRef(config, `category-${CATEGORY_PHOTO_IDS[c.id] ?? c.id}`, CATEGORY_PHOTO_SIZES),
+        photo: withSizes(extras.categoryPhotos?.get(c.id), CATEGORY_PHOTO_SIZES) ?? photoRef(config, `category-${CATEGORY_PHOTO_IDS[c.id] ?? c.id}`, CATEGORY_PHOTO_SIZES),
         serviceSlugs,
         countLabel: `${serviceSlugs.length} ${serviceSlugs.length === 1 ? 'service' : 'services'}`,
       };
@@ -119,11 +147,11 @@ export function buildContent(config: SdmcConfig, env: Env, fixtureArticles: read
       ...s,
       ...d,
       href: toRoute(`services/${s.slug}.html`),
-      photo: photoRef(config, `service-${s.slug}`, SERVICE_PHOTO_SIZES),
+      photo: withSizes(extras.servicePhotos?.get(s.slug), SERVICE_PHOTO_SIZES) ?? photoRef(config, `service-${s.slug}`, SERVICE_PHOTO_SIZES),
       categoryTitle: c.title,
-      categoryIcon: c.icon,
+      categoryIcon: extras.serviceIcons?.get(s.slug) ?? c.icon,
       categoryHref: c.href,
-      faqItems: d.faqs.map((f, i) => ({ id: `${s.slug}-${i + 1}`, question: f.q, answer: f.a })),
+      faqItems: extras.serviceFaqs?.get(s.slug) ?? d.faqs.map((f, i) => ({ id: `${s.slug}-${i + 1}`, question: f.q, answer: f.a })),
     };
   });
   const serviceBySlug = new Map(services.map((s) => [s.slug, s]));
@@ -132,13 +160,14 @@ export function buildContent(config: SdmcConfig, env: Env, fixtureArticles: read
   // start at the current category's index; at most 3 (build.mjs derive()).
   const related = new Map<string, RelatedService[]>();
   for (const s of services) {
+    const override = (extras.relatedOverrides?.get(s.slug) ?? []).map((slug) => serviceBySlug.get(slug)).filter((o): o is Service => o !== undefined && o.slug !== s.slug);
     const same = services.filter((o) => o.categoryId === s.categoryId && o.slug !== s.slug);
     const others = categories.filter((c) => c.id !== s.categoryId).map((c) => serviceBySlug.get(c.serviceSlugs[0] ?? ''));
-    const start = categories.findIndex((c) => c.id === s.categoryId) % others.length;
+    const start = others.length ? categories.findIndex((c) => c.id === s.categoryId) % others.length : 0;
     const rotated = others.slice(start).concat(others.slice(0, start));
     related.set(
       s.slug,
-      [...same, ...rotated]
+      (override.length ? override : [...same, ...rotated])
         .filter((o): o is Service => o !== undefined)
         .slice(0, 3)
         .map((o) => ({ slug: o.slug, title: o.title, summary: o.summary, href: o.href, icon: o.categoryIcon, categoryTitle: o.categoryTitle })),
@@ -161,7 +190,7 @@ export function buildContent(config: SdmcConfig, env: Env, fixtureArticles: read
     services,
     related,
     industries,
-    articles: deriveArticles(config.articles.articles, fixtureArticles),
+    articles: deriveArticles(config.articles.articles, fixtureArticles, extras),
     faqs: config.faqs.faqs.map((f) => ({ id: f.id, question: f.question, answer: interpolate(f.answer, config, `faqs.json: ${f.id}`) })),
   };
 }
@@ -171,13 +200,22 @@ export function formatDate(iso: string): string {
   return new Date(`${iso}T00:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 }
 
-function deriveArticles(approved: readonly Article[], fixtures: readonly Article[]): PublishedArticle[] {
+function withSizes(photo: PhotoRef | undefined, sizes: string): PhotoRef | null {
+  return photo ? { ...photo, sizes } : null;
+}
+
+function deriveArticles(approved: readonly Article[], fixtures: readonly Article[], extras: ContentExtras = {}): PublishedArticle[] {
   const list = [...approved.map((a) => [a, false] as const), ...fixtures.map((a) => [a, true] as const)]
     .map(([a, isFixture]) => {
       // Required fields are guaranteed by the content rules (articleRules).
       const { slug = '', title = '', category = '', excerpt = '', date = '', reviewedDate = '', body = [], references = [], taxYear, reviewer } = a;
+      const seo = extras.articleSeo?.get(slug);
       return {
-        slug, title, category, excerpt, date, reviewedDate, body, references,
+        slug, title, category, excerpt, date, reviewedDate, references,
+        body: extras.articleBodies?.get(slug) ?? fromLegacyBody(body),
+        image: extras.articleImages?.get(slug) ?? null,
+        ...(seo?.title ? { seoTitle: seo.title } : {}),
+        ...(seo?.description ? { seoDescription: seo.description } : {}),
         ...(taxYear !== undefined ? { taxYear } : {}),
         ...(reviewer !== undefined ? { reviewer } : {}),
         href: toRoute(`articles/${slug}.html`),

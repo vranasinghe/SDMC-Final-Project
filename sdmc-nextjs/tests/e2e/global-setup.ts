@@ -1,26 +1,32 @@
-import { spawn } from 'node:child_process';
+import { spawn, spawnSync } from 'node:child_process';
 import https from 'node:https';
 import path from 'node:path';
+import { testDatabaseUrl } from '../helpers/test-database.ts';
 
-// Starts the test server for the e2e suite and returns the teardown: the static export in out/
-// (decision D-1, the only build since M10) behind the local static-host emulator
-// (scripts/serve-export.ts), which applies out/_headers and out/_redirects with Cloudflare Pages'
-// semantics. Served over HTTPS with a throwaway test certificate, as production is HTTPS-only
-// (finding F-M9-2: WebKit applies the CSP's upgrade-insecure-requests to 127.0.0.1).
+// Starts the test server for the e2e suite and returns the teardown:
+//   1. the TEST database (TEST_DATABASE_URL, name ending in _test) is migrated, emptied and seeded
+//      with today's website content (tests/e2e/prepare-db.ts);
+//   2. the production server build (.next/standalone, `npm run build` first) runs on it through
+//      scripts/serve.ts, behind a local TLS front with a throwaway test certificate, as production
+//      is HTTPS-only (finding F-M9-2: WebKit applies the CSP's upgrade-insecure-requests to 127.0.0.1).
 //
 // Playwright's `webServer` option runs its command through a shell. On Windows it then stops
 // only the `cmd.exe` wrapper, the server process keeps the port, and teardown waits until the
 // global timeout (measured in M1: 150 s). Spawning node directly, without a shell, lets us stop
-// exactly the process that owns the port.
+// exactly the process that owns the port (scripts/serve.ts runs the server in-process).
 export const PORT = 3100;
 export const ORIGIN = `https://127.0.0.1:${PORT}`;
 const URL = `${ORIGIN}/`;
 
 export default async function globalSetup(): Promise<() => Promise<void>> {
   if (await isUp()) throw new Error(`${URL} is already in use — stop the process on port ${PORT} first.`);
-  const server = spawn(process.execPath, [path.join(process.cwd(), 'scripts', 'serve-export.ts'), `--port=${PORT}`, '--https'], {
+  const databaseUrl = testDatabaseUrl();
+  const prepared = spawnSync(process.execPath, [path.join('tests', 'e2e', 'prepare-db.ts')], { stdio: 'inherit', shell: false });
+  if (prepared.status !== 0) throw new Error('preparing the test database failed (tests/e2e/prepare-db.ts)');
+
+  const server = spawn(process.execPath, [path.join(process.cwd(), 'scripts', 'serve.ts'), `--port=${PORT}`, '--https'], {
     cwd: process.cwd(),
-    env: process.env,
+    env: { ...process.env, DATABASE_URL: databaseUrl },
     stdio: ['ignore', 'ignore', 'inherit'],
     shell: false,
   });

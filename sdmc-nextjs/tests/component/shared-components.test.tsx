@@ -5,7 +5,7 @@ import { Photograph } from '@/components/media/Photograph';
 import { Breadcrumb } from '@/components/navigation/Breadcrumb';
 import { FaqList } from '@/components/sections/FaqList';
 import { JsonLd, serializeJsonLd } from '@/components/seo/JsonLd';
-import { getContent, getFAQs, getSlotPhoto } from '@/config';
+import { getStaticContent, getFAQs, getSlotPhoto } from '@/config';
 
 describe('JsonLd', () => {
   it('escapes "<" so content can never close the script element (as build.mjs jsonLd)', () => {
@@ -29,7 +29,7 @@ describe('Breadcrumb', () => {
 
 describe('Photograph', () => {
   it('reproduces partials/photograph.html (srcset, sizes, lazy, inline focal point)', () => {
-    const photo = getSlotPhoto(getContent(), 'about');
+    const photo = getSlotPhoto(getStaticContent(), 'about');
     expect(photo).not.toBeNull();
     const { container } = render(<Photograph photo={photo!} />);
     const img = container.querySelector('picture.sdmc-photo > img')!;
@@ -43,7 +43,7 @@ describe('Photograph', () => {
 
 describe('FaqList (server markup)', () => {
   it('first answer expanded, others marked data-collapsed, every answer present without JS', () => {
-    const items = getFAQs(getContent());
+    const items = getFAQs(getStaticContent());
     const container = renderServer(<FaqList items={items} />);
     const buttons = [...container.querySelectorAll('.sdmc-acc-btn')];
     expect(buttons.map((b) => b.getAttribute('aria-expanded'))).toEqual(items.map((_, i) => (i === 0 ? 'true' : 'false')));
@@ -53,7 +53,7 @@ describe('FaqList (server markup)', () => {
   });
 
   it('after hydration: closed panels hidden, one open at a time, clicking the open one closes it (sdmc.js accordions)', () => {
-    const items = getFAQs(getContent());
+    const items = getFAQs(getStaticContent());
     const { container } = render(<FaqList items={items} />);
     const buttons = [...container.querySelectorAll<HTMLButtonElement>('.sdmc-acc-btn')];
     const panels = [...container.querySelectorAll('.sdmc-acc-panel')];

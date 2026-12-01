@@ -1,12 +1,14 @@
-import { allPages, getContent } from '@/config';
+import { allPages } from '@/config';
 import { sitemapXml } from '@/lib/seo/crawlFiles';
+import { getContent } from '@/server/publishing/content';
 
-// /sitemap.xml, prerendered at build time: production lists the indexable pages (18 today) in the
-// static site's order; staging publishes no sitemap (404), like the static staging build.
-export const dynamic = 'force-static';
+// /sitemap.xml, generated per request from the PUBLISHED content: a newly published service or
+// article appears on the next request, an unpublished one disappears. Production lists the
+// indexable pages in the static site's order; staging publishes no sitemap (404).
+export const dynamic = 'force-dynamic';
 
-export function GET(): Response {
-  const c = getContent();
+export async function GET(): Promise<Response> {
+  const c = await getContent();
   if (!c.env.isProduction) return new Response('Not Found', { status: 404, headers: { 'Content-Type': 'text/plain; charset=utf-8' } });
-  return new Response(sitemapXml(c.config.site.domain, allPages(c)), { headers: { 'Content-Type': 'application/xml; charset=utf-8' } });
+  return new Response(sitemapXml(c.config.site.domain, allPages(c)), { headers: { 'Content-Type': 'application/xml; charset=utf-8', 'Cache-Control': 'no-store' } });
 }

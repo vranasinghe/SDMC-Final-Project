@@ -1,5 +1,5 @@
 import { expect, test } from '@playwright/test';
-import { loadSite } from '../../scripts/lib/hosting.ts';
+import { allPages, getStaticContent } from '../../src/config/index.ts';
 import { legacyRedirects } from '../../src/lib/routing/redirects.ts';
 import { robotsTxt, sitemapXml } from '../../src/lib/seo/crawlFiles.ts';
 import { absoluteUrl, robotsFor } from '../../src/lib/seo/pageMetadata.ts';
@@ -9,7 +9,9 @@ import { structuredData } from '../../src/lib/seo/structuredData.ts';
 // expectations come from the same environment (SDMC_ENV / SDMC_FIXTURES) as the build:
 //   npm run build && npm run test:e2e                                  (staging)
 //   SDMC_ENV=production npm run build && SDMC_ENV=production npx playwright test seo security
-const { content, pages } = loadSite();
+// Pages of the static configuration; the test server runs on the same content, seeded (prepare-db.ts).
+const content = getStaticContent();
+const pages = allPages(content);
 const { site, seo } = content.config;
 const isProduction = content.env.isProduction;
 

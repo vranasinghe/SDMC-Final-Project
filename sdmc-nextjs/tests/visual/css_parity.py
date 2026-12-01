@@ -72,7 +72,7 @@ def settle_and_shoot(page, path, w):
 
 servers = [
     subprocess.Popen(["node", str(orig_root / "build" / "serve.mjs"), f"--port={ORIG_PORT}"], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL),
-    subprocess.Popen(["node", "scripts/serve-export.ts", f"--port={NEXT_PORT}"], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL),  # M10: the static export (npm run build)
+    subprocess.Popen(["node", "scripts/serve.ts", f"--port={NEXT_PORT}"], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL),  # the production server build (npm run build)
 ]
 results, failures = [], []
 try:

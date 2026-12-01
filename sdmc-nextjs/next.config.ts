@@ -1,19 +1,41 @@
 import path from 'node:path';
 import type { NextConfig } from 'next';
+import { allPages, getStaticContent } from './src/config/index.ts';
+import { legacyRedirects } from './src/lib/routing/redirects.ts';
+import { securityHeaders } from './src/lib/security/headers.ts';
 
-// Static export (decision D-1 = B, owner, 2026-12-02): `npm run build` (scripts/build.ts) writes
-// plain files to out/ for Cloudflare Pages (M10). Next.js ignores redirects() and headers() in this
-// mode, so the legacy redirects and the security headers are written as host files (`_headers`,
-// `_redirects`) from the typed tables in src/lib/routing/redirects.ts and
-// src/lib/security/headers.ts. The development server sends none of them.
+// Runtime server hosting (docs/admin/08_DEPLOYMENT_GUIDE.md). The integrated CMS needs request-time
+// database reads, authentication and Server Actions, so the static export (decision D-1, M10) is
+// retired: `npm run build` produces a Node.js server (`output: 'standalone'`, started with
+// `npm start` or `node .next/standalone/sdmc-nextjs/server.js`).
+//
+//   headers()    the static security headers on every response; the per-request nonce CSP is
+//                added by src/proxy.ts
+//   redirects()  the legacy `.html` → route table (one permanent hop, explicit entries only)
+const isProduction = process.env.SDMC_ENV === 'production';
+
 const nextConfig: NextConfig = {
-  output: 'export',
+  output: 'standalone',
   reactStrictMode: true,
   poweredByHeader: false,
-  // Content is read from ../sdmc/src/config (single source of truth, decision D-3), so the
-  // repository root is the tracing/workspace root.
+  // Static (developer-controlled) content and page front-matter are read from ../sdmc/src at
+  // runtime (decision D-3, single source). The repository root is the tracing root, and those
+  // files are traced into the standalone output.
   outputFileTracingRoot: path.join(import.meta.dirname, '..'),
+  outputFileTracingIncludes: {
+    '/**': ['../sdmc/src/config/**/*.json', '../sdmc/src/pages/**/*.html', '../sdmc/tests/fixtures/articles.json'],
+  },
   turbopack: { root: path.join(import.meta.dirname, '..') },
+  serverExternalPackages: ['sharp'],
+  // headers() and redirects() are fixed at build time, so a build serves one environment only.
+  // src/instrumentation.ts refuses to start the server under a different SDMC_ENV.
+  env: { SDMC_BUILD_ENV: isProduction ? 'production' : 'staging' },
+  async headers() {
+    return [{ source: '/:path*', headers: securityHeaders(isProduction) }];
+  },
+  async redirects() {
+    return legacyRedirects(allPages(getStaticContent())).map((r) => ({ ...r, permanent: true }));
+  },
 };
 
 export default nextConfig;

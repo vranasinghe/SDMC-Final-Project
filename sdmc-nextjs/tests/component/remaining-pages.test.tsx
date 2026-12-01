@@ -2,7 +2,7 @@ import { render } from '@testing-library/react';
 import { renderServer } from './server';
 import { describe, expect, it } from 'vitest';
 import { NotFoundContent } from '@/components/sections/NotFoundContent';
-import { getAllServices, getConsultants, getContact, getContent, getFAQs, getIndustries, getServiceCategories, getSlotPhoto } from '@/config';
+import { getAllServices, getConsultants, getContact, getStaticContent, getFAQs, getIndustries, getServiceCategories, getSlotPhoto } from '@/config';
 import type { PublishedArticle } from '@/config';
 import { AboutPage } from '@/modules/about';
 import { ConsultationFormFor, ConsultationPage } from '@/modules/consultation';
@@ -11,7 +11,7 @@ import { IndustriesPage } from '@/modules/industries';
 import { ArticleDetail, KnowledgeCentre } from '@/modules/knowledge-centre';
 import { LegalDraft } from '@/modules/legal';
 
-const c = getContent();
+const c = getStaticContent();
 const contact = getContact(c);
 const form = <ConsultationFormFor forms={c.config.forms.consultation} contact={contact} categories={getServiceCategories(c)} services={getAllServices(c)} />;
 
@@ -60,7 +60,7 @@ describe('M6 page modules', () => {
   });
 
   it('Knowledge Centre with articles: hidden tools, searchable data-text, hidden "no matching" state', () => {
-    const article = { slug: 's', title: 'T', category: 'Accounting', excerpt: 'E', date: '2026-10-01', reviewedDate: '2026-11-01', body: [], references: [],
+    const article = { slug: 's', title: 'T', category: 'Accounting', excerpt: 'E', date: '2026-10-01', reviewedDate: '2026-11-01', body: [], image: null, references: [],
       href: '/articles/s', dateDisplay: '1 October 2026', reviewedDisplay: '1 November 2026', categorySlug: 'accounting', hasReferences: false, isFixture: true, related: [] } satisfies PublishedArticle;
     const root = renderServer(<KnowledgeCentre heading={c.config.home.knowledge} articles={[article]} categories={c.config.articles.categories} emptyState={c.config.articles.emptyState} ctaHref="/consultation" />);
     expect(root.querySelector('[data-sdmc-kc]')?.hasAttribute('hidden')).toBe(true);
@@ -69,7 +69,7 @@ describe('M6 page modules', () => {
   });
 
   it('Article: fixture notice only for fixtures; references open in a new tab with a hint; disclaimer always present', () => {
-    const base = { slug: 's', title: 'T', category: 'Accounting', excerpt: 'E', date: '2026-10-01', reviewedDate: '2026-11-01', body: [{ heading: 'H', text: 'P' }],
+    const base = { slug: 's', title: 'T', category: 'Accounting', excerpt: 'E', date: '2026-10-01', reviewedDate: '2026-11-01', body: [{ type: 'heading' as const, level: 2 as const, text: 'H' }, { type: 'paragraph' as const, text: 'P' }], image: null,
       references: [{ label: 'IRD', url: 'https://www.ird.gov.lk/' }], href: '/articles/s', dateDisplay: '1 October 2026', reviewedDisplay: '1 November 2026',
       categorySlug: 'accounting', hasReferences: true, related: [] };
     const fixture = render(<ArticleDetail article={{ ...base, isFixture: true }} contact={contact} cta={{ label: 'Book', href: '/consultation' }} />).container;

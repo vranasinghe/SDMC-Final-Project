@@ -28,7 +28,7 @@ ap.add_argument("--pages", required=True)
 ap.add_argument("--widths", default="375,768,1440")
 ap.add_argument("--threshold", type=float, default=0.0)
 ap.add_argument("--js", action="store_true", help="M9: visual comparison with JavaScript running on both sides (no structure step)")
-ap.add_argument("--next-server", default="export", choices=["export"], help="the static export in out/ behind scripts/serve-export.ts (M10: the only build; kept for compatibility)")
+ap.add_argument("--next-server", default="export", choices=["export"], help="the production server build behind scripts/serve.ts ("export" kept as the option name for compatibility)")
 a = ap.parse_args()
 
 ORIG_PORT, NEXT_PORT = 8090, 3100
@@ -173,7 +173,7 @@ def shoot(page, path, w):
 
 servers = [
     subprocess.Popen(["node", str(orig_root / "build" / "serve.mjs"), f"--port={ORIG_PORT}"], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL),
-    subprocess.Popen(["node", "scripts/serve-export.ts", f"--port={NEXT_PORT}"], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL),
+    subprocess.Popen(["node", "scripts/serve.ts", f"--port={NEXT_PORT}"], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL),
 ]
 structure, visual, failures = [], [], []
 try:

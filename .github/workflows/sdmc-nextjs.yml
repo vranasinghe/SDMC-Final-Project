@@ -1,8 +1,9 @@
 # CI for the Next.js migration (sdmc-nextjs/). M9.
 #
 # Verifies what `npm run check` verifies locally, for BOTH environments, plus the e2e suite in
-# Edge, Firefox and WebKit against the static export (decision D-1).
-# It builds and tests only: no deployment, no secrets, read-only repository access.
+# Edge, Firefox and WebKit against the production server build on a seeded test database.
+# It builds and tests only: no deployment, no secrets, read-only repository access. The PostgreSQL
+# service is a throwaway container that exists only for the job; its password is not a secret.
 #
 # Not covered here (run locally, see docs/nextjs/M9_REPORT.md): the comparison against the original
 # static site (`npm run test:visual`, `npm run test:regression`, SEO checks) and Lighthouse. They need
@@ -41,6 +42,17 @@ jobs:
         sdmc_env: [staging, production]
     env:
       SDMC_ENV: ${{ matrix.sdmc_env }}
+      TEST_DATABASE_URL: postgresql://sdmc:ci-only-throwaway@127.0.0.1:5432/sdmc_ci_test
+    services:
+      postgres:
+        image: postgres:18
+        env:
+          POSTGRES_USER: sdmc
+          POSTGRES_PASSWORD: ci-only-throwaway
+          POSTGRES_DB: sdmc_ci_test
+        ports: ['5432:5432']
+        options: >-
+          --health-cmd "pg_isready -U sdmc -d sdmc_ci_test" --health-interval 5s --health-timeout 5s --health-retries 10
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -48,29 +60,40 @@ jobs:
           node-version-file: sdmc-nextjs/.nvmrc
           cache: npm
           cache-dependency-path: sdmc-nextjs/package-lock.json
-      # No dependency has an install script (checked in M9), so lifecycle scripts stay disabled.
+      # Lifecycle scripts stay disabled; the one this project needs (prisma generate) runs explicitly.
       - run: npm ci --ignore-scripts
-      # The production CSS step tests selectors in a browser (Edge if present, else Playwright's Chromium).
-      - run: npx playwright install --with-deps chromium
+      - run: npm run db:generate
       - run: npm run typecheck
       - run: npm run lint
       - run: npm run validate:content
       - run: npm run sync:assets
       - run: npm run validate:assets
       - run: npm test
+      - run: npm run test:db
       - run: npm run build
-      - run: npm run check:build
       - name: npm audit (runtime dependencies)
         run: npm audit --omit=dev --audit-level=high
 
   e2e:
-    name: e2e (staging export, ${{ matrix.project }})
+    name: e2e (staging server, ${{ matrix.project }})
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     strategy:
       fail-fast: false
       matrix:
         project: [edge, firefox, webkit]
+    env:
+      TEST_DATABASE_URL: postgresql://sdmc:ci-only-throwaway@127.0.0.1:5432/sdmc_ci_test
+    services:
+      postgres:
+        image: postgres:18
+        env:
+          POSTGRES_USER: sdmc
+          POSTGRES_PASSWORD: ci-only-throwaway
+          POSTGRES_DB: sdmc_ci_test
+        ports: ['5432:5432']
+        options: >-
+          --health-cmd "pg_isready -U sdmc -d sdmc_ci_test" --health-interval 5s --health-timeout 5s --health-retries 10
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -79,6 +102,7 @@ jobs:
           cache: npm
           cache-dependency-path: sdmc-nextjs/package-lock.json
       - run: npm ci --ignore-scripts
+      - run: npm run db:generate
       - name: Install the test browser
         run: |
           if [ "${{ matrix.project }}" = "edge" ]; then npx playwright install --with-deps msedge; else npx playwright install --with-deps ${{ matrix.project }}; fi

@@ -1,12 +1,16 @@
 import { expect, test } from '@playwright/test';
 import type { Page } from '@playwright/test';
-import { loadSite } from '../../scripts/lib/hosting.ts';
+import { allPages, getStaticContent } from '../../src/config/index.ts';
 import { securityHeaders } from '../../src/lib/security/headers.ts';
+import { REVEAL_SCRIPT } from '../../src/lib/security/inline.ts';
 
-// M8 (TEST_MATRIX N25/N26, SECURITY_MIGRATION §3.4): security headers and the hash-based CSP on
-// the production server output. Every other e2e spec runs under these headers too, so all the
-// interaction tests double as "hydration works under the CSP".
-const { content, pages } = loadSite();
+// M8 (TEST_MATRIX N25/N26, SECURITY_MIGRATION §3.4), server hosting (docs/admin/06_SECURITY_REPORT.md
+// §3): security headers and the per-request nonce CSP on the production server. Every other e2e
+// spec runs under these headers too, so all the interaction tests double as "hydration works under
+// the CSP".
+// Pages of the static configuration; the test server runs on the same content, seeded (prepare-db.ts).
+const content = getStaticContent();
+const pages = allPages(content);
 const routes = pages.filter((p) => p.key !== '404.html').map((p) => p.route);
 const NOT_FOUND = '/this-page-does-not-exist-m8';
 
@@ -23,27 +27,40 @@ async function cspProbe(page: Page) {
   return { console, violations: () => page.evaluate(() => (window as unknown as { __csp: string[] }).__csp) };
 }
 
-test('every route and the 404: the header table, exactly ONE hash-based CSP, no X-Powered-By', async ({ request }) => {
+const CSP = new RegExp("^default-src 'self'; script-src 'self' 'nonce-[A-Za-z0-9+/]{22}==' 'sha256-[A-Za-z0-9+/]{43}='; "
+  + "style-src 'self' 'unsafe-hashes'( 'sha256-[A-Za-z0-9+/]{43}=')+; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; "
+  + "object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests$");
+
+test('every route and the 404: the header table, exactly ONE nonce-based CSP, no X-Powered-By', async ({ request }) => {
   for (const route of [...routes, NOT_FOUND]) {
     const res = await request.get(route);
     const h = res.headers();
     for (const { key, value } of securityHeaders(content.env.isProduction)) expect(h[key.toLowerCase()], `${route} ${key}`).toBe(value);
     if (content.env.isProduction) expect(h['x-robots-tag'], route).toBeUndefined();
-    // M10 (F-M10-1): the emulator joins repeated headers like Cloudflare Pages, so a second policy
-    // would show up here and fail the anchored pattern. The 404 document (served for unknown URLs,
-    // which match only `/*`) carries its CSP as a meta tag instead of a header.
-    const html = await res.text();
-    const meta = html.match(/<meta http-equiv="Content-Security-Policy" content="([^"]*)"/)?.[1]?.replace(/&quot;/g, '"');
-    if (route === NOT_FOUND) expect(h['content-security-policy'], route).toBeUndefined();
-    else expect(meta, route).toBeUndefined();
-    const csp = (route === NOT_FOUND ? meta : h['content-security-policy']) ?? '';
-    // A meta CSP cannot carry frame-ancestors (browsers ignore it there); X-Frame-Options: DENY covers it.
-    const frameAncestors = route === NOT_FOUND ? '' : " frame-ancestors 'none';";
-    expect(csp, route).toMatch(new RegExp(`^default-src 'self'; script-src 'self'( 'sha256-[A-Za-z0-9+/=]{44}')+; style-src 'self' 'unsafe-hashes'( 'sha256-[A-Za-z0-9+/=]{44}')+; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self';${frameAncestors} upgrade-insecure-requests$`));
+    // One policy, as a header (also on the 404); never as a meta tag.
+    const csp = h['content-security-policy'] ?? '';
+    expect(csp, route).toMatch(CSP);
     expect(csp, route).not.toMatch(/unsafe-inline|unsafe-eval/);
+    expect(await res.text(), route).not.toContain('http-equiv="Content-Security-Policy"');
     expect(h['x-powered-by'], route).toBeUndefined();
     expect(h['set-cookie'], route).toBeUndefined();
   }
+});
+
+test('the nonce is fresh on every request and carried by every inline script of the page', async ({ request }) => {
+  const nonces = new Set<string>();
+  for (let i = 0; i < 3; i++) {
+    const res = await request.get('/');
+    const nonce = /'nonce-([^']+)'/.exec(res.headers()['content-security-policy'] ?? '')?.[1] ?? '';
+    nonces.add(nonce);
+    const inline = [...(await res.text()).matchAll(/<script(?![^>]*\bsrc=)([^>]*)>([\s\S]*?)<\/script>/g)]
+      .map((m) => ({ attrs: m[1] ?? '', text: m[2] ?? '' }))
+      .filter((sc) => !sc.attrs.includes('application/ld+json'));
+    expect(inline.length).toBeGreaterThan(0);
+    // Every inline script carries the nonce, except the constant RevealBeforePaint script (allowed by hash).
+    for (const sc of inline.filter((x) => !x.attrs.includes(`nonce="${nonce}"`))) expect(sc.text).toBe(REVEAL_SCRIPT);
+  }
+  expect(nonces.size).toBe(3);
 });
 
 for (const route of [...routes, NOT_FOUND]) {

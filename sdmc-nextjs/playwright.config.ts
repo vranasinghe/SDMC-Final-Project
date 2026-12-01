@@ -1,9 +1,9 @@
 import { defineConfig } from '@playwright/test';
 import { ORIGIN } from './tests/e2e/global-setup.ts';
 
-// Runs against the static export (out/, decision D-1) behind the local static-host emulator,
-// started by tests/e2e/global-setup.ts on a dedicated port, so it never collides with the static
-// site's preview server (8080) or a developer's `next dev` (3000). Requires `npm run build` first.
+// Runs against the production server build on the seeded TEST database, started by
+// tests/e2e/global-setup.ts on a dedicated port, so it never collides with the static site's preview
+// server (8080) or a developer's `next dev` (3000). Requires `npm run build` and TEST_DATABASE_URL.
 // Projects (M9, decision D-7): `edge` uses the installed Microsoft Edge (the default, no download);
 // `firefox` and `webkit` use Playwright's own browsers (`npx playwright install firefox webkit`).
 export default defineConfig({
@@ -17,7 +17,7 @@ export default defineConfig({
   reporter: process.env.CI ? [['list'], ['html', { open: 'never' }]] : 'list',
   use: {
     baseURL: ORIGIN,
-    ignoreHTTPSErrors: true, // the export is served over HTTPS with a throwaway local test certificate
+    ignoreHTTPSErrors: true, // the server is reached over HTTPS with a throwaway local test certificate
     trace: 'retain-on-failure',
     screenshot: 'only-on-failure',
   },
