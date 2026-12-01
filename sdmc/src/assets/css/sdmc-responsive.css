@@ -22,3 +22,42 @@
   .sdmc-topbar { gap: 6px 18px; }
   .sdmc-topbar li { font-size: 0.875rem; }
 }
+
+/* ---------------------------------------------------------------- Touch targets (Phase 7)
+   WCAG 2.5.8 requires >= 24x24 CSS px; lists of links get comfortably more on touch screens. */
+.footer-middle ul.footer-menu li { margin-bottom: 2px; }
+.footer-middle ul.footer-menu li a { display: inline-block; padding: 7px 0; line-height: 1.4; }
+.sdmc-footer-brand a { display: inline-block; }
+.sdmc-footer-contact a,
+.sdmc-topbar a,
+.sdmc-contact-box a,
+.sdmc-sidebar-contact a,
+.sdmc-legal__contact a,
+.sdmc-crumbs li a,
+.sdmc-service-eyebrow a { display: inline-block; padding-top: 4px; padding-bottom: 4px; }
+.sdmc-check input { width: 24px; height: 24px; margin-top: 1px; }
+@media (pointer: coarse) {
+  .footer-middle ul.footer-menu li a { padding: 10px 0; }
+  .sdmc-footer-contact a, .sdmc-sidebar-contact a, .sdmc-contact-box a { padding-top: 10px; padding-bottom: 10px; }
+  .footer-middle ul.footer-menu li a { padding: 10px 0; min-height: 44px; display: inline-flex; align-items: center; }
+  .sdmc-link-arrow, .sdmc-service-eyebrow a, .sdmc-crumbs li a { min-height: 44px; display: inline-flex; align-items: center; }
+}
+
+/* ---------------------------------------------------------------- Desktop header fit (Phase 7)
+   The template's 3/9 column split left the logo column oversized, so at >= 1200px the 6 nav links
+   + CTA wrapped ("Contact Us" fell outside the white header box). Size columns to content instead. */
+@media (min-width: 992px) {
+  #sticky-header .row.header-bg { flex-wrap: nowrap; }
+  #sticky-header .row.header-bg > .col-lg-3 { flex: 0 0 auto; width: auto; }
+  #sticky-header .row.header-bg > .col-lg-9 { flex: 1 1 auto; width: auto; min-width: 0; }
+  .consen_menu .nav_scroll { white-space: nowrap; }
+}
+@media (min-width: 1200px) {
+  .style-two .consen_menu > ul > li > a { margin: 30px 11px; }
+}
+
+/* Hero ring (fixed px offsets in the template) sat on the headline between 768 and 1599px. */
+@media (max-width: 1599.98px) { .sdmc-hero .slider-shape-thumb5 { display: none; } }
+
+/* 404: the texture's decorative marks landed on the text on narrow screens. */
+@media (max-width: 991.98px) { .sdmc-404 { background-image: none; } }

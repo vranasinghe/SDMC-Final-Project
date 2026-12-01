@@ -526,3 +526,8 @@ input:focus-visible, select:focus-visible, textarea:focus-visible, button:focus-
 
 /* Date inputs: moving between day/month/year segments drops :focus on the input in Chromium; keep the ring. */
 .sdmc-input[type="date"]:focus-within { border-color: var(--sdmc-focus); box-shadow: 0 0 0 3px rgb(23 105 194 / 20%); outline: 3px solid var(--sdmc-focus); outline-offset: 1px; }
+
+/* Bootstrap 4.6 (template) lacks Bootstrap 5 gutter/alignment utilities used in SDMC markup. */
+.row.g-4 { row-gap: 1.5rem; }
+.row.g-5, .row.gy-5 { row-gap: 3rem; }
+@media (min-width: 768px) { .text-md-end { text-align: right; } }
