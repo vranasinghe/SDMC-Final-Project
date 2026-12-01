@@ -1,0 +1,68 @@
+{
+  "browser": "msedge",
+  "results": {
+    "local/desktop-1440": {
+      "console_errors": [],
+      "failed": [],
+      "external_hosts": [
+        "fonts.googleapis.com",
+        "fonts.gstatic.com"
+      ],
+      "page_height": 9215,
+      "h_overflow": false
+    },
+    "local/tablet-768": {
+      "console_errors": [],
+      "failed": [],
+      "external_hosts": [
+        "fonts.googleapis.com",
+        "fonts.gstatic.com"
+      ],
+      "page_height": 11782,
+      "h_overflow": false
+    },
+    "local/mobile-375": {
+      "console_errors": [],
+      "failed": [],
+      "external_hosts": [
+        "fonts.googleapis.com",
+        "fonts.gstatic.com"
+      ],
+      "page_height": 16037,
+      "h_overflow": false
+    },
+    "demo/desktop-1440": {
+      "console_errors": [],
+      "failed": [],
+      "external_hosts": [
+        "fonts.googleapis.com",
+        "fonts.gstatic.com",
+        "html.dreamitsolution.net"
+      ],
+      "page_height": 9215,
+      "h_overflow": false
+    },
+    "demo/tablet-768": {
+      "console_errors": [],
+      "failed": [],
+      "external_hosts": [
+        "fonts.googleapis.com",
+        "fonts.gstatic.com",
+        "html.dreamitsolution.net"
+      ],
+      "page_height": 11782,
+      "h_overflow": false
+    },
+    "demo/mobile-375": {
+      "console_errors": [],
+      "failed": [],
+      "external_hosts": [
+        "fonts.googleapis.com",
+        "fonts.gstatic.com",
+        "html.dreamitsolution.net"
+      ],
+      "page_height": 16037,
+      "h_overflow": false
+    }
+  }
+}

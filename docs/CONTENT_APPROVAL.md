@@ -1,0 +1,109 @@
+# SDMC Content Approval Register
+
+**Purpose:** track every piece of content and every asset that needs the client's confirmation before production publication.
+**Status keys:** ✅ Confirmed by client · 🟡 Draft, needs approval · ⛔ Missing (client to supply) · 🚫 Excluded
+
+## 1. Confirmed business facts (may be published)
+
+| Item | Value | Status |
+|---|---|---|
+| Business name | S&D Management Consultants | ✅ |
+| Short name | SDMC | ✅ |
+| Domain | https://sdmc.lk | ✅ (DNS not touched) |
+| Tagline | Expert Guidance. Stronger Businesses. | ✅ |
+| Contact person | Sachith Sandamanna | ✅ |
+| Designation | Tax Consultant & Company Secretary | ✅ |
+| Address | 109/1, Fife Road, Colombo 05, Sri Lanka | ✅ |
+| Telephone | +94 11 259 1359 | ✅ |
+| Mobile | +94 77 226 2878 | ✅ |
+| Email (current) | sandamanna@gmail.com | ✅ |
+| Brand colours | Navy #12316B, Blue #1769C2, Red #B82D32, Gold #C6A15B, Grey #F5F7FA, White | ✅ |
+| Eleven services | as listed in §3 | ✅ (names). Descriptions 🟡 |
+
+## 2. Not confirmed, must not be published
+
+| Item | Status | Notes |
+|---|---|---|
+| `info@sdmc.lk` | ⛔ Not verified | Configured but disabled until the mailbox works |
+| Opening hours | ⛔ | Not displayed anywhere |
+| Establishment year, years of experience, client counts | ⛔ | Not to be invented |
+| Qualifications, memberships, certifications of any person | ⛔ | Not to be invented |
+| Auditing scope and the qualification under which audits are signed | ⛔ | Auditing page wording stays scoped ("subject to confirmed scope and applicable qualifications") |
+| Investment analysis regulatory position | ⛔ | No implication of licensed investment advice or guaranteed returns |
+| Exact map location / Google Maps place | ⛔ | Text address + "Open in Maps" search link only, after confirmation |
+| Social media profiles | ⛔ | None displayed |
+| Testimonials / reviews / client logos / case studies | ⛔ | None displayed. Section replaced by service principles |
+| "Creating Business Logo & Trademarks" service | 🚫 | Crossed out on the client's business card. Excluded |
+
+## 3. Service catalogue, descriptions needing approval
+
+| # | Category | Service | URL | Status |
+|---|---|---|---|---|
+| 01 | Tax Advisory & Compliance | Tax Advisory | /services/tax-advisory.html | 🟡 |
+| 02 | Accounting & Auditing | Auditing | /services/auditing.html | 🟡 (scope ⛔) |
+| 03 | Accounting & Auditing | Bookkeeping & Accounting | /services/bookkeeping-accounting.html | 🟡 |
+| 04 | Corporate & Payroll Services | Company Secretarial Services | /services/company-secretarial.html | 🟡 |
+| 05 | Corporate & Payroll Services | Filing EPF, ETF & Payroll Accounting | /services/payroll-epf-etf.html | 🟡 |
+| 06 | Business & Financial Consulting | Business Consulting | /services/business-consulting.html | 🟡 |
+| 07 | Business & Financial Consulting | Investment Analysis | /services/investment-analysis.html | 🟡 (regulatory ⛔) |
+| 08 | Business & Financial Consulting | Financial & Operational Restructuring | /services/financial-restructuring.html | 🟡 |
+| 09 | ERP & Project Consulting | Consulting on ERP Systems | /services/erp-consulting.html | 🟡 |
+| 10 | ERP & Project Consulting | Project Management & Project Reports | /services/project-management.html | 🟡 |
+| 11 | Training & Development | Employee Training | /services/employee-training.html | 🟡 |
+
+The expanded text on each page (overview, audience, scope, benefits, process, FAQs) will be drafted from the brief and marked 🟡 in `services.json` (`"approval": "draft"`).
+
+## 4. Draft copy needing approval
+
+| Section | Content | Status |
+|---|---|---|
+| Hero, About intro, Services intro, CTA | Wording supplied in the brief | 🟡 (supplied by brief; confirm final) |
+| Why choose SDMC: 4 commitments | Client-focused approach; Comprehensive professional services; Practical business guidance; Confidential and responsible service | 🟡 Proposed commitments, not verified achievements |
+| Service principles (replaces testimonials) | To be drafted | 🟡 |
+| Industries: 6 segments | Individuals & Professionals; SMEs; Startups & Entrepreneurs; Established Companies; Service-Based Businesses; Trading & Commercial Businesses | 🟡 |
+| Consultation process (3 steps) | Wording from the brief | 🟡 |
+| FAQ: 7 questions | Answers drafted only from confirmed facts | 🟡 |
+| Mission and vision (About page) | To be drafted as proposals | 🟡 |
+| Form preview-mode notice and privacy acknowledgement wording | Drafted in SECURITY_BASELINE.md §2 | 🟡 |
+| Consultation mode options (e.g. in person / phone / online) | "Subject to availability" | 🟡 Confirm which modes are offered |
+| Privacy Policy, Terms of Use | Draft structures only, not legally binding | ⛔ Needs client/legal review |
+| Knowledge Centre articles | None published. Empty state shown | ⛔ Draft topics below |
+
+Draft Knowledge Centre topics (not to be published without client review and official Sri Lankan sources such as the Inland Revenue Department, the Department of Labour/EPF and the Registrar of Companies):
+1. Understanding the importance of business bookkeeping
+2. Preparing for a professional tax consultation
+3. Managing payroll records effectively
+
+## 5. Brand assets: temporary placeholders and replacements
+
+| Asset | Temporary placeholder (Phase 2) | Replace with | Where it's referenced | Status |
+|---|---|---|---|---|
+| Primary logo | Text wordmark "SDMC" + "S&D Management Consultants" in Navy/Red SVG (`assets/images/brand/sdmc-logo.svg`), clearly a placeholder | Client's original digital logo (SVG preferred, else ≥1000px transparent PNG) | `brand.json → logo` | ⛔ |
+| Light logo (dark backgrounds) | White/Gold variant (`sdmc-logo-light.svg`) | Client's light/reversed logo | `brand.json → logoLight` | ⛔ |
+| Icon / favicon | "S&D" monogram (`sdmc-icon.svg`, `favicon.png` 32/180/512) | Derived from approved logo | `brand.json → icon, favicon` | ⛔ |
+| Consultant photograph | Initials "SS" on a Navy tile (`assets/images/consultants/sachith-sandamanna.svg`), with name and designation | Client-approved professional photograph (portrait, ≥740×800) | `consultants.json → photo` | ⛔ |
+| Open Graph share image | Wordmark on navy, 1200×630 | Approved branded image | `seo.json → ogImage` | ⛔ |
+
+All placeholders sit in fixed-size slots, so a real file can replace them by changing one config path without any layout change. No stock photograph will ever be attached to Sachith Sandamanna's name.
+
+## 6. Photography (blocker)
+
+The purchased template contains **no real photos**, only grey "1920 X 890"-style placeholders. The photos on the public Consen demo are not ours to use. The design needs licensed imagery for:
+
+| Slot | Template size | Suggested subject (stock, not presented as SDMC staff/office) |
+|---|---|---|
+| Hero background | 1920×890 | Colombo business district / abstract finance, with navy overlay |
+| About collage | 585×531 + frames | Documents, calculator, meeting table (no identifiable "staff") |
+| Why choose SDMC | 570×605 | Advisory meeting (generic) |
+| Industries (6 cards) | 371×330 | One per segment |
+| Knowledge Centre covers | 370×250 | Per category (or branded graphic covers) |
+| Service detail headers (11) | 770×450 | Per service (or branded illustrated headers) |
+
+**Options:** (a) the client supplies licensed or own photography; (b) the client approves purchase from a stock library; (c) branded navy/blue graphic panels with SVG illustrations in place of photos. Until decided, the build uses option (c) placeholders so no unlicensed images are used.
+
+## 7. Template licence confirmation
+
+| Question | Status |
+|---|---|
+| Licence type (Envato Elements item licence / Envato Market Regular) and that it is registered for `sdmc.lk` | ⛔ Purchaser to confirm |
+| Whether the footer credit "Design By Dream-IT" must be kept | ⛔ Purchaser to confirm (kept as an optional footer line until confirmed) |

@@ -1,0 +1,168 @@
+# SDMC Frontend Architecture
+
+**Status:** Phase 0 definition, approved in principle by the client on 2026-11-28. Not yet implemented.
+**Constraints:** static HTML/CSS/jQuery/Bootstrap from the Consen template. No React, Next.js or Tailwind. The build uses only built-in Node.js modules (zero npm dependencies).
+
+## 1. Repository layout
+
+```
+<repo root>/                         (private Git repository, no remote yet)
+├── consenbuyerfile/                 ← ORIGINAL TEMPLATE. Read-only reference, never deployed, never edited
+│   ├── consen/
+│   └── consen-documentation/
+├── docs/                            ← project documentation + baseline screenshots
+│   └── baseline-screenshots/
+└── sdmc/                            ← THE SDMC WEBSITE
+    ├── package.json                 ← scripts only ("build", "serve", "test"), no dependencies
+    ├── build/
+    │   ├── build.mjs                ← static site generator (node:fs, node:path only)
+    │   ├── template.mjs             ← tiny template engine (§3)
+    │   ├── serve.mjs                ← local preview server (node:http), dist/ only
+    │   └── asset-manifest.json      ← explicit list of template assets copied into dist/
+    ├── src/
+    │   ├── config/                  ← single source of truth for all content (§4)
+    │   ├── partials/                ← shared HTML fragments (head, header, footer, CTA…)
+    │   ├── layouts/                 ← page shells (base, inner page with breadcrumb)
+    │   ├── pages/                   ← one file per production page
+    │   │   ├── index.html
+    │   │   ├── about.html  services.html  industries.html  consultants.html
+    │   │   ├── knowledge-centre.html  consultation.html  contact.html
+    │   │   ├── privacy-policy.html  terms.html  404.html
+    │   │   └── _service.html        ← one template rendered 11× → services/<slug>.html
+    │   └── assets/                  ← SDMC-owned assets (not from the template)
+    │       ├── css/sdmc-theme.css   ← tokens + SDMC components
+    │       ├── css/sdmc-responsive.css
+    │       ├── css/consen-base.css  ← copy of template style.css, refactored by component purpose
+    │       ├── js/sdmc.js           ← replaces theme.js + inline scripts
+    │       └── images/brand/ services/ consultants/ industries/
+    ├── tests/                       ← Playwright smoke tests (Python, §7)
+    └── dist/                        ← GENERATED. Git-ignored. The ONLY folder ever deployed
+```
+
+**Rules**
+1. Nothing under `consenbuyerfile/` is modified. The build *reads* vendor files from it through `asset-manifest.json` and copies them into `dist/`.
+2. Only files listed in the manifest reach `dist/`, so demo pages, documentation, `ajax-mail.js`, demo images and VenoBox can never be deployed by accident.
+3. `dist/` is regenerated from scratch on every build (deleted, then written).
+
+## 2. Build pipeline (`node build/build.mjs`)
+
+```
+load src/config/*.json ──► validate (required keys, 11 services, unique slugs, no formspree/example.com)
+        │
+        ├─► for each src/pages/*.html: read front-matter → pick layout → render with partials + config
+        ├─► for each service in services.json: render _service.html → dist/services/<slug>.html
+        ├─► copy src/assets/** and manifest-listed template assets → dist/assets/**
+        ├─► generate dist/sitemap.xml (production pages only), dist/robots.txt
+        └─► post-build checks: every internal href/src resolves; no "Consen", "formspree",
+            "example@", "123-456", "lorem" strings in dist/; exactly one <h1> per page
+```
+
+The build fails with a non-zero exit code if any check fails, so a broken or unsafe build cannot be produced silently.
+
+**Environment flag:** `SDMC_ENV=production|staging` (default `staging`). Staging builds add `<meta name="robots" content="noindex,nofollow">` and a `Disallow: /` robots.txt. Production builds emit canonical URLs on `https://sdmc.lk` and a sitemap.
+
+**Paths:** generated pages use *relative* asset paths computed per page depth (`{{root}}` = `""` or `"../"`), so `dist/` works from `file://`, the local server and any host. Canonical, Open Graph and sitemap URLs are absolute (`https://sdmc.lk/...`).
+
+## 3. Template engine (`template.mjs`, approx. 150 lines)
+
+Mustache-style and logic-light, so content stays in config, not code:
+
+| Syntax | Meaning |
+|---|---|
+| `{{ key.path }}` | HTML-escaped value |
+| `{{{ key.path }}}` | Raw HTML (only for trusted config fields marked `*Html`) |
+| `{{> partial-name }}` | Include `src/partials/partial-name.html` |
+| `{{#each list}} … {{/each}}` | Loop (`this`, `@index`, `@first`, `@last`) |
+| `{{#if key}} … {{else}} … {{/if}}` | Conditional |
+| `{{ root }}` | Relative prefix to site root for the current page |
+
+Each page starts with a JSON front-matter block:
+
+```html
+<!--@page {
+  "title": "About Us",
+  "description": "…",
+  "layout": "inner",
+  "nav": "about",
+  "breadcrumb": [["Home","index.html"],["About Us",null]]
+} -->
+```
+
+Unknown keys and missing variables are build errors (no silent blanks).
+
+## 4. Centralised configuration (`src/config/`)
+
+| File | Contents | Consumed by |
+|---|---|---|
+| `site.json` | Company name, short name, tagline, domain, positioning statement, copyright holder, `approvalStatus` flags | head, header, footer, schema |
+| `contact.json` | Address lines, telephone, mobile (display + `tel:` E.164), email (current), `futureEmail` (**disabled** flag), map link (null until verified), `openingHours: null` | top bar, footer, contact page, CTA, schema |
+| `brand.json` | Colour tokens (navy, blue, red, gold, grey, white, text, secondary, border, hovers), font stacks, logo asset paths (`logo`, `logoLight`, `icon`, `favicon`), `logoIsPlaceholder: true` | `sdmc-theme.css` token block (generated), header/footer logo partials |
+| `navigation.json` | Main menu (Home, About Us, Our Services ▸ 6 categories, Industries, Knowledge Centre, Contact Us), CTA button, footer quick links | header, mobile menu, footer |
+| `services.json` | 6 categories (id, title, short/long description, icon, order) and 11 services (slug, categoryId, title, summary, overview, audience[], scope[], benefits[], process[], faqIds[], relatedSlugs[], seo{title,description}, `approval: "draft"`) | homepage cards, services page, 11 detail pages, nav dropdown, footer, form `<select>` |
+| `consultants.json` | `[{ name: "Sachith Sandamanna", designation: "Tax Consultant & Company Secretary", initials: "SS", photo: null, bio: null, qualifications: [] }]` | homepage team, about, consultants page |
+| `faqs.json` | FAQ entries (id, question, answer, tags/serviceSlugs) | homepage FAQ, service pages, FAQPage schema (only once approved) |
+| `industries.json` | 6 audience segments (title, description, icon, `approval: "draft"`) | homepage, industries page |
+| `articles.json` | Knowledge Centre articles. **Empty array** until approved; draft topics live in `docs/CONTENT_APPROVAL.md` | knowledge centre, homepage blog section (empty state) |
+| `seo.json` | Title pattern (`%s | S&D Management Consultants`), default description, default OG image, Twitter card type, `ProfessionalService` schema fields | head partial, sitemap |
+| `forms.json` | Consultation field definitions, `endpoint: null`, preview-mode copy, privacy acknowledgement text | form partial, `sdmc.js` |
+
+**Replaceable placeholders:** the logo and consultant photo are referenced *only* through `brand.json` and `consultants.json`. The layout reserves fixed boxes (logo box 200×50 desktop / 160×40 mobile; profile 370×400 ratio), so a real SVG logo or photo can be dropped in by changing one path, with no layout change. Placeholders live at `assets/images/brand/sdmc-logo.svg`, `sdmc-logo-light.svg`, `sdmc-icon.svg`, `favicon.png` and `assets/images/consultants/sachith-sandamanna.svg` (initials "SS").
+
+## 5. CSS architecture
+
+Load order in `<head>`:
+
+1. `bootstrap.min.css` (vendor, unchanged)
+2. Vendor CSS still needed (e.g. `meanmenu.min.css`, `animate.css` subset, `bootstrap-icons.css`)
+3. `consen-base.css`: a **copy** of the template `style.css` + `theme-default.css` with every orange value replaced by a purpose-specific `var(--sdmc-*)` token (§4.1 of TEMPLATE_AUDIT.md), dead selectors for unused demo sections removed, and the font `@import`s removed
+4. `sdmc-theme.css`: `:root` tokens (generated from `brand.json`), typography scale with `clamp()`, buttons, links, cards, forms, focus rings, accordion, empty states, skip link, `prefers-reduced-motion`
+5. `sdmc-responsive.css`: template `responsive.css` (refactored the same way) + SDMC breakpoint fixes
+
+Fonts: `<link rel="preconnect">` + one Google Fonts `<link>` for **Fira Sans 400/500/600/700 + Rubik 400/500** with `display=swap`. Self-hosting is evaluated in Phase 11.
+
+Why refactor a copy rather than layer overrides: about 175 orange declarations would otherwise need about 175 overriding selectors with matching specificity, and many would need `!important`. Editing a copy keeps one declaration per property and leaves the original template intact for reference.
+
+## 6. JavaScript architecture
+
+`sdmc.js` (plain JS where practical, jQuery only where a retained plugin needs it):
+
+| Module | Behaviour |
+|---|---|
+| `stickyHeader` | Adds `.sticky` after scroll; sets `scroll-padding-top` so anchors aren't hidden |
+| `mobileNav` | Accessible toggle (`aria-expanded`, Escape closes, focus returns), or MeanMenu with ARIA patches |
+| `accordion` | `<button aria-expanded aria-controls>` FAQ panels; works with keyboard; content visible without JS |
+| `reveal` | WOW.js init only when `prefers-reduced-motion: no-preference`; `.no-js` fallback keeps content visible |
+| `preloader` | Removed after `DOMContentLoaded` with a hard timeout; skipped entirely under reduced motion |
+| `backToTop` | Single implementation (drops the duplicate scrollUp + `.go-top` handlers) |
+| `filters` | Plain-JS category filter for Services / Knowledge Centre (replaces Isotope) |
+| `consultationForm` | Validation + preview-mode messaging (see SECURITY_BASELINE.md §3) |
+
+Scripts load at the end of `<body>` with `defer` where order allows. Removed from production: Modernizr, counterUp, Waypoints, barfiller, animated-text, jquery.nav, particles, VenoBox (both copies), Magnific Popup call, ajax-mail.js, Isotope (pending confirmation that no page needs it).
+
+## 7. Testing architecture
+
+- **Tooling:** Python Playwright (already installed on the dev machine) driving installed **Microsoft Edge (Chromium)**. Chrome is added where available, and Firefox/WebKit when Playwright browsers are installed. This keeps the Node build dependency-free.
+- **Location:** `sdmc/tests/` (`smoke_test.py`, `visual_capture.py`), run against `node build/serve.mjs` serving `dist/`.
+- **Coverage:** the 13 smoke checks from the brief (§18), plus a network guard that fails the run if any request goes to `formspree.io`, `dreamitsolution.net` or any host not on an allow-list (`fonts.googleapis.com`, `fonts.gstatic.com`).
+- **Visual regression:** compare against `docs/baseline-screenshots/` at 1440/768/375 to check that section composition is preserved. Comparison is by section layout, not pixels, since colours and content intentionally change.
+- **Build checks:** the post-build checks in §2 run on every build.
+
+## 8. Future backend seam
+
+The frontend posts nothing until `forms.json.endpoint` is set. The planned contract (documented in `docs/BACKEND_INTEGRATION_PLAN.md` in a later phase):
+
+```
+POST /api/consultations   Content-Type: application/json
+{ fullName, email, phone, company?, serviceSlug, preferredDate?, preferredTime?,
+  mode?, message?, privacyAcknowledged: true, submittedAt, source: "web" }
+→ 202 { reference }  (an enquiry reference, never "appointment confirmed")
+→ 400 { errors: { field: message } }
+```
+
+The future Next.js + TypeScript + PostgreSQL migration can reuse `src/config/*.json` as seed data for the CMS tables.
+
+## 9. Deployment boundary
+
+- Deployable artefact: `sdmc/dist/` only.
+- Never deployed: `consenbuyerfile/`, `docs/`, `sdmc/src/`, `sdmc/build/`, `sdmc/tests/`.
+- No hosting, DNS or deployment happens without explicit client approval (see `docs/DEPLOYMENT_GUIDE.md`, to be written).

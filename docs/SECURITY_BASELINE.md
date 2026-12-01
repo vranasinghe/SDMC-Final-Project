@@ -1,0 +1,60 @@
+# SDMC Security Baseline
+
+**Date:** 2026-11-28 · **Applies to:** the frontend-only phase (no backend)
+
+## 1. Findings in the original template
+
+| # | Severity | Finding | Location | Disposition |
+|---|---|---|---|---|
+| S1 | **Critical** | 8 forms POST visitor data (name, email, phone, message) to the template author's Formspree endpoint `https://formspree.io/f/myyleorq` | landing-1 (×2), landing-2, index, index-2, index-3, blog-details, service-details | Endpoint never copied into `sdmc/`. Build check fails if the string `formspree` appears in `dist/` |
+| S2 | High | `assets/js/ajax-mail.js` shows "Thank you message sent.!" after a POST to `form.action`. That is a false success if the endpoint is wrong. Not loaded by any page, but it ships in the package | assets/js | Not in the asset manifest. Never copied |
+| S3 | Medium | contact.html form `action="#" method="POST"` reloads the page and implies the message was sent | contact.html | Replaced by the SDMC form with no action and JS-blocked submission |
+| S4 | Medium | Google Maps iframe for New York (a third-party request, and a wrong location) | contact.html | Removed. A verified map link only, after client confirmation |
+| S5 | Low | 35 YouTube links (`youtu.be/BS4TUd7FJSg`) opened in VenoBox | landing-2, portfolio… | Removed with the portfolio section and VenoBox |
+| S6 | Low | Fake social links (`href="#"`) | all pages | Removed until real profiles are confirmed |
+| S7 | Low | Inline `<script>` blocks on every page | all pages | Moved into `sdmc.js` so a strict CSP is possible |
+| S8 | Info | Render-blocking third-party font `@import` (Google Fonts), the only external request at runtime | theme-default.css, style.css | Reduced to one `<link>`. Self-hosting considered in Phase 11 (removes the third-party request) |
+| S9 | Info | No analytics, tag managers, pixels or chat widgets found | — | None to be added without approval and a privacy notice |
+
+## 2. Rules for the SDMC build
+
+1. **No form transmits personal data** until an approved backend exists. `forms.json.endpoint` is `null`. While it is `null`, `sdmc.js` never calls `fetch`/`XMLHttpRequest`, and the `<form>` has no `action`.
+2. **No false success.** The preview message reads approximately: *"Online consultation requests are not yet connected. Your details have not been sent. Please call +94 11 259 1359, +94 77 226 2878 or e-mail sandamanna@gmail.com."* Final wording needs client approval.
+3. **No storage of personal data:** no `localStorage`, `sessionStorage`, IndexedDB or cookies for form fields.
+4. **No sensitive fields:** the form must not ask for TIN, NIC, tax returns, bank details, passwords or financial statements. The build validates the form config against a deny-list of field names.
+5. **No secrets in the repository.** No API keys exist in this phase. `.gitignore` excludes `.env*`.
+6. **External request allow-list** (enforced by the network guard in the smoke tests): `fonts.googleapis.com`, `fonts.gstatic.com`. Anything else fails the test run.
+7. **Repository stays private** (the template licence does not permit public source distribution). No Git remote has been configured.
+8. **The `info@sdmc.lk` address stays inactive** (`contact.json.futureEmail.enabled = false`) until the mailbox is verified.
+9. **Deployment only from `sdmc/dist/`.** The original template, docs and sources are never uploaded.
+
+## 3. Consultation form behaviour (frontend phase)
+
+| State | Behaviour |
+|---|---|
+| Invalid field | Inline error linked with `aria-describedby`. The first invalid field receives focus. An error summary is announced via `role="alert"` |
+| Valid + endpoint `null` | Submission blocked. A preview-mode notice is shown in an `aria-live="polite"` region with phone/email links. Field values are kept on screen only |
+| Valid + endpoint set (future) | Loading state on the button, POST to the approved endpoint, a success message that reads "request received", never "appointment confirmed" |
+
+## 4. Recommended HTTP headers (for the future host)
+
+```
+Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com;
+  font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; frame-ancestors 'none';
+  form-action 'self'; base-uri 'self'
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+X-Content-Type-Options: nosniff
+Referrer-Policy: strict-origin-when-cross-origin
+Permissions-Policy: camera=(), microphone=(), geolocation=()
+```
+
+`form-action 'self'` gives defence in depth: even a stray template form could not post to Formspree.
+
+## 5. Verification
+
+| Check | Method | When |
+|---|---|---|
+| No `formspree`, `dreamitsolution`, `example@`, `123-456` in `dist/` | Post-build string scan | Every build |
+| No requests outside the allow-list | Playwright network guard | Every smoke-test run |
+| Form never sends data with `endpoint: null` | Playwright: submit a valid form, assert zero non-GET requests | Phase 7 / 12 |
+| No personal data in Web Storage | Playwright: inspect `localStorage`/`sessionStorage` after submit | Phase 7 / 12 |
