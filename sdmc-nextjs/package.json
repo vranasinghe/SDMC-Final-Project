@@ -35,6 +35,7 @@
     "db:migrate": "prisma migrate deploy",
     "db:migrate:dev": "prisma migrate dev",
     "db:seed": "node prisma/seed.ts",
+    "admin:create-owner": "node scripts/create-owner.ts",
     "check": "npm run typecheck && npm run lint && npm run validate:content && npm run sync:assets && npm run validate:assets && npm run test && npm run test:db && npm run build",
     "verify:staging": "node scripts/verify-staging.ts"
   },

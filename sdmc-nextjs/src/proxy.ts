@@ -9,7 +9,9 @@ import { runtimeContentSecurityPolicy } from '@/lib/security/headers';
 
 // Runs before every page and API request (Node.js runtime):
 //   1. a fresh CSP nonce per request (Next.js applies it to its own inline scripts);
-//   2. admin areas: never indexed, never cached, and an optimistic sign-in redirect.
+//   2. admin areas: never indexed, never cached, and an optimistic sign-in redirect;
+//   3. x-sdmc-area (site | admin) for the root layout, which loads the public stylesheets only on
+//      the website. Always overwritten, so a client cannot choose it.
 // The redirect is only a convenience. Real authorisation is enforced again on the server in
 // every admin page, Server Action and route handler (src/server/auth/session.ts).
 // The static security headers (HSTS, nosniff …) come from next.config.ts headers().
@@ -44,6 +46,7 @@ export function proxy(request: NextRequest) {
 
   const requestHeaders = new Headers(request.headers);
   requestHeaders.set('x-nonce', nonce);
+  requestHeaders.set('x-sdmc-area', isAdmin ? 'admin' : 'site');
   requestHeaders.set('Content-Security-Policy', csp);
   const response = NextResponse.next({ request: { headers: requestHeaders } });
   response.headers.set('Content-Security-Policy', csp);

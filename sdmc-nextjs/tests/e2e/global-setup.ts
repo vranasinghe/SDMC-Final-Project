@@ -1,4 +1,5 @@
 import { spawn, spawnSync } from 'node:child_process';
+import crypto from 'node:crypto';
 import https from 'node:https';
 import path from 'node:path';
 import { testDatabaseUrl } from '../helpers/test-database.ts';
@@ -26,7 +27,15 @@ export default async function globalSetup(): Promise<() => Promise<void>> {
 
   const server = spawn(process.execPath, [path.join(process.cwd(), 'scripts', 'serve.ts'), `--port=${PORT}`, '--https'], {
     cwd: process.cwd(),
-    env: { ...process.env, DATABASE_URL: databaseUrl },
+    env: {
+      ...process.env,
+      DATABASE_URL: databaseUrl,
+      // Admin sign-in: a secret generated for this run only, and the client address taken from a
+      // test header (absent: no per-address budget, so parallel browsers never share a lock).
+      BETTER_AUTH_SECRET: crypto.randomBytes(32).toString('base64url'),
+      BETTER_AUTH_URL: ORIGIN,
+      SDMC_CLIENT_IP_HEADER: 'x-e2e-client',
+    },
     stdio: ['ignore', 'ignore', 'inherit'],
     shell: false,
   });

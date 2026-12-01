@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from 'next';
+import { headers } from 'next/headers';
 import type { ReactNode } from 'react';
 import { getStaticConfig } from '@/config';
 import { getEnv } from '@/lib/env';
@@ -39,8 +40,22 @@ export function generateViewport(): Viewport {
   return { width: 'device-width', initialScale: 1, themeColor: getStaticConfig().seo.themeColor };
 }
 
-export default function RootLayout({ children }: { children: ReactNode }) {
+// The admin panel (/admin) has its own stylesheet (src/app/admin/admin.css): the website's
+// Bootstrap cascade is not loaded there, and admin CSS never reaches public pages. The proxy marks
+// each request's area; links between the two areas are plain <a> elements (full page loads).
+export default async function RootLayout({ children }: { children: ReactNode }) {
   const { site } = getStaticConfig();
+  const isAdmin = (await headers()).get('x-sdmc-area') === 'admin';
+  if (isAdmin) {
+    return (
+      <html lang={site.language}>
+        <head>
+          <link rel="stylesheet" href={FONT_STYLESHEET} />
+        </head>
+        <body>{children}</body>
+      </html>
+    );
+  }
   return (
     <html lang={site.language}>
       <head>
