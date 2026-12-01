@@ -69,3 +69,14 @@ describe('imagePreview', () => {
     expect(imagePreview(null, null)).toBeNull();
   });
 });
+
+describe('article publication dates', () => {
+  it('say a missing date is required, and a malformed one how to fix it', async () => {
+    const { articleSnapshotSchema } = await import('../../src/server/content/schemas.ts');
+    const shape = articleSnapshotSchema.shape;
+    expect(shape.publishedDate.safeParse('').error?.issues[0]?.message).toBe('Published date is required');
+    expect(shape.reviewedDate.safeParse('').error?.issues[0]?.message).toBe('Reviewed date is required');
+    expect(shape.publishedDate.safeParse('03/12/2026').error?.issues[0]?.message).toMatch(/date picker/);
+    expect(shape.publishedDate.safeParse('2026-12-03').success).toBe(true);
+  });
+});

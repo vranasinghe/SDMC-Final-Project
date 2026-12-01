@@ -79,10 +79,11 @@ test.describe('admin authentication', () => {
     await expect(page.getByRole('link', { name: 'Manage FAQs' })).toHaveAttribute('href', '/admin/faqs');
     await expect(page.getByRole('navigation', { name: 'Quick actions' }).getByRole('link')).toHaveCount(4);
 
-    // Activity in Sri Lanka time, newest first: this sign-in.
+    // Activity in Sri Lanka time, newest first: this sign-in (other tests may log entries in parallel).
     const activity = page.getByRole('region', { name: 'Recent activity' });
-    await expect(activity.getByRole('listitem').first()).toContainText('Signed in');
-    await expect(activity.getByRole('listitem').first()).toContainText('E2E Owner');
+    const signedIn = activity.getByRole('listitem').filter({ hasText: 'Signed in' }).first();
+    await expect(signedIn).toBeVisible();
+    await expect(signedIn).toContainText('E2E Owner');
 
     // Shell: brief's navigation, header and active state.
     const workspace = page.getByRole('navigation', { name: 'Workspace' });

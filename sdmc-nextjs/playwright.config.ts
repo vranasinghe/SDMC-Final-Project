@@ -12,6 +12,9 @@ export default defineConfig({
   timeout: 30_000,
   globalTimeout: 10 * 60_000,
   fullyParallel: true,
+  // Password hashing runs on the server's main thread; too many simultaneous sign-ins (16 workers on
+  // a 32-core machine) queue past the timeouts. 8 workers keep the full run under a minute.
+  workers: 8,
   forbidOnly: !!process.env.CI,
   retries: process.env.CI ? 1 : 0,
   reporter: process.env.CI ? [['list'], ['html', { open: 'never' }]] : 'list',
