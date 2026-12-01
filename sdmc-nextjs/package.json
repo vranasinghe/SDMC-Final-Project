@@ -16,7 +16,7 @@
     "preview": "node scripts/serve-export.ts --https",
     "lint": "eslint --max-warnings=0 .",
     "typecheck": "tsc --noEmit",
-    "test": "vitest run",
+    "test": "vitest run --project unit --project component",
     "test:unit": "vitest run --project unit",
     "test:component": "vitest run --project component",
     "test:e2e": "playwright test --project=edge",
@@ -30,12 +30,20 @@
     "check": "npm run typecheck && npm run lint && npm run validate:content && npm run sync:assets && npm run validate:assets && npm run test && npm run build && npm run check:build",
     "check:build": "node scripts/check-build.ts",
     "verify:staging": "node scripts/verify-staging.ts",
-    "rollback:package": "node scripts/rollback-package.ts"
+    "rollback:package": "node scripts/rollback-package.ts",
+    "test:db": "vitest run --project db"
   },
   "dependencies": {
+    "@aws-sdk/client-s3": "3.1170.0",
+    "@prisma/adapter-pg": "7.10.1",
+    "@prisma/client": "7.10.1",
+    "better-auth": "1.7.25",
+    "lucide-react": "1.73.0",
     "next": "16.4.6",
+    "pg": "8.23.1",
     "react": "19.3.1",
     "react-dom": "19.3.1",
+    "sharp": "0.35.5",
     "zod": "4.6.7"
   },
   "devDependencies": {
@@ -43,12 +51,14 @@
     "@testing-library/dom": "10.4.2",
     "@testing-library/react": "16.3.3",
     "@types/node": "24.19.2",
+    "@types/pg": "8.23.1",
     "@types/react": "19.3.0",
     "@types/react-dom": "19.3.0",
     "@vitejs/plugin-react": "6.3.0",
     "eslint": "9.39.5",
     "eslint-config-next": "16.4.6",
     "jsdom": "31.0.1",
+    "prisma": "7.10.1",
     "typescript": "6.0.3",
     "vitest": "5.1.1"
   }
