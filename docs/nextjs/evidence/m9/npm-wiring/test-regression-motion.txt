@@ -1,0 +1,17 @@
+
+> sdmc-nextjs@0.1.0 test:regression
+> node scripts/regression.ts suites --suites motion
+
+
+▶ git worktree add -q --detach C:\Users\LENOVO\AppData\Local\Temp\sdmc-original-beKdCq HEAD
+
+▶ node build/build.mjs
+SDMC build — env: staging
+  pages: 21  files in dist: 256
+✔ Build OK in 284 ms (0 warning(s))
+
+▶ python -I C:\Users\LENOVO\Downloads\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\sdmc-nextjs\tests\visual\run_original_suites.py C:\Users\LENOVO\AppData\Local\Temp\sdmc-original-beKdCq\sdmc C:\Users\LENOVO\Downloads\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\sdmc-nextjs\test-results\regression\suites-staging --suites motion --next-server export
+motion       original exit=0  5/5 checks passed
+motion       next     exit=0  5/5 checks passed
+
+✔ regression suites (staging) passed — test-results\regression\suites-staging

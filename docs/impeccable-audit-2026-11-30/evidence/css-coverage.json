@@ -1,0 +1,274 @@
+{
+  "method": "Chrome CDP rule usage across all21 rendered routes,375/1440px,reduced motion,hover,FAQ,filter,mobile menu. Coverage is character ranges in rule bodies, not definitive unused-byte measurement; unvisited states and other widths can require uncovered CSS.",
+  "states": [
+    {
+      "route": "404.html",
+      "width": 375
+    },
+    {
+      "route": "about.html",
+      "width": 375
+    },
+    {
+      "route": "consultation.html",
+      "width": 375
+    },
+    {
+      "route": "contact.html",
+      "width": 375
+    },
+    {
+      "route": "index.html",
+      "width": 375
+    },
+    {
+      "route": "industries.html",
+      "width": 375
+    },
+    {
+      "route": "knowledge-centre.html",
+      "width": 375
+    },
+    {
+      "route": "privacy-policy.html",
+      "width": 375
+    },
+    {
+      "route": "services/auditing.html",
+      "width": 375
+    },
+    {
+      "route": "services/bookkeeping-accounting.html",
+      "width": 375
+    },
+    {
+      "route": "services/business-consulting.html",
+      "width": 375
+    },
+    {
+      "route": "services/company-secretarial.html",
+      "width": 375
+    },
+    {
+      "route": "services/employee-training.html",
+      "width": 375
+    },
+    {
+      "route": "services/erp-consulting.html",
+      "width": 375
+    },
+    {
+      "route": "services/financial-restructuring.html",
+      "width": 375
+    },
+    {
+      "route": "services/investment-analysis.html",
+      "width": 375
+    },
+    {
+      "route": "services/payroll-epf-etf.html",
+      "width": 375
+    },
+    {
+      "route": "services/project-management.html",
+      "width": 375
+    },
+    {
+      "route": "services/tax-advisory.html",
+      "width": 375
+    },
+    {
+      "route": "services.html",
+      "width": 375
+    },
+    {
+      "route": "terms.html",
+      "width": 375
+    },
+    {
+      "route": "404.html",
+      "width": 1440
+    },
+    {
+      "route": "about.html",
+      "width": 1440
+    },
+    {
+      "route": "consultation.html",
+      "width": 1440
+    },
+    {
+      "route": "contact.html",
+      "width": 1440
+    },
+    {
+      "route": "index.html",
+      "width": 1440
+    },
+    {
+      "route": "industries.html",
+      "width": 1440
+    },
+    {
+      "route": "knowledge-centre.html",
+      "width": 1440
+    },
+    {
+      "route": "privacy-policy.html",
+      "width": 1440
+    },
+    {
+      "route": "services/auditing.html",
+      "width": 1440
+    },
+    {
+      "route": "services/bookkeeping-accounting.html",
+      "width": 1440
+    },
+    {
+      "route": "services/business-consulting.html",
+      "width": 1440
+    },
+    {
+      "route": "services/company-secretarial.html",
+      "width": 1440
+    },
+    {
+      "route": "services/employee-training.html",
+      "width": 1440
+    },
+    {
+      "route": "services/erp-consulting.html",
+      "width": 1440
+    },
+    {
+      "route": "services/financial-restructuring.html",
+      "width": 1440
+    },
+    {
+      "route": "services/investment-analysis.html",
+      "width": 1440
+    },
+    {
+      "route": "services/payroll-epf-etf.html",
+      "width": 1440
+    },
+    {
+      "route": "services/project-management.html",
+      "width": 1440
+    },
+    {
+      "route": "services/tax-advisory.html",
+      "width": 1440
+    },
+    {
+      "route": "services.html",
+      "width": 1440
+    },
+    {
+      "route": "terms.html",
+      "width": 1440
+    }
+  ],
+  "stylesheets": [
+    {
+      "url": "http://localhost:8080/assets/css/sdmc-sections.css",
+      "totalBytes": 35048,
+      "totalCharacters": 35046,
+      "usedRuleCharacters": 26808,
+      "observedUsedFraction": 0.7649,
+      "seenRules": 282,
+      "usedRules": 282
+    },
+    {
+      "url": "http://localhost:8080/assets/css/sdmc-theme.css",
+      "totalBytes": 26010,
+      "totalCharacters": 25992,
+      "usedRuleCharacters": 16280,
+      "observedUsedFraction": 0.6263,
+      "seenRules": 141,
+      "usedRules": 141
+    },
+    {
+      "url": "http://localhost:8080/assets/vendor/bootstrap/bootstrap.min.css",
+      "totalBytes": 162264,
+      "totalCharacters": 162264,
+      "usedRuleCharacters": 6224,
+      "observedUsedFraction": 0.0384,
+      "seenRules": 87,
+      "usedRules": 87
+    },
+    {
+      "url": "http://localhost:8080/assets/css/sdmc-responsive.css",
+      "totalBytes": 3538,
+      "totalCharacters": 3534,
+      "usedRuleCharacters": 1022,
+      "observedUsedFraction": 0.2892,
+      "seenRules": 17,
+      "usedRules": 17
+    },
+    {
+      "url": "http://localhost:8080/assets/css/consen-responsive.css",
+      "totalBytes": 74741,
+      "totalCharacters": 74739,
+      "usedRuleCharacters": 6405,
+      "observedUsedFraction": 0.0857,
+      "seenRules": 94,
+      "usedRules": 94
+    },
+    {
+      "url": "http://localhost:8080/assets/css/bootstrap-icons-subset.css",
+      "totalBytes": 4213,
+      "totalCharacters": 4211,
+      "usedRuleCharacters": 3683,
+      "observedUsedFraction": 0.8746,
+      "seenRules": 75,
+      "usedRules": 75
+    },
+    {
+      "url": "http://localhost:8080/assets/css/sdmc-tokens.css",
+      "totalBytes": 1046,
+      "totalCharacters": 1044,
+      "usedRuleCharacters": 966,
+      "observedUsedFraction": 0.9253,
+      "seenRules": 1,
+      "usedRules": 1
+    },
+    {
+      "url": "http://localhost:8080/assets/css/consen-base.css",
+      "totalBytes": 159988,
+      "totalCharacters": 159982,
+      "usedRuleCharacters": 29400,
+      "observedUsedFraction": 0.1838,
+      "seenRules": 206,
+      "usedRules": 206
+    },
+    {
+      "url": "http://localhost:8080/assets/css/sdmc-photography.css",
+      "totalBytes": 5277,
+      "totalCharacters": 5277,
+      "usedRuleCharacters": 4936,
+      "observedUsedFraction": 0.9354,
+      "seenRules": 58,
+      "usedRules": 58
+    },
+    {
+      "url": "http://localhost:8080/assets/css/animate-subset.css",
+      "totalBytes": 2319,
+      "totalCharacters": 2315,
+      "usedRuleCharacters": 289,
+      "observedUsedFraction": 0.1248,
+      "seenRules": 4,
+      "usedRules": 4
+    },
+    {
+      "url": "http://localhost:8080/assets/css/fonts.css",
+      "totalBytes": 5529,
+      "totalCharacters": 5527,
+      "usedRuleCharacters": 0,
+      "observedUsedFraction": 0.0,
+      "seenRules": 0,
+      "usedRules": 0
+    }
+  ]
+}

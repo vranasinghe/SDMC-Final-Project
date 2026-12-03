@@ -1,0 +1,98 @@
+[
+ [
+  "index.html",
+  "mobile",
+  {
+   "performance": 97,
+   "accessibility": 100,
+   "best-practices": 100,
+   "seo": 100
+  },
+  {
+   "first-contentful-paint": "1.7 s",
+   "largest-contentful-paint": "2.3 s",
+   "total-blocking-time": "100 ms",
+   "cumulative-layout-shift": "0"
+  }
+ ],
+ [
+  "index.html",
+  "desktop",
+  {
+   "performance": 100,
+   "accessibility": 100,
+   "best-practices": 100,
+   "seo": 100
+  },
+  {
+   "first-contentful-paint": "0.4 s",
+   "largest-contentful-paint": "0.5 s",
+   "total-blocking-time": "10 ms",
+   "cumulative-layout-shift": "0"
+  }
+ ],
+ [
+  "services/tax-advisory.html",
+  "mobile",
+  {
+   "performance": 98,
+   "accessibility": 100,
+   "best-practices": 100,
+   "seo": 100
+  },
+  {
+   "first-contentful-paint": "1.7 s",
+   "largest-contentful-paint": "2.1 s",
+   "total-blocking-time": "0 ms",
+   "cumulative-layout-shift": "0"
+  }
+ ],
+ [
+  "services/tax-advisory.html",
+  "desktop",
+  {
+   "performance": 100,
+   "accessibility": 100,
+   "best-practices": 100,
+   "seo": 100
+  },
+  {
+   "first-contentful-paint": "0.4 s",
+   "largest-contentful-paint": "0.4 s",
+   "total-blocking-time": "0 ms",
+   "cumulative-layout-shift": "0"
+  }
+ ],
+ [
+  "contact.html",
+  "mobile",
+  {
+   "performance": 96,
+   "accessibility": 100,
+   "best-practices": 100,
+   "seo": 100
+  },
+  {
+   "first-contentful-paint": "2.0 s",
+   "largest-contentful-paint": "2.4 s",
+   "total-blocking-time": "0 ms",
+   "cumulative-layout-shift": "0"
+  }
+ ],
+ [
+  "contact.html",
+  "desktop",
+  {
+   "performance": 100,
+   "accessibility": 100,
+   "best-practices": 100,
+   "seo": 100
+  },
+  {
+   "first-contentful-paint": "0.4 s",
+   "largest-contentful-paint": "0.5 s",
+   "total-blocking-time": "0 ms",
+   "cumulative-layout-shift": "0"
+  }
+ ]
+]

@@ -1,0 +1,434 @@
+{
+  "browser": "msedge",
+  "base": "http://localhost:8080",
+  "results": {
+    "404.html@1440": {
+      "console_errors": [],
+      "failed_requests": [],
+      "disallowed_hosts": [],
+      "post_requests": [],
+      "overflow_px": 0,
+      "broken_images": [],
+      "page_height": 1403
+    },
+    "404.html@375": {
+      "console_errors": [],
+      "failed_requests": [],
+      "disallowed_hosts": [],
+      "post_requests": [],
+      "overflow_px": 0,
+      "broken_images": [],
+      "page_height": 1857
+    },
+    "about.html@1440": {
+      "console_errors": [],
+      "failed_requests": [],
+      "disallowed_hosts": [],
+      "post_requests": [],
+      "overflow_px": 0,
+      "broken_images": [],
+      "page_height": 4642
+    },
+    "about.html@375": {
+      "console_errors": [],
+      "failed_requests": [],
+      "disallowed_hosts": [],
+      "post_requests": [],
+      "overflow_px": 0,
+      "broken_images": [],
+      "page_height": 7062
+    },
+    "consultation.html@1440": {
+      "console_errors": [],
+      "failed_requests": [],
+      "disallowed_hosts": [],
+      "post_requests": [],
+      "overflow_px": 0,
+      "broken_images": [],
+      "page_height": 3740
+    },
+    "consultation.html@375": {
+      "console_errors": [],
+      "failed_requests": [],
+      "disallowed_hosts": [],
+      "post_requests": [],
+      "overflow_px": 0,
+      "broken_images": [],
+      "page_height": 5897
+    },
+    "contact.html@1440": {
+      "console_errors": [],
+      "failed_requests": [],
+      "disallowed_hosts": [],
+      "post_requests": [],
+      "overflow_px": 0,
+      "broken_images": [],
+      "page_height": 3461
+    },
+    "contact.html@375": {
+      "console_errors": [],
+      "failed_requests": [],
+      "disallowed_hosts": [],
+      "post_requests": [],
+      "overflow_px": 0,
+      "broken_images": [],
+      "page_height": 5565
+    },
+    "index.html@1440": {
+      "console_errors": [],
+      "failed_requests": [],
+      "disallowed_hosts": [],
+      "post_requests": [],
+      "overflow_px": 0,
+      "broken_images": [],
+      "page_height": 10368
+    },
+    "index.html@375": {
+      "console_errors": [],
+      "failed_requests": [],
+      "disallowed_hosts": [],
+      "post_requests": [],
+      "overflow_px": 0,
+      "broken_images": [],
+      "page_height": 18200
+    },
+    "industries.html@1440": {
+      "console_errors": [],
+      "failed_requests": [],
+      "disallowed_hosts": [],
+      "post_requests": [],
+      "overflow_px": 0,
+      "broken_images": [],
+      "page_height": 4353
+    },
+    "industries.html@375": {
+      "console_errors": [],
+      "failed_requests": [],
+      "disallowed_hosts": [],
+      "post_requests": [],
+      "overflow_px": 0,
+      "broken_images": [],
+      "page_height": 6785
+    },
+    "knowledge-centre.html@1440": {
+      "console_errors": [],
+      "failed_requests": [],
+      "disallowed_hosts": [],
+      "post_requests": [],
+      "overflow_px": 0,
+      "broken_images": [],
+      "page_height": 2177
+    },
+    "knowledge-centre.html@375": {
+      "console_errors": [],
+      "failed_requests": [],
+      "disallowed_hosts": [],
+      "post_requests": [],
+      "overflow_px": 0,
+      "broken_images": [],
+      "page_height": 3001
+    },
+    "privacy-policy.html@1440": {
+      "console_errors": [],
+      "failed_requests": [],
+      "disallowed_hosts": [],
+      "post_requests": [],
+      "overflow_px": 0,
+      "broken_images": [],
+      "page_height": 2426
+    },
+    "privacy-policy.html@375": {
+      "console_errors": [],
+      "failed_requests": [],
+      "disallowed_hosts": [],
+      "post_requests": [],
+      "overflow_px": 0,
+      "broken_images": [],
+      "page_height": 3444
+    },
+    "services.html@1440": {
+      "console_errors": [],
+      "failed_requests": [],
+      "disallowed_hosts": [],
+      "post_requests": [],
+      "overflow_px": 0,
+      "broken_images": [],
+      "page_height": 4938
+    },
+    "services.html@375": {
+      "console_errors": [],
+      "failed_requests": [],
+      "disallowed_hosts": [],
+      "post_requests": [],
+      "overflow_px": 0,
+      "broken_images": [],
+      "page_height": 7687
+    },
+    "services/auditing.html@1440": {
+      "console_errors": [],
+      "failed_requests": [],
+      "disallowed_hosts": [],
+      "post_requests": [],
+      "overflow_px": 0,
+      "broken_images": [],
+      "page_height": 4468
+    },
+    "services/auditing.html@375": {
+      "console_errors": [],
+      "failed_requests": [],
+      "disallowed_hosts": [],
+      "post_requests": [],
+      "overflow_px": 0,
+      "broken_images": [],
+      "page_height": 8397
+    },
+    "services/bookkeeping-accounting.html@1440": {
+      "console_errors": [],
+      "failed_requests": [],
+      "disallowed_hosts": [],
+      "post_requests": [],
+      "overflow_px": 0,
+      "broken_images": [],
+      "page_height": 4385
+    },
+    "services/bookkeeping-accounting.html@375": {
+      "console_errors": [],
+      "failed_requests": [],
+      "disallowed_hosts": [],
+      "post_requests": [],
+      "overflow_px": 0,
+      "broken_images": [],
+      "page_height": 8227
+    },
+    "services/business-consulting.html@1440": {
+      "console_errors": [],
+      "failed_requests": [],
+      "disallowed_hosts": [],
+      "post_requests": [],
+      "overflow_px": 0,
+      "broken_images": [],
+      "page_height": 4333
+    },
+    "services/business-consulting.html@375": {
+      "console_errors": [],
+      "failed_requests": [],
+      "disallowed_hosts": [],
+      "post_requests": [],
+      "overflow_px": 0,
+      "broken_images": [],
+      "page_height": 8134
+    },
+    "services/company-secretarial.html@1440": {
+      "console_errors": [],
+      "failed_requests": [],
+      "disallowed_hosts": [],
+      "post_requests": [],
+      "overflow_px": 0,
+      "broken_images": [],
+      "page_height": 4347
+    },
+    "services/company-secretarial.html@375": {
+      "console_errors": [],
+      "failed_requests": [],
+      "disallowed_hosts": [],
+      "post_requests": [],
+      "overflow_px": 0,
+      "broken_images": [],
+      "page_height": 8174
+    },
+    "services/employee-training.html@1440": {
+      "console_errors": [],
+      "failed_requests": [],
+      "disallowed_hosts": [],
+      "post_requests": [],
+      "overflow_px": 0,
+      "broken_images": [],
+      "page_height": 4283
+    },
+    "services/employee-training.html@375": {
+      "console_errors": [
+        "Failed to load resource: net::ERR_NAME_NOT_RESOLVED"
+      ],
+      "failed_requests": [
+        "https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600;700&family=Rubik:wght@400;500;600&display=swap"
+      ],
+      "disallowed_hosts": [],
+      "post_requests": [],
+      "overflow_px": 0,
+      "broken_images": [],
+      "page_height": 7980
+    },
+    "services/erp-consulting.html@1440": {
+      "console_errors": [
+        "Failed to load resource: net::ERR_NAME_NOT_RESOLVED"
+      ],
+      "failed_requests": [
+        "https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600;700&family=Rubik:wght@400;500;600&display=swap"
+      ],
+      "disallowed_hosts": [],
+      "post_requests": [],
+      "overflow_px": 0,
+      "broken_images": [],
+      "page_height": 4359
+    },
+    "services/erp-consulting.html@375": {
+      "console_errors": [
+        "Failed to load resource: net::ERR_NAME_NOT_RESOLVED"
+      ],
+      "failed_requests": [
+        "https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600;700&family=Rubik:wght@400;500;600&display=swap"
+      ],
+      "disallowed_hosts": [],
+      "post_requests": [],
+      "overflow_px": 0,
+      "broken_images": [],
+      "page_height": 8153
+    },
+    "services/financial-restructuring.html@1440": {
+      "console_errors": [
+        "Failed to load resource: net::ERR_NAME_NOT_RESOLVED"
+      ],
+      "failed_requests": [
+        "https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600;700&family=Rubik:wght@400;500;600&display=swap"
+      ],
+      "disallowed_hosts": [],
+      "post_requests": [],
+      "overflow_px": 0,
+      "broken_images": [],
+      "page_height": 4310
+    },
+    "services/financial-restructuring.html@375": {
+      "console_errors": [
+        "Failed to load resource: net::ERR_NAME_NOT_RESOLVED"
+      ],
+      "failed_requests": [
+        "https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600;700&family=Rubik:wght@400;500;600&display=swap"
+      ],
+      "disallowed_hosts": [],
+      "post_requests": [],
+      "overflow_px": 0,
+      "broken_images": [],
+      "page_height": 8069
+    },
+    "services/investment-analysis.html@1440": {
+      "console_errors": [
+        "Failed to load resource: net::ERR_NAME_NOT_RESOLVED"
+      ],
+      "failed_requests": [
+        "https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600;700&family=Rubik:wght@400;500;600&display=swap"
+      ],
+      "disallowed_hosts": [],
+      "post_requests": [],
+      "overflow_px": 0,
+      "broken_images": [],
+      "page_height": 4456
+    },
+    "services/investment-analysis.html@375": {
+      "console_errors": [
+        "Failed to load resource: net::ERR_NAME_NOT_RESOLVED"
+      ],
+      "failed_requests": [
+        "https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600;700&family=Rubik:wght@400;500;600&display=swap"
+      ],
+      "disallowed_hosts": [],
+      "post_requests": [],
+      "overflow_px": 0,
+      "broken_images": [],
+      "page_height": 8298
+    },
+    "services/payroll-epf-etf.html@1440": {
+      "console_errors": [
+        "Failed to load resource: net::ERR_NAME_NOT_RESOLVED"
+      ],
+      "failed_requests": [
+        "https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600;700&family=Rubik:wght@400;500;600&display=swap"
+      ],
+      "disallowed_hosts": [],
+      "post_requests": [],
+      "overflow_px": 0,
+      "broken_images": [],
+      "page_height": 4269
+    },
+    "services/payroll-epf-etf.html@375": {
+      "console_errors": [],
+      "failed_requests": [],
+      "disallowed_hosts": [],
+      "post_requests": [],
+      "overflow_px": 0,
+      "broken_images": [],
+      "page_height": 8169
+    },
+    "services/project-management.html@1440": {
+      "console_errors": [],
+      "failed_requests": [],
+      "disallowed_hosts": [],
+      "post_requests": [],
+      "overflow_px": 0,
+      "broken_images": [],
+      "page_height": 4272
+    },
+    "services/project-management.html@375": {
+      "console_errors": [],
+      "failed_requests": [],
+      "disallowed_hosts": [],
+      "post_requests": [],
+      "overflow_px": 0,
+      "broken_images": [],
+      "page_height": 8171
+    },
+    "services/tax-advisory.html@1440": {
+      "console_errors": [],
+      "failed_requests": [],
+      "disallowed_hosts": [],
+      "post_requests": [],
+      "overflow_px": 0,
+      "broken_images": [],
+      "page_height": 4373
+    },
+    "services/tax-advisory.html@375": {
+      "console_errors": [],
+      "failed_requests": [],
+      "disallowed_hosts": [],
+      "post_requests": [],
+      "overflow_px": 0,
+      "broken_images": [],
+      "page_height": 8292
+    },
+    "terms.html@1440": {
+      "console_errors": [],
+      "failed_requests": [],
+      "disallowed_hosts": [],
+      "post_requests": [],
+      "overflow_px": 0,
+      "broken_images": [],
+      "page_height": 2163
+    },
+    "terms.html@375": {
+      "console_errors": [],
+      "failed_requests": [],
+      "disallowed_hosts": [],
+      "post_requests": [],
+      "overflow_px": 0,
+      "broken_images": [],
+      "page_height": 3023
+    }
+  },
+  "failures": [
+    "services/employee-training.html@375: console_errors: ['Failed to load resource: net::ERR_NAME_NOT_RESOLVED']",
+    "services/employee-training.html@375: failed_requests: ['https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600;700&family=Rubik:wght@400;500;600&display=swap']",
+    "services/erp-consulting.html@1440: console_errors: ['Failed to load resource: net::ERR_NAME_NOT_RESOLVED']",
+    "services/erp-consulting.html@1440: failed_requests: ['https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600;700&family=Rubik:wght@400;500;600&display=swap']",
+    "services/erp-consulting.html@375: console_errors: ['Failed to load resource: net::ERR_NAME_NOT_RESOLVED']",
+    "services/erp-consulting.html@375: failed_requests: ['https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600;700&family=Rubik:wght@400;500;600&display=swap']",
+    "services/financial-restructuring.html@1440: console_errors: ['Failed to load resource: net::ERR_NAME_NOT_RESOLVED']",
+    "services/financial-restructuring.html@1440: failed_requests: ['https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600;700&family=Rubik:wght@400;500;600&display=swap']",
+    "services/financial-restructuring.html@375: console_errors: ['Failed to load resource: net::ERR_NAME_NOT_RESOLVED']",
+    "services/financial-restructuring.html@375: failed_requests: ['https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600;700&family=Rubik:wght@400;500;600&display=swap']",
+    "services/investment-analysis.html@1440: console_errors: ['Failed to load resource: net::ERR_NAME_NOT_RESOLVED']",
+    "services/investment-analysis.html@1440: failed_requests: ['https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600;700&family=Rubik:wght@400;500;600&display=swap']",
+    "services/investment-analysis.html@375: console_errors: ['Failed to load resource: net::ERR_NAME_NOT_RESOLVED']",
+    "services/investment-analysis.html@375: failed_requests: ['https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600;700&family=Rubik:wght@400;500;600&display=swap']",
+    "services/payroll-epf-etf.html@1440: console_errors: ['Failed to load resource: net::ERR_NAME_NOT_RESOLVED']",
+    "services/payroll-epf-etf.html@1440: failed_requests: ['https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600;700&family=Rubik:wght@400;500;600&display=swap']"
+  ]
+}

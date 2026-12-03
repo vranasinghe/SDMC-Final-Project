@@ -5,8 +5,9 @@
 //   node scripts/regression.ts seo                                  original seo_checks.py (production builds)
 //
 // The original site is built from the COMMITTED sdmc/ (HEAD) in a throwaway `git worktree` under the
-// OS temp folder, never in sdmc/ itself, and removed afterwards. The Next.js side is the static export
-// in out/ (decision D-1), which must already be built for the same SDMC_ENV (`npm run build:export`).
+// OS temp folder, never in sdmc/ itself, and removed afterwards. The Next.js side is the
+// production server build (.next/standalone, `npm run build` first), served by scripts/serve.ts and
+// reading the TEST database (TEST_DATABASE_URL), which is reset and seeded first (tests/e2e/prepare-db.ts).
 // Production (SDMC_ENV=production) builds the original with --env=production and runs its own CSS
 // optimiser, as its production procedure does. Needs Python 3 with Playwright, Pillow and NumPy, and
 // Microsoft Edge (the tools fall back to Playwright's Chromium). Output: test-results/regression/.
@@ -30,7 +31,13 @@ function run(cmd: string, args: string[], cwd: string): number {
 
 if (!['visual', 'suites', 'seo'].includes(mode)) { console.error(`unknown mode "${mode}" (visual | suites | seo)`); process.exit(2); }
 if (mode === 'seo' && !env.isProduction) { console.error('seo needs SDMC_ENV=production (the original checks run on production builds only)'); process.exit(2); }
-if (!fs.existsSync(path.join(process.cwd(), 'out', '_headers'))) { console.error('out/ not found — run `npm run build:export` first (same SDMC_ENV).'); process.exit(2); }
+if (!fs.existsSync(path.join(process.cwd(), '.next', 'standalone'))) { console.error('.next/standalone not found — run `npm run build` first.'); process.exit(2); }
+
+// Every Next.js server started from here (also by the Python tools) reads the seeded test database.
+if (fs.existsSync('.env')) process.loadEnvFile('.env');
+if (!process.env.TEST_DATABASE_URL) { console.error('TEST_DATABASE_URL is not set (see .env.example).'); process.exit(2); }
+if (run(process.execPath, ['tests/e2e/prepare-db.ts'], process.cwd()) !== 0) process.exit(1);
+process.env.DATABASE_URL = process.env.TEST_DATABASE_URL;
 
 const wt = fs.mkdtempSync(path.join(os.tmpdir(), 'sdmc-original-'));
 fs.rmSync(wt, { recursive: true, force: true });
@@ -56,7 +63,7 @@ try {
     const suites = opt('suites', 'site,interaction,focus,motion,responsive,asset,photography_browser');
     failed ||= run(python, ['-I', tool('run_original_suites.py'), sdmc, out, '--suites', suites, '--next-server', 'export'], process.cwd()) !== 0;
   } else {
-    const server = spawn('node', ['scripts/serve-export.ts', '--port=3100'], { stdio: 'ignore', shell: false });
+    const server = spawn('node', ['scripts/serve.ts', '--port=3100'], { stdio: 'ignore', shell: false });
     try {
       await new Promise((r) => setTimeout(r, 1500));
       failed ||= run(python, ['-I', tool('run_seo_checks.py'), sdmc, out, '--next', 'http://127.0.0.1:3100'], process.cwd()) !== 0;

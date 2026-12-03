@@ -1,0 +1,34 @@
+[
+ [
+  "services",
+  "mobile",
+  {
+   "performance": 89,
+   "accessibility": 96,
+   "best-practices": 100,
+   "seo": 100
+  },
+  {
+   "first-contentful-paint": "2.0 s",
+   "largest-contentful-paint": "3.5 s",
+   "total-blocking-time": "10 ms",
+   "cumulative-layout-shift": "0"
+  }
+ ],
+ [
+  "services",
+  "desktop",
+  {
+   "performance": 99,
+   "accessibility": 96,
+   "best-practices": 100,
+   "seo": 100
+  },
+  {
+   "first-contentful-paint": "0.5 s",
+   "largest-contentful-paint": "0.9 s",
+   "total-blocking-time": "0 ms",
+   "cumulative-layout-shift": "0.005"
+  }
+ ]
+]

@@ -1,6 +1,6 @@
-// HTTP security headers (docs/nextjs/SECURITY_MIGRATION.md §3–§4): ONE typed table, written in
-// two formats by scripts/hosting.ts — next.config headers() for server hosting, a `_headers` host
-// file for a static export (decision D-1). No imports, so the build scripts can use it directly.
+// HTTP security headers (docs/nextjs/SECURITY_MIGRATION.md §3–§4, docs/admin/06_SECURITY_REPORT.md):
+// the static table is applied by next.config.ts headers(), the per-request CSP by src/proxy.ts.
+// No imports, so scripts can use it directly.
 
 export interface HttpHeader {
   readonly key: string;
@@ -8,28 +8,29 @@ export interface HttpHeader {
 }
 
 /**
- * Hash-based CSP (SECURITY_MIGRATION §3.3). No 'unsafe-inline', no 'unsafe-eval':
- *   script-src  'self' + the SHA-256 of every inline <script> Next.js writes into THIS page
- *               (RSC flight data and bootstrap; they change with every build, so the hashes are
- *               computed from the build output, see scripts/hosting.ts).
- *   style-src   'self' + 'unsafe-hashes' for the photograph focal-point style attributes
- *               (deviation B6, docs/nextjs/M2_REPORT.md); nothing else inline is allowed.
- * JSON-LD (`application/ld+json`) is data, never executed, and needs no hash.
+ * Runtime CSP for server hosting (docs/admin/06_SECURITY_REPORT.md §3). Pages are rendered per
+ * request, so build-time hashes cannot cover Next.js's inline scripts any more. Instead a fresh
+ * random nonce per request (set by src/proxy.ts) authorises them; Next.js reads it from the
+ * request's CSP header and adds it to every script it writes. Still no 'unsafe-inline' and, in
+ * production, no 'unsafe-eval'.
+ *   script-src  'self' 'nonce-…' + fixed hashes (the constant RevealBeforePaint script)
+ *   style-src   'self' + 'unsafe-hashes' for the known photograph focal-point style values
+ * Development adds 'unsafe-eval' and ws: (React Refresh / HMR); never sent in production.
  */
-export function contentSecurityPolicy(scriptHashes: readonly string[], styleHashes: readonly string[]): string {
+export function runtimeContentSecurityPolicy(nonce: string, scriptHashes: readonly string[], styleHashes: readonly string[], { development = false }: { development?: boolean } = {}): string {
   const q = (hashes: readonly string[]) => [...new Set(hashes)].sort().map((h) => `'sha256-${h}'`);
   return [
     "default-src 'self'",
-    ["script-src 'self'", ...q(scriptHashes)].join(' '),
+    ["script-src 'self'", `'nonce-${nonce}'`, ...q(scriptHashes), ...(development ? ["'unsafe-eval'"] : [])].join(' '),
     ["style-src 'self'", ...(styleHashes.length ? ["'unsafe-hashes'", ...q(styleHashes)] : [])].join(' '),
-    "img-src 'self' data:",
+    "img-src 'self' data: blob:",
     "font-src 'self'",
-    "connect-src 'self'",
+    ["connect-src 'self'", ...(development ? ['ws:'] : [])].join(' '),
     "object-src 'none'",
     "base-uri 'self'",
     "form-action 'self'",
     "frame-ancestors 'none'",
-    'upgrade-insecure-requests',
+    ...(development ? [] : ['upgrade-insecure-requests']),
   ].join('; ');
 }
 

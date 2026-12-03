@@ -1,0 +1,164 @@
+
+> sdmc-nextjs@0.1.0 test:visual
+> node scripts/regression.ts visual
+
+
+▶ git worktree add -q --detach C:\Users\LENOVO\AppData\Local\Temp\sdmc-original-j3eJuf HEAD
+
+▶ node build/build.mjs --env=production
+SDMC build — env: production
+  skipped in production (draftOnly): privacy-policy.html, terms.html
+  pages: 19  files in dist: 255
+✔ Build OK in 296 ms (0 warning(s))
+
+▶ python -I tools/optimise-css.py --base http://127.0.0.1:8091
+3250 distinct normalised selectors to test
+matched 282, unparseable (kept) 0, unused 2968
+assets/vendor/bootstrap/bootstrap.min.css: 158 KB -> 6 KB
+assets/css/consen-base.css: 156 KB -> 28 KB
+assets/css/consen-responsive.css: 72 KB -> 16 KB
+dist/ updated
+bundled 11 stylesheets -> assets/css/site.min.css (115 KB); pages now load 1 stylesheet
+
+▶ python -I C:\Users\LENOVO\Downloads\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\sdmc-nextjs\tests\visual\page_parity.py C:\Users\LENOVO\AppData\Local\Temp\sdmc-original-j3eJuf\sdmc C:\Users\LENOVO\Downloads\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\sdmc-nextjs\test-results\regression\visual-production\nojs --pages 404.html,about.html,consultation.html,contact.html,index.html,industries.html,knowledge-centre.html,services.html,services/auditing.html,services/bookkeeping-accounting.html,services/business-consulting.html,services/company-secretarial.html,services/employee-training.html,services/erp-consulting.html,services/financial-restructuring.html,services/investment-analysis.html,services/payroll-epf-etf.html,services/project-management.html,services/tax-advisory.html --widths 375,1024,1440 --next-server export
+ok   structure 404.html → /this-page-does-not-exist-m6
+ok   structure about.html → /about
+ok   structure consultation.html → /consultation
+ok   structure contact.html → /contact
+ok   structure index.html → /
+ok   structure industries.html → /industries
+ok   structure knowledge-centre.html → /knowledge-centre
+ok   structure services.html → /services
+ok   structure services/auditing.html → /services/auditing
+ok   structure services/bookkeeping-accounting.html → /services/bookkeeping-accounting
+ok   structure services/business-consulting.html → /services/business-consulting
+ok   structure services/company-secretarial.html → /services/company-secretarial
+ok   structure services/employee-training.html → /services/employee-training
+ok   structure services/erp-consulting.html → /services/erp-consulting
+ok   structure services/financial-restructuring.html → /services/financial-restructuring
+ok   structure services/investment-analysis.html → /services/investment-analysis
+ok   structure services/payroll-epf-etf.html → /services/payroll-epf-etf
+ok   structure services/project-management.html → /services/project-management
+ok   structure services/tax-advisory.html → /services/tax-advisory
+ok   visual 404_375: 0.0000% (0 px) 2047→2047px
+ok   visual about_375: 0.0000% (0 px) 7374→7374px
+ok   visual consultation_375: 0.0000% (0 px) 7221→7221px
+ok   visual contact_375: 0.0000% (0 px) 5932→5932px
+ok   visual index_375: 0.0000% (0 px) 22162→22162px
+ok   visual industries_375: 0.0000% (0 px) 7307→7307px
+ok   visual knowledge-centre_375: 0.0000% (0 px) 3224→3224px
+ok   visual services_375: 0.0000% (0 px) 9663→9663px
+ok   visual services_auditing_375: 0.0000% (0 px) 9066→9066px
+ok   visual services_bookkeeping-accounting_375: 0.0000% (0 px) 8896→8896px
+ok   visual services_business-consulting_375: 0.0000% (0 px) 8803→8803px
+ok   visual services_company-secretarial_375: 0.0000% (0 px) 8819→8819px
+ok   visual services_employee-training_375: 0.0000% (0 px) 8728→8728px
+ok   visual services_erp-consulting_375: 0.0000% (0 px) 8903→8903px
+ok   visual services_financial-restructuring_375: 0.0000% (0 px) 8870→8870px
+ok   visual services_investment-analysis_375: 0.0000% (0 px) 9122→9122px
+ok   visual services_payroll-epf-etf_375: 0.0000% (0 px) 8815→8815px
+ok   visual services_project-management_375: 0.0000% (0 px) 8840→8840px
+ok   visual services_tax-advisory_375: 0.0000% (0 px) 9011→9011px
+ok   visual 404_1024: 0.0000% (0 px) 1459→1459px
+ok   visual about_1024: 0.0000% (0 px) 4722→4722px
+ok   visual consultation_1024: 0.0000% (0 px) 4392→4392px
+ok   visual contact_1024: 0.0000% (0 px) 3589→3589px
+ok   visual index_1024: 0.0000% (0 px) 12765→12765px
+ok   visual industries_1024: 0.0000% (0 px) 5069→5069px
+ok   visual knowledge-centre_1024: 0.0000% (0 px) 2281→2281px
+ok   visual services_1024: 0.0000% (0 px) 5488→5488px
+ok   visual services_auditing_1024: 0.0000% (0 px) 4961→4961px
+ok   visual services_bookkeeping-accounting_1024: 0.0000% (0 px) 4700→4700px
+ok   visual services_business-consulting_1024: 0.0000% (0 px) 4723→4723px
+ok   visual services_company-secretarial_1024: 0.0000% (0 px) 4803→4803px
+ok   visual services_employee-training_1024: 0.0000% (0 px) 4623→4623px
+ok   visual services_erp-consulting_1024: 0.0000% (0 px) 4727→4727px
+ok   visual services_financial-restructuring_1024: 0.0000% (0 px) 4746→4746px
+ok   visual services_investment-analysis_1024: 0.0000% (0 px) 4888→4888px
+ok   visual services_payroll-epf-etf_1024: 0.0000% (0 px) 4676→4676px
+ok   visual services_project-management_1024: 0.0000% (0 px) 4727→4727px
+ok   visual services_tax-advisory_1024: 0.0000% (0 px) 4875→4875px
+ok   visual 404_1440: 0.0000% (0 px) 1445→1445px
+ok   visual about_1440: 0.0000% (0 px) 4687→4687px
+ok   visual consultation_1440: 0.0000% (0 px) 4312→4312px
+ok   visual contact_1440: 0.0000% (0 px) 3506→3506px
+ok   visual index_1440: 0.0000% (0 px) 12866→12866px
+ok   visual industries_1440: 0.0000% (0 px) 5076→5076px
+ok   visual knowledge-centre_1440: 0.0000% (0 px) 2222→2222px
+ok   visual services_1440: 0.0000% (0 px) 5303→5303px
+ok   visual services_auditing_1440: 0.0000% (0 px) 4753→4753px
+ok   visual services_bookkeeping-accounting_1440: 0.0000% (0 px) 4671→4671px
+ok   visual services_business-consulting_1440: 0.0000% (0 px) 4619→4619px
+ok   visual services_company-secretarial_1440: 0.0000% (0 px) 4581→4581px
+ok   visual services_employee-training_1440: 0.0000% (0 px) 4543→4543px
+ok   visual services_erp-consulting_1440: 0.0000% (0 px) 4619→4619px
+ok   visual services_financial-restructuring_1440: 0.0000% (0 px) 4607→4607px
+ok   visual services_investment-analysis_1440: 0.0000% (0 px) 4754→4754px
+ok   visual services_payroll-epf-etf_1440: 0.0000% (0 px) 4554→4554px
+ok   visual services_project-management_1440: 0.0000% (0 px) 4558→4558px
+ok   visual services_tax-advisory_1440: 0.0000% (0 px) 4685→4685px
+
+structure: 19/19 identical; visual: 57/57 pixel-identical
+
+▶ python -I C:\Users\LENOVO\Downloads\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\sdmc-nextjs\tests\visual\page_parity.py C:\Users\LENOVO\AppData\Local\Temp\sdmc-original-j3eJuf\sdmc C:\Users\LENOVO\Downloads\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\sdmc-nextjs\test-results\regression\visual-production\js --pages 404.html,about.html,consultation.html,contact.html,index.html,industries.html,knowledge-centre.html,services.html,services/auditing.html,services/bookkeeping-accounting.html,services/business-consulting.html,services/company-secretarial.html,services/employee-training.html,services/erp-consulting.html,services/financial-restructuring.html,services/investment-analysis.html,services/payroll-epf-etf.html,services/project-management.html,services/tax-advisory.html --widths 375,1024,1440 --next-server export --js
+ok   visual 404_375: 0.0000% (0 px) 2047→2047px
+ok   visual about_375: 0.0000% (0 px) 7374→7374px
+ok   visual consultation_375: 0.0000% (0 px) 6466→6466px
+ok   visual contact_375: 0.0000% (0 px) 5932→5932px
+ok   visual index_375: 0.0000% (0 px) 21382→21382px
+ok   visual industries_375: 0.0000% (0 px) 7307→7307px
+ok   visual knowledge-centre_375: 0.0000% (0 px) 3224→3224px
+ok   visual services_375: 0.0000% (0 px) 9981→9981px
+ok   visual services_auditing_375: 0.0000% (0 px) 8957→8957px
+ok   visual services_bookkeeping-accounting_375: 0.0000% (0 px) 8786→8786px
+ok   visual services_business-consulting_375: 0.0000% (0 px) 8694→8694px
+ok   visual services_company-secretarial_375: 0.0000% (0 px) 8734→8734px
+ok   visual services_employee-training_375: 0.0000% (0 px) 8644→8644px
+ok   visual services_erp-consulting_375: 0.0000% (0 px) 8818→8818px
+ok   visual services_financial-restructuring_375: 0.0000% (0 px) 8786→8786px
+ok   visual services_investment-analysis_375: 0.0000% (0 px) 8988→8988px
+ok   visual services_payroll-epf-etf_375: 0.0000% (0 px) 8706→8706px
+ok   visual services_project-management_375: 0.0000% (0 px) 8731→8731px
+ok   visual services_tax-advisory_375: 0.0000% (0 px) 8852→8852px
+ok   visual 404_1024: 0.0000% (0 px) 1459→1459px
+ok   visual about_1024: 0.0000% (0 px) 4722→4722px
+ok   visual consultation_1024: 0.0000% (0 px) 3860→3860px
+ok   visual contact_1024: 0.0000% (0 px) 3589→3589px
+ok   visual index_1024: 0.0000% (0 px) 12388→12388px
+ok   visual industries_1024: 0.0000% (0 px) 5069→5069px
+ok   visual knowledge-centre_1024: 0.0000% (0 px) 2281→2281px
+ok   visual services_1024: 0.0000% (0 px) 5630→5630px
+ok   visual services_auditing_1024: 0.0000% (0 px) 4876→4876px
+ok   visual services_bookkeeping-accounting_1024: 0.0000% (0 px) 4616→4616px
+ok   visual services_business-consulting_1024: 0.0000% (0 px) 4639→4639px
+ok   visual services_company-secretarial_1024: 0.0000% (0 px) 4744→4744px
+ok   visual services_employee-training_1024: 0.0000% (0 px) 4563→4563px
+ok   visual services_erp-consulting_1024: 0.0000% (0 px) 4642→4642px
+ok   visual services_financial-restructuring_1024: 0.0000% (0 px) 4662→4662px
+ok   visual services_investment-analysis_1024: 0.0000% (0 px) 4804→4804px
+ok   visual services_payroll-epf-etf_1024: 0.0000% (0 px) 4591→4591px
+ok   visual services_project-management_1024: 0.0000% (0 px) 4642→4642px
+ok   visual services_tax-advisory_1024: 0.0000% (0 px) 4766→4766px
+ok   visual 404_1440: 0.0000% (0 px) 1445→1445px
+ok   visual about_1440: 0.0000% (0 px) 4687→4687px
+ok   visual consultation_1440: 0.0000% (0 px) 3785→3785px
+ok   visual contact_1440: 0.0000% (0 px) 3506→3506px
+ok   visual index_1440: 0.0000% (0 px) 12443→12443px
+ok   visual industries_1440: 0.0000% (0 px) 5076→5076px
+ok   visual knowledge-centre_1440: 0.0000% (0 px) 2222→2222px
+ok   visual services_1440: 0.0000% (0 px) 5446→5446px
+ok   visual services_auditing_1440: 0.0000% (0 px) 4666→4666px
+ok   visual services_bookkeeping-accounting_1440: 0.0000% (0 px) 4583→4583px
+ok   visual services_business-consulting_1440: 0.0000% (0 px) 4531→4531px
+ok   visual services_company-secretarial_1440: 0.0000% (0 px) 4519→4519px
+ok   visual services_employee-training_1440: 0.0000% (0 px) 4481→4481px
+ok   visual services_erp-consulting_1440: 0.0000% (0 px) 4557→4557px
+ok   visual services_financial-restructuring_1440: 0.0000% (0 px) 4545→4545px
+ok   visual services_investment-analysis_1440: 0.0000% (0 px) 4666→4666px
+ok   visual services_payroll-epf-etf_1440: 0.0000% (0 px) 4467→4467px
+ok   visual services_project-management_1440: 0.0000% (0 px) 4470→4470px
+ok   visual services_tax-advisory_1440: 0.0000% (0 px) 4571→4571px
+
+structure: 0/0 identical; visual: 57/57 pixel-identical
+
+✔ regression visual (production) passed — test-results\regression\visual-production

@@ -1,0 +1,26 @@
+PASS  robots.txt allows crawling and names the sitemap             
+PASS  No draft legal pages or test fixtures in a production build  
+PASS  SEO 404.html                                                 
+PASS  SEO about.html                                               
+PASS  SEO consultation.html                                        
+PASS  SEO contact.html                                             
+PASS  SEO index.html                                               
+PASS  SEO industries.html                                          
+PASS  SEO knowledge-centre.html                                    
+PASS  SEO services.html                                            
+PASS  SEO services/auditing.html                                   
+PASS  SEO services/bookkeeping-accounting.html                     
+PASS  SEO services/business-consulting.html                        
+PASS  SEO services/company-secretarial.html                        
+PASS  SEO services/employee-training.html                          
+PASS  SEO services/erp-consulting.html                             
+PASS  SEO services/financial-restructuring.html                    
+PASS  SEO services/investment-analysis.html                        
+PASS  SEO services/payroll-epf-etf.html                            
+PASS  SEO services/project-management.html                         
+PASS  SEO services/tax-advisory.html                               
+PASS  All 19 titles unique                                         
+PASS  All 19 meta descriptions unique                              
+PASS  sitemap.xml lists exactly the 18 indexable pages             
+
+24/24 checks passed

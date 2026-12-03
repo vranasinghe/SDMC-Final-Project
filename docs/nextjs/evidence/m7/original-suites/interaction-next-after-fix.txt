@@ -1,0 +1,108 @@
+PASS  Skip link is first Tab stop and becomes visible                    class=sdmc-skip-link top=0
+PASS  Skip link moves focus to <main>                                    
+PASS  Keyboard focus ring visible on nav link                            solid 3px
+PASS  Services dropdown opens on keyboard focus                          visible
+PASS  Tab moves into dropdown items                                      
+PASS  Escape closes dropdown and returns focus to parent link            hidden, focus=Our Services
+PASS  Dropdown lists the 6 service categories                            6
+PASS  Header becomes sticky after scrolling                              
+PASS  Back-to-top button appears after scrolling                         visible
+PASS  Back-to-top returns to top                                         0
+PASS  Exactly one desktop nav item has aria-current=page                 ['Home']
+PASS  FAQ has 7 questions                                                7
+PASS  FAQ: first answer open, others collapsed                           
+PASS  FAQ: Enter opens the focused question and closes the previous one  
+PASS  FAQ: Space toggles it closed                                       
+PASS  FAQ answers use contact details from config                        
+PASS  Form submit enabled by JS                                          
+PASS  Empty submit shows error summary with 5 required-field errors      5
+PASS  Error summary receives focus                                       
+PASS  Invalid fields marked aria-invalid                                 
+PASS  Invalid email and phone are reported                               ['Enter a valid email address, for example name@company.lk.', 'Enter a valid telephone number, for example 077 123 4567.', 'Please select service required.', 'Please confirm you agree before sending your request.']
+PASS  Valid submit: summary hidden, not-sent status shown                Your request has not been sent. Online consultation requests are not connected y
+PASS  Valid submit: preview notice focused (phone/email alternatives)    
+PASS  Valid submit: NO non-GET network request made                      []
+PASS  Valid submit: nothing stored in localStorage/sessionStorage        
+PASS  No success/confirmation wording shown                              
+PASS  Contrast .sdmc-topbar li                                           11.91:1 (need 4.5)
+PASS  Contrast .sdmc-topbar a                                            13.23:1 (need 4.5)
+PASS  Contrast .sdmc-topbar-tagline                                      6.65:1 (need 4.5)
+PASS  Contrast .consen_menu .nav_scroll > li:nth-child(2) > a            12.52:1 (need 4.5)
+PASS  Contrast .consen_menu .nav_scroll > li > a[aria-current]           6.07:1 (need 4.5)
+PASS  Contrast .sdmc-header-cta a                                        6.07:1 (need 4.5)
+PASS  Contrast .sdmc-hero__eyebrow                                       6.65:1 (need 4.5)
+PASS  Contrast .sdmc-hero h1                                             16.14:1 (need 3)
+PASS  Contrast .sdmc-hero__highlight                                     6.65:1 (need 3)
+PASS  Contrast .sdmc-hero .slider-content p:not(.sdmc-eyebrow)           13.23:1 (need 4.5)
+PASS  Contrast .sdmc-hero__actions .sdmc-btn                             6.07:1 (need 4.5)
+PASS  Contrast .sdmc-hero__actions .sdmc-btn--outline                    16.14:1 (need 4.5)
+PASS  Contrast .feature-title h3                                         12.52:1 (need 3)
+PASS  Contrast .feature-text p                                           4.76:1 (need 4.5)
+PASS  Contrast .about-area .sdmc-kicker                                  5.47:1 (need 4.5)
+PASS  Contrast .about-area .consen-section-title h2                      12.52:1 (need 3)
+PASS  Contrast .about-area .consen-section-title h2 span                 5.47:1 (need 3)
+PASS  Contrast .about-area .about-text1                                  4.76:1 (need 4.5)
+PASS  Contrast .dreamit-icon-list li span                                12.52:1 (need 4.5)
+PASS  Contrast .service-area .sdmc-kicker                                6.65:1 (need 4.5) [bg image — verify visually]
+PASS  Contrast .service-area .consen-section-title h2                    16.14:1 (need 3) [bg image — verify visually]
+PASS  Contrast .service-area .consen-section-title h2 span               6.65:1 (need 3) [bg image — verify visually]
+PASS  Contrast .service-area .sdmc-section-lead                          11.91:1 (need 4.5) [bg image — verify visually]
+PASS  Contrast .sdmc-service-card h3                                     12.52:1 (need 4.5)
+PASS  Contrast .sdmc-service-card .em-service-text p                     4.76:1 (need 4.5)
+PASS  Contrast .sdmc-service-card .service-button a                      5.03:1 (need 4.5)
+PASS  Contrast .service-bottom-text p                                    13.23:1 (need 4.5) [bg image — verify visually]
+PASS  Contrast .sdmc-commitments h3                                      12.52:1 (need 4.5) [bg image — verify visually]
+PASS  Contrast .sdmc-commitments p                                       4.76:1 (need 4.5) [bg image — verify visually]
+PASS  Contrast .sdmc-principle h3                                        12.52:1 (need 3)
+PASS  Contrast .sdmc-principle p                                         4.76:1 (need 4.5)
+PASS  Contrast .testimonial-area .sdmc-section-lead                      11.91:1 (need 4.5)
+PASS  Contrast .case-study-area .consen-section-title p                  5.47:1 (need 4.5)
+PASS  Contrast .sdmc-industry-card__body h3                              12.52:1 (need 3)
+PASS  Contrast .sdmc-industry-card__body p                               4.76:1 (need 4.5)
+PASS  Contrast .process-text p                                           11.91:1 (need 4.5) [bg image — verify visually]
+PASS  Contrast .sdmc-step-number                                         5.16:1 (need 4.5) [bg image — verify visually]
+PASS  Contrast .style-two .process-title h3                              12.52:1 (need 4.5) [bg image — verify visually]
+PASS  Contrast .style-two .process-title p                               10.03:1 (need 4.5) [bg image — verify visually]
+PASS  Contrast .sdmc-consultant .team-title h3                           12.52:1 (need 4.5)
+PASS  Contrast .sdmc-consultant .team-title span                         5.16:1 (need 4.5)
+PASS  Contrast .sdmc-acc-btn                                             5.47:1 (need 4.5)
+PASS  Contrast .sdmc-acc-btn[aria-expanded=true]                         5.47:1 (need 4.5)
+PASS  Contrast .sdmc-acc-panel p                                         7.61:1 (need 4.5) [bg image — verify visually]
+PASS  Contrast .sdmc-form-card .contact-form-title h2                    12.52:1 (need 3)
+PASS  Contrast .sdmc-form-card .contact-form-title p                     10.42:1 (need 4.5)
+PASS  Contrast .sdmc-form__note                                          4.76:1 (need 4.5)
+PASS  Contrast .sdmc-field label                                         14.63:1 (need 4.5)
+PASS  Contrast .sdmc-optional                                            4.76:1 (need 4.5)
+PASS  Contrast .sdmc-field__hint                                         4.76:1 (need 4.5)
+PASS  Contrast .sdmc-required                                            6.07:1 (need 4.5)
+PASS  Contrast .sdmc-notice p                                            13.63:1 (need 4.5)
+PASS  Contrast .sdmc-empty-state h3                                      12.52:1 (need 3)
+PASS  Contrast .sdmc-empty-state p                                       4.76:1 (need 4.5)
+PASS  Contrast .sdmc-chips li                                            13.63:1 (need 4.5)
+PASS  Contrast .sdmc-knowledge-empty__label                              4.76:1 (need 4.5)
+PASS  Contrast .sdmc-cta .subscribe-title h2                             12.52:1 (need 3)
+PASS  Contrast .sdmc-cta .subscribe-title p                              10.03:1 (need 4.5)
+PASS  Contrast .company-info-desc p                                      8.56:1 (need 4.5) [bg image — verify visually]
+PASS  Contrast ul.footer-menu li a                                       8.56:1 (need 4.5) [bg image — verify visually]
+PASS  Contrast .sdmc-footer-contact a                                    9.46:1 (need 4.5) [bg image — verify visually]
+PASS  Contrast .footer-middle .widget-title                              12.52:1 (need 4.5) [bg image — verify visually]
+PASS  Contrast .footer-bottom-content-copy p                             8.56:1 (need 4.5) [bg image — verify visually]
+PASS  No JavaScript errors (desktop)                                     
+PASS  Desktop nav hidden on mobile                                       
+PASS  Mobile header visible                                              
+PASS  Menu toggle touch target >= 44x44                                  48x48
+PASS  Mobile panel hidden initially                                      
+PASS  Toggle opens panel (aria-expanded=true)                            
+PASS  Services submenu expands                                           
+PASS  Mobile submenu lists 6 categories                                  6
+PASS  Escape closes panel                                                
+PASS  Focus returns to toggle after Escape                               
+PASS  Mobile menu links/buttons >= 44px tall                             []
+PASS  No horizontal overflow at 375px                                    
+PASS  No JavaScript errors (mobile)                                      
+PASS  No-JS: submit button stays disabled (form cannot post)             
+PASS  No-JS: all FAQ answers readable                                    
+PASS  No-JS: form has no action attribute                                
+PASS  Reduced motion: smooth scrolling disabled                          auto
+
+106/106 checks passed

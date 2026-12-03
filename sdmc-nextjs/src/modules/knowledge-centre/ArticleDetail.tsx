@@ -1,4 +1,5 @@
-import { Fragment } from 'react';
+import { RichText } from '@/components/content/RichText';
+import { Photograph } from '@/components/media/Photograph';
 import { SiteLink } from '@/components/navigation/SiteLink';
 import { SidebarContact } from '@/components/sections/SidebarContact';
 import type { PublishedArticle, SdmcConfig } from '@/config';
@@ -32,13 +33,9 @@ export function ArticleDetail({ article: a, contact, cta }: Props) {
                 {a.reviewer && <div><dt>Reviewed by</dt><dd>{a.reviewer}</dd></div>}
               </dl>
               <p className="sdmc-article-lead">{a.excerpt}</p>
+              {a.image && <div className="sdmc-section-photo mb-4"><Photograph photo={a.image} /></div>}
               <div className="sdmc-prose">
-                {a.body.map((block, i) => (
-                  <Fragment key={i}>
-                    {block.heading && <h2>{block.heading}</h2>}
-                    {block.text && <p>{block.text}</p>}
-                  </Fragment>
-                ))}
+                <RichText blocks={a.body} />
               </div>
               {a.hasReferences && (
                 <section className="sdmc-references" aria-labelledby="refs-title">

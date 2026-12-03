@@ -6,8 +6,8 @@
 that folder as working directory (motion_checks reads its page list from dist/), exactly as they
 run for the static site. Targets:
   original → sdmc/build/serve.mjs on 8090
-  next     → `next start` on 3100 behind tests/visual/legacy_proxy.py on 8095 (.html → route)
-The Next.js app must be built. Servers are started without a shell and always stopped.
+  next     → the production server build behind scripts/serve.ts on 3100 and tests/visual/legacy_proxy.py on 8095 (.html → route)
+The Next.js export must be built (`npm run build`). Servers are started without a shell and always stopped.
 Output: per suite and target, the full log and the pass/fail counts.
 """
 import argparse, json, pathlib, re, subprocess, sys, time, urllib.request
@@ -17,7 +17,7 @@ ap = argparse.ArgumentParser()
 ap.add_argument("original"); ap.add_argument("out")
 ap.add_argument("--suites", default="interaction,focus,motion")
 ap.add_argument("--target", default="both", choices=["both", "original", "next"])
-ap.add_argument("--next-server", default="start", choices=["start", "export"], help="M8: `next start` (server build) or the static export in out/ behind scripts/serve-export.ts")
+ap.add_argument("--next-server", default="export", choices=["export"], help="the production server build behind scripts/serve.ts ("export" kept as the option name for compatibility)")
 a = ap.parse_args()
 
 root = pathlib.Path(a.original).resolve()
@@ -53,8 +53,8 @@ try:
         procs.append(subprocess.Popen(["node", str(root / "build" / "serve.mjs"), "--port=8090"], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL))
         wait_up("http://127.0.0.1:8090/", procs[-1], "original server")
     if "next" in targets:
-        procs.append(subprocess.Popen(["node", "node_modules/next/dist/bin/next", "start", "--hostname", "127.0.0.1", "--port", "3100"] if a.next_server == "start" else ["node", "scripts/serve-export.ts", "--port=3100"], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL))
-        wait_up("http://127.0.0.1:3100/", procs[-1], "next start")
+        procs.append(subprocess.Popen(["node", "scripts/serve.ts", "--port=3100"], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL))
+        wait_up("http://127.0.0.1:3100/", procs[-1], "static-host emulator")
         procs.append(subprocess.Popen([sys.executable, "-I", str(here / "legacy_proxy.py"), "8095", "http://127.0.0.1:3100"], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL))
         wait_up("http://127.0.0.1:8095/index.html", procs[-1], "legacy proxy")
     bases = {"original": "http://127.0.0.1:8090", "next": "http://127.0.0.1:8095"}

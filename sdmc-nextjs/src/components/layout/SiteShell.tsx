@@ -8,8 +8,8 @@ import { RevealController } from '@/components/layout/RevealController';
 import { SkipToContent } from '@/components/layout/SkipToContent';
 import { TopBar } from '@/components/layout/TopBar';
 import { JsonLd } from '@/components/seo/JsonLd';
-import { getBrandConfig, getContact, getContent, getLegalPublication, getNavigation, getServiceCategories, getSiteConfig } from '@/config';
-import type { PageMeta } from '@/config';
+import { getBrandConfig, getContact, getLegalPublication, getNavigation, getServiceCategories, getSiteConfig } from '@/config';
+import type { Content, PageMeta } from '@/config';
 import { structuredData } from '@/lib/seo/structuredData';
 
 /**
@@ -25,11 +25,13 @@ import { structuredData } from '@/lib/seo/structuredData';
  * <body>, the placement Next.js documents for the App Router (search engines read both). The
  * page-parity comparison skips it on both sides, because it is data, not rendered content.
  *
+ * `content` is the request's published content (src/server/publishing/content.ts), passed in by
+ * the route so this component stays a pure function of its props.
+ *
  * The Fragment key makes every island remount when the page changes, like a full page load on
  * the static site: the mobile menu closes, listeners are cleaned up and re-attached once.
  */
-export function SiteShell({ page, children }: { page: PageMeta; children?: ReactNode }) {
-  const c = getContent();
+export function SiteShell({ page, content: c, children }: { page: PageMeta; content: Content; children?: ReactNode }) {
   const site = getSiteConfig(c);
   const { logo } = getBrandConfig(c);
   const contact = getContact(c);

@@ -1,0 +1,3402 @@
+{
+  "pages": {
+    "404.html": {
+      "title": "Page Not Found | S&D Management Consultants",
+      "lang": "en",
+      "h1": 1,
+      "headings": [
+        {
+          "level": 1,
+          "text": "Page Not Found"
+        },
+        {
+          "level": 2,
+          "text": "Quick Links"
+        },
+        {
+          "level": 2,
+          "text": "Our Expertise"
+        },
+        {
+          "level": 2,
+          "text": "Contact Information"
+        }
+      ],
+      "headingGaps": [],
+      "duplicateIds": [],
+      "missingAlt": [],
+      "emptyAlt": [],
+      "main": 1,
+      "unnamedControls": [],
+      "forms": [],
+      "robots": "noindex,nofollow",
+      "scripts": [
+        "http://localhost:8080/assets/js/sdmc.js"
+      ],
+      "bodyOverflow": 0,
+      "status": 200
+    },
+    "about.html": {
+      "title": "About Us | S&D Management Consultants",
+      "lang": "en",
+      "h1": 1,
+      "headings": [
+        {
+          "level": 1,
+          "text": "About Us"
+        },
+        {
+          "level": 2,
+          "text": "A Sri Lankan Advisory Firm for Individuals and Businesses"
+        },
+        {
+          "level": 2,
+          "text": "Our Mission"
+        },
+        {
+          "level": 2,
+          "text": "Our Vision"
+        },
+        {
+          "level": 2,
+          "text": "How We Work"
+        },
+        {
+          "level": 3,
+          "text": "Listen first"
+        },
+        {
+          "level": 3,
+          "text": "Explain clearly"
+        },
+        {
+          "level": 3,
+          "text": "Agree next steps"
+        },
+        {
+          "level": 3,
+          "text": "Handle with care"
+        },
+        {
+          "level": 2,
+          "text": "Professional Advice. Practical Solutions."
+        },
+        {
+          "level": 3,
+          "text": "Client-focused approach"
+        },
+        {
+          "level": 3,
+          "text": "Comprehensive professional services"
+        },
+        {
+          "level": 3,
+          "text": "Practical business guidance"
+        },
+        {
+          "level": 3,
+          "text": "Confidential and responsible service"
+        },
+        {
+          "level": 2,
+          "text": "Six Areas of Professional Support"
+        },
+        {
+          "level": 2,
+          "text": "Meet the Team"
+        },
+        {
+          "level": 3,
+          "text": "Sachith Sandamanna"
+        },
+        {
+          "level": 2,
+          "text": "Let's Discuss Your Business Needs."
+        },
+        {
+          "level": 2,
+          "text": "Quick Links"
+        },
+        {
+          "level": 2,
+          "text": "Our Expertise"
+        },
+        {
+          "level": 2,
+          "text": "Contact Information"
+        }
+      ],
+      "headingGaps": [],
+      "duplicateIds": [],
+      "missingAlt": [],
+      "emptyAlt": [
+        "http://localhost:8080/assets/images/sdmc/banners/banner-about-768.webp",
+        "http://localhost:8080/assets/images/about/about-badge.svg",
+        "http://localhost:8080/assets/images/about/about-shape4.png",
+        "http://localhost:8080/assets/images/consultants/sachith-sandamanna.svg",
+        "http://localhost:8080/assets/images/sdmc/home/consultation-cta-background-768.webp"
+      ],
+      "main": 1,
+      "unnamedControls": [],
+      "forms": [],
+      "robots": "noindex,nofollow",
+      "scripts": [
+        "http://localhost:8080/assets/js/sdmc.js"
+      ],
+      "bodyOverflow": 0,
+      "status": 200
+    },
+    "consultation.html": {
+      "title": "Book a Consultation | S&D Management Consultants",
+      "lang": "en",
+      "h1": 1,
+      "headings": [
+        {
+          "level": 1,
+          "text": "Book a Consultation"
+        },
+        {
+          "level": 2,
+          "text": "Request a Consultation"
+        },
+        {
+          "level": 2,
+          "text": "What happens next"
+        },
+        {
+          "level": 3,
+          "text": "Tell Us Your Requirements"
+        },
+        {
+          "level": 3,
+          "text": "Discuss Your Needs"
+        },
+        {
+          "level": 3,
+          "text": "Receive Professional Guidance"
+        },
+        {
+          "level": 2,
+          "text": "Prefer to talk?"
+        },
+        {
+          "level": 2,
+          "text": "Frequently Asked Questions"
+        },
+        {
+          "level": 3,
+          "text": "What services does S&D Management Consultants provide?"
+        },
+        {
+          "level": 3,
+          "text": "How can I request a consultation?"
+        },
+        {
+          "level": 3,
+          "text": "Do you provide services for individuals and businesses?"
+        },
+        {
+          "level": 3,
+          "text": "Can I enquire about accounting and auditing services?"
+        },
+        {
+          "level": 3,
+          "text": "Do you provide company secretarial and payroll services?"
+        },
+        {
+          "level": 3,
+          "text": "Where is your office located?"
+        },
+        {
+          "level": 3,
+          "text": "What information should I prepare before contacting your office?"
+        },
+        {
+          "level": 2,
+          "text": "Quick Links"
+        },
+        {
+          "level": 2,
+          "text": "Our Expertise"
+        },
+        {
+          "level": 2,
+          "text": "Contact Information"
+        }
+      ],
+      "headingGaps": [],
+      "duplicateIds": [],
+      "missingAlt": [],
+      "emptyAlt": [],
+      "main": 1,
+      "unnamedControls": [],
+      "forms": [
+        {
+          "id": "consultation-form",
+          "action": null,
+          "method": "get"
+        }
+      ],
+      "robots": "noindex,nofollow",
+      "scripts": [
+        "http://localhost:8080/assets/js/sdmc.js"
+      ],
+      "bodyOverflow": 0,
+      "status": 200
+    },
+    "contact.html": {
+      "title": "Contact Us | S&D Management Consultants",
+      "lang": "en",
+      "h1": 1,
+      "headings": [
+        {
+          "level": 1,
+          "text": "Contact Us"
+        },
+        {
+          "level": 2,
+          "text": "We're Here to Help"
+        },
+        {
+          "level": 3,
+          "text": "Office"
+        },
+        {
+          "level": 3,
+          "text": "Telephone"
+        },
+        {
+          "level": 3,
+          "text": "Mobile"
+        },
+        {
+          "level": 3,
+          "text": "Email"
+        },
+        {
+          "level": 2,
+          "text": "Request a Consultation"
+        },
+        {
+          "level": 2,
+          "text": "Let's Discuss Your Business Needs."
+        },
+        {
+          "level": 2,
+          "text": "Quick Links"
+        },
+        {
+          "level": 2,
+          "text": "Our Expertise"
+        },
+        {
+          "level": 2,
+          "text": "Contact Information"
+        }
+      ],
+      "headingGaps": [],
+      "duplicateIds": [],
+      "missingAlt": [],
+      "emptyAlt": [
+        "http://localhost:8080/assets/images/sdmc/banners/banner-contact-768.webp",
+        "http://localhost:8080/assets/images/sdmc/home/consultation-cta-background-768.webp"
+      ],
+      "main": 1,
+      "unnamedControls": [],
+      "forms": [
+        {
+          "id": "consultation-form",
+          "action": null,
+          "method": "get"
+        }
+      ],
+      "robots": "noindex,nofollow",
+      "scripts": [
+        "http://localhost:8080/assets/js/sdmc.js"
+      ],
+      "bodyOverflow": 0,
+      "status": 200
+    },
+    "index.html": {
+      "title": "S&D Management Consultants | Tax, Accounting & Business Advisory Sri Lanka",
+      "lang": "en",
+      "h1": 1,
+      "headings": [
+        {
+          "level": 1,
+          "text": "Expert Guidance.Stronger Businesses."
+        },
+        {
+          "level": 2,
+          "text": "Core expertise"
+        },
+        {
+          "level": 3,
+          "text": "Tax & Compliance"
+        },
+        {
+          "level": 3,
+          "text": "Accounting & Finance"
+        },
+        {
+          "level": 3,
+          "text": "Business & Corporate Advisory"
+        },
+        {
+          "level": 2,
+          "text": "Your Partner in Financial Clarity and Business Growth."
+        },
+        {
+          "level": 2,
+          "text": "Comprehensive Solutions for Your Business"
+        },
+        {
+          "level": 3,
+          "text": "Tax Advisory & Compliance"
+        },
+        {
+          "level": 3,
+          "text": "Accounting & Auditing"
+        },
+        {
+          "level": 3,
+          "text": "Corporate & Payroll Services"
+        },
+        {
+          "level": 3,
+          "text": "Business & Financial Consulting"
+        },
+        {
+          "level": 3,
+          "text": "ERP & Project Consulting"
+        },
+        {
+          "level": 3,
+          "text": "Training & Development"
+        },
+        {
+          "level": 2,
+          "text": "Professional Advice. Practical Solutions."
+        },
+        {
+          "level": 3,
+          "text": "Client-focused approach"
+        },
+        {
+          "level": 3,
+          "text": "Comprehensive professional services"
+        },
+        {
+          "level": 3,
+          "text": "Practical business guidance"
+        },
+        {
+          "level": 3,
+          "text": "Confidential and responsible service"
+        },
+        {
+          "level": 2,
+          "text": "How We Work With You"
+        },
+        {
+          "level": 3,
+          "text": "Confidentiality"
+        },
+        {
+          "level": 3,
+          "text": "Clear communication"
+        },
+        {
+          "level": 3,
+          "text": "Care and accuracy"
+        },
+        {
+          "level": 2,
+          "text": "Industries & Client Segments"
+        },
+        {
+          "level": 3,
+          "text": "Individuals & Professionals"
+        },
+        {
+          "level": 3,
+          "text": "Small and Medium Enterprises"
+        },
+        {
+          "level": 3,
+          "text": "Startups & Entrepreneurs"
+        },
+        {
+          "level": 3,
+          "text": "Established Companies"
+        },
+        {
+          "level": 3,
+          "text": "Service-Based Businesses"
+        },
+        {
+          "level": 3,
+          "text": "Trading & Commercial Businesses"
+        },
+        {
+          "level": 2,
+          "text": "Professional Support in Three Simple Steps"
+        },
+        {
+          "level": 3,
+          "text": "Tell Us Your Requirements"
+        },
+        {
+          "level": 3,
+          "text": "Discuss Your Needs"
+        },
+        {
+          "level": 3,
+          "text": "Receive Professional Guidance"
+        },
+        {
+          "level": 2,
+          "text": "Professional Guidance From Our Team"
+        },
+        {
+          "level": 3,
+          "text": "Sachith Sandamanna"
+        },
+        {
+          "level": 2,
+          "text": "Frequently Asked Questions"
+        },
+        {
+          "level": 3,
+          "text": "What services does S&D Management Consultants provide?"
+        },
+        {
+          "level": 3,
+          "text": "How can I request a consultation?"
+        },
+        {
+          "level": 3,
+          "text": "Do you provide services for individuals and businesses?"
+        },
+        {
+          "level": 3,
+          "text": "Can I enquire about accounting and auditing services?"
+        },
+        {
+          "level": 3,
+          "text": "Do you provide company secretarial and payroll services?"
+        },
+        {
+          "level": 3,
+          "text": "Where is your office located?"
+        },
+        {
+          "level": 3,
+          "text": "What information should I prepare before contacting your office?"
+        },
+        {
+          "level": 2,
+          "text": "Request a Consultation"
+        },
+        {
+          "level": 2,
+          "text": "Tax and Business Knowledge Centre"
+        },
+        {
+          "level": 3,
+          "text": "Articles coming soon"
+        },
+        {
+          "level": 2,
+          "text": "Let's Discuss Your Business Needs."
+        },
+        {
+          "level": 2,
+          "text": "Quick Links"
+        },
+        {
+          "level": 2,
+          "text": "Our Expertise"
+        },
+        {
+          "level": 2,
+          "text": "Contact Information"
+        }
+      ],
+      "headingGaps": [],
+      "duplicateIds": [],
+      "missingAlt": [],
+      "emptyAlt": [
+        "http://localhost:8080/assets/images/slider/shape2.png",
+        "http://localhost:8080/assets/images/slider/shape3.png",
+        "http://localhost:8080/assets/images/slider/circle1.png",
+        "http://localhost:8080/assets/images/slider/circle2.png",
+        "http://localhost:8080/assets/images/slider/circle3.png",
+        "http://localhost:8080/assets/images/slider/white-dot.png",
+        "http://localhost:8080/assets/images/slider/line.png",
+        "http://localhost:8080/assets/images/sdmc/expertise/expertise-tax-compliance-768.webp",
+        "http://localhost:8080/assets/images/sdmc/expertise/expertise-accounting-finance-768.webp",
+        "http://localhost:8080/assets/images/sdmc/expertise/expertise-business-corporate-768.webp",
+        "http://localhost:8080/assets/images/resource/all-shape4.png",
+        "http://localhost:8080/assets/images/about/about-badge.svg",
+        "http://localhost:8080/assets/images/about/about-shape4.png",
+        "http://localhost:8080/assets/images/resource/all-shape3.png",
+        "http://localhost:8080/assets/images/resource/all-shape6.png",
+        "http://localhost:8080/assets/images/resource/all-shape2.png",
+        "http://localhost:8080/assets/images/resource/case-shape2.png",
+        "http://localhost:8080/assets/images/about/about-shape4.png",
+        "http://localhost:8080/assets/images/resource/dot-grid.png",
+        "http://localhost:8080/assets/images/resource/all-shape6.png",
+        "http://localhost:8080/assets/images/industries/individuals.svg",
+        "http://localhost:8080/assets/images/industries/sme.svg",
+        "http://localhost:8080/assets/images/industries/startups.svg",
+        "http://localhost:8080/assets/images/industries/established.svg",
+        "http://localhost:8080/assets/images/industries/services.svg",
+        "http://localhost:8080/assets/images/industries/trading.svg",
+        "http://localhost:8080/assets/images/resource/all-shape3.png",
+        "http://localhost:8080/assets/images/resource/all-shape6.png",
+        "http://localhost:8080/assets/images/consultants/sachith-sandamanna.svg",
+        "http://localhost:8080/assets/images/resource/all-shape5.png",
+        "http://localhost:8080/assets/images/sdmc/home/consultation-cta-background-768.webp"
+      ],
+      "main": 1,
+      "unnamedControls": [],
+      "forms": [
+        {
+          "id": "consultation-form",
+          "action": null,
+          "method": "get"
+        }
+      ],
+      "robots": "noindex,nofollow",
+      "scripts": [
+        "http://localhost:8080/assets/js/sdmc.js"
+      ],
+      "bodyOverflow": 0,
+      "status": 200
+    },
+    "industries.html": {
+      "title": "Industries & Client Segments | S&D Management Consultants",
+      "lang": "en",
+      "h1": 1,
+      "headings": [
+        {
+          "level": 1,
+          "text": "Industries We Serve"
+        },
+        {
+          "level": 2,
+          "text": "Industries & Client Segments"
+        },
+        {
+          "level": 2,
+          "text": "Individuals & Professionals"
+        },
+        {
+          "level": 3,
+          "text": "Relevant services"
+        },
+        {
+          "level": 2,
+          "text": "Small and Medium Enterprises"
+        },
+        {
+          "level": 3,
+          "text": "Relevant services"
+        },
+        {
+          "level": 2,
+          "text": "Startups & Entrepreneurs"
+        },
+        {
+          "level": 3,
+          "text": "Relevant services"
+        },
+        {
+          "level": 2,
+          "text": "Established Companies"
+        },
+        {
+          "level": 3,
+          "text": "Relevant services"
+        },
+        {
+          "level": 2,
+          "text": "Service-Based Businesses"
+        },
+        {
+          "level": 3,
+          "text": "Relevant services"
+        },
+        {
+          "level": 2,
+          "text": "Trading & Commercial Businesses"
+        },
+        {
+          "level": 3,
+          "text": "Relevant services"
+        },
+        {
+          "level": 2,
+          "text": "Let's Discuss Your Business Needs."
+        },
+        {
+          "level": 2,
+          "text": "Quick Links"
+        },
+        {
+          "level": 2,
+          "text": "Our Expertise"
+        },
+        {
+          "level": 2,
+          "text": "Contact Information"
+        }
+      ],
+      "headingGaps": [],
+      "duplicateIds": [],
+      "missingAlt": [],
+      "emptyAlt": [
+        "http://localhost:8080/assets/images/industries/individuals.svg",
+        "http://localhost:8080/assets/images/industries/sme.svg",
+        "http://localhost:8080/assets/images/industries/startups.svg",
+        "http://localhost:8080/assets/images/industries/established.svg",
+        "http://localhost:8080/assets/images/industries/services.svg",
+        "http://localhost:8080/assets/images/industries/trading.svg",
+        "http://localhost:8080/assets/images/sdmc/home/consultation-cta-background-768.webp"
+      ],
+      "main": 1,
+      "unnamedControls": [],
+      "forms": [],
+      "robots": "noindex,nofollow",
+      "scripts": [
+        "http://localhost:8080/assets/js/sdmc.js"
+      ],
+      "bodyOverflow": 0,
+      "status": 200
+    },
+    "knowledge-centre.html": {
+      "title": "Knowledge Centre | S&D Management Consultants",
+      "lang": "en",
+      "h1": 1,
+      "headings": [
+        {
+          "level": 1,
+          "text": "Knowledge Centre"
+        },
+        {
+          "level": 2,
+          "text": "Tax and Business Knowledge Centre"
+        },
+        {
+          "level": 3,
+          "text": "Articles coming soon"
+        },
+        {
+          "level": 2,
+          "text": "Let's Discuss Your Business Needs."
+        },
+        {
+          "level": 2,
+          "text": "Quick Links"
+        },
+        {
+          "level": 2,
+          "text": "Our Expertise"
+        },
+        {
+          "level": 2,
+          "text": "Contact Information"
+        }
+      ],
+      "headingGaps": [],
+      "duplicateIds": [],
+      "missingAlt": [],
+      "emptyAlt": [
+        "http://localhost:8080/assets/images/sdmc/banners/banner-knowledge-centre-768.webp",
+        "http://localhost:8080/assets/images/sdmc/home/consultation-cta-background-768.webp"
+      ],
+      "main": 1,
+      "unnamedControls": [],
+      "forms": [],
+      "robots": "noindex,nofollow",
+      "scripts": [
+        "http://localhost:8080/assets/js/sdmc.js"
+      ],
+      "bodyOverflow": 0,
+      "status": 200
+    },
+    "privacy-policy.html": {
+      "title": "Privacy Policy (Draft) | S&D Management Consultants",
+      "lang": "en",
+      "h1": 1,
+      "headings": [
+        {
+          "level": 1,
+          "text": "Privacy Policy"
+        },
+        {
+          "level": 2,
+          "text": "Outline"
+        },
+        {
+          "level": 3,
+          "text": "Who we are"
+        },
+        {
+          "level": 3,
+          "text": "Information we collect"
+        },
+        {
+          "level": 3,
+          "text": "How we use information"
+        },
+        {
+          "level": 3,
+          "text": "Legal basis and consent"
+        },
+        {
+          "level": 3,
+          "text": "Sharing and storage"
+        },
+        {
+          "level": 3,
+          "text": "Retention"
+        },
+        {
+          "level": 3,
+          "text": "Your rights"
+        },
+        {
+          "level": 3,
+          "text": "Cookies and analytics"
+        },
+        {
+          "level": 3,
+          "text": "Changes to this policy"
+        },
+        {
+          "level": 2,
+          "text": "Quick Links"
+        },
+        {
+          "level": 2,
+          "text": "Our Expertise"
+        },
+        {
+          "level": 2,
+          "text": "Contact Information"
+        }
+      ],
+      "headingGaps": [],
+      "duplicateIds": [],
+      "missingAlt": [],
+      "emptyAlt": [],
+      "main": 1,
+      "unnamedControls": [],
+      "forms": [],
+      "robots": "noindex,nofollow",
+      "scripts": [
+        "http://localhost:8080/assets/js/sdmc.js"
+      ],
+      "bodyOverflow": 0,
+      "status": 200
+    },
+    "services.html": {
+      "title": "Our Services | S&D Management Consultants",
+      "lang": "en",
+      "h1": 1,
+      "headings": [
+        {
+          "level": 1,
+          "text": "Our Services"
+        },
+        {
+          "level": 2,
+          "text": "Comprehensive Solutions for Your Business"
+        },
+        {
+          "level": 2,
+          "text": "Tax Advisory & Compliance"
+        },
+        {
+          "level": 3,
+          "text": "Tax Advisory"
+        },
+        {
+          "level": 2,
+          "text": "Accounting & Auditing"
+        },
+        {
+          "level": 3,
+          "text": "Auditing"
+        },
+        {
+          "level": 3,
+          "text": "Bookkeeping & Accounting"
+        },
+        {
+          "level": 2,
+          "text": "Corporate & Payroll Services"
+        },
+        {
+          "level": 3,
+          "text": "Company Secretarial Services"
+        },
+        {
+          "level": 3,
+          "text": "Filing EPF, ETF & Payroll Accounting"
+        },
+        {
+          "level": 2,
+          "text": "Business & Financial Consulting"
+        },
+        {
+          "level": 3,
+          "text": "Business Consulting"
+        },
+        {
+          "level": 3,
+          "text": "Investment Analysis"
+        },
+        {
+          "level": 3,
+          "text": "Financial & Operational Restructuring"
+        },
+        {
+          "level": 2,
+          "text": "ERP & Project Consulting"
+        },
+        {
+          "level": 3,
+          "text": "Consulting on ERP Systems"
+        },
+        {
+          "level": 3,
+          "text": "Project Management & Project Reports"
+        },
+        {
+          "level": 2,
+          "text": "Training & Development"
+        },
+        {
+          "level": 3,
+          "text": "Employee Training"
+        },
+        {
+          "level": 2,
+          "text": "Let's Discuss Your Business Needs."
+        },
+        {
+          "level": 2,
+          "text": "Quick Links"
+        },
+        {
+          "level": 2,
+          "text": "Our Expertise"
+        },
+        {
+          "level": 2,
+          "text": "Contact Information"
+        }
+      ],
+      "headingGaps": [],
+      "duplicateIds": [],
+      "missingAlt": [],
+      "emptyAlt": [
+        "http://localhost:8080/assets/images/sdmc/banners/banner-services-768.webp",
+        "http://localhost:8080/assets/images/sdmc/home/consultation-cta-background-768.webp"
+      ],
+      "main": 1,
+      "unnamedControls": [],
+      "forms": [],
+      "robots": "noindex,nofollow",
+      "scripts": [
+        "http://localhost:8080/assets/js/sdmc.js"
+      ],
+      "bodyOverflow": 0,
+      "status": 200
+    },
+    "services/auditing.html": {
+      "title": "Auditing Services | S&D Management Consultants",
+      "lang": "en",
+      "h1": 1,
+      "headings": [
+        {
+          "level": 1,
+          "text": "Auditing"
+        },
+        {
+          "level": 2,
+          "text": "Service overview"
+        },
+        {
+          "level": 2,
+          "text": "What the service covers"
+        },
+        {
+          "level": 3,
+          "text": "Review of records"
+        },
+        {
+          "level": 3,
+          "text": "Process review"
+        },
+        {
+          "level": 3,
+          "text": "Reporting"
+        },
+        {
+          "level": 3,
+          "text": "Improvement points"
+        },
+        {
+          "level": 2,
+          "text": "Who this service is for"
+        },
+        {
+          "level": 2,
+          "text": "Potential benefits"
+        },
+        {
+          "level": 2,
+          "text": "How a consultation works"
+        },
+        {
+          "level": 3,
+          "text": "Step 1: Tell Us Your Requirements"
+        },
+        {
+          "level": 3,
+          "text": "Step 2: Discuss Your Needs"
+        },
+        {
+          "level": 3,
+          "text": "Step 3: Receive Professional Guidance"
+        },
+        {
+          "level": 2,
+          "text": "Frequently asked questions"
+        },
+        {
+          "level": 3,
+          "text": "How do I know whether my audit requirement is within your scope?"
+        },
+        {
+          "level": 3,
+          "text": "What information is needed to start?"
+        },
+        {
+          "level": 2,
+          "text": "Our Services"
+        },
+        {
+          "level": 2,
+          "text": "Need this service?"
+        },
+        {
+          "level": 2,
+          "text": "Related Services"
+        },
+        {
+          "level": 3,
+          "text": "Bookkeeping & Accounting"
+        },
+        {
+          "level": 3,
+          "text": "Company Secretarial Services"
+        },
+        {
+          "level": 3,
+          "text": "Business Consulting"
+        },
+        {
+          "level": 2,
+          "text": "Let's Discuss Your Business Needs."
+        },
+        {
+          "level": 2,
+          "text": "Quick Links"
+        },
+        {
+          "level": 2,
+          "text": "Our Expertise"
+        },
+        {
+          "level": 2,
+          "text": "Contact Information"
+        }
+      ],
+      "headingGaps": [],
+      "duplicateIds": [],
+      "missingAlt": [],
+      "emptyAlt": [
+        "http://localhost:8080/assets/images/sdmc/home/consultation-cta-background-768.webp"
+      ],
+      "main": 1,
+      "unnamedControls": [],
+      "forms": [],
+      "robots": "noindex,nofollow",
+      "scripts": [
+        "http://localhost:8080/assets/js/sdmc.js"
+      ],
+      "bodyOverflow": 0,
+      "status": 200
+    },
+    "services/bookkeeping-accounting.html": {
+      "title": "Bookkeeping & Accounting Services | S&D Management Consultants",
+      "lang": "en",
+      "h1": 1,
+      "headings": [
+        {
+          "level": 1,
+          "text": "Bookkeeping & Accounting"
+        },
+        {
+          "level": 2,
+          "text": "Service overview"
+        },
+        {
+          "level": 2,
+          "text": "What the service covers"
+        },
+        {
+          "level": 3,
+          "text": "Bookkeeping"
+        },
+        {
+          "level": 3,
+          "text": "Accounting"
+        },
+        {
+          "level": 3,
+          "text": "Financial reports"
+        },
+        {
+          "level": 3,
+          "text": "Record systems"
+        },
+        {
+          "level": 2,
+          "text": "Who this service is for"
+        },
+        {
+          "level": 2,
+          "text": "Potential benefits"
+        },
+        {
+          "level": 2,
+          "text": "How a consultation works"
+        },
+        {
+          "level": 3,
+          "text": "Step 1: Tell Us Your Requirements"
+        },
+        {
+          "level": 3,
+          "text": "Step 2: Discuss Your Needs"
+        },
+        {
+          "level": 3,
+          "text": "Step 3: Receive Professional Guidance"
+        },
+        {
+          "level": 2,
+          "text": "Frequently asked questions"
+        },
+        {
+          "level": 3,
+          "text": "Can you help a new business set up its records?"
+        },
+        {
+          "level": 3,
+          "text": "Do you work with small businesses?"
+        },
+        {
+          "level": 2,
+          "text": "Our Services"
+        },
+        {
+          "level": 2,
+          "text": "Need this service?"
+        },
+        {
+          "level": 2,
+          "text": "Related Services"
+        },
+        {
+          "level": 3,
+          "text": "Auditing"
+        },
+        {
+          "level": 3,
+          "text": "Company Secretarial Services"
+        },
+        {
+          "level": 3,
+          "text": "Business Consulting"
+        },
+        {
+          "level": 2,
+          "text": "Let's Discuss Your Business Needs."
+        },
+        {
+          "level": 2,
+          "text": "Quick Links"
+        },
+        {
+          "level": 2,
+          "text": "Our Expertise"
+        },
+        {
+          "level": 2,
+          "text": "Contact Information"
+        }
+      ],
+      "headingGaps": [],
+      "duplicateIds": [],
+      "missingAlt": [],
+      "emptyAlt": [
+        "http://localhost:8080/assets/images/sdmc/home/consultation-cta-background-768.webp"
+      ],
+      "main": 1,
+      "unnamedControls": [],
+      "forms": [],
+      "robots": "noindex,nofollow",
+      "scripts": [
+        "http://localhost:8080/assets/js/sdmc.js"
+      ],
+      "bodyOverflow": 0,
+      "status": 200
+    },
+    "services/business-consulting.html": {
+      "title": "Business Consulting Services | S&D Management Consultants",
+      "lang": "en",
+      "h1": 1,
+      "headings": [
+        {
+          "level": 1,
+          "text": "Business Consulting"
+        },
+        {
+          "level": 2,
+          "text": "Service overview"
+        },
+        {
+          "level": 2,
+          "text": "What the service covers"
+        },
+        {
+          "level": 3,
+          "text": "Business planning"
+        },
+        {
+          "level": 3,
+          "text": "Operational review"
+        },
+        {
+          "level": 3,
+          "text": "Financial perspective"
+        },
+        {
+          "level": 3,
+          "text": "Next steps"
+        },
+        {
+          "level": 2,
+          "text": "Who this service is for"
+        },
+        {
+          "level": 2,
+          "text": "Potential benefits"
+        },
+        {
+          "level": 2,
+          "text": "How a consultation works"
+        },
+        {
+          "level": 3,
+          "text": "Step 1: Tell Us Your Requirements"
+        },
+        {
+          "level": 3,
+          "text": "Step 2: Discuss Your Needs"
+        },
+        {
+          "level": 3,
+          "text": "Step 3: Receive Professional Guidance"
+        },
+        {
+          "level": 2,
+          "text": "Frequently asked questions"
+        },
+        {
+          "level": 3,
+          "text": "What kind of businesses do you consult for?"
+        },
+        {
+          "level": 3,
+          "text": "How does a consulting engagement start?"
+        },
+        {
+          "level": 2,
+          "text": "Our Services"
+        },
+        {
+          "level": 2,
+          "text": "Need this service?"
+        },
+        {
+          "level": 2,
+          "text": "Related Services"
+        },
+        {
+          "level": 3,
+          "text": "Investment Analysis"
+        },
+        {
+          "level": 3,
+          "text": "Financial & Operational Restructuring"
+        },
+        {
+          "level": 3,
+          "text": "Consulting on ERP Systems"
+        },
+        {
+          "level": 2,
+          "text": "Let's Discuss Your Business Needs."
+        },
+        {
+          "level": 2,
+          "text": "Quick Links"
+        },
+        {
+          "level": 2,
+          "text": "Our Expertise"
+        },
+        {
+          "level": 2,
+          "text": "Contact Information"
+        }
+      ],
+      "headingGaps": [],
+      "duplicateIds": [],
+      "missingAlt": [],
+      "emptyAlt": [
+        "http://localhost:8080/assets/images/sdmc/home/consultation-cta-background-768.webp"
+      ],
+      "main": 1,
+      "unnamedControls": [],
+      "forms": [],
+      "robots": "noindex,nofollow",
+      "scripts": [
+        "http://localhost:8080/assets/js/sdmc.js"
+      ],
+      "bodyOverflow": 0,
+      "status": 200
+    },
+    "services/company-secretarial.html": {
+      "title": "Company Secretarial Services | S&D Management Consultants",
+      "lang": "en",
+      "h1": 1,
+      "headings": [
+        {
+          "level": 1,
+          "text": "Company Secretarial Services"
+        },
+        {
+          "level": 2,
+          "text": "Service overview"
+        },
+        {
+          "level": 2,
+          "text": "What the service covers"
+        },
+        {
+          "level": 3,
+          "text": "Corporate administration"
+        },
+        {
+          "level": 3,
+          "text": "Statutory records"
+        },
+        {
+          "level": 3,
+          "text": "Filings support"
+        },
+        {
+          "level": 3,
+          "text": "Meeting support"
+        },
+        {
+          "level": 2,
+          "text": "Who this service is for"
+        },
+        {
+          "level": 2,
+          "text": "Potential benefits"
+        },
+        {
+          "level": 2,
+          "text": "How a consultation works"
+        },
+        {
+          "level": 3,
+          "text": "Step 1: Tell Us Your Requirements"
+        },
+        {
+          "level": 3,
+          "text": "Step 2: Discuss Your Needs"
+        },
+        {
+          "level": 3,
+          "text": "Step 3: Receive Professional Guidance"
+        },
+        {
+          "level": 2,
+          "text": "Frequently asked questions"
+        },
+        {
+          "level": 3,
+          "text": "Can you support a company that has just been incorporated?"
+        },
+        {
+          "level": 3,
+          "text": "Who provides the company secretarial service?"
+        },
+        {
+          "level": 2,
+          "text": "Our Services"
+        },
+        {
+          "level": 2,
+          "text": "Need this service?"
+        },
+        {
+          "level": 2,
+          "text": "Related Services"
+        },
+        {
+          "level": 3,
+          "text": "Filing EPF, ETF & Payroll Accounting"
+        },
+        {
+          "level": 3,
+          "text": "Business Consulting"
+        },
+        {
+          "level": 3,
+          "text": "Consulting on ERP Systems"
+        },
+        {
+          "level": 2,
+          "text": "Let's Discuss Your Business Needs."
+        },
+        {
+          "level": 2,
+          "text": "Quick Links"
+        },
+        {
+          "level": 2,
+          "text": "Our Expertise"
+        },
+        {
+          "level": 2,
+          "text": "Contact Information"
+        }
+      ],
+      "headingGaps": [],
+      "duplicateIds": [],
+      "missingAlt": [],
+      "emptyAlt": [
+        "http://localhost:8080/assets/images/sdmc/home/consultation-cta-background-768.webp"
+      ],
+      "main": 1,
+      "unnamedControls": [],
+      "forms": [],
+      "robots": "noindex,nofollow",
+      "scripts": [
+        "http://localhost:8080/assets/js/sdmc.js"
+      ],
+      "bodyOverflow": 0,
+      "status": 200
+    },
+    "services/employee-training.html": {
+      "title": "Employee Training Services | S&D Management Consultants",
+      "lang": "en",
+      "h1": 1,
+      "headings": [
+        {
+          "level": 1,
+          "text": "Employee Training"
+        },
+        {
+          "level": 2,
+          "text": "Service overview"
+        },
+        {
+          "level": 2,
+          "text": "What the service covers"
+        },
+        {
+          "level": 3,
+          "text": "Needs discussion"
+        },
+        {
+          "level": 3,
+          "text": "Training sessions"
+        },
+        {
+          "level": 3,
+          "text": "Learning materials"
+        },
+        {
+          "level": 3,
+          "text": "Follow-up"
+        },
+        {
+          "level": 2,
+          "text": "Who this service is for"
+        },
+        {
+          "level": 2,
+          "text": "Potential benefits"
+        },
+        {
+          "level": 2,
+          "text": "How a consultation works"
+        },
+        {
+          "level": 3,
+          "text": "Step 1: Tell Us Your Requirements"
+        },
+        {
+          "level": 3,
+          "text": "Step 2: Discuss Your Needs"
+        },
+        {
+          "level": 3,
+          "text": "Step 3: Receive Professional Guidance"
+        },
+        {
+          "level": 2,
+          "text": "Frequently asked questions"
+        },
+        {
+          "level": 3,
+          "text": "What topics can training cover?"
+        },
+        {
+          "level": 3,
+          "text": "Can training be arranged for a small team?"
+        },
+        {
+          "level": 2,
+          "text": "Our Services"
+        },
+        {
+          "level": 2,
+          "text": "Need this service?"
+        },
+        {
+          "level": 2,
+          "text": "Related Services"
+        },
+        {
+          "level": 3,
+          "text": "Tax Advisory"
+        },
+        {
+          "level": 3,
+          "text": "Auditing"
+        },
+        {
+          "level": 3,
+          "text": "Company Secretarial Services"
+        },
+        {
+          "level": 2,
+          "text": "Let's Discuss Your Business Needs."
+        },
+        {
+          "level": 2,
+          "text": "Quick Links"
+        },
+        {
+          "level": 2,
+          "text": "Our Expertise"
+        },
+        {
+          "level": 2,
+          "text": "Contact Information"
+        }
+      ],
+      "headingGaps": [],
+      "duplicateIds": [],
+      "missingAlt": [],
+      "emptyAlt": [
+        "http://localhost:8080/assets/images/sdmc/home/consultation-cta-background-768.webp"
+      ],
+      "main": 1,
+      "unnamedControls": [],
+      "forms": [],
+      "robots": "noindex,nofollow",
+      "scripts": [
+        "http://localhost:8080/assets/js/sdmc.js"
+      ],
+      "bodyOverflow": 0,
+      "status": 200
+    },
+    "services/erp-consulting.html": {
+      "title": "ERP Systems Consulting | S&D Management Consultants",
+      "lang": "en",
+      "h1": 1,
+      "headings": [
+        {
+          "level": 1,
+          "text": "Consulting on ERP Systems"
+        },
+        {
+          "level": 2,
+          "text": "Service overview"
+        },
+        {
+          "level": 2,
+          "text": "What the service covers"
+        },
+        {
+          "level": 3,
+          "text": "Process mapping"
+        },
+        {
+          "level": 3,
+          "text": "Requirements"
+        },
+        {
+          "level": 3,
+          "text": "System guidance"
+        },
+        {
+          "level": 3,
+          "text": "Process alignment"
+        },
+        {
+          "level": 2,
+          "text": "Who this service is for"
+        },
+        {
+          "level": 2,
+          "text": "Potential benefits"
+        },
+        {
+          "level": 2,
+          "text": "How a consultation works"
+        },
+        {
+          "level": 3,
+          "text": "Step 1: Tell Us Your Requirements"
+        },
+        {
+          "level": 3,
+          "text": "Step 2: Discuss Your Needs"
+        },
+        {
+          "level": 3,
+          "text": "Step 3: Receive Professional Guidance"
+        },
+        {
+          "level": 2,
+          "text": "Frequently asked questions"
+        },
+        {
+          "level": 3,
+          "text": "Do you sell ERP software?"
+        },
+        {
+          "level": 3,
+          "text": "Can you help if we already have a system?"
+        },
+        {
+          "level": 2,
+          "text": "Our Services"
+        },
+        {
+          "level": 2,
+          "text": "Need this service?"
+        },
+        {
+          "level": 2,
+          "text": "Related Services"
+        },
+        {
+          "level": 3,
+          "text": "Project Management & Project Reports"
+        },
+        {
+          "level": 3,
+          "text": "Employee Training"
+        },
+        {
+          "level": 3,
+          "text": "Tax Advisory"
+        },
+        {
+          "level": 2,
+          "text": "Let's Discuss Your Business Needs."
+        },
+        {
+          "level": 2,
+          "text": "Quick Links"
+        },
+        {
+          "level": 2,
+          "text": "Our Expertise"
+        },
+        {
+          "level": 2,
+          "text": "Contact Information"
+        }
+      ],
+      "headingGaps": [],
+      "duplicateIds": [],
+      "missingAlt": [],
+      "emptyAlt": [
+        "http://localhost:8080/assets/images/sdmc/home/consultation-cta-background-768.webp"
+      ],
+      "main": 1,
+      "unnamedControls": [],
+      "forms": [],
+      "robots": "noindex,nofollow",
+      "scripts": [
+        "http://localhost:8080/assets/js/sdmc.js"
+      ],
+      "bodyOverflow": 0,
+      "status": 200
+    },
+    "services/financial-restructuring.html": {
+      "title": "Financial Restructuring Support | S&D Management Consultants",
+      "lang": "en",
+      "h1": 1,
+      "headings": [
+        {
+          "level": 1,
+          "text": "Financial & Operational Restructuring"
+        },
+        {
+          "level": 2,
+          "text": "Service overview"
+        },
+        {
+          "level": 2,
+          "text": "What the service covers"
+        },
+        {
+          "level": 3,
+          "text": "Situation assessment"
+        },
+        {
+          "level": 3,
+          "text": "Option review"
+        },
+        {
+          "level": 3,
+          "text": "Implementation planning"
+        },
+        {
+          "level": 3,
+          "text": "Progress review"
+        },
+        {
+          "level": 2,
+          "text": "Who this service is for"
+        },
+        {
+          "level": 2,
+          "text": "Potential benefits"
+        },
+        {
+          "level": 2,
+          "text": "How a consultation works"
+        },
+        {
+          "level": 3,
+          "text": "Step 1: Tell Us Your Requirements"
+        },
+        {
+          "level": 3,
+          "text": "Step 2: Discuss Your Needs"
+        },
+        {
+          "level": 3,
+          "text": "Step 3: Receive Professional Guidance"
+        },
+        {
+          "level": 2,
+          "text": "Frequently asked questions"
+        },
+        {
+          "level": 3,
+          "text": "Is restructuring only for businesses in difficulty?"
+        },
+        {
+          "level": 3,
+          "text": "How is the information we share handled?"
+        },
+        {
+          "level": 2,
+          "text": "Our Services"
+        },
+        {
+          "level": 2,
+          "text": "Need this service?"
+        },
+        {
+          "level": 2,
+          "text": "Related Services"
+        },
+        {
+          "level": 3,
+          "text": "Business Consulting"
+        },
+        {
+          "level": 3,
+          "text": "Investment Analysis"
+        },
+        {
+          "level": 3,
+          "text": "Consulting on ERP Systems"
+        },
+        {
+          "level": 2,
+          "text": "Let's Discuss Your Business Needs."
+        },
+        {
+          "level": 2,
+          "text": "Quick Links"
+        },
+        {
+          "level": 2,
+          "text": "Our Expertise"
+        },
+        {
+          "level": 2,
+          "text": "Contact Information"
+        }
+      ],
+      "headingGaps": [],
+      "duplicateIds": [],
+      "missingAlt": [],
+      "emptyAlt": [
+        "http://localhost:8080/assets/images/sdmc/home/consultation-cta-background-768.webp"
+      ],
+      "main": 1,
+      "unnamedControls": [],
+      "forms": [],
+      "robots": "noindex,nofollow",
+      "scripts": [
+        "http://localhost:8080/assets/js/sdmc.js"
+      ],
+      "bodyOverflow": 0,
+      "status": 200
+    },
+    "services/investment-analysis.html": {
+      "title": "Investment Analysis Support | S&D Management Consultants",
+      "lang": "en",
+      "h1": 1,
+      "headings": [
+        {
+          "level": 1,
+          "text": "Investment Analysis"
+        },
+        {
+          "level": 2,
+          "text": "Service overview"
+        },
+        {
+          "level": 2,
+          "text": "What the service covers"
+        },
+        {
+          "level": 3,
+          "text": "Financial analysis"
+        },
+        {
+          "level": 3,
+          "text": "Assumption review"
+        },
+        {
+          "level": 3,
+          "text": "Risk considerations"
+        },
+        {
+          "level": 3,
+          "text": "Summary reporting"
+        },
+        {
+          "level": 2,
+          "text": "Who this service is for"
+        },
+        {
+          "level": 2,
+          "text": "Potential benefits"
+        },
+        {
+          "level": 2,
+          "text": "How a consultation works"
+        },
+        {
+          "level": 3,
+          "text": "Step 1: Tell Us Your Requirements"
+        },
+        {
+          "level": 3,
+          "text": "Step 2: Discuss Your Needs"
+        },
+        {
+          "level": 3,
+          "text": "Step 3: Receive Professional Guidance"
+        },
+        {
+          "level": 2,
+          "text": "Frequently asked questions"
+        },
+        {
+          "level": 3,
+          "text": "Do you guarantee investment returns?"
+        },
+        {
+          "level": 3,
+          "text": "What do you need to start an analysis?"
+        },
+        {
+          "level": 2,
+          "text": "Our Services"
+        },
+        {
+          "level": 2,
+          "text": "Need this service?"
+        },
+        {
+          "level": 2,
+          "text": "Related Services"
+        },
+        {
+          "level": 3,
+          "text": "Business Consulting"
+        },
+        {
+          "level": 3,
+          "text": "Financial & Operational Restructuring"
+        },
+        {
+          "level": 3,
+          "text": "Consulting on ERP Systems"
+        },
+        {
+          "level": 2,
+          "text": "Let's Discuss Your Business Needs."
+        },
+        {
+          "level": 2,
+          "text": "Quick Links"
+        },
+        {
+          "level": 2,
+          "text": "Our Expertise"
+        },
+        {
+          "level": 2,
+          "text": "Contact Information"
+        }
+      ],
+      "headingGaps": [],
+      "duplicateIds": [],
+      "missingAlt": [],
+      "emptyAlt": [
+        "http://localhost:8080/assets/images/sdmc/home/consultation-cta-background-768.webp"
+      ],
+      "main": 1,
+      "unnamedControls": [],
+      "forms": [],
+      "robots": "noindex,nofollow",
+      "scripts": [
+        "http://localhost:8080/assets/js/sdmc.js"
+      ],
+      "bodyOverflow": 0,
+      "status": 200
+    },
+    "services/payroll-epf-etf.html": {
+      "title": "Payroll Accounting, EPF & ETF Filing | S&D Management Consultants",
+      "lang": "en",
+      "h1": 1,
+      "headings": [
+        {
+          "level": 1,
+          "text": "Filing EPF, ETF & Payroll Accounting"
+        },
+        {
+          "level": 2,
+          "text": "Service overview"
+        },
+        {
+          "level": 2,
+          "text": "What the service covers"
+        },
+        {
+          "level": 3,
+          "text": "Payroll accounting"
+        },
+        {
+          "level": 3,
+          "text": "EPF & ETF filing assistance"
+        },
+        {
+          "level": 3,
+          "text": "Payroll records"
+        },
+        {
+          "level": 3,
+          "text": "Regular processing"
+        },
+        {
+          "level": 2,
+          "text": "Who this service is for"
+        },
+        {
+          "level": 2,
+          "text": "Potential benefits"
+        },
+        {
+          "level": 2,
+          "text": "How a consultation works"
+        },
+        {
+          "level": 3,
+          "text": "Step 1: Tell Us Your Requirements"
+        },
+        {
+          "level": 3,
+          "text": "Step 2: Discuss Your Needs"
+        },
+        {
+          "level": 3,
+          "text": "Step 3: Receive Professional Guidance"
+        },
+        {
+          "level": 2,
+          "text": "Frequently asked questions"
+        },
+        {
+          "level": 3,
+          "text": "Do you help with EPF and ETF filing?"
+        },
+        {
+          "level": 3,
+          "text": "Can you work with our existing payroll information?"
+        },
+        {
+          "level": 2,
+          "text": "Our Services"
+        },
+        {
+          "level": 2,
+          "text": "Need this service?"
+        },
+        {
+          "level": 2,
+          "text": "Related Services"
+        },
+        {
+          "level": 3,
+          "text": "Company Secretarial Services"
+        },
+        {
+          "level": 3,
+          "text": "Business Consulting"
+        },
+        {
+          "level": 3,
+          "text": "Consulting on ERP Systems"
+        },
+        {
+          "level": 2,
+          "text": "Let's Discuss Your Business Needs."
+        },
+        {
+          "level": 2,
+          "text": "Quick Links"
+        },
+        {
+          "level": 2,
+          "text": "Our Expertise"
+        },
+        {
+          "level": 2,
+          "text": "Contact Information"
+        }
+      ],
+      "headingGaps": [],
+      "duplicateIds": [],
+      "missingAlt": [],
+      "emptyAlt": [
+        "http://localhost:8080/assets/images/sdmc/home/consultation-cta-background-768.webp"
+      ],
+      "main": 1,
+      "unnamedControls": [],
+      "forms": [],
+      "robots": "noindex,nofollow",
+      "scripts": [
+        "http://localhost:8080/assets/js/sdmc.js"
+      ],
+      "bodyOverflow": 0,
+      "status": 200
+    },
+    "services/project-management.html": {
+      "title": "Project Management & Project Reports | S&D Management Consultants",
+      "lang": "en",
+      "h1": 1,
+      "headings": [
+        {
+          "level": 1,
+          "text": "Project Management & Project Reports"
+        },
+        {
+          "level": 2,
+          "text": "Service overview"
+        },
+        {
+          "level": 2,
+          "text": "What the service covers"
+        },
+        {
+          "level": 3,
+          "text": "Project planning"
+        },
+        {
+          "level": 3,
+          "text": "Project reports"
+        },
+        {
+          "level": 3,
+          "text": "Progress tracking"
+        },
+        {
+          "level": 3,
+          "text": "Stakeholder updates"
+        },
+        {
+          "level": 2,
+          "text": "Who this service is for"
+        },
+        {
+          "level": 2,
+          "text": "Potential benefits"
+        },
+        {
+          "level": 2,
+          "text": "How a consultation works"
+        },
+        {
+          "level": 3,
+          "text": "Step 1: Tell Us Your Requirements"
+        },
+        {
+          "level": 3,
+          "text": "Step 2: Discuss Your Needs"
+        },
+        {
+          "level": 3,
+          "text": "Step 3: Receive Professional Guidance"
+        },
+        {
+          "level": 2,
+          "text": "Frequently asked questions"
+        },
+        {
+          "level": 3,
+          "text": "Can you prepare a project report for us?"
+        },
+        {
+          "level": 3,
+          "text": "Do you support ongoing project management?"
+        },
+        {
+          "level": 2,
+          "text": "Our Services"
+        },
+        {
+          "level": 2,
+          "text": "Need this service?"
+        },
+        {
+          "level": 2,
+          "text": "Related Services"
+        },
+        {
+          "level": 3,
+          "text": "Consulting on ERP Systems"
+        },
+        {
+          "level": 3,
+          "text": "Employee Training"
+        },
+        {
+          "level": 3,
+          "text": "Tax Advisory"
+        },
+        {
+          "level": 2,
+          "text": "Let's Discuss Your Business Needs."
+        },
+        {
+          "level": 2,
+          "text": "Quick Links"
+        },
+        {
+          "level": 2,
+          "text": "Our Expertise"
+        },
+        {
+          "level": 2,
+          "text": "Contact Information"
+        }
+      ],
+      "headingGaps": [],
+      "duplicateIds": [],
+      "missingAlt": [],
+      "emptyAlt": [
+        "http://localhost:8080/assets/images/sdmc/home/consultation-cta-background-768.webp"
+      ],
+      "main": 1,
+      "unnamedControls": [],
+      "forms": [],
+      "robots": "noindex,nofollow",
+      "scripts": [
+        "http://localhost:8080/assets/js/sdmc.js"
+      ],
+      "bodyOverflow": 0,
+      "status": 200
+    },
+    "services/tax-advisory.html": {
+      "title": "Tax Advisory Services in Colombo | S&D Management Consultants",
+      "lang": "en",
+      "h1": 1,
+      "headings": [
+        {
+          "level": 1,
+          "text": "Tax Advisory"
+        },
+        {
+          "level": 2,
+          "text": "Service overview"
+        },
+        {
+          "level": 2,
+          "text": "What the service covers"
+        },
+        {
+          "level": 3,
+          "text": "Tax guidance"
+        },
+        {
+          "level": 3,
+          "text": "Record organisation"
+        },
+        {
+          "level": 3,
+          "text": "Compliance support"
+        },
+        {
+          "level": 3,
+          "text": "Planning discussions"
+        },
+        {
+          "level": 2,
+          "text": "Who this service is for"
+        },
+        {
+          "level": 2,
+          "text": "Potential benefits"
+        },
+        {
+          "level": 2,
+          "text": "How a consultation works"
+        },
+        {
+          "level": 3,
+          "text": "Step 1: Tell Us Your Requirements"
+        },
+        {
+          "level": 3,
+          "text": "Step 2: Discuss Your Needs"
+        },
+        {
+          "level": 3,
+          "text": "Step 3: Receive Professional Guidance"
+        },
+        {
+          "level": 2,
+          "text": "Frequently asked questions"
+        },
+        {
+          "level": 3,
+          "text": "Do you provide tax advice for individuals as well as businesses?"
+        },
+        {
+          "level": 3,
+          "text": "What should I bring to a tax consultation?"
+        },
+        {
+          "level": 2,
+          "text": "Our Services"
+        },
+        {
+          "level": 2,
+          "text": "Need this service?"
+        },
+        {
+          "level": 2,
+          "text": "Related Services"
+        },
+        {
+          "level": 3,
+          "text": "Auditing"
+        },
+        {
+          "level": 3,
+          "text": "Company Secretarial Services"
+        },
+        {
+          "level": 3,
+          "text": "Business Consulting"
+        },
+        {
+          "level": 2,
+          "text": "Let's Discuss Your Business Needs."
+        },
+        {
+          "level": 2,
+          "text": "Quick Links"
+        },
+        {
+          "level": 2,
+          "text": "Our Expertise"
+        },
+        {
+          "level": 2,
+          "text": "Contact Information"
+        }
+      ],
+      "headingGaps": [],
+      "duplicateIds": [],
+      "missingAlt": [],
+      "emptyAlt": [
+        "http://localhost:8080/assets/images/sdmc/home/consultation-cta-background-768.webp"
+      ],
+      "main": 1,
+      "unnamedControls": [],
+      "forms": [],
+      "robots": "noindex,nofollow",
+      "scripts": [
+        "http://localhost:8080/assets/js/sdmc.js"
+      ],
+      "bodyOverflow": 0,
+      "status": 200
+    },
+    "terms.html": {
+      "title": "Terms of Use (Draft) | S&D Management Consultants",
+      "lang": "en",
+      "h1": 1,
+      "headings": [
+        {
+          "level": 1,
+          "text": "Terms of Use"
+        },
+        {
+          "level": 2,
+          "text": "Outline"
+        },
+        {
+          "level": 3,
+          "text": "About these terms"
+        },
+        {
+          "level": 3,
+          "text": "Information on this website"
+        },
+        {
+          "level": 3,
+          "text": "Consultation requests"
+        },
+        {
+          "level": 3,
+          "text": "Intellectual property"
+        },
+        {
+          "level": 3,
+          "text": "External links"
+        },
+        {
+          "level": 3,
+          "text": "Liability"
+        },
+        {
+          "level": 3,
+          "text": "Governing law"
+        },
+        {
+          "level": 3,
+          "text": "Contact"
+        },
+        {
+          "level": 2,
+          "text": "Quick Links"
+        },
+        {
+          "level": 2,
+          "text": "Our Expertise"
+        },
+        {
+          "level": 2,
+          "text": "Contact Information"
+        }
+      ],
+      "headingGaps": [],
+      "duplicateIds": [],
+      "missingAlt": [],
+      "emptyAlt": [],
+      "main": 1,
+      "unnamedControls": [],
+      "forms": [],
+      "robots": "noindex,nofollow",
+      "scripts": [
+        "http://localhost:8080/assets/js/sdmc.js"
+      ],
+      "bodyOverflow": 0,
+      "status": 200
+    }
+  },
+  "urls": {
+    "http://localhost:8080/404.html": {
+      "status": 200,
+      "type": "text/html; charset=utf-8"
+    },
+    "http://localhost:8080/about.html": {
+      "status": 200,
+      "type": "text/html; charset=utf-8"
+    },
+    "http://localhost:8080/assets/css/animate-subset.css": {
+      "status": 200,
+      "type": "text/css; charset=utf-8"
+    },
+    "http://localhost:8080/assets/css/bootstrap-icons-subset.css": {
+      "status": 200,
+      "type": "text/css; charset=utf-8"
+    },
+    "http://localhost:8080/assets/css/consen-base.css": {
+      "status": 200,
+      "type": "text/css; charset=utf-8"
+    },
+    "http://localhost:8080/assets/css/consen-responsive.css": {
+      "status": 200,
+      "type": "text/css; charset=utf-8"
+    },
+    "http://localhost:8080/assets/css/fonts.css": {
+      "status": 200,
+      "type": "text/css; charset=utf-8"
+    },
+    "http://localhost:8080/assets/css/sdmc-photography.css": {
+      "status": 200,
+      "type": "text/css; charset=utf-8"
+    },
+    "http://localhost:8080/assets/css/sdmc-responsive.css": {
+      "status": 200,
+      "type": "text/css; charset=utf-8"
+    },
+    "http://localhost:8080/assets/css/sdmc-sections.css": {
+      "status": 200,
+      "type": "text/css; charset=utf-8"
+    },
+    "http://localhost:8080/assets/css/sdmc-theme.css": {
+      "status": 200,
+      "type": "text/css; charset=utf-8"
+    },
+    "http://localhost:8080/assets/css/sdmc-tokens.css": {
+      "status": 200,
+      "type": "text/css; charset=utf-8"
+    },
+    "http://localhost:8080/assets/fonts/bootstrap-icons-subset.woff2": {
+      "status": 200,
+      "type": "font/woff2"
+    },
+    "http://localhost:8080/assets/fonts/fira-sans-400-latin-ext.woff2": {
+      "status": 200,
+      "type": "font/woff2"
+    },
+    "http://localhost:8080/assets/fonts/fira-sans-400-latin.woff2": {
+      "status": 200,
+      "type": "font/woff2"
+    },
+    "http://localhost:8080/assets/fonts/fira-sans-500-latin-ext.woff2": {
+      "status": 200,
+      "type": "font/woff2"
+    },
+    "http://localhost:8080/assets/fonts/fira-sans-500-latin.woff2": {
+      "status": 200,
+      "type": "font/woff2"
+    },
+    "http://localhost:8080/assets/fonts/fira-sans-600-latin-ext.woff2": {
+      "status": 200,
+      "type": "font/woff2"
+    },
+    "http://localhost:8080/assets/fonts/fira-sans-600-latin.woff2": {
+      "status": 200,
+      "type": "font/woff2"
+    },
+    "http://localhost:8080/assets/fonts/fira-sans-700-latin-ext.woff2": {
+      "status": 200,
+      "type": "font/woff2"
+    },
+    "http://localhost:8080/assets/fonts/fira-sans-700-latin.woff2": {
+      "status": 200,
+      "type": "font/woff2"
+    },
+    "http://localhost:8080/assets/fonts/rubik-var-latin-ext.woff2": {
+      "status": 200,
+      "type": "font/woff2"
+    },
+    "http://localhost:8080/assets/fonts/rubik-var-latin.woff2": {
+      "status": 200,
+      "type": "font/woff2"
+    },
+    "http://localhost:8080/assets/images/about/about-badge.svg": {
+      "status": 200,
+      "type": "image/svg+xml"
+    },
+    "http://localhost:8080/assets/images/about/about-bg.png": {
+      "status": 200,
+      "type": "image/png"
+    },
+    "http://localhost:8080/assets/images/about/about-bg2.jpg": {
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    "http://localhost:8080/assets/images/about/about-shape4.png": {
+      "status": 200,
+      "type": "image/png"
+    },
+    "http://localhost:8080/assets/images/about/ceo-bg.png": {
+      "status": 200,
+      "type": "image/png"
+    },
+    "http://localhost:8080/assets/images/brand/apple-touch-icon.png": {
+      "status": 200,
+      "type": "image/png"
+    },
+    "http://localhost:8080/assets/images/brand/favicon.png": {
+      "status": 200,
+      "type": "image/png"
+    },
+    "http://localhost:8080/assets/images/brand/sdmc-icon.svg": {
+      "status": 200,
+      "type": "image/svg+xml"
+    },
+    "http://localhost:8080/assets/images/brand/sdmc-logo-light.svg": {
+      "status": 200,
+      "type": "image/svg+xml"
+    },
+    "http://localhost:8080/assets/images/brand/sdmc-logo.svg": {
+      "status": 200,
+      "type": "image/svg+xml"
+    },
+    "http://localhost:8080/assets/images/consultants/sachith-sandamanna.svg": {
+      "status": 200,
+      "type": "image/svg+xml"
+    },
+    "http://localhost:8080/assets/images/industries/established.svg": {
+      "status": 200,
+      "type": "image/svg+xml"
+    },
+    "http://localhost:8080/assets/images/industries/individuals.svg": {
+      "status": 200,
+      "type": "image/svg+xml"
+    },
+    "http://localhost:8080/assets/images/industries/services.svg": {
+      "status": 200,
+      "type": "image/svg+xml"
+    },
+    "http://localhost:8080/assets/images/industries/sme.svg": {
+      "status": 200,
+      "type": "image/svg+xml"
+    },
+    "http://localhost:8080/assets/images/industries/startups.svg": {
+      "status": 200,
+      "type": "image/svg+xml"
+    },
+    "http://localhost:8080/assets/images/industries/trading.svg": {
+      "status": 200,
+      "type": "image/svg+xml"
+    },
+    "http://localhost:8080/assets/images/resource/all-shape2.png": {
+      "status": 200,
+      "type": "image/png"
+    },
+    "http://localhost:8080/assets/images/resource/all-shape3.png": {
+      "status": 200,
+      "type": "image/png"
+    },
+    "http://localhost:8080/assets/images/resource/all-shape4.png": {
+      "status": 200,
+      "type": "image/png"
+    },
+    "http://localhost:8080/assets/images/resource/all-shape5.png": {
+      "status": 200,
+      "type": "image/png"
+    },
+    "http://localhost:8080/assets/images/resource/all-shape6.png": {
+      "status": 200,
+      "type": "image/png"
+    },
+    "http://localhost:8080/assets/images/resource/blog-bg.png": {
+      "status": 200,
+      "type": "image/png"
+    },
+    "http://localhost:8080/assets/images/resource/box-bg.png": {
+      "status": 200,
+      "type": "image/png"
+    },
+    "http://localhost:8080/assets/images/resource/box-bg2.png": {
+      "status": 200,
+      "type": "image/png"
+    },
+    "http://localhost:8080/assets/images/resource/box-bg3.png": {
+      "status": 200,
+      "type": "image/png"
+    },
+    "http://localhost:8080/assets/images/resource/box-bg4.png": {
+      "status": 200,
+      "type": "image/png"
+    },
+    "http://localhost:8080/assets/images/resource/braitcam.png": {
+      "status": 200,
+      "type": "image/png"
+    },
+    "http://localhost:8080/assets/images/resource/bx-bg.png": {
+      "status": 200,
+      "type": "image/png"
+    },
+    "http://localhost:8080/assets/images/resource/call-bg.png": {
+      "status": 200,
+      "type": "image/png"
+    },
+    "http://localhost:8080/assets/images/resource/call-bg2.jpg": {
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    "http://localhost:8080/assets/images/resource/case-shape2.png": {
+      "status": 200,
+      "type": "image/png"
+    },
+    "http://localhost:8080/assets/images/resource/cda1.jpg": {
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    "http://localhost:8080/assets/images/resource/counter-bg23.jpg": {
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    "http://localhost:8080/assets/images/resource/date.png": {
+      "status": 200,
+      "type": "image/png"
+    },
+    "http://localhost:8080/assets/images/resource/dot-grid.png": {
+      "status": 200,
+      "type": "image/png"
+    },
+    "http://localhost:8080/assets/images/resource/earth.png": {
+      "status": 200,
+      "type": "image/png"
+    },
+    "http://localhost:8080/assets/images/resource/faq-bg.jpg": {
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    "http://localhost:8080/assets/images/resource/faq-bg2.jpg": {
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    "http://localhost:8080/assets/images/resource/feature-bg.jpg": {
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    "http://localhost:8080/assets/images/resource/footer-bg.jpg": {
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    "http://localhost:8080/assets/images/resource/footer-bg.png": {
+      "status": 200,
+      "type": "image/png"
+    },
+    "http://localhost:8080/assets/images/resource/hand.png": {
+      "status": 200,
+      "type": "image/png"
+    },
+    "http://localhost:8080/assets/images/resource/line-shape.png": {
+      "status": 200,
+      "type": "image/png"
+    },
+    "http://localhost:8080/assets/images/resource/port.png": {
+      "status": 200,
+      "type": "image/png"
+    },
+    "http://localhost:8080/assets/images/resource/process-bg.png": {
+      "status": 200,
+      "type": "image/png"
+    },
+    "http://localhost:8080/assets/images/resource/process-bg2.jpg": {
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    "http://localhost:8080/assets/images/resource/process-i1.png": {
+      "status": 200,
+      "type": "image/png"
+    },
+    "http://localhost:8080/assets/images/resource/process-i2.png": {
+      "status": 200,
+      "type": "image/png"
+    },
+    "http://localhost:8080/assets/images/resource/question.png": {
+      "status": 200,
+      "type": "image/png"
+    },
+    "http://localhost:8080/assets/images/resource/quote1.png": {
+      "status": 200,
+      "type": "image/png"
+    },
+    "http://localhost:8080/assets/images/resource/service-bg.png": {
+      "status": 200,
+      "type": "image/png"
+    },
+    "http://localhost:8080/assets/images/resource/service-bg2.jpg": {
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    "http://localhost:8080/assets/images/resource/skill-bg.png": {
+      "status": 200,
+      "type": "image/png"
+    },
+    "http://localhost:8080/assets/images/resource/skill-bg2.jpg": {
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    "http://localhost:8080/assets/images/resource/square-line.png": {
+      "status": 200,
+      "type": "image/png"
+    },
+    "http://localhost:8080/assets/images/resource/srd3.jpg": {
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    "http://localhost:8080/assets/images/resource/sub-bg.jpg": {
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    "http://localhost:8080/assets/images/resource/subscribe-bg.png": {
+      "status": 200,
+      "type": "image/png"
+    },
+    "http://localhost:8080/assets/images/resource/testi-bg.jpg": {
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    "http://localhost:8080/assets/images/resource/testimonial-bg.png": {
+      "status": 200,
+      "type": "image/png"
+    },
+    "http://localhost:8080/assets/images/resource/why-choose-bg.png": {
+      "status": 200,
+      "type": "image/png"
+    },
+    "http://localhost:8080/assets/images/resource/work-process-bg.png": {
+      "status": 200,
+      "type": "image/png"
+    },
+    "http://localhost:8080/assets/images/sdmc/banners/banner-about-1200.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/banners/banner-about-1600.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/banners/banner-about-768.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/banners/banner-about.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/banners/banner-contact-1200.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/banners/banner-contact-1600.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/banners/banner-contact-768.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/banners/banner-contact.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/banners/banner-knowledge-centre-1200.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/banners/banner-knowledge-centre-1600.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/banners/banner-knowledge-centre-768.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/banners/banner-knowledge-centre.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/banners/banner-services-1200.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/banners/banner-services-1600.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/banners/banner-services-768.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/banners/banner-services.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/categories/category-accounting-auditing-480.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/categories/category-accounting-auditing-768.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/categories/category-accounting-auditing.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/categories/category-business-financial-480.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/categories/category-business-financial-768.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/categories/category-business-financial.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/categories/category-corporate-payroll-480.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/categories/category-corporate-payroll-768.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/categories/category-corporate-payroll.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/categories/category-erp-project-480.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/categories/category-erp-project-768.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/categories/category-erp-project.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/categories/category-tax-compliance-480.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/categories/category-tax-compliance-768.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/categories/category-tax-compliance.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/categories/category-training-development-480.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/categories/category-training-development-768.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/categories/category-training-development.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/expertise/expertise-accounting-finance-480.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/expertise/expertise-accounting-finance-768.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/expertise/expertise-accounting-finance.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/expertise/expertise-business-corporate-480.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/expertise/expertise-business-corporate-768.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/expertise/expertise-business-corporate.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/expertise/expertise-tax-compliance-480.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/expertise/expertise-tax-compliance-768.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/expertise/expertise-tax-compliance.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/hero/hero-business-consultation-1200.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/hero/hero-business-consultation-1600.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/hero/hero-business-consultation-768.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/hero/hero-business-consultation-mobile.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/hero/hero-business-consultation.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/home/about-consulting-1200.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/home/about-consulting-480.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/home/about-consulting-768.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/home/about-consulting.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/home/consultation-cta-background-1200.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/home/consultation-cta-background-768.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/home/consultation-cta-background.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/home/consultation-process-1200.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/home/consultation-process-480.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/home/consultation-process-768.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/home/consultation-process.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/home/faq-consultant-1200.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/home/faq-consultant-480.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/home/faq-consultant-768.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/home/faq-consultant.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/home/industries-businesses-1200.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/home/industries-businesses-480.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/home/industries-businesses-768.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/home/industries-businesses.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/home/why-choose-sdmc-1200.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/home/why-choose-sdmc-480.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/home/why-choose-sdmc-768.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/home/why-choose-sdmc.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/services/service-auditing-1200.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/services/service-auditing-480.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/services/service-auditing-768.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/services/service-auditing.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/services/service-bookkeeping-accounting-1200.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/services/service-bookkeeping-accounting-480.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/services/service-bookkeeping-accounting-768.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/services/service-bookkeeping-accounting.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/services/service-business-consulting-1200.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/services/service-business-consulting-480.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/services/service-business-consulting-768.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/services/service-business-consulting.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/services/service-company-secretarial-1200.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/services/service-company-secretarial-480.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/services/service-company-secretarial-768.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/services/service-company-secretarial.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/services/service-employee-training-1200.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/services/service-employee-training-480.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/services/service-employee-training-768.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/services/service-employee-training.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/services/service-erp-consulting-1200.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/services/service-erp-consulting-480.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/services/service-erp-consulting-768.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/services/service-erp-consulting.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/services/service-financial-restructuring-1200.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/services/service-financial-restructuring-480.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/services/service-financial-restructuring-768.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/services/service-financial-restructuring.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/services/service-investment-analysis-1200.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/services/service-investment-analysis-480.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/services/service-investment-analysis-768.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/services/service-investment-analysis.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/services/service-payroll-epf-etf-1200.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/services/service-payroll-epf-etf-480.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/services/service-payroll-epf-etf-768.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/services/service-payroll-epf-etf.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/services/service-project-management-1200.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/services/service-project-management-480.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/services/service-project-management-768.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/services/service-project-management.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/services/service-tax-advisory-1200.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/services/service-tax-advisory-480.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/services/service-tax-advisory-768.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/sdmc/services/service-tax-advisory.webp": {
+      "status": 200,
+      "type": "image/webp"
+    },
+    "http://localhost:8080/assets/images/slider/banner.jpg": {
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    "http://localhost:8080/assets/images/slider/banner2.jpg": {
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    "http://localhost:8080/assets/images/slider/circle1.png": {
+      "status": 200,
+      "type": "image/png"
+    },
+    "http://localhost:8080/assets/images/slider/circle2.png": {
+      "status": 200,
+      "type": "image/png"
+    },
+    "http://localhost:8080/assets/images/slider/circle3.png": {
+      "status": 200,
+      "type": "image/png"
+    },
+    "http://localhost:8080/assets/images/slider/hero-bg.png": {
+      "status": 200,
+      "type": "image/png"
+    },
+    "http://localhost:8080/assets/images/slider/hero-bg2.jpg": {
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    "http://localhost:8080/assets/images/slider/line.png": {
+      "status": 200,
+      "type": "image/png"
+    },
+    "http://localhost:8080/assets/images/slider/shape2.png": {
+      "status": 200,
+      "type": "image/png"
+    },
+    "http://localhost:8080/assets/images/slider/shape3.png": {
+      "status": 200,
+      "type": "image/png"
+    },
+    "http://localhost:8080/assets/images/slider/white-dot.png": {
+      "status": 200,
+      "type": "image/png"
+    },
+    "http://localhost:8080/assets/js/sdmc.js": {
+      "status": 200,
+      "type": "text/javascript; charset=utf-8"
+    },
+    "http://localhost:8080/assets/vendor/bootstrap/bootstrap.min.css": {
+      "status": 200,
+      "type": "text/css; charset=utf-8"
+    },
+    "http://localhost:8080/consultation.html": {
+      "status": 200,
+      "type": "text/html; charset=utf-8"
+    },
+    "http://localhost:8080/contact.html": {
+      "status": 200,
+      "type": "text/html; charset=utf-8"
+    },
+    "http://localhost:8080/index.html": {
+      "status": 200,
+      "type": "text/html; charset=utf-8"
+    },
+    "http://localhost:8080/industries.html": {
+      "status": 200,
+      "type": "text/html; charset=utf-8"
+    },
+    "http://localhost:8080/knowledge-centre.html": {
+      "status": 200,
+      "type": "text/html; charset=utf-8"
+    },
+    "http://localhost:8080/privacy-policy.html": {
+      "status": 200,
+      "type": "text/html; charset=utf-8"
+    },
+    "http://localhost:8080/services.html": {
+      "status": 200,
+      "type": "text/html; charset=utf-8"
+    },
+    "http://localhost:8080/services/auditing.html": {
+      "status": 200,
+      "type": "text/html; charset=utf-8"
+    },
+    "http://localhost:8080/services/bookkeeping-accounting.html": {
+      "status": 200,
+      "type": "text/html; charset=utf-8"
+    },
+    "http://localhost:8080/services/business-consulting.html": {
+      "status": 200,
+      "type": "text/html; charset=utf-8"
+    },
+    "http://localhost:8080/services/company-secretarial.html": {
+      "status": 200,
+      "type": "text/html; charset=utf-8"
+    },
+    "http://localhost:8080/services/employee-training.html": {
+      "status": 200,
+      "type": "text/html; charset=utf-8"
+    },
+    "http://localhost:8080/services/erp-consulting.html": {
+      "status": 200,
+      "type": "text/html; charset=utf-8"
+    },
+    "http://localhost:8080/services/financial-restructuring.html": {
+      "status": 200,
+      "type": "text/html; charset=utf-8"
+    },
+    "http://localhost:8080/services/investment-analysis.html": {
+      "status": 200,
+      "type": "text/html; charset=utf-8"
+    },
+    "http://localhost:8080/services/payroll-epf-etf.html": {
+      "status": 200,
+      "type": "text/html; charset=utf-8"
+    },
+    "http://localhost:8080/services/project-management.html": {
+      "status": 200,
+      "type": "text/html; charset=utf-8"
+    },
+    "http://localhost:8080/services/tax-advisory.html": {
+      "status": 200,
+      "type": "text/html; charset=utf-8"
+    },
+    "http://localhost:8080/terms.html": {
+      "status": 200,
+      "type": "text/html; charset=utf-8"
+    }
+  },
+  "blocked": [],
+  "reflow": [
+    {
+      "page": "index.html",
+      "method": "CSS zoom 2 at 1440 viewport; browser zoom approximation",
+      "overflow": 0,
+      "h1": {
+        "x": 30,
+        "y": 736.796875,
+        "width": 780,
+        "height": 570.1875
+      }
+    },
+    {
+      "page": "services.html",
+      "method": "CSS zoom 2 at 1440 viewport; browser zoom approximation",
+      "overflow": 0,
+      "h1": {
+        "x": 30,
+        "y": 563,
+        "width": 1380,
+        "height": 101.1875
+      }
+    },
+    {
+      "page": "consultation.html",
+      "method": "CSS zoom 2 at 1440 viewport; browser zoom approximation",
+      "overflow": 0,
+      "h1": {
+        "x": 30,
+        "y": 563,
+        "width": 1380,
+        "height": 101.1875
+      }
+    },
+    {
+      "page": "services/tax-advisory.html",
+      "method": "CSS zoom 2 at 1440 viewport; browser zoom approximation",
+      "overflow": 0,
+      "h1": {
+        "x": 30,
+        "y": 563,
+        "width": 1380,
+        "height": 101.1875
+      }
+    }
+  ],
+  "screenshots": [
+    "index.html-1440.png",
+    "index.html-375.png",
+    "index.html-zoom200.png",
+    "services.html-1440.png",
+    "services.html-375.png",
+    "services.html-zoom200.png",
+    "consultation.html-1440.png",
+    "consultation.html-375.png",
+    "consultation.html-zoom200.png",
+    "services-tax-advisory.html-1440.png",
+    "services-tax-advisory.html-375.png",
+    "services-tax-advisory.html-zoom200.png"
+  ],
+  "brokenFragments": [],
+  "errorPages": {
+    "404.html": {
+      "status": 200,
+      "title": "Page Not Found | S&D Management Consultants",
+      "h1": [
+        "Page Not Found"
+      ],
+      "font": "Rubik, \"Segoe UI\", Arial, sans-serif"
+    },
+    "audit-definitely-missing.html": {
+      "status": 404,
+      "title": "Page Not Found | S&D Management Consultants",
+      "h1": [
+        "Page Not Found"
+      ],
+      "font": "Rubik, \"Segoe UI\", Arial, sans-serif"
+    },
+    "services/does-not-exist/page.html": {
+      "status": 404,
+      "title": "Page Not Found | S&D Management Consultants",
+      "h1": [
+        "Page Not Found"
+      ],
+      "font": "Rubik, \"Segoe UI\", Arial, sans-serif"
+    }
+  },
+  "pageErrors": []
+}

@@ -1,0 +1,477 @@
+{
+  "method": "Method: dual-agent (A: /root/design_assessment_a \u00b7 B: /root/technical_assessment_b)",
+  "nielsen": [
+    {
+      "name": "Visibility of system status",
+      "score": 2,
+      "evidence": "Current navigation and breadcrumbs are clear; the offline enquiry status appears only after the fields."
+    },
+    {
+      "name": "Match with real world",
+      "score": 3,
+      "evidence": "Familiar financial-service labels and clear steps; EPF/ETF and ERP still assume familiarity."
+    },
+    {
+      "name": "User control and freedom",
+      "score": 3,
+      "evidence": "Home, service links, filter reset and 404 exits are clear; no trapping overlay observed."
+    },
+    {
+      "name": "Consistency and standards",
+      "score": 3,
+      "evidence": "Stable red CTA, blue links, navy headings, shared cards; homepage uses substantially more decorative styles."
+    },
+    {
+      "name": "Error prevention",
+      "score": 2,
+      "evidence": "Required labels, input types, limits and sensitive-data warning exist; editable preview form invites wasted effort."
+    },
+    {
+      "name": "Recognition rather than recall",
+      "score": 3,
+      "evidence": "Grouped service catalogue, audience lists, breadcrumbs and visible menu labels; eleven-service index is lengthy."
+    },
+    {
+      "name": "Flexibility and efficiency",
+      "score": null,
+      "evidence": "Persuade surface; application accelerators and bulk operations genuinely inapplicable."
+    },
+    {
+      "name": "Aesthetic and minimalist design",
+      "score": 2,
+      "evidence": "Clear local hierarchy but homepage repeats many equivalent promises and card rows."
+    },
+    {
+      "name": "Error recognition and recovery",
+      "score": 3,
+      "evidence": "404 names the problem and gives three useful exits; preview notice gives phone/email recovery. Real submission errors not tested."
+    },
+    {
+      "name": "Help and documentation",
+      "score": 3,
+      "evidence": "Specific service FAQs and preparation guidance appear in context; no need for application documentation."
+    }
+  ],
+  "nielsenTotal": 24,
+  "nielsenMax": 36,
+  "naHeuristics": [
+    7
+  ],
+  "categoryScores": {
+    "Brand identity": 7,
+    "Colour system": 8,
+    "Typography": 7,
+    "Visual hierarchy": 6,
+    "Information architecture": 7,
+    "Photography": 7,
+    "User experience": 5,
+    "Responsive design": 7,
+    "Accessibility": 8,
+    "Component consistency": 8,
+    "Performance": 8,
+    "SEO readiness": 6,
+    "Content credibility": 4,
+    "Forms and interactions": 4,
+    "Professional polish": 6
+  },
+  "categoryTotal": 98,
+  "categoryMax": 150,
+  "pageScores": [
+    {
+      "route": "index.html",
+      "polish": 6,
+      "reason": "Strong first impression; repeated promises, six-card service grid, six-card audience grid and very long page dilute focus.",
+      "inspection": "Desktop full layout inspected; mobile and tablet fold inspected; all three full-page captures available."
+    },
+    {
+      "route": "about.html",
+      "polish": 6,
+      "reason": "Clear introduction and balanced sections; large initials-only consultant profile does little to substantiate expertise.",
+      "inspection": "Desktop full layout inspected; mobile and tablet fold inspected; all three full-page captures available."
+    },
+    {
+      "route": "services.html",
+      "polish": 7,
+      "reason": "Six labelled categories and functioning filters improve finding a service; sparse one-card rows and seven filter choices are expensive on mobile.",
+      "inspection": "Desktop full layout inspected; mobile and tablet fold inspected; all three full-page captures available."
+    },
+    {
+      "route": "industries.html",
+      "polish": 6,
+      "reason": "Relevant service links are useful; large repeated decorative icon panels dominate six largely similar descriptions.",
+      "inspection": "Desktop full layout inspected; mobile and tablet fold inspected; all three full-page captures available."
+    },
+    {
+      "route": "contact.html",
+      "polish": 6,
+      "reason": "Direct phone/email/address are clear; four equal cards postpone useful mobile contact methods and offline form undercuts request copy.",
+      "inspection": "Desktop full layout inspected; mobile and tablet fold inspected; all three full-page captures available."
+    },
+    {
+      "route": "consultation.html",
+      "polish": 4,
+      "reason": "Legible form and next-step guidance; booking promise and enabled submit conflict with offline Preview state.",
+      "inspection": "Desktop full layout inspected; mobile and tablet fold inspected; all three full-page captures available."
+    },
+    {
+      "route": "knowledge-centre.html",
+      "polish": 5,
+      "reason": "Honest empty state and ask-a-question exit; prominent navigation promises a destination containing no articles.",
+      "inspection": "Desktop full layout inspected; mobile and tablet fold inspected; all three full-page captures available."
+    },
+    {
+      "route": "404.html",
+      "polish": 8,
+      "reason": "Clear plain-language message and three direct recovery links; oversized decoration is the main polish issue.",
+      "inspection": "Desktop full layout inspected; mobile and tablet fold inspected; all three full-page captures available."
+    },
+    {
+      "route": "privacy-policy.html",
+      "polish": 4,
+      "reason": "Readable draft notice and ordered sections; visibly unfinished placeholder copy is unsuitable for public trust. Scored as current preview polish, not legal adequacy.",
+      "inspection": "Desktop full layout inspected; mobile and tablet fold inspected; all three full-page captures available."
+    },
+    {
+      "route": "terms.html",
+      "polish": 4,
+      "reason": "Readable draft layout; repeated completion badges and internal authoring instructions make it visibly unfinished. Scored as preview polish, not legal adequacy.",
+      "inspection": "Desktop full layout inspected; mobile and tablet fold inspected; all three full-page captures available."
+    },
+    {
+      "route": "services/tax-advisory.html",
+      "polish": 7,
+      "reason": "Clear audience/scope and relevant image; generic process and mobile service index add length before contact.",
+      "inspection": "Desktop full layout inspected; mobile and tablet fold inspected; all three full-page captures available."
+    },
+    {
+      "route": "services/auditing.html",
+      "polish": 6,
+      "reason": "Good scope caveat and readable hierarchy; confirmed qualifications remain unspecified where client confidence matters.",
+      "inspection": "Desktop full layout inspected; mobile and tablet fold inspected; all three full-page captures available."
+    },
+    {
+      "route": "services/bookkeeping-accounting.html",
+      "polish": 7,
+      "reason": "Concrete record-keeping categories; same overly long mobile secondary navigation.",
+      "inspection": "Desktop full layout inspected; mobile and tablet fold inspected; all three full-page captures available."
+    },
+    {
+      "route": "services/company-secretarial.html",
+      "polish": 7,
+      "reason": "Useful statutory-record and meeting-support scope; generic process and long mobile route index.",
+      "inspection": "Desktop full layout inspected; mobile and tablet fold inspected; all three full-page captures available."
+    },
+    {
+      "route": "services/payroll-epf-etf.html",
+      "polish": 6,
+      "reason": "Relevant payroll image; long title and four-part breadcrumb create a tall mobile introduction; acronyms need first-use expansion.",
+      "inspection": "Desktop full layout inspected; mobile and tablet fold inspected; all three full-page captures available."
+    },
+    {
+      "route": "services/business-consulting.html",
+      "polish": 7,
+      "reason": "Readable plan/review/finance steps and appropriate scene; category-interchangeable supporting promises.",
+      "inspection": "Desktop full layout inspected; mobile and tablet fold inspected; all three full-page captures available."
+    },
+    {
+      "route": "services/investment-analysis.html",
+      "polish": 6,
+      "reason": "Clear no-guarantees caveat; actual approved scope is still vague and proof is thin.",
+      "inspection": "Desktop full layout inspected; mobile and tablet fold inspected; all three full-page captures available."
+    },
+    {
+      "route": "services/financial-restructuring.html",
+      "polish": 6,
+      "reason": "Useful situation/option/implementation/progress structure; title and breadcrumb become cumbersome on phone.",
+      "inspection": "Desktop full layout inspected; mobile and tablet fold inspected; all three full-page captures available."
+    },
+    {
+      "route": "services/erp-consulting.html",
+      "polish": 7,
+      "reason": "Distinct workflow scene and scope cards; product experience and actual example outcomes absent.",
+      "inspection": "Desktop full layout inspected; mobile and tablet fold inspected; all three full-page captures available."
+    },
+    {
+      "route": "services/project-management.html",
+      "polish": 6,
+      "reason": "Scope is understandable; long title/breadcrumb and repeated process panels increase phone scroll.",
+      "inspection": "Desktop full layout inspected; mobile and tablet fold inspected; all three full-page captures available."
+    },
+    {
+      "route": "services/employee-training.html",
+      "polish": 7,
+      "reason": "Training image conveys a different activity; practical format/deliverable detail is thin.",
+      "inspection": "Desktop full layout inspected; mobile and tablet fold inspected; all three full-page captures available."
+    }
+  ],
+  "findings": [
+    {
+      "id": "SDMC-01",
+      "severity": "P1",
+      "title": "The primary booking path asks for effort before revealing it cannot send",
+      "pages": [
+        "index.html",
+        "consultation.html",
+        "contact.html"
+      ],
+      "locations": [
+        "sdmc/src/partials/consultation-form.html:86",
+        "sdmc/src/partials/consultation-form.html:93",
+        "sdmc/src/pages/consultation.html:3"
+      ],
+      "evidence": [
+        "evidence/assessment-a/consultation_1440_full.png",
+        "evidence/assessment-a/consultation_375_full.png",
+        "evidence/assessment-a/contact_1440_full.png"
+      ],
+      "observation": "Book a Consultation leads to nine editable fields plus consent; only at the bottom does Preview explain that requests are not connected. Submit was observed enabled. Calling/emailing still works, so this is not a total contact blocker.",
+      "impact": "Book a Consultation leads to nine editable fields plus consent; only at the bottom does Preview explain that requests are not connected. Submit was observed enabled. Calling/emailing still works, so this is not a total contact blocker.",
+      "recommendation": "For this preview state, place the availability notice before fields and lead with call/email. Enable the full request flow only once a real endpoint and confirmation path are approved. Use Request a consultation consistently unless appointment booking actually exists.",
+      "command": "$impeccable clarify",
+      "acceptance": "Offline status is visible before the first editable field; a direct call/email path is primary until an approved endpoint exists; action language matches the actual service.",
+      "verification": "Review first screen and form order on desktop/mobile; repeat non-transmission/validation tests using synthetic data only."
+    },
+    {
+      "id": "SDMC-02",
+      "severity": "P1",
+      "title": "Firm-specific proof is weaker than the photography implies",
+      "pages": [
+        "about.html",
+        "services/auditing.html",
+        "services/investment-analysis.html"
+      ],
+      "locations": [
+        "sdmc/src/config/consultants.json:5",
+        "sdmc/src/config/consultants.json:12",
+        "sdmc/src/pages/about.html:124",
+        "sdmc/src/config/service-details.json:30"
+      ],
+      "evidence": [
+        "evidence/assessment-a/about_1440_full.png",
+        "evidence/assessment-a/services_auditing_1440_full.png",
+        "evidence/assessment-a/services_investment-analysis_1440_full.png"
+      ],
+      "observation": "A visitor sees rich professional scenes but the actual consultant has initials and a role, with no biography or approved qualifications. Auditing refers to confirmed qualifications without naming the confirmed capability. Footer correctly discloses AI-generated photography; honesty is a strength, but it does not supply proof.",
+      "impact": "A visitor sees rich professional scenes but the actual consultant has initials and a role, with no biography or approved qualifications. Auditing refers to confirmed qualifications without naming the confirmed capability. Footer correctly discloses AI-generated photography; honesty is a strength, but it does not supply proof.",
+      "recommendation": "Obtain and display an approved consultant biography, relevant credentials and explicit service scope. Add one factual engagement example or working-process artifact with permission. Keep the initials until a real approved portrait exists; never substitute an invented staff photo or claim.",
+      "command": "$impeccable shape",
+      "acceptance": "Client approves the real biography, relevant credentials and exact service scope before public release. No invented proof or generated named portrait is used.",
+      "verification": "Client approval record, content comparison, schema review and consultant-profile inspection."
+    },
+    {
+      "id": "SDMC-03",
+      "severity": "P2",
+      "title": "Homepage repeats the same reassurance in too many large sections",
+      "pages": [
+        "index.html"
+      ],
+      "locations": [
+        "sdmc/src/pages/index.html:104",
+        "sdmc/src/pages/index.html:146",
+        "sdmc/src/pages/index.html:182",
+        "sdmc/src/pages/index.html:211",
+        "sdmc/src/pages/index.html:249"
+      ],
+      "evidence": [
+        "evidence/assessment-a/index_1440_full.png",
+        "evidence/assessment-a/index_375_full.png"
+      ],
+      "observation": "Core expertise, six services, why choose, three principles, six audiences, process and team are all separately staged before the form. Page height was 11,963px desktop, 15,858px tablet and 19,965px phone. Similar cards and stock-pattern graphics make the journey feel like a template catalogue.",
+      "impact": "Core expertise, six services, why choose, three principles, six audiences, process and team are all separately staged before the form. Page height was 11,963px desktop, 15,858px tablet and 19,965px phone. Similar cards and stock-pattern graphics make the journey feel like a template catalogue.",
+      "recommendation": "Keep hero, one service routing section, concise approved proof, one combined approach/process section, FAQs and a direct contact action. Move detailed audience and service content to their existing destination pages. Reduce oversized decorative glyphs and repeated illustrations.",
+      "command": "$impeccable distill",
+      "acceptance": "An agreed shorter home journey has one clear service-routing section, one proof section and one approach section; every remaining section supports a distinct prospect decision.",
+      "verification": "Annotated wireframe/content map and first-time-user service/contact task; compare desktop/mobile full-page captures."
+    },
+    {
+      "id": "SDMC-04",
+      "severity": "P2",
+      "title": "Service contact action falls behind a complete secondary catalogue on phones",
+      "pages": [
+        "services/*.html"
+      ],
+      "locations": [
+        "sdmc/src/pages/_service.html:102",
+        "sdmc/src/pages/_service.html:105",
+        "sdmc/src/pages/_service.html:119"
+      ],
+      "evidence": [
+        "evidence/assessment-a/services_auditing_375_full.png",
+        "evidence/assessment-a/services_auditing_768_full.png"
+      ],
+      "observation": "Below 992px the right sidebar moves after overview, scope, audiences, benefits, process and FAQ. It then shows all eleven services before Need this service. The contextual contact action arrives very late on pages around 8,600\u20139,000px tall on phone. Global contact remains in the menu, so there is a workaround.",
+      "impact": "Below 992px the right sidebar moves after overview, scope, audiences, benefits, process and FAQ. It then shows all eleven services before Need this service. The contextual contact action arrives very late on pages around 8,600\u20139,000px tall on phone. Global contact remains in the menu, so there is a workaround.",
+      "recommendation": "Place a compact contextual call/request action directly after the overview. Collapse or relocate the full service catalogue on small screens, preserving current-page context and relevant related links.",
+      "command": "$impeccable adapt",
+      "acceptance": "At320\u2013430px a contextual contact action follows the service overview, before the complete secondary service catalogue; no sticky action obscures content or keyboard focus.",
+      "verification": "320/375/390/430/768px screenshot and keyboard/touch journey through each service template."
+    },
+    {
+      "id": "SDMC-05",
+      "severity": "P2",
+      "title": "The knowledge destination is advertised more strongly than its current value",
+      "pages": [
+        "index.html",
+        "knowledge-centre.html"
+      ],
+      "locations": [
+        "sdmc/src/config/articles.json:11",
+        "sdmc/src/pages/knowledge-centre.html:18",
+        "sdmc/src/pages/knowledge-centre.html:57",
+        "sdmc/src/pages/index.html:353"
+      ],
+      "evidence": [
+        "evidence/assessment-a/knowledge-centre_1440_full.png",
+        "evidence/assessment-a/knowledge-centre_375_fold.png"
+      ],
+      "observation": "A top-level Knowledge Centre and homepage promotion imply available expertise content, but the entire destination is Articles coming soon plus seven planned-topic chips. The explicit empty state avoids deception, yet creates an avoidable emotional valley.",
+      "impact": "A top-level Knowledge Centre and homepage promotion imply available expertise content, but the entire destination is Articles coming soon plus seven planned-topic chips. The explicit empty state avoids deception, yet creates an avoidable emotional valley.",
+      "recommendation": "Publish a small professionally reviewed starter set before promoting it prominently, or make the upcoming status clear at the navigation/promotion entry point and reduce its homepage emphasis. Keep the useful ask-a-question exit.",
+      "command": "$impeccable clarify",
+      "acceptance": "Every Knowledge promotion clearly signals current availability, or points to approved reviewed articles. Empty and zero-match states remain honest and useful.",
+      "verification": "Navigation-to-content journey, article approval flags and empty/search state tests once content exists."
+    },
+    {
+      "id": "SDMC-06",
+      "severity": "P2",
+      "title": "Inherited CSS dominates the render-blocking payload",
+      "pages": [
+        "all pages"
+      ],
+      "locations": [
+        "sdmc/src/partials/head.html:34",
+        "sdmc/src/assets/css/consen-base.css:1",
+        "sdmc/src/assets/css/consen-responsive.css:1",
+        "sdmc/build/asset-manifest.json:5"
+      ],
+      "evidence": [
+        "evidence/css-coverage.json",
+        "evidence/lighthouse/summary.json",
+        "evidence/performance/perf-critique.json"
+      ],
+      "observation": "11 active stylesheets total479,973 decoded bytes. Bootstrap162,264 + template base159,988 + template responsive74,741 =396,993 bytes. CDP observed limited used rule-character ranges across42 page/viewport runs. Mobile LH LCP is2.79\u20133.09s despite good overall scores.",
+      "impact": "More blocking requests, parsing and style work than this static site needs; slower first impression on constrained mobile devices.",
+      "recommendation": "Evaluate the existing post-build CSS optimizer in an isolated approved build, preserve interaction/width safelists, bundle delivery and regression-test before changing the release pipeline. Do not delete uncovered CSS solely from one coverage run.",
+      "command": "$impeccable optimize",
+      "acceptance": "An explicit delivery budget and optimized release command are documented; critical styles/fonts/hover/focus/FAQ/menu remain correct at every supported width; mobile LCP improves without CLS or access regression.",
+      "verification": "Repeat comparable Lighthouse and network measurements on the optimized release candidate; rerun all-width and interactive regressions."
+    },
+    {
+      "id": "SDMC-07",
+      "severity": "P2",
+      "title": "Identity approval and visual authority need one durable record",
+      "pages": [
+        "all pages"
+      ],
+      "locations": [
+        "sdmc/src/config/brand.json:2",
+        "docs/BRAND_GUIDELINES.md:12",
+        "sdmc/src/assets/images/brand/sdmc-logo.svg:1",
+        "sdmc/src/config/consultants.json:12"
+      ],
+      "evidence": [
+        "evidence/letterhead-verification.json",
+        "evidence/client-letterhead.png",
+        "evidence/static-inventory.json",
+        "evidence/discovery.json"
+      ],
+      "observation": "The live restored palette differs from the supplied letterhead conversion. The user explicitly requested the prior palette, so this is not a live CSS bug. The logo is still flagged temporary, no PRODUCT.md/DESIGN.md exists, and letterhead-specific assets/styles remain inactive.",
+      "impact": "Later refinements can oscillate between different interpretations of the brand, weakening consistency and increasing rework.",
+      "recommendation": "Record the restored palette as the current chosen direction and obtain a definitive client-approved logo/identity decision before any future letterhead remapping. Document the shipped design and product audience in a later authorized phase.",
+      "command": "$impeccable document",
+      "acceptance": "One approved identity record distinguishes active palette/logo from archived alternatives; generated tokens, logo variants and social assets agree with that record.",
+      "verification": "Compare approval record, config, actual SVG/raster artwork and computed browser colours. Preserve archived originals."
+    },
+    {
+      "id": "SDMC-08",
+      "severity": "P3",
+      "title": "Some inherited micro-surfaces bypass semantic colour tokens",
+      "pages": [
+        "global selection and legacy selectors"
+      ],
+      "locations": [
+        "sdmc/src/assets/css/consen-base.css:250",
+        "sdmc/src/assets/css/consen-base.css:262",
+        "sdmc/src/assets/css/sdmc-photography.css:9"
+      ],
+      "evidence": [
+        "evidence/static-inventory.json",
+        "evidence/css-coverage.json"
+      ],
+      "observation": "Selection uses literal#4FC1F0/#454545; overlay RGBA triples repeat deep navy rather than deriving from a shared overlay token. Inactive blog/social selectors contain additional literal shades. No target#ff3c00/#ff3b00 was found in the active SDMC source-colour inventory.",
+      "impact": "Small off-system details and fragile future palette changes; declarations in absent widgets are not current visible colour defects.",
+      "recommendation": "Theme live selection/placeholder/overlay roles through shared tokens. Remove dead selector families only after coverage and regressions confirm they are not required.",
+      "command": "$impeccable colorize",
+      "acceptance": "Live custom colours have a documented semantic purpose; selection remains readable and future palette changes do not require hunting RGBA literals.",
+      "verification": "Select text, inspect placeholder/focus/overlay styles in desktop/mobile; static scan plus rendered regression."
+    },
+    {
+      "id": "SDMC-09",
+      "severity": "P3",
+      "title": "Long uppercase breadcrumbs and logo descriptor weaken small-screen reading",
+      "pages": [
+        "long-title service pages",
+        "shared header"
+      ],
+      "locations": [
+        "sdmc/src/assets/css/sdmc-sections.css:243",
+        "sdmc/src/assets/css/sdmc-sections.css:245",
+        "sdmc/src/partials/logo.html:1",
+        "sdmc/src/pages/_service.html:102"
+      ],
+      "evidence": [
+        "evidence/assessment-a/services_payroll-epf-etf_375_fold.png",
+        "evidence/assessment-a/services_financial-restructuring_375_fold.png",
+        "evidence/assessment-b/revealed-responsive.json"
+      ],
+      "observation": "Long service titles plus a four-part uppercase breadcrumb create a large introduction on phones. The temporary logo descriptor becomes very small. Text-size advisories are readability opportunities, not automatic WCAG failures; no clipping was measured.",
+      "impact": "Visitors spend more screen space interpreting navigation and have less room for service-specific value.",
+      "recommendation": "Reduce breadcrumb emphasis or collapse secondary ancestors visually while keeping accessible current-page context. Refine the responsive logo and use the existing Fira Sans/Rubik scale consistently.",
+      "command": "$impeccable typeset",
+      "acceptance": "Longest real titles remain readable at320\u2013430px; important service content/contact is reached sooner; no heading hierarchy, zoom or focus regression.",
+      "verification": "Longest-title captures, actual browser zoom and assistive-technology reading-order review."
+    },
+    {
+      "id": "SDMC-10",
+      "severity": "P3",
+      "title": "Expertise-hover icon obscures the illustrative subject",
+      "pages": [
+        "index.html core expertise cards"
+      ],
+      "locations": [
+        "sdmc/src/assets/css/sdmc-photography.css:7",
+        "sdmc/src/assets/css/sdmc-photography.css:14",
+        "sdmc/src/pages/index.html:44"
+      ],
+      "evidence": [
+        "evidence/expertise-hover-1.png",
+        "evidence/expertise-hover-2.png",
+        "evidence/expertise-hover-3.png"
+      ],
+      "observation": "The icon is intentionally retained by the user request, but its white circular badge sits over the left subject/face on the tax hover photograph. The text is readable and the hover remains functional.",
+      "impact": "The feature intended to add visual impact hides part of its own photo and reduces photographic polish.",
+      "recommendation": "Keep the requested icon/text, but art-direct the crop or relocate/reduce the badge into a safe image area with client approval. Do not remove the requested content or generate an employee portrait.",
+      "command": "$impeccable polish",
+      "acceptance": "Icon, title and description remain visible while faces and main activity stay clear at default/hover/focus and all supported card widths.",
+      "verification": "Mouse/keyboard/touch-state screenshots using the actual generated assets; contrast and stable-dimension checks."
+    }
+  ],
+  "severityCounts": {
+    "P0": 0,
+    "P1": 2,
+    "P2": 5,
+    "P3": 3
+  },
+  "deliverables": [
+    "SDMC_IMPECCABLE_CRITIQUE.md",
+    "SDMC_BRAND_AND_COLOUR_AUDIT.md",
+    "SDMC_TYPOGRAPHY_AUDIT.md",
+    "SDMC_IMAGE_ASSET_AUDIT.md",
+    "SDMC_RESPONSIVE_AUDIT.md",
+    "SDMC_ACCESSIBILITY_AUDIT.md",
+    "SDMC_SEO_PERFORMANCE_AUDIT.md",
+    "SDMC_PAGE_BY_PAGE_SCORECARD.md",
+    "SDMC_PRIORITIZED_REMEDIATION_PLAN.md",
+    "SDMC_FINAL_AUDIT_REPORT.md"
+  ]
+}

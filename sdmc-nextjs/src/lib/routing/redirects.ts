@@ -2,8 +2,8 @@
 // site publishes for this environment gets ONE permanent redirect to its route. Explicit entries,
 // no wildcard: an unknown `.html` URL stays a direct 404 (no hop), and a page that is not
 // published in this environment (legal drafts in production) gets no redirect.
-// One table, two output formats: next.config redirects() (server hosting) and a host file
-// (static export), both written by scripts/hosting.ts (decision D-1).
+// Applied by next.config.ts redirects() (permanent: 308). Articles created in the admin never had a
+// .html address, so the table stays the static configuration's.
 
 export interface LegacyRedirect {
   readonly source: string;

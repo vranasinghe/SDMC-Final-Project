@@ -3,7 +3,7 @@
     python -I tests/visual/page_parity.py <original-sdmc-dir> <out-dir> --pages index.html[,about.html,…]
                                           [--widths 375,768,1440] [--threshold 0]
 
-<original-sdmc-dir>: an sdmc/ folder with a built (staging) dist/. The Next.js app must be built.
+<original-sdmc-dir>: an sdmc/ folder with a built (staging) dist/. The Next.js export must be built (`npm run build`).
 Both servers are started here without a shell and always stopped. JavaScript is blocked on both
 sides (server-rendered / no-JS state); JS-driven states are covered by the M7 interaction suites.
 
@@ -28,7 +28,7 @@ ap.add_argument("--pages", required=True)
 ap.add_argument("--widths", default="375,768,1440")
 ap.add_argument("--threshold", type=float, default=0.0)
 ap.add_argument("--js", action="store_true", help="M9: visual comparison with JavaScript running on both sides (no structure step)")
-ap.add_argument("--next-server", default="start", choices=["start", "export"], help="M8: `next start` (server build) or the static export in out/ behind scripts/serve-export.ts")
+ap.add_argument("--next-server", default="export", choices=["export"], help="the production server build behind scripts/serve.ts ("export" kept as the option name for compatibility)")
 a = ap.parse_args()
 
 ORIG_PORT, NEXT_PORT = 8090, 3100
@@ -173,11 +173,11 @@ def shoot(page, path, w):
 
 servers = [
     subprocess.Popen(["node", str(orig_root / "build" / "serve.mjs"), f"--port={ORIG_PORT}"], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL),
-    subprocess.Popen(["node", "node_modules/next/dist/bin/next", "start", "--hostname", "127.0.0.1", "--port", str(NEXT_PORT)] if a.next_server == "start" else ["node", "scripts/serve-export.ts", f"--port={NEXT_PORT}"], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL),
+    subprocess.Popen(["node", "scripts/serve.ts", f"--port={NEXT_PORT}"], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL),
 ]
 structure, visual, failures = [], [], []
 try:
-    wait_up(ORIG + "/", servers[0], "original server"); wait_up(NEXT + "/", servers[1], "next start")
+    wait_up(ORIG + "/", servers[0], "original server"); wait_up(NEXT + "/", servers[1], "static-host emulator")
     with sync_playwright() as pw:
         try:
             browser = pw.chromium.launch(channel="msedge")

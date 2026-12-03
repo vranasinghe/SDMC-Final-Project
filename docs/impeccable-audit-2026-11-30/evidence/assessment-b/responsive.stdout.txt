@@ -1,0 +1,13 @@
+width  320: 21 pages checked; failures so far 0; font CSS failed to load on 0 request(s)
+width  375: 21 pages checked; failures so far 0; font CSS failed to load on 0 request(s)
+width  390: 21 pages checked; failures so far 0; font CSS failed to load on 0 request(s)
+width  430: 21 pages checked; failures so far 0; font CSS failed to load on 0 request(s)
+width  768: 21 pages checked; failures so far 0; font CSS failed to load on 0 request(s)
+width 1024: 21 pages checked; failures so far 0; font CSS failed to load on 0 request(s)
+width 1280: 21 pages checked; failures so far 0; font CSS failed to load on 0 request(s)
+width 1440: 21 pages checked; failures so far 0; font CSS failed to load on 0 request(s)
+width 1920: 21 pages checked; failures so far 0; font CSS failed to load on 0 request(s)
+
+21 pages × 9 widths = 189 checks; 0 failure(s)
+ADVISORY targetsAdvisory: 308 unique (see report)
+ADVISORY textAdvisory: 350 unique (see report)

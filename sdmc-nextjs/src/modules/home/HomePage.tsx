@@ -1,8 +1,9 @@
 import { CtaBand } from '@/components/sections/CtaBand';
 import {
-  EXPERTISE_PHOTO_SIZES, getAllServices, getConsultants, getContact, getContent, getFAQs, getIndustries, getNavigation,
+  EXPERTISE_PHOTO_SIZES, getAllServices, getConsultants, getContact, getFAQs, getIndustries, getNavigation,
   getPhoto, getPublishedArticles, getServiceCategories, getSiteConfig, getSlotPhoto,
 } from '@/config';
+import type { Content } from '@/config';
 import { ConsultationFormFor } from '@/modules/consultation';
 import { AboutSection } from './sections/AboutSection';
 import { ConsultantsSection } from './sections/ConsultantsSection';
@@ -19,10 +20,9 @@ import { WhyChooseSection } from './sections/WhyChooseSection';
 /**
  * The homepage content (sdmc/src/pages/index.html), 13 logical sections in the original order.
  * Rendered inside <SiteShell> by src/app/page.tsx. Server Component: all content is in the
- * pre-rendered HTML.
+ * server-rendered HTML. `content` is the request's published content.
  */
-export function HomePage() {
-  const c = getContent();
+export function HomePage({ content: c }: { content: Content }) {
   const home = c.config.home;
   const site = getSiteConfig(c);
   const contact = getContact(c);

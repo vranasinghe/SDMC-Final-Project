@@ -1,0 +1,22 @@
+
+▶ git worktree add -q --detach C:\Users\LENOVO\AppData\Local\Temp\sdmc-original-zLcy2N HEAD
+
+▶ node build/build.mjs --env=production
+SDMC build — env: production
+  skipped in production (draftOnly): privacy-policy.html, terms.html
+  pages: 19  files in dist: 255
+✔ Build OK in 319 ms (0 warning(s))
+
+▶ python -I tools/optimise-css.py --base http://127.0.0.1:8091
+3250 distinct normalised selectors to test
+matched 282, unparseable (kept) 0, unused 2968
+assets/vendor/bootstrap/bootstrap.min.css: 158 KB -> 6 KB
+assets/css/consen-base.css: 156 KB -> 28 KB
+assets/css/consen-responsive.css: 72 KB -> 16 KB
+dist/ updated
+bundled 11 stylesheets -> assets/css/site.min.css (115 KB); pages now load 1 stylesheet
+
+▶ python -I C:\Users\LENOVO\Downloads\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\sdmc-nextjs\tests\visual\run_seo_checks.py C:\Users\LENOVO\AppData\Local\Temp\sdmc-original-zLcy2N\sdmc C:\Users\LENOVO\Downloads\consen-finance-and-consulting-template-2026-09-06-08-56-04-utc\sdmc-nextjs\test-results\regression\seo-production --next http://127.0.0.1:3100
+24/24 checks passed
+
+✔ regression seo (production) passed — test-results\regression\seo-production

@@ -1,25 +1,26 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { SiteShell } from '@/components/layout/SiteShell';
-import { getAllServices, getContact, getContent, getFAQs, getPage, getServiceCategories, getSlotPhoto } from '@/config';
+import { getAllServices, getContact, getFAQs, getPage, getServiceCategories, getSlotPhoto } from '@/config';
+import { getContent } from '@/server/publishing/content';
 import { pageMetadata } from '@/lib/seo/pageMetadata';
 import { ConsultationFormFor, ConsultationPage } from '@/modules/consultation';
 
 const KEY = 'consultation.html';
 
-export function generateMetadata(): Metadata {
-  const c = getContent();
+export async function generateMetadata(): Promise<Metadata> {
+  const c = await getContent();
   const page = getPage(c, KEY);
   return page ? pageMetadata(page, c) : {};
 }
 
-export default function Consultation() {
-  const c = getContent();
+export default async function Consultation() {
+  const c = await getContent();
   const page = getPage(c, KEY);
   if (!page) notFound();
   const contact = getContact(c);
   return (
-    <SiteShell page={page}>
+    <SiteShell page={page} content={c}>
       <ConsultationPage
         home={c.config.home}
         contact={contact}

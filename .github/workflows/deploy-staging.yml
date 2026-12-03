@@ -1,0 +1,67 @@
+# MANUAL deployment of the PRIVATE STAGING site to Cloudflare Pages (M10). Never runs on its own.
+#
+# Prepared in M10, NOT USED YET. Before the first run (docs/nextjs/DEPLOYMENT_RUNBOOK.md):
+#   1. the template licence for sdmc.lk is confirmed (risk R-01) — the run refuses without it;
+#   2. the repository owner has created the Cloudflare account and Pages project, protected the
+#      staging hostname with Cloudflare Access, and added the repository secrets
+#      CLOUDFLARE_API_TOKEN (Pages: Edit only) and CLOUDFLARE_ACCOUNT_ID;
+#   3. a GitHub environment named "staging" exists (optionally with required reviewers).
+# It builds the STAGING export (noindex, robots Disallow, X-Robots-Tag), verifies it, and uploads
+# out/ as the `staging` branch deployment. Production (go-live) is a separate, explicit approval and
+# is not covered by this workflow.
+name: deploy-staging
+
+on:
+  workflow_dispatch:
+    inputs:
+      pages_project:
+        description: Cloudflare Pages project name
+        required: true
+      licence_confirmed:
+        description: 'Type "confirmed" if the template licence covers sdmc.lk (risk R-01)'
+        required: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-staging
+  cancel-in-progress: false
+
+defaults:
+  run:
+    working-directory: sdmc-nextjs
+
+jobs:
+  deploy:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    environment: staging
+    env:
+      SDMC_ENV: staging
+      NEXT_TELEMETRY_DISABLED: '1'
+    steps:
+      - name: Licence gate (R-01)
+        if: inputs.licence_confirmed != 'confirmed'
+        run: |
+          echo "Refusing to deploy: the template licence has not been confirmed (risk R-01)."
+          exit 1
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: sdmc-nextjs/.nvmrc
+          cache: npm
+          cache-dependency-path: sdmc-nextjs/package-lock.json
+      - run: npm ci --ignore-scripts
+      - run: npm test
+      - run: npm run build
+      - run: npm run check:build
+      - name: Deploy out/ to the staging branch
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          PAGES_PROJECT: ${{ inputs.pages_project }} # via env, never interpolated into the script
+        # Wrangler pinned to an exact version at least 14 days old when chosen (M10: 4.164.0, 2026-11-17).
+        run: |
+          case "$PAGES_PROJECT" in (*[!a-z0-9-]*|'') echo "invalid Pages project name"; exit 1;; esac
+          npx --yes wrangler@4.164.0 pages deploy out --project-name="$PAGES_PROJECT" --branch=staging --commit-dirty=true

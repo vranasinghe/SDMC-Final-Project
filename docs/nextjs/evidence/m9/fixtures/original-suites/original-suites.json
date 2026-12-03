@@ -1,0 +1,26 @@
+{
+ "fixture/original": {
+  "exit": 0,
+  "passed_lines": 16,
+  "failed_lines": 0,
+  "last_line": "16/16 checks passed",
+  "summary": [
+   [
+    "16",
+    "16"
+   ]
+  ]
+ },
+ "fixture/next": {
+  "exit": 0,
+  "passed_lines": 16,
+  "failed_lines": 0,
+  "last_line": "16/16 checks passed",
+  "summary": [
+   [
+    "16",
+    "16"
+   ]
+  ]
+ }
+}

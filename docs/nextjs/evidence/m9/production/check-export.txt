@@ -1,0 +1,1 @@
+✔ Export safeguards passed (SDMC_ENV=production): 18 published pages + 404, nothing unpublished; no draft text; sitemap as published; robots.txt exact; 18 redirects; CSP covers all 98 inline scripts on 20 documents; one optimised stylesheet

@@ -137,7 +137,8 @@ test.describe('scroll reveal', () => {
     await page.emulateMedia({ reducedMotion: 'no-preference' });
     await page.goto('/');
     const pending = page.locator('.wow.sdmc-reveal-pending');
-    expect(await pending.count()).toBeGreaterThan(0);
+    // M10: wait for hydration (count() samples once; under load WebKit had not hydrated yet).
+    await expect.poll(() => pending.count()).toBeGreaterThan(0);
     // Nothing that starts on screen at load is deferred (the rule, independent of viewport height).
     const onScreenPending = await page.evaluate(() => [...document.querySelectorAll('.wow.sdmc-reveal-pending')]
       .filter((el) => el.getBoundingClientRect().top < window.innerHeight).length);

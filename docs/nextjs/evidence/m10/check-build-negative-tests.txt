@@ -1,0 +1,12 @@
+== planted a CSP on /* (Cloudflare would join it with every page's own CSP)
+✖ Build safeguards failed (SDMC_ENV=staging) with 21 error(s):
+  • _headers /*: must not set Content-Security-Policy (it would be joined with every page’s own CSP)
+  • _headers /: Content-Security-Policy is also set on /* (Cloudflare would join both values)
+  • _headers /about: Content-Security-Policy is also set on /* (Cloudflare would join both values)
+  • _headers /consultation: Content-Security-Policy is also set on /* (Cloudflare would join both values)
+  • _headers /contact: Content-Security-Policy is also set on /* (Cloudflare would join both values)
+== removed the 404 meta tag
+✖ Build safeguards failed (SDMC_ENV=staging) with 1 error(s):
+  • 404.html: no Content-Security-Policy (meta tag)
+== restored
+✔ Build safeguards passed (SDMC_ENV=staging): 20 published

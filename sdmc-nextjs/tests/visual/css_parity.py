@@ -72,11 +72,11 @@ def settle_and_shoot(page, path, w):
 
 servers = [
     subprocess.Popen(["node", str(orig_root / "build" / "serve.mjs"), f"--port={ORIG_PORT}"], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL),
-    subprocess.Popen(["node", "node_modules/next/dist/bin/next", "start", "--hostname", "127.0.0.1", "--port", str(NEXT_PORT)], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL),
+    subprocess.Popen(["node", "scripts/serve.ts", f"--port={NEXT_PORT}"], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL),  # the production server build (npm run build)
 ]
 results, failures = [], []
 try:
-    wait_up(ORIG + "/", servers[0], "original server"); wait_up(NEXT + "/", servers[1], "next start")
+    wait_up(ORIG + "/", servers[0], "original server"); wait_up(NEXT + "/", servers[1], "static-host emulator")
     with sync_playwright() as pw:
         try:
             browser = pw.chromium.launch(channel="msedge")

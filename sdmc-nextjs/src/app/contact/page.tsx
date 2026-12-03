@@ -2,26 +2,27 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { SiteShell } from '@/components/layout/SiteShell';
 import { CtaBand } from '@/components/sections/CtaBand';
-import { getAllServices, getConsultants, getContact, getContent, getNavigation, getPage, getServiceCategories, getSiteConfig, getSlotPhoto } from '@/config';
+import { getAllServices, getConsultants, getContact, getNavigation, getPage, getServiceCategories, getSiteConfig, getSlotPhoto } from '@/config';
+import { getContent } from '@/server/publishing/content';
 import { pageMetadata } from '@/lib/seo/pageMetadata';
 import { ConsultationFormFor } from '@/modules/consultation';
 import { ContactPage } from '@/modules/contact';
 
 const KEY = 'contact.html';
 
-export function generateMetadata(): Metadata {
-  const c = getContent();
+export async function generateMetadata(): Promise<Metadata> {
+  const c = await getContent();
   const page = getPage(c, KEY);
   return page ? pageMetadata(page, c) : {};
 }
 
-export default function Contact() {
-  const c = getContent();
+export default async function Contact() {
+  const c = await getContent();
   const page = getPage(c, KEY);
   if (!page) notFound();
   const contact = getContact(c);
   return (
-    <SiteShell page={page}>
+    <SiteShell page={page} content={c}>
       <ContactPage
         contact={contact}
         formIntro={c.config.home.form}

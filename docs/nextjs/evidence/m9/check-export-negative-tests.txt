@@ -1,0 +1,9 @@
+== planted unpublished page
+✖ Export safeguards failed (SDMC_ENV=staging) with 4 error(s):
+  • unpublished document in out/: old-page.html
+  • old-page.html: inline script sha256-Rs3Pag4D0ijWgx6YQapTVHYXvylPt3wKmf/peTJlSxs= not covered by its CSP
+== removed one CSP hash
+✖ Export safeguards failed (SDMC_ENV=staging) with 1 error(s):
+  • about.html: inline script sha256-OBTN3RiyCV4Bq7dFqZ5a2pAXjnCcCYeTJMO2I/LYKeo= not covered by its CSP
+== restored
+✔ Export safeguards passed (SDMC_ENV=staging): 20 publishe

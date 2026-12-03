@@ -9,6 +9,11 @@ test-results/
 blob-report/
 .env
 .env.*
+!.env.example
 *.log
 public/assets/
 .generated/
+.data/
+src/generated/
+# Local artifact of the former static-export workflow (kept on disk, never committed).
+rollback-package/

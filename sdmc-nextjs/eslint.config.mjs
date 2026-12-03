@@ -17,7 +17,7 @@ const noUi = {
 export default defineConfig([
   ...nextVitals,
   ...nextTs,
-  globalIgnores(['.next/**', 'out/**', 'node_modules/**', 'next-env.d.ts', 'playwright-report/**', 'test-results/**', 'coverage/**']),
+  globalIgnores(['.next/**', 'out/**', 'node_modules/**', 'src/generated/**', '.data/**', 'next-env.d.ts', 'playwright-report/**', 'test-results/**', 'coverage/**']),
   {
     rules: {
       'import/no-cycle': ['error', { ignoreExternal: true }],
@@ -42,5 +42,5 @@ export default defineConfig([
   // M8-D1: one constant, data-free reveal script (allowed by CSP hash). No other file may inject HTML.
   { files: ['src/components/layout/RevealBeforePaint.tsx'], rules: { 'react/no-danger': 'off' } },
   // CLI scripts report to the terminal.
-  { files: ['scripts/**'], rules: { 'no-console': 'off' } },
+  { files: ['scripts/**', 'prisma/**'], rules: { 'no-console': 'off' } },
 ]);

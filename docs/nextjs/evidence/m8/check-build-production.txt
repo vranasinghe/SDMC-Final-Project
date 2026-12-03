@@ -1,0 +1,1 @@
+✔ Build safeguards passed (SDMC_ENV=production): 19 published pages present; legal drafts 404 with no draft content in served files; fixtures absent; browser bundles clean; CSP covers all 101 inline scripts on 20 routes + 404; security headers and 18 legacy redirects as specified

@@ -1,0 +1,12 @@
+/                                200  <title>S&amp;D Management Consultants | Tax, Accounting &amp; Business Advisory Sri Lanka
+/about                           200  <title>About Us | S&amp;D Management Consultants
+/about.html                      200  <title>About Us | S&amp;D Management Consultants
+/services/tax-advisory           200  <title>Tax Advisory Services in Colombo | S&amp;D Management Consultants
+/services/tax-advisory.html      200  <title>Tax Advisory Services in Colombo | S&amp;D Management Consultants
+/contact                         200  <title>Contact Us | S&amp;D Management Consultants
+/this-page-does-not-exist        404  <title>Page Not Found | S&amp;D Management Consultants
+headers on /about:
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+stylesheet: <link rel="stylesheet" href="assets/css/site.min.css">

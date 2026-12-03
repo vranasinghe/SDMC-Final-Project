@@ -1,0 +1,1770 @@
+{
+  "version": 1,
+  "assetRoot": "sdmc/src",
+  "provenanceNote": "Illustrative activities only, not verified SDMC people or premises. Original brand/profile assets preserved. No named Person image changes.",
+  "assets": [
+    {
+      "assetId": "hero-business-consultation",
+      "intendedPage": "index.html",
+      "intendedComponent": "primary hero",
+      "originalPath": "assets/images/slider/hero-bg2.jpg",
+      "replacementPath": "assets/images/sdmc/hero/hero-business-consultation.webp",
+      "generationPrompt": "Photorealistic commercial editorial corporate photography in a believable modest modern Colombo workplace. Sri Lankan South Asian adult professionals, natural facial features and skin texture, realistic proportions and anatomically correct hands. Tropical business attire, ivory and navy clothing, natural daylight, restrained saturation, consistent neutral colour grading, 35mm lens. No handshakes, luxury staging, logos, signage, readable text, private data, statistics, certificates, holograms, embedded headings or buttons. Fictional illustrative people and premises, never actual SDMC staff or clients. One distinct photograph, not a collage. Woman advisor and male entrepreneur reviewing records at a table. People and action within RIGHTMOST 40 percent, LEFT 60 percent quiet dark office wall for HTML copy. Wide 16:9 landscape master, approximately 1920x1080.",
+      "sourceType": "AI-generated illustrative photograph",
+      "licenseStatus": "Generated with built-in ImageGen; no stock licence used; client editorial approval pending",
+      "approvalStatus": "pending client review",
+      "dimensions": [
+        1664,
+        936
+      ],
+      "fileSize": 58182,
+      "alt": "Sri Lankan professionals reviewing financial records at a meeting table.",
+      "focalPosition": "75% 50%",
+      "implementationStatus": "generated; integrated locally for client review",
+      "derivatives": [
+        {
+          "path": "assets/images/sdmc/hero/hero-business-consultation-768.webp",
+          "width": 768,
+          "height": 432,
+          "bytes": 20640
+        },
+        {
+          "path": "assets/images/sdmc/hero/hero-business-consultation-1200.webp",
+          "width": 1200,
+          "height": 675,
+          "bytes": 38622
+        },
+        {
+          "path": "assets/images/sdmc/hero/hero-business-consultation-1600.webp",
+          "width": 1600,
+          "height": 900,
+          "bytes": 55304
+        },
+        {
+          "path": "assets/images/sdmc/hero/hero-business-consultation.webp",
+          "width": 1664,
+          "height": 936,
+          "bytes": 58182
+        }
+      ],
+      "generationSource": {
+        "path": "C:\\Users\\LENOVO\\.codex\\generated_images\\01a21f5e-afcb-7573-b2bc-35d0f2f533ac\\exec-0b781a55-d4bd-46c8-9883-d18d2a9b0ce6.png",
+        "sha256": "78da4770020160c3b22dc90922dde07c0758c978b00579b1e4c1db0612173b65",
+        "dimensions": [
+          1672,
+          941
+        ]
+      },
+      "mobileCrop": {
+        "path": "assets/images/sdmc/hero/hero-business-consultation-mobile.webp",
+        "width": 768,
+        "height": 576,
+        "bytes": 29806
+      }
+    },
+    {
+      "assetId": "hero-tax-advisory",
+      "intendedPage": "index.html",
+      "intendedComponent": "future hero alternative",
+      "originalPath": null,
+      "replacementPath": "assets/images/sdmc/hero/hero-tax-advisory.webp",
+      "generationPrompt": "Photorealistic commercial editorial corporate photography in a believable modest modern Colombo workplace. Sri Lankan South Asian adult professionals, natural facial features and skin texture, realistic proportions and anatomically correct hands. Tropical business attire, ivory and navy clothing, natural daylight, restrained saturation, consistent neutral colour grading, 35mm lens. No handshakes, luxury staging, logos, signage, readable text, private data, statistics, certificates, holograms, embedded headings or buttons. Fictional illustrative people and premises, never actual SDMC staff or clients. One distinct photograph, not a collage. Tax consultant reviewing records with a local entrepreneur, subjects right and quiet space left. Wide 16:9 landscape master, approximately 1920x1080.",
+      "sourceType": "planned AI-generated illustrative photograph",
+      "licenseStatus": "Generated with built-in ImageGen; no stock licence used; client editorial approval pending",
+      "approvalStatus": "pending client review",
+      "dimensions": null,
+      "fileSize": null,
+      "alt": "Tax consultant and entrepreneur reviewing financial documents.",
+      "focalPosition": "75% 50%",
+      "implementationStatus": "prompt-ready; no live placement; retained existing layout",
+      "derivatives": [],
+      "generationSource": null
+    },
+    {
+      "assetId": "hero-business-strategy",
+      "intendedPage": "index.html",
+      "intendedComponent": "future hero alternative",
+      "originalPath": null,
+      "replacementPath": "assets/images/sdmc/hero/hero-business-strategy.webp",
+      "generationPrompt": "Photorealistic commercial editorial corporate photography in a believable modest modern Colombo workplace. Sri Lankan South Asian adult professionals, natural facial features and skin texture, realistic proportions and anatomically correct hands. Tropical business attire, ivory and navy clothing, natural daylight, restrained saturation, consistent neutral colour grading, 35mm lens. No handshakes, luxury staging, logos, signage, readable text, private data, statistics, certificates, holograms, embedded headings or buttons. Fictional illustrative people and premises, never actual SDMC staff or clients. One distinct photograph, not a collage. Three executives discussing operations, subjects right and quiet space left. Wide 16:9 landscape master, approximately 1920x1080.",
+      "sourceType": "planned AI-generated illustrative photograph",
+      "licenseStatus": "Generated with built-in ImageGen; no stock licence used; client editorial approval pending",
+      "approvalStatus": "pending client review",
+      "dimensions": null,
+      "fileSize": null,
+      "alt": "Business executives discussing an operational plan.",
+      "focalPosition": "75% 50%",
+      "implementationStatus": "prompt-ready; no live placement; retained existing layout",
+      "derivatives": [],
+      "generationSource": null
+    },
+    {
+      "assetId": "about-consulting",
+      "intendedPage": "index.html; about.html",
+      "intendedComponent": "about introduction",
+      "originalPath": "assets/images/about/about-2.png",
+      "replacementPath": "assets/images/sdmc/home/about-consulting.webp",
+      "generationPrompt": "Photorealistic commercial editorial corporate photography in a believable modest modern Colombo workplace. Sri Lankan South Asian adult professionals, natural facial features and skin texture, realistic proportions and anatomically correct hands. Tropical business attire, ivory and navy clothing, natural daylight, restrained saturation, consistent neutral colour grading, 35mm lens. No handshakes, luxury staging, logos, signage, readable text, private data, statistics, certificates, holograms, embedded headings or buttons. Fictional illustrative people and premises, never actual SDMC staff or clients. One distinct photograph, not a collage. Experienced female consultant and male colleague aged 45 reviewing a binder and business records, seated in profile at a worktable, centred composition. Landscape 4:3 composition, approximately 1600x1200, subject safe margins for responsive crops.",
+      "sourceType": "AI-generated illustrative photograph",
+      "licenseStatus": "Generated with built-in ImageGen; no stock licence used; client editorial approval pending",
+      "approvalStatus": "pending client review",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "fileSize": 131336,
+      "alt": "Two professionals reviewing business records together.",
+      "focalPosition": "50% 50%",
+      "implementationStatus": "generated; integrated locally for client review",
+      "derivatives": [
+        {
+          "path": "assets/images/sdmc/home/about-consulting-480.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 30292
+        },
+        {
+          "path": "assets/images/sdmc/home/about-consulting-768.webp",
+          "width": 768,
+          "height": 576,
+          "bytes": 56442
+        },
+        {
+          "path": "assets/images/sdmc/home/about-consulting-1200.webp",
+          "width": 1200,
+          "height": 900,
+          "bytes": 102594
+        },
+        {
+          "path": "assets/images/sdmc/home/about-consulting.webp",
+          "width": 1448,
+          "height": 1086,
+          "bytes": 131336
+        }
+      ],
+      "generationSource": {
+        "path": "C:\\Users\\LENOVO\\.codex\\generated_images\\01a21f5e-afcb-7573-b2bc-35d0f2f533ac\\exec-052d81d8-f0be-47cc-a4c9-965749979c1b.png",
+        "sha256": "078e5f7ccd2ce40a7f71e6373f60bf581f38daca0980a664afefc613fe26016c",
+        "dimensions": [
+          1448,
+          1086
+        ]
+      }
+    },
+    {
+      "assetId": "why-choose-sdmc",
+      "intendedPage": "index.html",
+      "intendedComponent": "professional commitments",
+      "originalPath": "assets/images/resource/why-choose.png",
+      "replacementPath": "assets/images/sdmc/home/why-choose-sdmc.webp",
+      "generationPrompt": "Photorealistic commercial editorial corporate photography in a believable modest modern Colombo workplace. Sri Lankan South Asian adult professionals, natural facial features and skin texture, realistic proportions and anatomically correct hands. Tropical business attire, ivory and navy clothing, natural daylight, restrained saturation, consistent neutral colour grading, 35mm lens. No handshakes, luxury staging, logos, signage, readable text, private data, statistics, certificates, holograms, embedded headings or buttons. Fictional illustrative people and premises, never actual SDMC staff or clients. One distinct photograph, not a collage. A Sri Lankan male financial professional age 50 with salt and pepper hair carefully reconciling statements beside a calculator, seated, slight three quarter view. Centre subject. Landscape 4:3 composition, approximately 1600x1200, subject safe margins for responsive crops.",
+      "sourceType": "AI-generated illustrative photograph",
+      "licenseStatus": "Generated with built-in ImageGen; no stock licence used; client editorial approval pending",
+      "approvalStatus": "pending client review",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "fileSize": 94992,
+      "alt": "Financial professional checking statements against supporting records.",
+      "focalPosition": "50% 50%",
+      "implementationStatus": "generated; integrated locally for client review",
+      "derivatives": [
+        {
+          "path": "assets/images/sdmc/home/why-choose-sdmc-480.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 21740
+        },
+        {
+          "path": "assets/images/sdmc/home/why-choose-sdmc-768.webp",
+          "width": 768,
+          "height": 576,
+          "bytes": 40190
+        },
+        {
+          "path": "assets/images/sdmc/home/why-choose-sdmc-1200.webp",
+          "width": 1200,
+          "height": 900,
+          "bytes": 73950
+        },
+        {
+          "path": "assets/images/sdmc/home/why-choose-sdmc.webp",
+          "width": 1448,
+          "height": 1086,
+          "bytes": 94992
+        }
+      ],
+      "generationSource": {
+        "path": "C:\\Users\\LENOVO\\.codex\\generated_images\\01a21f5e-afcb-7573-b2bc-35d0f2f533ac\\exec-9e1882b4-736b-4810-b802-a782f45c17b9.png",
+        "sha256": "daf9a4c42bb0aa0b51968d1f9d479b35c76cb5d6214ed1a60729b2f8a383319f",
+        "dimensions": [
+          1448,
+          1086
+        ]
+      }
+    },
+    {
+      "assetId": "consultation-process",
+      "intendedPage": "index.html; consultation.html",
+      "intendedComponent": "consultation process",
+      "originalPath": null,
+      "replacementPath": "assets/images/sdmc/home/consultation-process.webp",
+      "generationPrompt": "Photorealistic commercial editorial corporate photography in a believable modest modern Colombo workplace. Sri Lankan South Asian adult professionals, natural facial features and skin texture, realistic proportions and anatomically correct hands. Tropical business attire, ivory and navy clothing, natural daylight, restrained saturation, consistent neutral colour grading, 35mm lens. No handshakes, luxury staging, logos, signage, readable text, private data, statistics, certificates, holograms, embedded headings or buttons. Fictional illustrative people and premises, never actual SDMC staff or clients. One distinct photograph, not a collage. A Sri Lankan woman consultant age 35 explaining a paper financial plan to a local woman business owner age 45 at a small meeting table, hands resting naturally. Centre both subjects. Landscape 4:3 composition, approximately 1600x1200, subject safe margins for responsive crops.",
+      "sourceType": "AI-generated illustrative photograph",
+      "licenseStatus": "Generated with built-in ImageGen; no stock licence used; client editorial approval pending",
+      "approvalStatus": "pending client review",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "fileSize": 105086,
+      "alt": "Consultant explaining a financial plan to a business owner.",
+      "focalPosition": "50% 50%",
+      "implementationStatus": "generated; integrated locally for client review",
+      "derivatives": [
+        {
+          "path": "assets/images/sdmc/home/consultation-process-480.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 22970
+        },
+        {
+          "path": "assets/images/sdmc/home/consultation-process-768.webp",
+          "width": 768,
+          "height": 576,
+          "bytes": 43746
+        },
+        {
+          "path": "assets/images/sdmc/home/consultation-process-1200.webp",
+          "width": 1200,
+          "height": 900,
+          "bytes": 82048
+        },
+        {
+          "path": "assets/images/sdmc/home/consultation-process.webp",
+          "width": 1448,
+          "height": 1086,
+          "bytes": 105086
+        }
+      ],
+      "generationSource": {
+        "path": "C:\\Users\\LENOVO\\.codex\\generated_images\\01a21f5e-afcb-7573-b2bc-35d0f2f533ac\\exec-5366566b-3214-41b7-863c-ccd24374b569.png",
+        "sha256": "328d05bef9559575ad627946f749fcd78dbaa819e1ec629a1727474332045507",
+        "dimensions": [
+          1448,
+          1086
+        ]
+      }
+    },
+    {
+      "assetId": "industries-businesses",
+      "intendedPage": "index.html; industries.html",
+      "intendedComponent": "industries introduction",
+      "originalPath": null,
+      "replacementPath": "assets/images/sdmc/home/industries-businesses.webp",
+      "generationPrompt": "Photorealistic commercial editorial corporate photography in a believable modest modern Colombo workplace. Sri Lankan South Asian adult professionals, natural facial features and skin texture, realistic proportions and anatomically correct hands. Tropical business attire, ivory and navy clothing, natural daylight, restrained saturation, consistent neutral colour grading, 35mm lens. No handshakes, luxury staging, logos, signage, readable text, private data, statistics, certificates, holograms, embedded headings or buttons. Fictional illustrative people and premises, never actual SDMC staff or clients. One distinct photograph, not a collage. A male management consultant advising a woman owner at a modest Colombo SME wholesale office with blurred shelves and orderly boxes, checking an inventory sheet. Centre subjects. Landscape 4:3 composition, approximately 1600x1200, subject safe margins for responsive crops.",
+      "sourceType": "AI-generated illustrative photograph",
+      "licenseStatus": "Generated with built-in ImageGen; no stock licence used; client editorial approval pending",
+      "approvalStatus": "pending client review",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "fileSize": 119700,
+      "alt": "Consultant and small business owner reviewing inventory records.",
+      "focalPosition": "50% 50%",
+      "implementationStatus": "generated; integrated locally for client review",
+      "derivatives": [
+        {
+          "path": "assets/images/sdmc/home/industries-businesses-480.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 27306
+        },
+        {
+          "path": "assets/images/sdmc/home/industries-businesses-768.webp",
+          "width": 768,
+          "height": 576,
+          "bytes": 50030
+        },
+        {
+          "path": "assets/images/sdmc/home/industries-businesses-1200.webp",
+          "width": 1200,
+          "height": 900,
+          "bytes": 92848
+        },
+        {
+          "path": "assets/images/sdmc/home/industries-businesses.webp",
+          "width": 1448,
+          "height": 1086,
+          "bytes": 119700
+        }
+      ],
+      "generationSource": {
+        "path": "C:\\Users\\LENOVO\\.codex\\generated_images\\01a21f5e-afcb-7573-b2bc-35d0f2f533ac\\exec-44dac5b1-5120-41b5-9a17-807d3995eb59.png",
+        "sha256": "2fd3e7fa0c89f21878c0f21202e87d5520e415b2dccf675dec782e0d87eccf2e",
+        "dimensions": [
+          1448,
+          1086
+        ]
+      }
+    },
+    {
+      "assetId": "knowledge-centre-preview",
+      "intendedPage": "index.html",
+      "intendedComponent": "future article preview",
+      "originalPath": null,
+      "replacementPath": "assets/images/sdmc/home/knowledge-centre-preview.webp",
+      "generationPrompt": "Photorealistic commercial editorial corporate photography in a believable modest modern Colombo workplace. Sri Lankan South Asian adult professionals, natural facial features and skin texture, realistic proportions and anatomically correct hands. Tropical business attire, ivory and navy clothing, natural daylight, restrained saturation, consistent neutral colour grading, 35mm lens. No handshakes, luxury staging, logos, signage, readable text, private data, statistics, certificates, holograms, embedded headings or buttons. Fictional illustrative people and premises, never actual SDMC staff or clients. One distinct photograph, not a collage. Female financial researcher reviewing reference books and laptop in a quiet office. Landscape 4:3 composition, approximately 1600x1200, subject safe margins for responsive crops.",
+      "sourceType": "planned AI-generated illustrative photograph",
+      "licenseStatus": "Generated with built-in ImageGen; no stock licence used; client editorial approval pending",
+      "approvalStatus": "pending client review",
+      "dimensions": null,
+      "fileSize": null,
+      "alt": "Financial researcher reviewing business references.",
+      "focalPosition": "50% 50%",
+      "implementationStatus": "prompt-ready; no live placement; retained existing layout",
+      "derivatives": [],
+      "generationSource": null
+    },
+    {
+      "assetId": "faq-consultant",
+      "intendedPage": "index.html",
+      "intendedComponent": "FAQ illustration",
+      "originalPath": null,
+      "replacementPath": "assets/images/sdmc/home/faq-consultant.webp",
+      "generationPrompt": "Photorealistic commercial editorial corporate photography in a believable modest modern Colombo workplace. Sri Lankan South Asian adult professionals, natural facial features and skin texture, realistic proportions and anatomically correct hands. Tropical business attire, ivory and navy clothing, natural daylight, restrained saturation, consistent neutral colour grading, 35mm lens. No handshakes, luxury staging, logos, signage, readable text, private data, statistics, certificates, holograms, embedded headings or buttons. Fictional illustrative people and premises, never actual SDMC staff or clients. One distinct photograph, not a collage. Approachable Sri Lankan woman advisor in her 40s listening thoughtfully across a desk to an adult client visible in soft focus, candid conversational eye contact, medium shot centred. Landscape 4:3 composition, approximately 1600x1200, subject safe margins for responsive crops.",
+      "sourceType": "AI-generated illustrative photograph",
+      "licenseStatus": "Generated with built-in ImageGen; no stock licence used; client editorial approval pending",
+      "approvalStatus": "pending client review",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "fileSize": 79464,
+      "alt": "Advisor listening to a question during a business discussion.",
+      "focalPosition": "50% 50%",
+      "implementationStatus": "generated; integrated locally for client review",
+      "derivatives": [
+        {
+          "path": "assets/images/sdmc/home/faq-consultant-480.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 18892
+        },
+        {
+          "path": "assets/images/sdmc/home/faq-consultant-768.webp",
+          "width": 768,
+          "height": 576,
+          "bytes": 34584
+        },
+        {
+          "path": "assets/images/sdmc/home/faq-consultant-1200.webp",
+          "width": 1200,
+          "height": 900,
+          "bytes": 62490
+        },
+        {
+          "path": "assets/images/sdmc/home/faq-consultant.webp",
+          "width": 1448,
+          "height": 1086,
+          "bytes": 79464
+        }
+      ],
+      "generationSource": {
+        "path": "C:\\Users\\LENOVO\\.codex\\generated_images\\01a21f5e-afcb-7573-b2bc-35d0f2f533ac\\exec-a6627c5c-e932-4bbd-9fcb-b1ece089b360.png",
+        "sha256": "12422204a65a275cef16be34c2c38b57ce741ccf2d21ca6785ffa0406d7767cc",
+        "dimensions": [
+          1448,
+          1086
+        ]
+      }
+    },
+    {
+      "assetId": "consultation-cta-background",
+      "intendedPage": "shared CTA",
+      "intendedComponent": "consultation background",
+      "originalPath": null,
+      "replacementPath": "assets/images/sdmc/home/consultation-cta-background.webp",
+      "generationPrompt": "Photorealistic commercial editorial corporate photography in a believable modest modern Colombo workplace. Sri Lankan South Asian adult professionals, natural facial features and skin texture, realistic proportions and anatomically correct hands. Tropical business attire, ivory and navy clothing, natural daylight, restrained saturation, consistent neutral colour grading, 35mm lens. No handshakes, luxury staging, logos, signage, readable text, private data, statistics, certificates, holograms, embedded headings or buttons. Fictional illustrative people and premises, never actual SDMC staff or clients. One distinct photograph, not a collage. Empty modest modern meeting room in Colombo, oak table, six simple chairs, windows, tropical trees outside, minimal neutral decor. No people, signs or logos. Wide view. Wide 16:9 landscape master, approximately 1920x1080.",
+      "sourceType": "AI-generated illustrative photograph",
+      "licenseStatus": "Generated with built-in ImageGen; no stock licence used; client editorial approval pending",
+      "approvalStatus": "pending client review",
+      "dimensions": [
+        1599,
+        533
+      ],
+      "fileSize": 87580,
+      "alt": "",
+      "focalPosition": "50% 50%",
+      "implementationStatus": "generated; integrated locally for client review",
+      "derivatives": [
+        {
+          "path": "assets/images/sdmc/home/consultation-cta-background-768.webp",
+          "width": 768,
+          "height": 256,
+          "bytes": 29094
+        },
+        {
+          "path": "assets/images/sdmc/home/consultation-cta-background-1200.webp",
+          "width": 1200,
+          "height": 400,
+          "bytes": 58118
+        },
+        {
+          "path": "assets/images/sdmc/home/consultation-cta-background.webp",
+          "width": 1599,
+          "height": 533,
+          "bytes": 87580
+        }
+      ],
+      "generationSource": {
+        "path": "C:\\Users\\LENOVO\\.codex\\generated_images\\01a21f5e-afcb-7573-b2bc-35d0f2f533ac\\exec-4c450583-74d5-4a0c-aace-b43856fafe81.png",
+        "sha256": "eb026324a0b81cc925e6da4668d87b0904486c6b28f8242c0b3794c35722d381",
+        "dimensions": [
+          1672,
+          941
+        ]
+      }
+    },
+    {
+      "assetId": "category-tax-compliance",
+      "intendedPage": "index.html; services.html#tax",
+      "intendedComponent": "service category tax",
+      "originalPath": "assets/images/services/tax.svg",
+      "replacementPath": "assets/images/sdmc/categories/category-tax-compliance.webp",
+      "generationPrompt": "Photorealistic commercial editorial corporate photography in a believable modest modern Colombo workplace. Sri Lankan South Asian adult professionals, natural facial features and skin texture, realistic proportions and anatomically correct hands. Tropical business attire, ivory and navy clothing, natural daylight, restrained saturation, consistent neutral colour grading, 35mm lens. No handshakes, luxury staging, logos, signage, readable text, private data, statistics, certificates, holograms, embedded headings or buttons. Fictional illustrative people and premises, never actual SDMC staff or clients. One distinct photograph, not a collage. Female advisor organising tax records with a male small business owner. Ledger and plain receipts, centre composition. Landscape 4:3 composition, approximately 1600x1200, subject safe margins for responsive crops.",
+      "sourceType": "AI-generated illustrative photograph",
+      "licenseStatus": "Generated with built-in ImageGen; no stock licence used; client editorial approval pending",
+      "approvalStatus": "pending client review",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "fileSize": 158912,
+      "alt": "Female advisor organising tax records with a male small business owner.",
+      "focalPosition": "50% 50%",
+      "implementationStatus": "generated; integrated locally for client review",
+      "derivatives": [
+        {
+          "path": "assets/images/sdmc/categories/category-tax-compliance-480.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 31502
+        },
+        {
+          "path": "assets/images/sdmc/categories/category-tax-compliance-768.webp",
+          "width": 768,
+          "height": 576,
+          "bytes": 63612
+        },
+        {
+          "path": "assets/images/sdmc/categories/category-tax-compliance.webp",
+          "width": 1448,
+          "height": 1086,
+          "bytes": 158912
+        }
+      ],
+      "generationSource": {
+        "path": "C:\\Users\\LENOVO\\.codex\\generated_images\\01a21f5e-afcb-7573-b2bc-35d0f2f533ac\\exec-e500046b-1c31-4456-aaca-e9fe1b6c4cd9.png",
+        "sha256": "ba73a201ad5f5d95754ef675c0bb8037953cee9c139689f8d4728d1e69047de8",
+        "dimensions": [
+          1448,
+          1086
+        ]
+      }
+    },
+    {
+      "assetId": "category-accounting-auditing",
+      "intendedPage": "index.html; services.html#accounting",
+      "intendedComponent": "service category accounting",
+      "originalPath": "assets/images/services/accounting.svg",
+      "replacementPath": "assets/images/sdmc/categories/category-accounting-auditing.webp",
+      "generationPrompt": "Photorealistic commercial editorial corporate photography in a believable modest modern Colombo workplace. Sri Lankan South Asian adult professionals, natural facial features and skin texture, realistic proportions and anatomically correct hands. Tropical business attire, ivory and navy clothing, natural daylight, restrained saturation, consistent neutral colour grading, 35mm lens. No handshakes, luxury staging, logos, signage, readable text, private data, statistics, certificates, holograms, embedded headings or buttons. Fictional illustrative people and premises, never actual SDMC staff or clients. One distinct photograph, not a collage. Two Sri Lankan accountants, woman age 30 and man age 50, cross checking ledger documents with a calculator. Landscape 4:3 composition, approximately 1600x1200, subject safe margins for responsive crops.",
+      "sourceType": "AI-generated illustrative photograph",
+      "licenseStatus": "Generated with built-in ImageGen; no stock licence used; client editorial approval pending",
+      "approvalStatus": "pending client review",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "fileSize": 118094,
+      "alt": "Two Sri Lankan accountants, woman age 30 and man age 50, cross checking ledger documents with a calculator.",
+      "focalPosition": "50% 50%",
+      "implementationStatus": "generated; integrated locally for client review",
+      "derivatives": [
+        {
+          "path": "assets/images/sdmc/categories/category-accounting-auditing-480.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 23568
+        },
+        {
+          "path": "assets/images/sdmc/categories/category-accounting-auditing-768.webp",
+          "width": 768,
+          "height": 576,
+          "bytes": 47120
+        },
+        {
+          "path": "assets/images/sdmc/categories/category-accounting-auditing.webp",
+          "width": 1448,
+          "height": 1086,
+          "bytes": 118094
+        }
+      ],
+      "generationSource": {
+        "path": "C:\\Users\\LENOVO\\.codex\\generated_images\\01a21f5e-afcb-7573-b2bc-35d0f2f533ac\\exec-1ada8f91-ba8c-4a7b-af03-a447bc5263a1.png",
+        "sha256": "4ab5b8e918512ec47b65bf29d4d374bb94f667339aadb17721b0a66d35b08f2e",
+        "dimensions": [
+          1448,
+          1086
+        ]
+      }
+    },
+    {
+      "assetId": "category-corporate-payroll",
+      "intendedPage": "index.html; services.html#corporate",
+      "intendedComponent": "service category corporate",
+      "originalPath": "assets/images/services/corporate.svg",
+      "replacementPath": "assets/images/sdmc/categories/category-corporate-payroll.webp",
+      "generationPrompt": "Photorealistic commercial editorial corporate photography in a believable modest modern Colombo workplace. Sri Lankan South Asian adult professionals, natural facial features and skin texture, realistic proportions and anatomically correct hands. Tropical business attire, ivory and navy clothing, natural daylight, restrained saturation, consistent neutral colour grading, 35mm lens. No handshakes, luxury staging, logos, signage, readable text, private data, statistics, certificates, holograms, embedded headings or buttons. Fictional illustrative people and premises, never actual SDMC staff or clients. One distinct photograph, not a collage. Sri Lankan woman corporate administrator organising plain employee folders beside laptop in a bright practical office. Landscape 4:3 composition, approximately 1600x1200, subject safe margins for responsive crops.",
+      "sourceType": "AI-generated illustrative photograph",
+      "licenseStatus": "Generated with built-in ImageGen; no stock licence used; client editorial approval pending",
+      "approvalStatus": "pending client review",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "fileSize": 82356,
+      "alt": "Sri Lankan woman corporate administrator organising plain employee folders beside laptop in a bright practical office.",
+      "focalPosition": "50% 50%",
+      "implementationStatus": "generated; integrated locally for client review",
+      "derivatives": [
+        {
+          "path": "assets/images/sdmc/categories/category-corporate-payroll-480.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 19864
+        },
+        {
+          "path": "assets/images/sdmc/categories/category-corporate-payroll-768.webp",
+          "width": 768,
+          "height": 576,
+          "bytes": 36296
+        },
+        {
+          "path": "assets/images/sdmc/categories/category-corporate-payroll.webp",
+          "width": 1448,
+          "height": 1086,
+          "bytes": 82356
+        }
+      ],
+      "generationSource": {
+        "path": "C:\\Users\\LENOVO\\.codex\\generated_images\\01a21f5e-afcb-7573-b2bc-35d0f2f533ac\\exec-0f733c4a-965d-45a3-9851-a2af31a4b201.png",
+        "sha256": "351b2ca8e16006577c463788afa107514b12b977e622e6f3c1f96911b892b480",
+        "dimensions": [
+          1448,
+          1086
+        ]
+      }
+    },
+    {
+      "assetId": "category-business-financial",
+      "intendedPage": "index.html; services.html#consulting",
+      "intendedComponent": "service category consulting",
+      "originalPath": "assets/images/services/consulting.svg",
+      "replacementPath": "assets/images/sdmc/categories/category-business-financial.webp",
+      "generationPrompt": "Photorealistic commercial editorial corporate photography in a believable modest modern Colombo workplace. Sri Lankan South Asian adult professionals, natural facial features and skin texture, realistic proportions and anatomically correct hands. Tropical business attire, ivory and navy clothing, natural daylight, restrained saturation, consistent neutral colour grading, 35mm lens. No handshakes, luxury staging, logos, signage, readable text, private data, statistics, certificates, holograms, embedded headings or buttons. Fictional illustrative people and premises, never actual SDMC staff or clients. One distinct photograph, not a collage. A Sri Lankan male advisor and two business owners reviewing a business plan around a small table, centre composition. Landscape 4:3 composition, approximately 1600x1200, subject safe margins for responsive crops.",
+      "sourceType": "AI-generated illustrative photograph",
+      "licenseStatus": "Generated with built-in ImageGen; no stock licence used; client editorial approval pending",
+      "approvalStatus": "pending client review",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "fileSize": 115408,
+      "alt": "A Sri Lankan male advisor and two business owners reviewing a business plan around a small table, centre composition.",
+      "focalPosition": "50% 50%",
+      "implementationStatus": "generated; integrated locally for client review",
+      "derivatives": [
+        {
+          "path": "assets/images/sdmc/categories/category-business-financial-480.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 26054
+        },
+        {
+          "path": "assets/images/sdmc/categories/category-business-financial-768.webp",
+          "width": 768,
+          "height": 576,
+          "bytes": 48738
+        },
+        {
+          "path": "assets/images/sdmc/categories/category-business-financial.webp",
+          "width": 1448,
+          "height": 1086,
+          "bytes": 115408
+        }
+      ],
+      "generationSource": {
+        "path": "C:\\Users\\LENOVO\\.codex\\generated_images\\01a21f5e-afcb-7573-b2bc-35d0f2f533ac\\exec-7f8cb2c2-ddf9-4f0a-9cc6-900c0967d55a.png",
+        "sha256": "096ea1157d009b2d6c917587df7b31760225e28370582b0e4a2cb0bc71961c2f",
+        "dimensions": [
+          1448,
+          1086
+        ]
+      }
+    },
+    {
+      "assetId": "category-erp-project",
+      "intendedPage": "index.html; services.html#erp",
+      "intendedComponent": "service category erp",
+      "originalPath": "assets/images/services/erp.svg",
+      "replacementPath": "assets/images/sdmc/categories/category-erp-project.webp",
+      "generationPrompt": "Photorealistic commercial editorial corporate photography in a believable modest modern Colombo workplace. Sri Lankan South Asian adult professionals, natural facial features and skin texture, realistic proportions and anatomically correct hands. Tropical business attire, ivory and navy clothing, natural daylight, restrained saturation, consistent neutral colour grading, 35mm lens. No handshakes, luxury staging, logos, signage, readable text, private data, statistics, certificates, holograms, embedded headings or buttons. Fictional illustrative people and premises, never actual SDMC staff or clients. One distinct photograph, not a collage. Sri Lankan female systems consultant and male operations manager reviewing a laptop workflow diagram, screen angled away without legible UI. Landscape 4:3 composition, approximately 1600x1200, subject safe margins for responsive crops.",
+      "sourceType": "AI-generated illustrative photograph",
+      "licenseStatus": "Generated with built-in ImageGen; no stock licence used; client editorial approval pending",
+      "approvalStatus": "pending client review",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "fileSize": 103520,
+      "alt": "Sri Lankan female systems consultant and male operations manager reviewing a laptop workflow diagram, screen angled away without legible UI.",
+      "focalPosition": "50% 50%",
+      "implementationStatus": "generated; integrated locally for client review",
+      "derivatives": [
+        {
+          "path": "assets/images/sdmc/categories/category-erp-project-480.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 22338
+        },
+        {
+          "path": "assets/images/sdmc/categories/category-erp-project-768.webp",
+          "width": 768,
+          "height": 576,
+          "bytes": 42754
+        },
+        {
+          "path": "assets/images/sdmc/categories/category-erp-project.webp",
+          "width": 1448,
+          "height": 1086,
+          "bytes": 103520
+        }
+      ],
+      "generationSource": {
+        "path": "C:\\Users\\LENOVO\\.codex\\generated_images\\01a21f5e-afcb-7573-b2bc-35d0f2f533ac\\exec-d3b4e1ad-0e5e-4a94-833f-f3ad5cc4beca.png",
+        "sha256": "34fed8f90f80cc2e2d29c18dc0062d1fbfe7d58879792c64ca26fcfda27022e9",
+        "dimensions": [
+          1448,
+          1086
+        ]
+      }
+    },
+    {
+      "assetId": "category-training-development",
+      "intendedPage": "index.html; services.html#training",
+      "intendedComponent": "service category training",
+      "originalPath": "assets/images/services/training.svg",
+      "replacementPath": "assets/images/sdmc/categories/category-training-development.webp",
+      "generationPrompt": "Photorealistic commercial editorial corporate photography in a believable modest modern Colombo workplace. Sri Lankan South Asian adult professionals, natural facial features and skin texture, realistic proportions and anatomically correct hands. Tropical business attire, ivory and navy clothing, natural daylight, restrained saturation, consistent neutral colour grading, 35mm lens. No handshakes, luxury staging, logos, signage, readable text, private data, statistics, certificates, holograms, embedded headings or buttons. Fictional illustrative people and premises, never actual SDMC staff or clients. One distinct photograph, not a collage. Sri Lankan facilitator leading a small practical employee workshop with three adult participants seated around a table, no readable whiteboard. Landscape 4:3 composition, approximately 1600x1200, subject safe margins for responsive crops.",
+      "sourceType": "AI-generated illustrative photograph",
+      "licenseStatus": "Generated with built-in ImageGen; no stock licence used; client editorial approval pending",
+      "approvalStatus": "pending client review",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "fileSize": 132848,
+      "alt": "Sri Lankan facilitator leading a small practical employee workshop with three adult participants seated around a table, no readable whiteboard.",
+      "focalPosition": "50% 50%",
+      "implementationStatus": "generated; integrated locally for client review",
+      "derivatives": [
+        {
+          "path": "assets/images/sdmc/categories/category-training-development-480.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 32084
+        },
+        {
+          "path": "assets/images/sdmc/categories/category-training-development-768.webp",
+          "width": 768,
+          "height": 576,
+          "bytes": 58106
+        },
+        {
+          "path": "assets/images/sdmc/categories/category-training-development.webp",
+          "width": 1448,
+          "height": 1086,
+          "bytes": 132848
+        }
+      ],
+      "generationSource": {
+        "path": "C:\\Users\\LENOVO\\.codex\\generated_images\\01a21f5e-afcb-7573-b2bc-35d0f2f533ac\\exec-de416ca3-0c59-4eb4-aadd-e75251aeec43.png",
+        "sha256": "0aa1ec2fe008a25c1da20b1167203742457bf15f7751695364a22ba60001de4a",
+        "dimensions": [
+          1448,
+          1086
+        ]
+      }
+    },
+    {
+      "assetId": "service-tax-advisory",
+      "intendedPage": "services/tax-advisory.html",
+      "intendedComponent": "service overview",
+      "originalPath": "assets/images/services/tax.svg",
+      "replacementPath": "assets/images/sdmc/services/service-tax-advisory.webp",
+      "generationPrompt": "Photorealistic commercial editorial corporate photography in a believable modest modern Colombo workplace. Sri Lankan South Asian adult professionals, natural facial features and skin texture, realistic proportions and anatomically correct hands. Tropical business attire, ivory and navy clothing, natural daylight, restrained saturation, consistent neutral colour grading, 35mm lens. No handshakes, luxury staging, logos, signage, readable text, private data, statistics, certificates, holograms, embedded headings or buttons. Fictional illustrative people and premises, never actual SDMC staff or clients. One distinct photograph, not a collage. Male tax advisor age 45 assisting a woman entrepreneur with orderly expense receipts at a small desk, morning window light. Landscape 4:3 composition, approximately 1600x1200, subject safe margins for responsive crops.",
+      "sourceType": "AI-generated illustrative photograph",
+      "licenseStatus": "Generated with built-in ImageGen; no stock licence used; client editorial approval pending",
+      "approvalStatus": "pending client review",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "fileSize": 102122,
+      "alt": "Male tax advisor age 45 assisting a woman entrepreneur with orderly expense receipts at a small desk, morning window light.",
+      "focalPosition": "50% 50%",
+      "implementationStatus": "generated; integrated locally for client review",
+      "derivatives": [
+        {
+          "path": "assets/images/sdmc/services/service-tax-advisory-480.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 24426
+        },
+        {
+          "path": "assets/images/sdmc/services/service-tax-advisory-768.webp",
+          "width": 768,
+          "height": 576,
+          "bytes": 44768
+        },
+        {
+          "path": "assets/images/sdmc/services/service-tax-advisory-1200.webp",
+          "width": 1200,
+          "height": 900,
+          "bytes": 82594
+        },
+        {
+          "path": "assets/images/sdmc/services/service-tax-advisory.webp",
+          "width": 1448,
+          "height": 1086,
+          "bytes": 102122
+        }
+      ],
+      "generationSource": {
+        "path": "C:\\Users\\LENOVO\\.codex\\generated_images\\01a21f5e-afcb-7573-b2bc-35d0f2f533ac\\exec-8e93fbe7-098c-4999-96a6-a17884b0e5dc.png",
+        "sha256": "3777c514d977664cf98ca4b38e6c433b77af8a78ad36582b5530dffb9f08a185",
+        "dimensions": [
+          1448,
+          1086
+        ]
+      }
+    },
+    {
+      "assetId": "service-auditing",
+      "intendedPage": "services/auditing.html",
+      "intendedComponent": "service overview",
+      "originalPath": "assets/images/services/accounting.svg",
+      "replacementPath": "assets/images/sdmc/services/service-auditing.webp",
+      "generationPrompt": "Photorealistic commercial editorial corporate photography in a believable modest modern Colombo workplace. Sri Lankan South Asian adult professionals, natural facial features and skin texture, realistic proportions and anatomically correct hands. Tropical business attire, ivory and navy clothing, natural daylight, restrained saturation, consistent neutral colour grading, 35mm lens. No handshakes, luxury staging, logos, signage, readable text, private data, statistics, certificates, holograms, embedded headings or buttons. Fictional illustrative people and premises, never actual SDMC staff or clients. One distinct photograph, not a collage. Female auditor age 40 carefully cross checking paper evidence against a ledger with a calculator, a colleague observing, side view. Landscape 4:3 composition, approximately 1600x1200, subject safe margins for responsive crops.",
+      "sourceType": "AI-generated illustrative photograph",
+      "licenseStatus": "Generated with built-in ImageGen; no stock licence used; client editorial approval pending",
+      "approvalStatus": "pending client review",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "fileSize": 131306,
+      "alt": "Female auditor age 40 carefully cross checking paper evidence against a ledger with a calculator, a colleague observing, side view.",
+      "focalPosition": "50% 50%",
+      "implementationStatus": "generated; integrated locally for client review",
+      "derivatives": [
+        {
+          "path": "assets/images/sdmc/services/service-auditing-480.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 26434
+        },
+        {
+          "path": "assets/images/sdmc/services/service-auditing-768.webp",
+          "width": 768,
+          "height": 576,
+          "bytes": 50400
+        },
+        {
+          "path": "assets/images/sdmc/services/service-auditing-1200.webp",
+          "width": 1200,
+          "height": 900,
+          "bytes": 99084
+        },
+        {
+          "path": "assets/images/sdmc/services/service-auditing.webp",
+          "width": 1448,
+          "height": 1086,
+          "bytes": 131306
+        }
+      ],
+      "generationSource": {
+        "path": "C:\\Users\\LENOVO\\.codex\\generated_images\\01a21f5e-afcb-7573-b2bc-35d0f2f533ac\\exec-2343ffe1-e611-4b74-8728-59efad153b8e.png",
+        "sha256": "2de9d3b7d8233ef3787baaed48e9b2168eeafa154f2f2a7b61edbf110207f015",
+        "dimensions": [
+          1448,
+          1086
+        ]
+      }
+    },
+    {
+      "assetId": "service-bookkeeping-accounting",
+      "intendedPage": "services/bookkeeping-accounting.html",
+      "intendedComponent": "service overview",
+      "originalPath": "assets/images/services/accounting.svg",
+      "replacementPath": "assets/images/sdmc/services/service-bookkeeping-accounting.webp",
+      "generationPrompt": "Photorealistic commercial editorial corporate photography in a believable modest modern Colombo workplace. Sri Lankan South Asian adult professionals, natural facial features and skin texture, realistic proportions and anatomically correct hands. Tropical business attire, ivory and navy clothing, natural daylight, restrained saturation, consistent neutral colour grading, 35mm lens. No handshakes, luxury staging, logos, signage, readable text, private data, statistics, certificates, holograms, embedded headings or buttons. Fictional illustrative people and premises, never actual SDMC staff or clients. One distinct photograph, not a collage. Woman bookkeeper age 30 recording transactions in a ledger beside a realistic laptop and neatly sorted plain invoices, overhead three quarter view. Landscape 4:3 composition, approximately 1600x1200, subject safe margins for responsive crops.",
+      "sourceType": "AI-generated illustrative photograph",
+      "licenseStatus": "Generated with built-in ImageGen; no stock licence used; client editorial approval pending",
+      "approvalStatus": "pending client review",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "fileSize": 122868,
+      "alt": "Woman bookkeeper age 30 recording transactions in a ledger beside a realistic laptop and neatly sorted plain invoices, overhead three quarter view.",
+      "focalPosition": "50% 50%",
+      "implementationStatus": "generated; integrated locally for client review",
+      "derivatives": [
+        {
+          "path": "assets/images/sdmc/services/service-bookkeeping-accounting-480.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 27524
+        },
+        {
+          "path": "assets/images/sdmc/services/service-bookkeeping-accounting-768.webp",
+          "width": 768,
+          "height": 576,
+          "bytes": 52880
+        },
+        {
+          "path": "assets/images/sdmc/services/service-bookkeeping-accounting-1200.webp",
+          "width": 1200,
+          "height": 900,
+          "bytes": 97884
+        },
+        {
+          "path": "assets/images/sdmc/services/service-bookkeeping-accounting.webp",
+          "width": 1448,
+          "height": 1086,
+          "bytes": 122868
+        }
+      ],
+      "generationSource": {
+        "path": "C:\\Users\\LENOVO\\.codex\\generated_images\\01a21f5e-afcb-7573-b2bc-35d0f2f533ac\\exec-1b505a6c-8c00-46de-a60e-437ca605c553.png",
+        "sha256": "da8c1f7a748743017d8757991afbdc75536da3565577cd6fba63e8e194e68b35",
+        "dimensions": [
+          1448,
+          1086
+        ]
+      }
+    },
+    {
+      "assetId": "service-company-secretarial",
+      "intendedPage": "services/company-secretarial.html",
+      "intendedComponent": "service overview",
+      "originalPath": "assets/images/services/corporate.svg",
+      "replacementPath": "assets/images/sdmc/services/service-company-secretarial.webp",
+      "generationPrompt": "Photorealistic commercial editorial corporate photography in a believable modest modern Colombo workplace. Sri Lankan South Asian adult professionals, natural facial features and skin texture, realistic proportions and anatomically correct hands. Tropical business attire, ivory and navy clothing, natural daylight, restrained saturation, consistent neutral colour grading, 35mm lens. No handshakes, luxury staging, logos, signage, readable text, private data, statistics, certificates, holograms, embedded headings or buttons. Fictional illustrative people and premises, never actual SDMC staff or clients. One distinct photograph, not a collage. Male company secretary age 50 and female director reviewing a plain company records binder and meeting notes, no seals or official documents. Landscape 4:3 composition, approximately 1600x1200, subject safe margins for responsive crops.",
+      "sourceType": "AI-generated illustrative photograph",
+      "licenseStatus": "Generated with built-in ImageGen; no stock licence used; client editorial approval pending",
+      "approvalStatus": "pending client review",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "fileSize": 125742,
+      "alt": "Male company secretary age 50 and female director reviewing a plain company records binder and meeting notes, no seals or official documents.",
+      "focalPosition": "50% 50%",
+      "implementationStatus": "generated; integrated locally for client review",
+      "derivatives": [
+        {
+          "path": "assets/images/sdmc/services/service-company-secretarial-480.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 25776
+        },
+        {
+          "path": "assets/images/sdmc/services/service-company-secretarial-768.webp",
+          "width": 768,
+          "height": 576,
+          "bytes": 50490
+        },
+        {
+          "path": "assets/images/sdmc/services/service-company-secretarial-1200.webp",
+          "width": 1200,
+          "height": 900,
+          "bytes": 97042
+        },
+        {
+          "path": "assets/images/sdmc/services/service-company-secretarial.webp",
+          "width": 1448,
+          "height": 1086,
+          "bytes": 125742
+        }
+      ],
+      "generationSource": {
+        "path": "C:\\Users\\LENOVO\\.codex\\generated_images\\01a21f5e-afcb-7573-b2bc-35d0f2f533ac\\exec-eff3cb2c-44ed-4630-ab99-ba4ca50807cc.png",
+        "sha256": "b9a03f6c1d5469431b20ed6ab62cb6ebd3f8c630a947df7bfbe7449e495de0f8",
+        "dimensions": [
+          1448,
+          1086
+        ]
+      }
+    },
+    {
+      "assetId": "service-payroll-epf-etf",
+      "intendedPage": "services/payroll-epf-etf.html",
+      "intendedComponent": "service overview",
+      "originalPath": "assets/images/services/corporate.svg",
+      "replacementPath": "assets/images/sdmc/services/service-payroll-epf-etf.webp",
+      "generationPrompt": "Photorealistic commercial editorial corporate photography in a believable modest modern Colombo workplace. Sri Lankan South Asian adult professionals, natural facial features and skin texture, realistic proportions and anatomically correct hands. Tropical business attire, ivory and navy clothing, natural daylight, restrained saturation, consistent neutral colour grading, 35mm lens. No handshakes, luxury staging, logos, signage, readable text, private data, statistics, certificates, holograms, embedded headings or buttons. Fictional illustrative people and premises, never actual SDMC staff or clients. One distinct photograph, not a collage. Female payroll administrator age 35 verifying an anonymised payroll worksheet alongside a laptop and plain employee folders, no readable data. Landscape 4:3 composition, approximately 1600x1200, subject safe margins for responsive crops.",
+      "sourceType": "AI-generated illustrative photograph",
+      "licenseStatus": "Generated with built-in ImageGen; no stock licence used; client editorial approval pending",
+      "approvalStatus": "pending client review",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "fileSize": 108410,
+      "alt": "Female payroll administrator age 35 verifying an anonymised payroll worksheet alongside a laptop and plain employee folders, no readable data.",
+      "focalPosition": "50% 50%",
+      "implementationStatus": "generated; integrated locally for client review",
+      "derivatives": [
+        {
+          "path": "assets/images/sdmc/services/service-payroll-epf-etf-480.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 21014
+        },
+        {
+          "path": "assets/images/sdmc/services/service-payroll-epf-etf-768.webp",
+          "width": 768,
+          "height": 576,
+          "bytes": 41668
+        },
+        {
+          "path": "assets/images/sdmc/services/service-payroll-epf-etf-1200.webp",
+          "width": 1200,
+          "height": 900,
+          "bytes": 82986
+        },
+        {
+          "path": "assets/images/sdmc/services/service-payroll-epf-etf.webp",
+          "width": 1448,
+          "height": 1086,
+          "bytes": 108410
+        }
+      ],
+      "generationSource": {
+        "path": "C:\\Users\\LENOVO\\.codex\\generated_images\\01a21f5e-afcb-7573-b2bc-35d0f2f533ac\\exec-8d668b37-16bb-4bf4-b4f4-751dc56c9b48.png",
+        "sha256": "4235705ecdea39f3670bafd7433da50bb88630c0b7341554a5a702365f81e22d",
+        "dimensions": [
+          1448,
+          1086
+        ]
+      }
+    },
+    {
+      "assetId": "service-business-consulting",
+      "intendedPage": "services/business-consulting.html",
+      "intendedComponent": "service overview",
+      "originalPath": "assets/images/services/consulting.svg",
+      "replacementPath": "assets/images/sdmc/services/service-business-consulting.webp",
+      "generationPrompt": "Photorealistic commercial editorial corporate photography in a believable modest modern Colombo workplace. Sri Lankan South Asian adult professionals, natural facial features and skin texture, realistic proportions and anatomically correct hands. Tropical business attire, ivory and navy clothing, natural daylight, restrained saturation, consistent neutral colour grading, 35mm lens. No handshakes, luxury staging, logos, signage, readable text, private data, statistics, certificates, holograms, embedded headings or buttons. Fictional illustrative people and premises, never actual SDMC staff or clients. One distinct photograph, not a collage. Sri Lankan woman management consultant age 45 facilitating a business planning conversation with two male SME founders, grounded working expressions. Landscape 4:3 composition, approximately 1600x1200, subject safe margins for responsive crops.",
+      "sourceType": "AI-generated illustrative photograph",
+      "licenseStatus": "Generated with built-in ImageGen; no stock licence used; client editorial approval pending",
+      "approvalStatus": "pending client review",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "fileSize": 91038,
+      "alt": "Sri Lankan woman management consultant age 45 facilitating a business planning conversation with two male SME founders, grounded working expressions.",
+      "focalPosition": "50% 50%",
+      "implementationStatus": "generated; integrated locally for client review",
+      "derivatives": [
+        {
+          "path": "assets/images/sdmc/services/service-business-consulting-480.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 22866
+        },
+        {
+          "path": "assets/images/sdmc/services/service-business-consulting-768.webp",
+          "width": 768,
+          "height": 576,
+          "bytes": 41676
+        },
+        {
+          "path": "assets/images/sdmc/services/service-business-consulting-1200.webp",
+          "width": 1200,
+          "height": 900,
+          "bytes": 72058
+        },
+        {
+          "path": "assets/images/sdmc/services/service-business-consulting.webp",
+          "width": 1448,
+          "height": 1086,
+          "bytes": 91038
+        }
+      ],
+      "generationSource": {
+        "path": "C:\\Users\\LENOVO\\.codex\\generated_images\\01a21f5e-afcb-7573-b2bc-35d0f2f533ac\\exec-abe3f40a-3638-4ced-a846-9873a68ce447.png",
+        "sha256": "0094808af027168564f8cfbd2ef57e97f971a16ae06b46064fd97001c2f9c864",
+        "dimensions": [
+          1448,
+          1086
+        ]
+      }
+    },
+    {
+      "assetId": "service-financial-restructuring",
+      "intendedPage": "services/financial-restructuring.html",
+      "intendedComponent": "service overview",
+      "originalPath": "assets/images/services/consulting.svg",
+      "replacementPath": "assets/images/sdmc/services/service-financial-restructuring.webp",
+      "generationPrompt": "Photorealistic commercial editorial corporate photography in a believable modest modern Colombo workplace. Sri Lankan South Asian adult professionals, natural facial features and skin texture, realistic proportions and anatomically correct hands. Tropical business attire, ivory and navy clothing, natural daylight, restrained saturation, consistent neutral colour grading, 35mm lens. No handshakes, luxury staging, logos, signage, readable text, private data, statistics, certificates, holograms, embedded headings or buttons. Fictional illustrative people and premises, never actual SDMC staff or clients. One distinct photograph, not a collage. Two senior Sri Lankan financial advisors, a woman and man, reviewing operating expenses and laying out plain cost planning papers at a table, serious constructive mood. Landscape 4:3 composition, approximately 1600x1200, subject safe margins for responsive crops.",
+      "sourceType": "AI-generated illustrative photograph",
+      "licenseStatus": "Generated with built-in ImageGen; no stock licence used; client editorial approval pending",
+      "approvalStatus": "pending client review",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "fileSize": 103860,
+      "alt": "Two senior Sri Lankan financial advisors, a woman and man, reviewing operating expenses and laying out plain cost planning papers at a table, serious constructive mood.",
+      "focalPosition": "50% 50%",
+      "implementationStatus": "generated; integrated locally for client review",
+      "derivatives": [
+        {
+          "path": "assets/images/sdmc/services/service-financial-restructuring-480.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 22788
+        },
+        {
+          "path": "assets/images/sdmc/services/service-financial-restructuring-768.webp",
+          "width": 768,
+          "height": 576,
+          "bytes": 42920
+        },
+        {
+          "path": "assets/images/sdmc/services/service-financial-restructuring-1200.webp",
+          "width": 1200,
+          "height": 900,
+          "bytes": 81368
+        },
+        {
+          "path": "assets/images/sdmc/services/service-financial-restructuring.webp",
+          "width": 1448,
+          "height": 1086,
+          "bytes": 103860
+        }
+      ],
+      "generationSource": {
+        "path": "C:\\Users\\LENOVO\\.codex\\generated_images\\01a21f5e-afcb-7573-b2bc-35d0f2f533ac\\exec-6715ab1a-e813-4123-a2a6-f155cfd76ea4.png",
+        "sha256": "55f9479bb029b0ffe6259ef7dda661e3c3eca494b3711ede95a263c03aa37358",
+        "dimensions": [
+          1448,
+          1086
+        ]
+      }
+    },
+    {
+      "assetId": "service-investment-analysis",
+      "intendedPage": "services/investment-analysis.html",
+      "intendedComponent": "service overview",
+      "originalPath": "assets/images/services/consulting.svg",
+      "replacementPath": "assets/images/sdmc/services/service-investment-analysis.webp",
+      "generationPrompt": "Photorealistic commercial editorial corporate photography in a believable modest modern Colombo workplace. Sri Lankan South Asian adult professionals, natural facial features and skin texture, realistic proportions and anatomically correct hands. Tropical business attire, ivory and navy clothing, natural daylight, restrained saturation, consistent neutral colour grading, 35mm lens. No handshakes, luxury staging, logos, signage, readable text, private data, statistics, certificates, holograms, embedded headings or buttons. Fictional illustrative people and premises, never actual SDMC staff or clients. One distinct photograph, not a collage. Sri Lankan female financial analyst studying printed comparative project budgets beside a calculator and laptop, no stock tickers, trading claims or returns. Landscape 4:3 composition, approximately 1600x1200, subject safe margins for responsive crops.",
+      "sourceType": "AI-generated illustrative photograph",
+      "licenseStatus": "Generated with built-in ImageGen; no stock licence used; client editorial approval pending",
+      "approvalStatus": "pending client review",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "fileSize": 101978,
+      "alt": "Sri Lankan female financial analyst studying printed comparative project budgets beside a calculator and laptop, no stock tickers, trading claims or returns.",
+      "focalPosition": "50% 50%",
+      "implementationStatus": "generated; integrated locally for client review",
+      "derivatives": [
+        {
+          "path": "assets/images/sdmc/services/service-investment-analysis-480.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 23594
+        },
+        {
+          "path": "assets/images/sdmc/services/service-investment-analysis-768.webp",
+          "width": 768,
+          "height": 576,
+          "bytes": 43956
+        },
+        {
+          "path": "assets/images/sdmc/services/service-investment-analysis-1200.webp",
+          "width": 1200,
+          "height": 900,
+          "bytes": 79250
+        },
+        {
+          "path": "assets/images/sdmc/services/service-investment-analysis.webp",
+          "width": 1448,
+          "height": 1086,
+          "bytes": 101978
+        }
+      ],
+      "generationSource": {
+        "path": "C:\\Users\\LENOVO\\.codex\\generated_images\\01a21f5e-afcb-7573-b2bc-35d0f2f533ac\\exec-cdf33858-461d-4e62-a255-c8cd85c6a543.png",
+        "sha256": "86e36955f3f232d605f31672a61a3291d231e1e3c4016d6f7b002e4991831a46",
+        "dimensions": [
+          1448,
+          1086
+        ]
+      }
+    },
+    {
+      "assetId": "service-erp-consulting",
+      "intendedPage": "services/erp-consulting.html",
+      "intendedComponent": "service overview",
+      "originalPath": "assets/images/services/erp.svg",
+      "replacementPath": "assets/images/sdmc/services/service-erp-consulting.webp",
+      "generationPrompt": "Photorealistic commercial editorial corporate photography in a believable modest modern Colombo workplace. Sri Lankan South Asian adult professionals, natural facial features and skin texture, realistic proportions and anatomically correct hands. Tropical business attire, ivory and navy clothing, natural daylight, restrained saturation, consistent neutral colour grading, 35mm lens. No handshakes, luxury staging, logos, signage, readable text, private data, statistics, certificates, holograms, embedded headings or buttons. Fictional illustrative people and premises, never actual SDMC staff or clients. One distinct photograph, not a collage. Sri Lankan male ERP consultant and female finance manager mapping an office workflow with simple sticky notes beside a laptop, no legible words or futuristic displays. Landscape 4:3 composition, approximately 1600x1200, subject safe margins for responsive crops.",
+      "sourceType": "AI-generated illustrative photograph",
+      "licenseStatus": "Generated with built-in ImageGen; no stock licence used; client editorial approval pending",
+      "approvalStatus": "pending client review",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "fileSize": 100476,
+      "alt": "Sri Lankan male ERP consultant and female finance manager mapping an office workflow with simple sticky notes beside a laptop, no legible words or futuristic displays.",
+      "focalPosition": "50% 50%",
+      "implementationStatus": "generated; integrated locally for client review",
+      "derivatives": [
+        {
+          "path": "assets/images/sdmc/services/service-erp-consulting-480.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 23052
+        },
+        {
+          "path": "assets/images/sdmc/services/service-erp-consulting-768.webp",
+          "width": 768,
+          "height": 576,
+          "bytes": 41988
+        },
+        {
+          "path": "assets/images/sdmc/services/service-erp-consulting-1200.webp",
+          "width": 1200,
+          "height": 900,
+          "bytes": 77894
+        },
+        {
+          "path": "assets/images/sdmc/services/service-erp-consulting.webp",
+          "width": 1448,
+          "height": 1086,
+          "bytes": 100476
+        }
+      ],
+      "generationSource": {
+        "path": "C:\\Users\\LENOVO\\.codex\\generated_images\\01a21f5e-afcb-7573-b2bc-35d0f2f533ac\\exec-91ba3fdf-5c41-4e2e-ae5a-fc2473329a1b.png",
+        "sha256": "23907f7319c370b92cff455d1d6d145a299cede7f3be962cf53c275390d8d743",
+        "dimensions": [
+          1448,
+          1086
+        ]
+      }
+    },
+    {
+      "assetId": "service-project-management",
+      "intendedPage": "services/project-management.html",
+      "intendedComponent": "service overview",
+      "originalPath": "assets/images/services/erp.svg",
+      "replacementPath": "assets/images/sdmc/services/service-project-management.webp",
+      "generationPrompt": "Photorealistic commercial editorial corporate photography in a believable modest modern Colombo workplace. Sri Lankan South Asian adult professionals, natural facial features and skin texture, realistic proportions and anatomically correct hands. Tropical business attire, ivory and navy clothing, natural daylight, restrained saturation, consistent neutral colour grading, 35mm lens. No handshakes, luxury staging, logos, signage, readable text, private data, statistics, certificates, holograms, embedded headings or buttons. Fictional illustrative people and premises, never actual SDMC staff or clients. One distinct photograph, not a collage. Sri Lankan woman project manager coordinating tasks with two colleagues around a project planning table with a simple paper schedule, no readable text. Landscape 4:3 composition, approximately 1600x1200, subject safe margins for responsive crops.",
+      "sourceType": "AI-generated illustrative photograph",
+      "licenseStatus": "Generated with built-in ImageGen; no stock licence used; client editorial approval pending",
+      "approvalStatus": "pending client review",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "fileSize": 111688,
+      "alt": "Sri Lankan woman project manager coordinating tasks with two colleagues around a project planning table with a simple paper schedule, no readable text.",
+      "focalPosition": "50% 50%",
+      "implementationStatus": "generated; integrated locally for client review",
+      "derivatives": [
+        {
+          "path": "assets/images/sdmc/services/service-project-management-480.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 25878
+        },
+        {
+          "path": "assets/images/sdmc/services/service-project-management-768.webp",
+          "width": 768,
+          "height": 576,
+          "bytes": 47468
+        },
+        {
+          "path": "assets/images/sdmc/services/service-project-management-1200.webp",
+          "width": 1200,
+          "height": 900,
+          "bytes": 86808
+        },
+        {
+          "path": "assets/images/sdmc/services/service-project-management.webp",
+          "width": 1448,
+          "height": 1086,
+          "bytes": 111688
+        }
+      ],
+      "generationSource": {
+        "path": "C:\\Users\\LENOVO\\.codex\\generated_images\\01a21f5e-afcb-7573-b2bc-35d0f2f533ac\\exec-77b55584-b746-4343-a624-124d2a4176ff.png",
+        "sha256": "60b587bad1c894d5453c4304b73a639bbe614ec0590ddc750819b88f12cbd4ef",
+        "dimensions": [
+          1448,
+          1086
+        ]
+      }
+    },
+    {
+      "assetId": "service-employee-training",
+      "intendedPage": "services/employee-training.html",
+      "intendedComponent": "service overview",
+      "originalPath": "assets/images/services/training.svg",
+      "replacementPath": "assets/images/sdmc/services/service-employee-training.webp",
+      "generationPrompt": "Photorealistic commercial editorial corporate photography in a believable modest modern Colombo workplace. Sri Lankan South Asian adult professionals, natural facial features and skin texture, realistic proportions and anatomically correct hands. Tropical business attire, ivory and navy clothing, natural daylight, restrained saturation, consistent neutral colour grading, 35mm lens. No handshakes, luxury staging, logos, signage, readable text, private data, statistics, certificates, holograms, embedded headings or buttons. Fictional illustrative people and premises, never actual SDMC staff or clients. One distinct photograph, not a collage. Sri Lankan male facilitator age 45 explaining spreadsheet skills on a laptop to three adult employees, practical small group training in a modest office. Landscape 4:3 composition, approximately 1600x1200, subject safe margins for responsive crops.",
+      "sourceType": "AI-generated illustrative photograph",
+      "licenseStatus": "Generated with built-in ImageGen; no stock licence used; client editorial approval pending",
+      "approvalStatus": "pending client review",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "fileSize": 91880,
+      "alt": "Sri Lankan male facilitator age 45 explaining spreadsheet skills on a laptop to three adult employees, practical small group training in a modest office.",
+      "focalPosition": "50% 50%",
+      "implementationStatus": "generated; integrated locally for client review",
+      "derivatives": [
+        {
+          "path": "assets/images/sdmc/services/service-employee-training-480.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 22864
+        },
+        {
+          "path": "assets/images/sdmc/services/service-employee-training-768.webp",
+          "width": 768,
+          "height": 576,
+          "bytes": 41550
+        },
+        {
+          "path": "assets/images/sdmc/services/service-employee-training-1200.webp",
+          "width": 1200,
+          "height": 900,
+          "bytes": 72018
+        },
+        {
+          "path": "assets/images/sdmc/services/service-employee-training.webp",
+          "width": 1448,
+          "height": 1086,
+          "bytes": 91880
+        }
+      ],
+      "generationSource": {
+        "path": "C:\\Users\\LENOVO\\.codex\\generated_images\\01a21f5e-afcb-7573-b2bc-35d0f2f533ac\\exec-aeec97ee-1716-4bf0-bec9-43a2c7ea376f.png",
+        "sha256": "611c3f22a4237dbbae247e59987afaddda67d6b25fa38f31432a7ad88524615a",
+        "dimensions": [
+          1448,
+          1086
+        ]
+      }
+    },
+    {
+      "assetId": "banner-about",
+      "intendedPage": "about.html",
+      "intendedComponent": "page heading banner",
+      "originalPath": "assets/images/resource/braitcam.png",
+      "replacementPath": "assets/images/sdmc/banners/banner-about.webp",
+      "generationPrompt": "Photorealistic commercial editorial corporate photography in a believable modest modern Colombo workplace. Sri Lankan South Asian adult professionals, natural facial features and skin texture, realistic proportions and anatomically correct hands. Tropical business attire, ivory and navy clothing, natural daylight, restrained saturation, consistent neutral colour grading, 35mm lens. No handshakes, luxury staging, logos, signage, readable text, private data, statistics, certificates, holograms, embedded headings or buttons. Fictional illustrative people and premises, never actual SDMC staff or clients. One distinct photograph, not a collage. A wide side view of two Sri Lankan advisors consulting over business folders near windows, faces on far right, left quiet office space. Wide 16:9 landscape master, approximately 1920x1080.",
+      "sourceType": "AI-generated illustrative photograph",
+      "licenseStatus": "Generated with built-in ImageGen; no stock licence used; client editorial approval pending",
+      "approvalStatus": "pending client review",
+      "dimensions": [
+        1671,
+        557
+      ],
+      "fileSize": 71296,
+      "alt": "",
+      "focalPosition": "50% 50%",
+      "implementationStatus": "generated; integrated locally for client review",
+      "derivatives": [
+        {
+          "path": "assets/images/sdmc/banners/banner-about-768.webp",
+          "width": 768,
+          "height": 256,
+          "bytes": 26954
+        },
+        {
+          "path": "assets/images/sdmc/banners/banner-about-1200.webp",
+          "width": 1200,
+          "height": 400,
+          "bytes": 47756
+        },
+        {
+          "path": "assets/images/sdmc/banners/banner-about-1600.webp",
+          "width": 1600,
+          "height": 533,
+          "bytes": 67792
+        },
+        {
+          "path": "assets/images/sdmc/banners/banner-about.webp",
+          "width": 1671,
+          "height": 557,
+          "bytes": 71296
+        }
+      ],
+      "generationSource": {
+        "path": "C:\\Users\\LENOVO\\.codex\\generated_images\\01a21f5e-afcb-7573-b2bc-35d0f2f533ac\\exec-42eff862-4665-498d-87f8-6a5a227f61be.png",
+        "sha256": "9e0d23c2d831163f75e4f97824aa40c5b40c50c1764ac27db4567d6a966d929a",
+        "dimensions": [
+          1672,
+          941
+        ]
+      }
+    },
+    {
+      "assetId": "banner-services",
+      "intendedPage": "services.html",
+      "intendedComponent": "page heading banner",
+      "originalPath": "assets/images/resource/braitcam.png",
+      "replacementPath": "assets/images/sdmc/banners/banner-services.webp",
+      "generationPrompt": "Photorealistic commercial editorial corporate photography in a believable modest modern Colombo workplace. Sri Lankan South Asian adult professionals, natural facial features and skin texture, realistic proportions and anatomically correct hands. Tropical business attire, ivory and navy clothing, natural daylight, restrained saturation, consistent neutral colour grading, 35mm lens. No handshakes, luxury staging, logos, signage, readable text, private data, statistics, certificates, holograms, embedded headings or buttons. Fictional illustrative people and premises, never actual SDMC staff or clients. One distinct photograph, not a collage. Wide office worktable with orderly ledger folders and a laptop, two Sri Lankan financial professionals working far right, left quiet space. Wide 16:9 landscape master, approximately 1920x1080.",
+      "sourceType": "AI-generated illustrative photograph",
+      "licenseStatus": "Generated with built-in ImageGen; no stock licence used; client editorial approval pending",
+      "approvalStatus": "pending client review",
+      "dimensions": [
+        1671,
+        557
+      ],
+      "fileSize": 75912,
+      "alt": "",
+      "focalPosition": "50% 50%",
+      "implementationStatus": "generated; integrated locally for client review",
+      "derivatives": [
+        {
+          "path": "assets/images/sdmc/banners/banner-services-768.webp",
+          "width": 768,
+          "height": 256,
+          "bytes": 22826
+        },
+        {
+          "path": "assets/images/sdmc/banners/banner-services-1200.webp",
+          "width": 1200,
+          "height": 400,
+          "bytes": 46652
+        },
+        {
+          "path": "assets/images/sdmc/banners/banner-services-1600.webp",
+          "width": 1600,
+          "height": 533,
+          "bytes": 71388
+        },
+        {
+          "path": "assets/images/sdmc/banners/banner-services.webp",
+          "width": 1671,
+          "height": 557,
+          "bytes": 75912
+        }
+      ],
+      "generationSource": {
+        "path": "C:\\Users\\LENOVO\\.codex\\generated_images\\01a21f5e-afcb-7573-b2bc-35d0f2f533ac\\exec-a1a79649-8ed9-44f0-adac-7d7faaa0292b.png",
+        "sha256": "3b6a550af88d93b74d265560c33d4644265ca401ee4546169d1de487b987af81",
+        "dimensions": [
+          1672,
+          941
+        ]
+      }
+    },
+    {
+      "assetId": "banner-contact",
+      "intendedPage": "contact.html",
+      "intendedComponent": "page heading banner",
+      "originalPath": "assets/images/resource/braitcam.png",
+      "replacementPath": "assets/images/sdmc/banners/banner-contact.webp",
+      "generationPrompt": "Photorealistic commercial editorial corporate photography in a believable modest modern Colombo workplace. Sri Lankan South Asian adult professionals, natural facial features and skin texture, realistic proportions and anatomically correct hands. Tropical business attire, ivory and navy clothing, natural daylight, restrained saturation, consistent neutral colour grading, 35mm lens. No handshakes, luxury staging, logos, signage, readable text, private data, statistics, certificates, holograms, embedded headings or buttons. Fictional illustrative people and premises, never actual SDMC staff or clients. One distinct photograph, not a collage. A welcoming empty neutral meeting area with two visitor chairs, unbranded, tropical daylight, no reception signage. Not actual company premises. Wide 16:9 landscape master, approximately 1920x1080.",
+      "sourceType": "AI-generated illustrative photograph",
+      "licenseStatus": "Generated with built-in ImageGen; no stock licence used; client editorial approval pending",
+      "approvalStatus": "pending client review",
+      "dimensions": [
+        1671,
+        557
+      ],
+      "fileSize": 71546,
+      "alt": "",
+      "focalPosition": "50% 50%",
+      "implementationStatus": "generated; integrated locally for client review",
+      "derivatives": [
+        {
+          "path": "assets/images/sdmc/banners/banner-contact-768.webp",
+          "width": 768,
+          "height": 256,
+          "bytes": 24052
+        },
+        {
+          "path": "assets/images/sdmc/banners/banner-contact-1200.webp",
+          "width": 1200,
+          "height": 400,
+          "bytes": 45122
+        },
+        {
+          "path": "assets/images/sdmc/banners/banner-contact-1600.webp",
+          "width": 1600,
+          "height": 533,
+          "bytes": 67482
+        },
+        {
+          "path": "assets/images/sdmc/banners/banner-contact.webp",
+          "width": 1671,
+          "height": 557,
+          "bytes": 71546
+        }
+      ],
+      "generationSource": {
+        "path": "C:\\Users\\LENOVO\\.codex\\generated_images\\01a21f5e-afcb-7573-b2bc-35d0f2f533ac\\exec-df1096a6-68e4-419a-856c-e9fc0b58f508.png",
+        "sha256": "dafa20c10cebbd81729e6f889f3c4d98657d552d7222cac7357b2a11ad05c95d",
+        "dimensions": [
+          1672,
+          941
+        ]
+      }
+    },
+    {
+      "assetId": "banner-knowledge-centre",
+      "intendedPage": "knowledge-centre.html",
+      "intendedComponent": "page heading banner",
+      "originalPath": "assets/images/resource/braitcam.png",
+      "replacementPath": "assets/images/sdmc/banners/banner-knowledge-centre.webp",
+      "generationPrompt": "Photorealistic commercial editorial corporate photography in a believable modest modern Colombo workplace. Sri Lankan South Asian adult professionals, natural facial features and skin texture, realistic proportions and anatomically correct hands. Tropical business attire, ivory and navy clothing, natural daylight, restrained saturation, consistent neutral colour grading, 35mm lens. No handshakes, luxury staging, logos, signage, readable text, private data, statistics, certificates, holograms, embedded headings or buttons. Fictional illustrative people and premises, never actual SDMC staff or clients. One distinct photograph, not a collage. A wide desk with reference books, notebook and laptop, a Sri Lankan researcher working on far right, left quiet space, no readable titles. Wide 16:9 landscape master, approximately 1920x1080.",
+      "sourceType": "AI-generated illustrative photograph",
+      "licenseStatus": "Generated with built-in ImageGen; no stock licence used; client editorial approval pending",
+      "approvalStatus": "pending client review",
+      "dimensions": [
+        1671,
+        557
+      ],
+      "fileSize": 58788,
+      "alt": "",
+      "focalPosition": "50% 50%",
+      "implementationStatus": "generated; integrated locally for client review",
+      "derivatives": [
+        {
+          "path": "assets/images/sdmc/banners/banner-knowledge-centre-768.webp",
+          "width": 768,
+          "height": 256,
+          "bytes": 21152
+        },
+        {
+          "path": "assets/images/sdmc/banners/banner-knowledge-centre-1200.webp",
+          "width": 1200,
+          "height": 400,
+          "bytes": 38406
+        },
+        {
+          "path": "assets/images/sdmc/banners/banner-knowledge-centre-1600.webp",
+          "width": 1600,
+          "height": 533,
+          "bytes": 55712
+        },
+        {
+          "path": "assets/images/sdmc/banners/banner-knowledge-centre.webp",
+          "width": 1671,
+          "height": 557,
+          "bytes": 58788
+        }
+      ],
+      "generationSource": {
+        "path": "C:\\Users\\LENOVO\\.codex\\generated_images\\01a21f5e-afcb-7573-b2bc-35d0f2f533ac\\exec-8f786860-429e-4489-859a-5e932b2756cb.png",
+        "sha256": "f198c36f459d75bc04d778b51bd370e63da78b9ae7a472a214ba2759864695e5",
+        "dimensions": [
+          1672,
+          941
+        ]
+      }
+    },
+    {
+      "assetId": "knowledge-tax",
+      "intendedPage": "knowledge-centre.html",
+      "intendedComponent": "future article thumbnail",
+      "originalPath": null,
+      "replacementPath": "assets/images/sdmc/knowledge/knowledge-tax.webp",
+      "generationPrompt": "Photorealistic commercial editorial corporate photography in a believable modest modern Colombo workplace. Sri Lankan South Asian adult professionals, natural facial features and skin texture, realistic proportions and anatomically correct hands. Tropical business attire, ivory and navy clothing, natural daylight, restrained saturation, consistent neutral colour grading, 35mm lens. No handshakes, luxury staging, logos, signage, readable text, private data, statistics, certificates, holograms, embedded headings or buttons. Fictional illustrative people and premises, never actual SDMC staff or clients. One distinct photograph, not a collage. Tax specialist sorting receipts and consulting a reference volume. Landscape 4:3 composition, approximately 1600x1200, subject safe margins for responsive crops.",
+      "sourceType": "planned AI-generated illustrative photograph",
+      "licenseStatus": "Generated with built-in ImageGen; no stock licence used; client editorial approval pending",
+      "approvalStatus": "pending client review",
+      "dimensions": null,
+      "fileSize": null,
+      "alt": "Tax specialist sorting receipts and consulting a reference volume.",
+      "focalPosition": "50% 50%",
+      "implementationStatus": "prompt-ready; no live placement; retained existing layout",
+      "derivatives": [],
+      "generationSource": null
+    },
+    {
+      "assetId": "knowledge-accounting",
+      "intendedPage": "knowledge-centre.html",
+      "intendedComponent": "future article thumbnail",
+      "originalPath": null,
+      "replacementPath": "assets/images/sdmc/knowledge/knowledge-accounting.webp",
+      "generationPrompt": "Photorealistic commercial editorial corporate photography in a believable modest modern Colombo workplace. Sri Lankan South Asian adult professionals, natural facial features and skin texture, realistic proportions and anatomically correct hands. Tropical business attire, ivory and navy clothing, natural daylight, restrained saturation, consistent neutral colour grading, 35mm lens. No handshakes, luxury staging, logos, signage, readable text, private data, statistics, certificates, holograms, embedded headings or buttons. Fictional illustrative people and premises, never actual SDMC staff or clients. One distinct photograph, not a collage. Bookkeeper matching invoices to a ledger. Landscape 4:3 composition, approximately 1600x1200, subject safe margins for responsive crops.",
+      "sourceType": "planned AI-generated illustrative photograph",
+      "licenseStatus": "Generated with built-in ImageGen; no stock licence used; client editorial approval pending",
+      "approvalStatus": "pending client review",
+      "dimensions": null,
+      "fileSize": null,
+      "alt": "Bookkeeper matching invoices to a ledger.",
+      "focalPosition": "50% 50%",
+      "implementationStatus": "prompt-ready; no live placement; retained existing layout",
+      "derivatives": [],
+      "generationSource": null
+    },
+    {
+      "assetId": "knowledge-corporate",
+      "intendedPage": "knowledge-centre.html",
+      "intendedComponent": "future article thumbnail",
+      "originalPath": null,
+      "replacementPath": "assets/images/sdmc/knowledge/knowledge-corporate.webp",
+      "generationPrompt": "Photorealistic commercial editorial corporate photography in a believable modest modern Colombo workplace. Sri Lankan South Asian adult professionals, natural facial features and skin texture, realistic proportions and anatomically correct hands. Tropical business attire, ivory and navy clothing, natural daylight, restrained saturation, consistent neutral colour grading, 35mm lens. No handshakes, luxury staging, logos, signage, readable text, private data, statistics, certificates, holograms, embedded headings or buttons. Fictional illustrative people and premises, never actual SDMC staff or clients. One distinct photograph, not a collage. Company administrator reviewing meeting records. Landscape 4:3 composition, approximately 1600x1200, subject safe margins for responsive crops.",
+      "sourceType": "planned AI-generated illustrative photograph",
+      "licenseStatus": "Generated with built-in ImageGen; no stock licence used; client editorial approval pending",
+      "approvalStatus": "pending client review",
+      "dimensions": null,
+      "fileSize": null,
+      "alt": "Company administrator reviewing meeting records.",
+      "focalPosition": "50% 50%",
+      "implementationStatus": "prompt-ready; no live placement; retained existing layout",
+      "derivatives": [],
+      "generationSource": null
+    },
+    {
+      "assetId": "knowledge-payroll",
+      "intendedPage": "knowledge-centre.html",
+      "intendedComponent": "future article thumbnail",
+      "originalPath": null,
+      "replacementPath": "assets/images/sdmc/knowledge/knowledge-payroll.webp",
+      "generationPrompt": "Photorealistic commercial editorial corporate photography in a believable modest modern Colombo workplace. Sri Lankan South Asian adult professionals, natural facial features and skin texture, realistic proportions and anatomically correct hands. Tropical business attire, ivory and navy clothing, natural daylight, restrained saturation, consistent neutral colour grading, 35mm lens. No handshakes, luxury staging, logos, signage, readable text, private data, statistics, certificates, holograms, embedded headings or buttons. Fictional illustrative people and premises, never actual SDMC staff or clients. One distinct photograph, not a collage. Payroll specialist checking anonymous employee worksheets. Landscape 4:3 composition, approximately 1600x1200, subject safe margins for responsive crops.",
+      "sourceType": "planned AI-generated illustrative photograph",
+      "licenseStatus": "Generated with built-in ImageGen; no stock licence used; client editorial approval pending",
+      "approvalStatus": "pending client review",
+      "dimensions": null,
+      "fileSize": null,
+      "alt": "Payroll specialist checking anonymous employee worksheets.",
+      "focalPosition": "50% 50%",
+      "implementationStatus": "prompt-ready; no live placement; retained existing layout",
+      "derivatives": [],
+      "generationSource": null
+    },
+    {
+      "assetId": "knowledge-business",
+      "intendedPage": "knowledge-centre.html",
+      "intendedComponent": "future article thumbnail",
+      "originalPath": null,
+      "replacementPath": "assets/images/sdmc/knowledge/knowledge-business.webp",
+      "generationPrompt": "Photorealistic commercial editorial corporate photography in a believable modest modern Colombo workplace. Sri Lankan South Asian adult professionals, natural facial features and skin texture, realistic proportions and anatomically correct hands. Tropical business attire, ivory and navy clothing, natural daylight, restrained saturation, consistent neutral colour grading, 35mm lens. No handshakes, luxury staging, logos, signage, readable text, private data, statistics, certificates, holograms, embedded headings or buttons. Fictional illustrative people and premises, never actual SDMC staff or clients. One distinct photograph, not a collage. Consultant researching a practical business planning question. Landscape 4:3 composition, approximately 1600x1200, subject safe margins for responsive crops.",
+      "sourceType": "planned AI-generated illustrative photograph",
+      "licenseStatus": "Generated with built-in ImageGen; no stock licence used; client editorial approval pending",
+      "approvalStatus": "pending client review",
+      "dimensions": null,
+      "fileSize": null,
+      "alt": "Consultant researching a practical business planning question.",
+      "focalPosition": "50% 50%",
+      "implementationStatus": "prompt-ready; no live placement; retained existing layout",
+      "derivatives": [],
+      "generationSource": null
+    },
+    {
+      "assetId": "knowledge-erp",
+      "intendedPage": "knowledge-centre.html",
+      "intendedComponent": "future article thumbnail",
+      "originalPath": null,
+      "replacementPath": "assets/images/sdmc/knowledge/knowledge-erp.webp",
+      "generationPrompt": "Photorealistic commercial editorial corporate photography in a believable modest modern Colombo workplace. Sri Lankan South Asian adult professionals, natural facial features and skin texture, realistic proportions and anatomically correct hands. Tropical business attire, ivory and navy clothing, natural daylight, restrained saturation, consistent neutral colour grading, 35mm lens. No handshakes, luxury staging, logos, signage, readable text, private data, statistics, certificates, holograms, embedded headings or buttons. Fictional illustrative people and premises, never actual SDMC staff or clients. One distinct photograph, not a collage. Systems analyst reviewing business workflow with a laptop. Landscape 4:3 composition, approximately 1600x1200, subject safe margins for responsive crops.",
+      "sourceType": "planned AI-generated illustrative photograph",
+      "licenseStatus": "Generated with built-in ImageGen; no stock licence used; client editorial approval pending",
+      "approvalStatus": "pending client review",
+      "dimensions": null,
+      "fileSize": null,
+      "alt": "Systems analyst reviewing business workflow with a laptop.",
+      "focalPosition": "50% 50%",
+      "implementationStatus": "prompt-ready; no live placement; retained existing layout",
+      "derivatives": [],
+      "generationSource": null
+    },
+    {
+      "assetId": "expertise-tax-compliance",
+      "intendedPage": "index.html",
+      "intendedComponent": "core expertise card hover/focus photo",
+      "originalPath": null,
+      "replacementPath": "assets/images/sdmc/expertise/expertise-tax-compliance.webp",
+      "generationPrompt": "Create one photorealistic commercial corporate photograph, portrait 4:5 composition ideally 1200x1500. Authentic Sri Lankan South Asian adults in a modest modern Colombo office, candid working expressions, natural daylight, neutral realistic colour, natural skin texture, anatomically correct hands and believable office objects. Professional tropical office clothing. Place faces and main activity in UPPER HALF with comfortable safe margins, lower half shows quiet desk and folders to allow an HTML text overlay. No writing, logos, signage, certificates, readable financial information or statistics, no handshakes, no artificial blue/red tint. Fictional illustrative professionals, not verified SDMC staff or clients. An experienced Sri Lankan female tax advisor with short hair and glasses helping a male small business owner sort expense receipts and tax records at a desk, plain folders, a calculator, concentrated helpful expressions.",
+      "sourceType": "AI-generated illustrative photograph",
+      "licenseStatus": "Built-in ImageGen; no stock image licence used",
+      "approvalStatus": "pending client review",
+      "dimensions": [
+        1120,
+        1400
+      ],
+      "fileSize": 121332,
+      "alt": "",
+      "focalPosition": "50% 30%",
+      "implementationStatus": "generated; integrated locally for client review",
+      "derivatives": [
+        {
+          "path": "assets/images/sdmc/expertise/expertise-tax-compliance-480.webp",
+          "width": 480,
+          "height": 600,
+          "bytes": 34068
+        },
+        {
+          "path": "assets/images/sdmc/expertise/expertise-tax-compliance-768.webp",
+          "width": 768,
+          "height": 960,
+          "bytes": 70430
+        },
+        {
+          "path": "assets/images/sdmc/expertise/expertise-tax-compliance.webp",
+          "width": 1120,
+          "height": 1400,
+          "bytes": 121332
+        }
+      ],
+      "generationSource": {
+        "path": "C:\\Users\\LENOVO\\.codex\\generated_images\\01a21f5e-afcb-7573-b2bc-35d0f2f533ac\\exec-921469bc-910a-45e4-a88f-e723a8fc6bfe.png",
+        "sha256": "f8509d97a6654bdbbcb8cfd8e1bd5052189fb9e797cf5d9e685daed82e41bd7f",
+        "dimensions": [
+          1122,
+          1402
+        ]
+      }
+    },
+    {
+      "assetId": "expertise-accounting-finance",
+      "intendedPage": "index.html",
+      "intendedComponent": "core expertise card hover/focus photo",
+      "originalPath": null,
+      "replacementPath": "assets/images/sdmc/expertise/expertise-accounting-finance.webp",
+      "generationPrompt": "Create one photorealistic commercial corporate photograph, portrait 4:5 composition ideally 1200x1500. Authentic Sri Lankan South Asian adults in a modest modern Colombo office, candid working expressions, natural daylight, neutral realistic colour, natural skin texture, anatomically correct hands and believable office objects. Professional tropical office clothing. Place faces and main activity in UPPER HALF with comfortable safe margins, lower half shows quiet desk and folders to allow an HTML text overlay. No writing, logos, signage, certificates, readable financial information or statistics, no handshakes, no artificial blue/red tint. Fictional illustrative professionals, not verified SDMC staff or clients. A Sri Lankan male accountant in his late thirties in a light blue shirt reconciling a ledger with a calculator and laptop while a female finance colleague reviews supporting records. Close candid working scene, two distinct people.",
+      "sourceType": "AI-generated illustrative photograph",
+      "licenseStatus": "Built-in ImageGen; no stock image licence used",
+      "approvalStatus": "pending client review",
+      "dimensions": [
+        1120,
+        1400
+      ],
+      "fileSize": 121048,
+      "alt": "",
+      "focalPosition": "50% 30%",
+      "implementationStatus": "generated; integrated locally for client review",
+      "derivatives": [
+        {
+          "path": "assets/images/sdmc/expertise/expertise-accounting-finance-480.webp",
+          "width": 480,
+          "height": 600,
+          "bytes": 35448
+        },
+        {
+          "path": "assets/images/sdmc/expertise/expertise-accounting-finance-768.webp",
+          "width": 768,
+          "height": 960,
+          "bytes": 70994
+        },
+        {
+          "path": "assets/images/sdmc/expertise/expertise-accounting-finance.webp",
+          "width": 1120,
+          "height": 1400,
+          "bytes": 121048
+        }
+      ],
+      "generationSource": {
+        "path": "C:\\Users\\LENOVO\\.codex\\generated_images\\01a21f5e-afcb-7573-b2bc-35d0f2f533ac\\exec-8ba66042-eb51-4d0f-b7b4-76db24ccddb1.png",
+        "sha256": "13535151eda2290a3eb05d63c643c699af4a41916a37c493c7e26fee3985177a",
+        "dimensions": [
+          1122,
+          1402
+        ]
+      }
+    },
+    {
+      "assetId": "expertise-business-corporate",
+      "intendedPage": "index.html",
+      "intendedComponent": "core expertise card hover/focus photo",
+      "originalPath": null,
+      "replacementPath": "assets/images/sdmc/expertise/expertise-business-corporate.webp",
+      "generationPrompt": "Create one photorealistic commercial corporate photograph, portrait 4:5 composition ideally 1200x1500. Authentic Sri Lankan South Asian adults in a modest modern Colombo office, candid working expressions, natural daylight, neutral realistic colour, natural skin texture, anatomically correct hands and believable office objects. Professional tropical office clothing. Place faces and main activity in UPPER HALF with comfortable safe margins, lower half shows quiet desk and folders to allow an HTML text overlay. No writing, logos, signage, certificates, readable financial information or statistics, no handshakes, no artificial blue/red tint. Fictional illustrative professionals, not verified SDMC staff or clients. A Sri Lankan senior woman business consultant in a beige blazer discussing an operating plan with a younger male company director, reviewing a plain company binder at a small meeting table, attentive thoughtful expressions.",
+      "sourceType": "AI-generated illustrative photograph",
+      "licenseStatus": "Built-in ImageGen; no stock image licence used",
+      "approvalStatus": "pending client review",
+      "dimensions": [
+        1120,
+        1400
+      ],
+      "fileSize": 87116,
+      "alt": "",
+      "focalPosition": "50% 30%",
+      "implementationStatus": "generated; integrated locally for client review",
+      "derivatives": [
+        {
+          "path": "assets/images/sdmc/expertise/expertise-business-corporate-480.webp",
+          "width": 480,
+          "height": 600,
+          "bytes": 27590
+        },
+        {
+          "path": "assets/images/sdmc/expertise/expertise-business-corporate-768.webp",
+          "width": 768,
+          "height": 960,
+          "bytes": 53250
+        },
+        {
+          "path": "assets/images/sdmc/expertise/expertise-business-corporate.webp",
+          "width": 1120,
+          "height": 1400,
+          "bytes": 87116
+        }
+      ],
+      "generationSource": {
+        "path": "C:\\Users\\LENOVO\\.codex\\generated_images\\01a21f5e-afcb-7573-b2bc-35d0f2f533ac\\exec-fb48ed2e-602a-4749-9e5a-6b7ff73e53a9.png",
+        "sha256": "e4b06360a548f54f01fd29e3dd6dcbeaec6bff66d1408aaee38c1df9ce45f42e",
+        "dimensions": [
+          1122,
+          1402
+        ]
+      }
+    }
+  ],
+  "retainedAssetInventory": "existing-image-inventory.json",
+  "retainedAssetPolicy": "All 292 originals retained byte-for-byte; existing SVG graphics, placeholders, temporary logos and consultant initials retain their original role. No verified client photography supplied.",
+  "futureKnowledgeMapping": {
+    "Tax Advisory": "knowledge-tax",
+    "Accounting": "knowledge-accounting",
+    "Auditing": "knowledge-accounting",
+    "Corporate Compliance": "knowledge-corporate",
+    "Business Management": "knowledge-business",
+    "ERP & Technology": "knowledge-erp",
+    "Employee Development": "retain existing category-training-development photo if an article is approved",
+    "Payroll": "No current standalone article category; knowledge-payroll remains a prompt only"
+  }
+}

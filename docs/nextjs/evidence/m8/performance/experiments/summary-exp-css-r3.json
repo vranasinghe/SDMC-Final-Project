@@ -1,0 +1,66 @@
+[
+ [
+  "",
+  "mobile",
+  {
+   "performance": 86,
+   "accessibility": 100,
+   "best-practices": 100,
+   "seo": 100
+  },
+  {
+   "first-contentful-paint": "1.7 s",
+   "largest-contentful-paint": "4.1 s",
+   "total-blocking-time": "20 ms",
+   "cumulative-layout-shift": "0"
+  }
+ ],
+ [
+  "",
+  "desktop",
+  {
+   "performance": 99,
+   "accessibility": 100,
+   "best-practices": 100,
+   "seo": 100
+  },
+  {
+   "first-contentful-paint": "0.4 s",
+   "largest-contentful-paint": "0.9 s",
+   "total-blocking-time": "0 ms",
+   "cumulative-layout-shift": "0"
+  }
+ ],
+ [
+  "contact",
+  "mobile",
+  {
+   "performance": 93,
+   "accessibility": 100,
+   "best-practices": 100,
+   "seo": 100
+  },
+  {
+   "first-contentful-paint": "1.7 s",
+   "largest-contentful-paint": "3.2 s",
+   "total-blocking-time": "20 ms",
+   "cumulative-layout-shift": "0"
+  }
+ ],
+ [
+  "contact",
+  "desktop",
+  {
+   "performance": 100,
+   "accessibility": 100,
+   "best-practices": 100,
+   "seo": 100
+  },
+  {
+   "first-contentful-paint": "0.4 s",
+   "largest-contentful-paint": "0.6 s",
+   "total-blocking-time": "0 ms",
+   "cumulative-layout-shift": "0"
+  }
+ ]
+]

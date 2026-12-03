@@ -1,0 +1,299 @@
+{
+  "method": "Fresh installed Edge contexts; scripted FAQ and hover interactions; Event Timing >=16ms samples only, not field INP. Source unchanged.",
+  "views": [
+    {
+      "width": 375,
+      "pageHeight": 19757,
+      "events": [
+        {
+          "name": "pointerdown",
+          "duration": 120,
+          "interactionId": 839
+        },
+        {
+          "name": "pointerup",
+          "duration": 120,
+          "interactionId": 839
+        },
+        {
+          "name": "click",
+          "duration": 120,
+          "interactionId": 839
+        }
+      ],
+      "sections": [
+        {
+          "class": "slider-area slider2 sdmc-hero d-flex align-items-center",
+          "height": 822,
+          "background": "rgb(11, 31, 71)",
+          "backgroundImage": "none"
+        },
+        {
+          "class": "feature-area",
+          "height": 1258,
+          "background": "rgb(255, 255, 255)",
+          "backgroundImage": "none"
+        },
+        {
+          "class": "about-area style-three",
+          "height": 944,
+          "background": "rgb(255, 255, 255)",
+          "backgroundImage": "none"
+        },
+        {
+          "class": "service-area style-three sdmc-on-dark",
+          "height": 3109,
+          "background": "rgb(11, 31, 71)",
+          "backgroundImage": "url(\"http://localhost:8080/assets/images/resource/service-bg2.jpg\")"
+        },
+        {
+          "class": "why-choose-us-area",
+          "height": 1047,
+          "background": "rgba(0, 0, 0, 0)",
+          "backgroundImage": "url(\"http://localhost:8080/assets/images/resource/why-choose-bg.png\")"
+        },
+        {
+          "class": "testimonial-area sdmc-on-dark",
+          "height": 1218,
+          "background": "rgb(11, 31, 71)",
+          "backgroundImage": "none"
+        },
+        {
+          "class": "case-study-area style-three",
+          "height": 2879,
+          "background": "rgb(255, 255, 255)",
+          "backgroundImage": "none"
+        },
+        {
+          "class": "sdmc-process",
+          "height": 1637,
+          "background": "rgba(0, 0, 0, 0)",
+          "backgroundImage": "none"
+        },
+        {
+          "class": "team_area",
+          "height": 867,
+          "background": "rgba(0, 0, 0, 0)",
+          "backgroundImage": "url(\"http://localhost:8080/assets/images/resource/why-choose-bg.png\")"
+        },
+        {
+          "class": "faq-area sdmc-on-dark",
+          "height": 3386,
+          "background": "rgb(11, 31, 71)",
+          "backgroundImage": "url(\"http://localhost:8080/assets/images/resource/faq-bg.jpg\")"
+        },
+        {
+          "class": "blog-area style-two",
+          "height": 922,
+          "background": "rgb(245, 247, 250)",
+          "backgroundImage": "none"
+        },
+        {
+          "class": "subscribe-area style-two sdmc-cta",
+          "height": 317,
+          "background": "rgba(0, 0, 0, 0)",
+          "backgroundImage": "none"
+        }
+      ],
+      "styles": [
+        {
+          "selector": "h1",
+          "font": "\"Fira Sans\", \"Segoe UI\", Arial, sans-serif",
+          "size": "30px",
+          "weight": "700",
+          "lineHeight": "32.4px",
+          "color": "rgb(255, 255, 255)",
+          "background": "rgba(0, 0, 0, 0)",
+          "width": 345
+        },
+        {
+          "selector": ".sdmc-hero .slider-content p:not(.sdmc-eyebrow)",
+          "font": "Rubik, \"Segoe UI\", Arial, sans-serif",
+          "size": "18px",
+          "weight": "400",
+          "lineHeight": "30.6px",
+          "color": "rgba(255, 255, 255, 0.9)",
+          "background": "rgba(0, 0, 0, 0)",
+          "width": 345
+        },
+        {
+          "selector": ".feature-text p",
+          "font": "Rubik, \"Segoe UI\", Arial, sans-serif",
+          "size": "16px",
+          "weight": "400",
+          "lineHeight": "25px",
+          "color": "rgb(100, 116, 139)",
+          "background": "rgba(0, 0, 0, 0)",
+          "width": 286
+        },
+        {
+          "selector": ".sdmc-hero__actions .sdmc-btn",
+          "font": "\"Fira Sans\", \"Segoe UI\", Arial, sans-serif",
+          "size": "16px",
+          "weight": "500",
+          "lineHeight": "19.2px",
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(184, 45, 50)",
+          "width": 343
+        },
+        {
+          "selector": ".sdmc-hero__highlight",
+          "font": "\"Fira Sans\", \"Segoe UI\", Arial, sans-serif",
+          "size": "30px",
+          "weight": "700",
+          "lineHeight": "32.4px",
+          "color": "rgb(198, 161, 91)",
+          "background": "rgba(0, 0, 0, 0)",
+          "width": 0
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "pageHeight": 12203,
+      "events": [
+        {
+          "name": "pointerdown",
+          "duration": 32,
+          "interactionId": 2304
+        },
+        {
+          "name": "pointerup",
+          "duration": 32,
+          "interactionId": 2304
+        },
+        {
+          "name": "click",
+          "duration": 32,
+          "interactionId": 2304
+        }
+      ],
+      "sections": [
+        {
+          "class": "slider-area slider2 sdmc-hero d-flex align-items-center",
+          "height": 828,
+          "background": "rgb(11, 31, 71)",
+          "backgroundImage": "none"
+        },
+        {
+          "class": "feature-area",
+          "height": 506,
+          "background": "rgb(255, 255, 255)",
+          "backgroundImage": "none"
+        },
+        {
+          "class": "about-area style-three",
+          "height": 650,
+          "background": "rgb(255, 255, 255)",
+          "backgroundImage": "none"
+        },
+        {
+          "class": "service-area style-three sdmc-on-dark",
+          "height": 1621,
+          "background": "rgb(11, 31, 71)",
+          "backgroundImage": "url(\"http://localhost:8080/assets/images/resource/service-bg2.jpg\")"
+        },
+        {
+          "class": "why-choose-us-area",
+          "height": 799,
+          "background": "rgba(0, 0, 0, 0)",
+          "backgroundImage": "url(\"http://localhost:8080/assets/images/resource/why-choose-bg.png\")"
+        },
+        {
+          "class": "testimonial-area sdmc-on-dark",
+          "height": 621,
+          "background": "rgb(11, 31, 71)",
+          "backgroundImage": "none"
+        },
+        {
+          "class": "case-study-area style-three",
+          "height": 1817,
+          "background": "rgb(255, 255, 255)",
+          "backgroundImage": "none"
+        },
+        {
+          "class": "sdmc-process",
+          "height": 1439,
+          "background": "rgba(0, 0, 0, 0)",
+          "backgroundImage": "none"
+        },
+        {
+          "class": "team_area",
+          "height": 950,
+          "background": "rgba(0, 0, 0, 0)",
+          "backgroundImage": "url(\"http://localhost:8080/assets/images/resource/why-choose-bg.png\")"
+        },
+        {
+          "class": "faq-area sdmc-on-dark",
+          "height": 1561,
+          "background": "rgb(11, 31, 71)",
+          "backgroundImage": "url(\"http://localhost:8080/assets/images/resource/faq-bg.jpg\")"
+        },
+        {
+          "class": "blog-area style-two",
+          "height": 727,
+          "background": "rgb(245, 247, 250)",
+          "backgroundImage": "none"
+        },
+        {
+          "class": "subscribe-area style-two sdmc-cta",
+          "height": 265,
+          "background": "rgba(0, 0, 0, 0)",
+          "backgroundImage": "none"
+        }
+      ],
+      "styles": [
+        {
+          "selector": "h1",
+          "font": "\"Fira Sans\", \"Segoe UI\", Arial, sans-serif",
+          "size": "66px",
+          "weight": "700",
+          "lineHeight": "71.28px",
+          "color": "rgb(255, 255, 255)",
+          "background": "rgba(0, 0, 0, 0)",
+          "width": 635
+        },
+        {
+          "selector": ".sdmc-hero .slider-content p:not(.sdmc-eyebrow)",
+          "font": "Rubik, \"Segoe UI\", Arial, sans-serif",
+          "size": "18px",
+          "weight": "400",
+          "lineHeight": "30.6px",
+          "color": "rgba(255, 255, 255, 0.9)",
+          "background": "rgba(0, 0, 0, 0)",
+          "width": 523
+        },
+        {
+          "selector": ".feature-text p",
+          "font": "Rubik, \"Segoe UI\", Arial, sans-serif",
+          "size": "16px",
+          "weight": "400",
+          "lineHeight": "25px",
+          "color": "rgb(100, 116, 139)",
+          "background": "rgba(0, 0, 0, 0)",
+          "width": 291
+        },
+        {
+          "selector": ".sdmc-hero__actions .sdmc-btn",
+          "font": "\"Fira Sans\", \"Segoe UI\", Arial, sans-serif",
+          "size": "16px",
+          "weight": "500",
+          "lineHeight": "19.2px",
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(184, 45, 50)",
+          "width": 236
+        },
+        {
+          "selector": ".sdmc-hero__highlight",
+          "font": "\"Fira Sans\", \"Segoe UI\", Arial, sans-serif",
+          "size": "66px",
+          "weight": "700",
+          "lineHeight": "71.28px",
+          "color": "rgb(198, 161, 91)",
+          "background": "rgba(0, 0, 0, 0)",
+          "width": 0
+        }
+      ]
+    }
+  ]
+}

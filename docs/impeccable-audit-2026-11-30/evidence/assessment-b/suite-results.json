@@ -1,0 +1,33 @@
+{
+  "results": [
+    {
+      "suite": "responsive",
+      "exit": 0
+    },
+    {
+      "suite": "site",
+      "exit": 0
+    },
+    {
+      "suite": "interaction",
+      "exit": 0
+    },
+    {
+      "suite": "focus",
+      "exit": 0
+    },
+    {
+      "suite": "motion",
+      "exit": 0
+    },
+    {
+      "suite": "photography",
+      "exit": 0
+    },
+    {
+      "suite": "asset",
+      "exit": 0
+    }
+  ],
+  "blockedRequests": []
+}

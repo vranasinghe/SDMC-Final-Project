@@ -1,0 +1,194 @@
+[
+ [
+  "",
+  "mobile",
+  {
+   "performance": 82,
+   "accessibility": 100,
+   "best-practices": 100,
+   "seo": 100
+  },
+  {
+   "first-contentful-paint": "2.0 s",
+   "largest-contentful-paint": "4.7 s",
+   "total-blocking-time": "30 ms",
+   "cumulative-layout-shift": "0"
+  }
+ ],
+ [
+  "",
+  "desktop",
+  {
+   "performance": 99,
+   "accessibility": 100,
+   "best-practices": 100,
+   "seo": 100
+  },
+  {
+   "first-contentful-paint": "0.5 s",
+   "largest-contentful-paint": "0.9 s",
+   "total-blocking-time": "0 ms",
+   "cumulative-layout-shift": "0"
+  }
+ ],
+ [
+  "services/tax-advisory",
+  "mobile",
+  {
+   "performance": 85,
+   "accessibility": 100,
+   "best-practices": 100,
+   "seo": 100
+  },
+  {
+   "first-contentful-paint": "2.3 s",
+   "largest-contentful-paint": "4.0 s",
+   "total-blocking-time": "30 ms",
+   "cumulative-layout-shift": "0"
+  }
+ ],
+ [
+  "services/tax-advisory",
+  "desktop",
+  {
+   "performance": 99,
+   "accessibility": 100,
+   "best-practices": 100,
+   "seo": 100
+  },
+  {
+   "first-contentful-paint": "0.6 s",
+   "largest-contentful-paint": "0.9 s",
+   "total-blocking-time": "0 ms",
+   "cumulative-layout-shift": "0"
+  }
+ ],
+ [
+  "contact",
+  "mobile",
+  {
+   "performance": 85,
+   "accessibility": 100,
+   "best-practices": 100,
+   "seo": 100
+  },
+  {
+   "first-contentful-paint": "2.3 s",
+   "largest-contentful-paint": "4.0 s",
+   "total-blocking-time": "30 ms",
+   "cumulative-layout-shift": "0"
+  }
+ ],
+ [
+  "contact",
+  "desktop",
+  {
+   "performance": 99,
+   "accessibility": 100,
+   "best-practices": 100,
+   "seo": 100
+  },
+  {
+   "first-contentful-paint": "0.6 s",
+   "largest-contentful-paint": "1.0 s",
+   "total-blocking-time": "0 ms",
+   "cumulative-layout-shift": "0"
+  }
+ ],
+ [
+  "consultation",
+  "mobile",
+  {
+   "performance": 84,
+   "accessibility": 100,
+   "best-practices": 100,
+   "seo": 100
+  },
+  {
+   "first-contentful-paint": "2.3 s",
+   "largest-contentful-paint": "4.0 s",
+   "total-blocking-time": "20 ms",
+   "cumulative-layout-shift": "0"
+  }
+ ],
+ [
+  "consultation",
+  "desktop",
+  {
+   "performance": 99,
+   "accessibility": 100,
+   "best-practices": 100,
+   "seo": 100
+  },
+  {
+   "first-contentful-paint": "0.6 s",
+   "largest-contentful-paint": "0.9 s",
+   "total-blocking-time": "0 ms",
+   "cumulative-layout-shift": "0"
+  }
+ ],
+ [
+  "services",
+  "mobile",
+  {
+   "performance": 84,
+   "accessibility": 96,
+   "best-practices": 100,
+   "seo": 100
+  },
+  {
+   "first-contentful-paint": "1.9 s",
+   "largest-contentful-paint": "4.4 s",
+   "total-blocking-time": "20 ms",
+   "cumulative-layout-shift": "0.033"
+  }
+ ],
+ [
+  "services",
+  "desktop",
+  {
+   "performance": 99,
+   "accessibility": 96,
+   "best-practices": 100,
+   "seo": 100
+  },
+  {
+   "first-contentful-paint": "0.5 s",
+   "largest-contentful-paint": "1.0 s",
+   "total-blocking-time": "0 ms",
+   "cumulative-layout-shift": "0.017"
+  }
+ ],
+ [
+  "services/auditing",
+  "mobile",
+  {
+   "performance": 85,
+   "accessibility": 100,
+   "best-practices": 100,
+   "seo": 100
+  },
+  {
+   "first-contentful-paint": "2.3 s",
+   "largest-contentful-paint": "3.9 s",
+   "total-blocking-time": "30 ms",
+   "cumulative-layout-shift": "0"
+  }
+ ],
+ [
+  "services/auditing",
+  "desktop",
+  {
+   "performance": 99,
+   "accessibility": 100,
+   "best-practices": 100,
+   "seo": 100
+  },
+  {
+   "first-contentful-paint": "0.5 s",
+   "largest-contentful-paint": "0.9 s",
+   "total-blocking-time": "0 ms",
+   "cumulative-layout-shift": "0"
+  }
+ ]
+]

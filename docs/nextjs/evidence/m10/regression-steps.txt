@@ -1,0 +1,21 @@
+=== 20:11:37 staging: build
+    -> exit 0
+=== 20:11:54 staging: check:build
+    -> exit 0
+=== 20:12:02 staging: e2e edge+webkit
+    -> exit 1
+=== 20:14:14 staging: test:visual 375,1024,1440
+    -> exit 0
+=== 20:25:37 staging: test:regression
+    -> exit 0
+=== 20:44:19 production: build
+    -> exit 0
+=== 20:45:01 production: check:build
+    -> exit 0
+=== 20:45:14 production: e2e seo+security edge+webkit
+    -> exit 0
+=== 20:45:50 production: test:visual 375,1024,1440
+    -> exit 0
+=== 20:56:34 production: original seo checks
+    -> exit 0
+=== 20:57:08 done

@@ -1,0 +1,18 @@
+PASS  Production build refuses --fixtures                             
+PASS  Staging build with fixtures succeeds                            
+PASS  KC tools revealed when articles exist                           
+PASS  KC shows 3 fixture articles, newest first                       
+PASS  KC keyword search filters results + announces count             
+PASS  KC no-match shows empty state                                   
+PASS  KC category filter + aria-pressed                               
+PASS  Article: loads, one H1, breadcrumb to Knowledge Centre          
+PASS  Article: published, last reviewed, tax year and reviewer shown  
+PASS  Article: related articles listed                                
+PASS  Article: general-information disclaimer present                 
+PASS  Fixture pages are noindex and labelled                          
+PASS  Article: official references open safely in a new tab           
+PASS  No JavaScript errors                                            
+PASS  dist/ rebuilt without fixtures afterwards                       
+PASS  No fixture pages left in dist/                                  
+
+16/16 checks passed

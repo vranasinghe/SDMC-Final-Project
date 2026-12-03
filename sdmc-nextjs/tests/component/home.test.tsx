@@ -1,12 +1,12 @@
 import { render } from '@testing-library/react';
 import { renderServer } from './server';
 import { describe, expect, it } from 'vitest';
-import { getContent } from '@/config';
+import { getStaticContent } from '@/config';
 import { HomePage } from '@/modules/home';
 
 const { container } = { container: document.createElement('div') };
 function renderHome() {
-  return render(<HomePage />).container;
+  return render(<HomePage content={getStaticContent()} />).container;
 }
 
 describe('HomePage (M4)', () => {
@@ -55,11 +55,11 @@ describe('HomePage (M4)', () => {
     const root = renderHome();
     expect(root.querySelectorAll('.sdmc-service-card')).toHaveLength(6);
     expect(root.querySelectorAll('.sdmc-industry-card')).toHaveLength(6);
-    expect(root.querySelectorAll('.sdmc-acc-panel')).toHaveLength(getContent().faqs.length);
+    expect(root.querySelectorAll('.sdmc-acc-panel')).toHaveLength(getStaticContent().faqs.length);
   });
 
   it('consultation form cannot submit anything: no action, disabled submit (no-JS HTML), empty endpoint', () => {
-    const root = renderServer(<HomePage />);
+    const root = renderServer(<HomePage content={getStaticContent()} />);
     const form = root.querySelector('form#consultation-form')!;
     expect(form.hasAttribute('action')).toBe(false);
     expect(form.getAttribute('data-endpoint')).toBe('');
@@ -73,7 +73,7 @@ describe('HomePage (M4)', () => {
   it('Knowledge Centre shows the empty state with the planned topics (no demo articles)', () => {
     const root = renderHome();
     expect(root.querySelector('.single-blog-box')).toBeNull();
-    expect(root.querySelector('.sdmc-knowledge-empty h3')?.textContent).toBe(getContent().config.articles.emptyState.title);
-    expect([...root.querySelectorAll('.sdmc-chips li')].map((li) => li.textContent)).toEqual(getContent().config.articles.categories);
+    expect(root.querySelector('.sdmc-knowledge-empty h3')?.textContent).toBe(getStaticContent().config.articles.emptyState.title);
+    expect([...root.querySelectorAll('.sdmc-chips li')].map((li) => li.textContent)).toEqual(getStaticContent().config.articles.categories);
   });
 });

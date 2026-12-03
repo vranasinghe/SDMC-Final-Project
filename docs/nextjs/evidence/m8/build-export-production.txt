@@ -1,0 +1,53 @@
+
+> sdmc-nextjs@0.1.0 prebuild:export
+> node scripts/sync-assets.ts
+
+✔ Synced 232 files (8.5 MB) into public/assets
+
+> sdmc-nextjs@0.1.0 build:export
+> node scripts/build-export.ts
+
+▲ Next.js 16.4.6 (Turbopack)
+✓ Running next.config.ts took 28ms
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 1017ms
+  Running TypeScript ...
+  Finished TypeScript in 3.1s ...
+  Collecting page data using 16 workers ...
+  Generating static pages using 16 workers (0/25) ...
+  Generating static pages using 16 workers (6/25) 
+  Generating static pages using 16 workers (12/25) 
+  Generating static pages using 16 workers (18/25) 
+✓ Generating static pages using 16 workers (25/25) in 1169ms
+  Finalizing page optimization ...
+
+Route (app)
+┌ ○ /
+├ ○ /_not-found
+├ ○ /about
+├   /articles/[slug]
+│ └ ● /articles/__no-articles__
+├ ○ /consultation
+├ ○ /contact
+├ ○ /industries
+├ ○ /knowledge-centre
+├ ○ /privacy-policy
+├ ○ /robots.txt
+├ ○ /services
+├   /services/[slug]
+│ ├ ● /services/tax-advisory
+│ ├ ● /services/auditing
+│ ├ ● /services/bookkeeping-accounting
+│ └ ● [+8 more paths]
+├ ○ /sitemap.xml
+└ ○ /terms
+
+
+○  (Static)  prerendered as static content
+●  (SSG)     prerendered as static HTML (uses generateStaticParams)
+
+  removed unpublished privacy-policy
+  removed unpublished terms
+
+✔ static export in out/ (env: production): _headers (19 rules), _redirects (18 redirects)

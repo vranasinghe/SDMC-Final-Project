@@ -1,0 +1,25 @@
+
+Running 1 test using 1 worker
+
+  x  1 [firefox] › tests\e2e\smoke.spec.ts:6:1 › home renders statically with staging protections and no third-party traffic (0ms)
+
+
+  1) [firefox] › tests\e2e\smoke.spec.ts:6:1 › home renders statically with staging protections and no third-party traffic 
+
+    Error: browserType.launch: spawn UNKNOWN
+    Call log:
+      - <launching> C:\Users\LENOVO\AppData\Local\ms-playwright\firefox-1572\firefox\firefox.exe -no-remote -headless -profile C:\Users\LENOVO\AppData\Local\Temp\playwright_firefoxdev_profile-v7vJg5 -juggler-pipe -silent
+
+
+    Error Context: test-results\smoke-home-renders-statica-e1422--and-no-third-party-traffic-firefox\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\smoke-home-renders-statica-e1422--and-no-third-party-traffic-firefox\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\smoke-home-renders-statica-e1422--and-no-third-party-traffic-firefox\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [firefox] › tests\e2e\smoke.spec.ts:6:1 › home renders statically with staging protections and no third-party traffic 

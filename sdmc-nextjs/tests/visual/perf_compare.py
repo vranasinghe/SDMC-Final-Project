@@ -3,7 +3,7 @@
 ROUNDS times per target, interleaved, in one session on one machine; medians reported.
 
     python -I tests/visual/perf_compare.py <original-sdmc-dir> <out-dir> [--rounds 3]
-        [--target original=http://127.0.0.1:8090 --target server=http://127.0.0.1:3100 ...]
+        [--target original=http://127.0.0.1:8090 --target export=http://127.0.0.1:8097 ...]
 
 <original-sdmc-dir>: an sdmc/ folder with lighthouse_run.py (a scratch worktree). Each target must
 already be running. Pages: home, Tax Advisory, contact, consultation, services, Auditing.
@@ -20,7 +20,7 @@ ap.add_argument("--target", action="append", default=[])
 a = ap.parse_args()
 root = pathlib.Path(a.original).resolve()
 out = pathlib.Path(a.out).resolve(); out.mkdir(parents=True, exist_ok=True)
-targets = dict(t.split("=", 1) for t in a.target) or {"original": "http://127.0.0.1:8090", "server": "http://127.0.0.1:3100", "export": "http://127.0.0.1:8097"}
+targets = dict(t.split("=", 1) for t in a.target) or {"original": "http://127.0.0.1:8090", "export": "http://127.0.0.1:8097"}
 
 PAGES = [("home", "index.html", ""), ("tax-advisory", "services/tax-advisory.html", "services/tax-advisory"), ("contact", "contact.html", "contact"),
          ("consultation", "consultation.html", "consultation"), ("services", "services.html", "services"), ("auditing", "services/auditing.html", "services/auditing")]

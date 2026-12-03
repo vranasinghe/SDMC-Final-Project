@@ -3,6 +3,7 @@
 import { beforeAll, describe, expect, it } from 'vitest';
 import { readFixtureArticles, validateConfigObjects } from '../../src/config/load.ts';
 import { buildContent, getRelatedServices } from '../../src/config/repositories.ts';
+import { fromLegacyBody } from '../../src/lib/content/article-body.ts';
 import type { Content } from '../../src/config/repositories.ts';
 import { tokensCss } from '../../src/config/tokens.ts';
 import { toRoute } from '../../src/lib/routing/legacy.ts';
@@ -95,12 +96,15 @@ describe('repository parity with sdmc/build/build.mjs derive()', () => {
     expect(ours().industries).toEqual(expected);
   });
 
+  // Ours are structured blocks; the original's legacy { heading?, text } bodies convert 1:1.
+  const asBlocks = (body: any) => (Array.isArray(body) && body[0]?.type ? body : fromLegacyBody(body ?? [])); // eslint-disable-line @typescript-eslint/no-explicit-any
+
   it('articles (with test fixtures): order, display dates, category slugs and related articles', () => {
     const data = oracleFx.derive(rawConfig());
     // `route` converts the original's .html links; ours are already routes.
     const project = (a: any, route: (h: string) => string) => ({ // eslint-disable-line @typescript-eslint/no-explicit-any
       slug: a.slug, title: a.title, category: a.category, excerpt: a.excerpt, date: a.date, reviewedDate: a.reviewedDate,
-      body: a.body, references: a.references ?? [], taxYear: a.taxYear, reviewer: a.reviewer,
+      body: asBlocks(a.body), references: a.references ?? [], taxYear: a.taxYear, reviewer: a.reviewer,
       href: route(a.href), dateDisplay: a.dateDisplay, reviewedDisplay: a.reviewedDisplay, categorySlug: a.categorySlug,
       hasReferences: a.hasReferences, isFixture: !!a.isFixture,
       related: a.related.map((r: { href: string }) => ({ ...r, href: route(r.href) })),

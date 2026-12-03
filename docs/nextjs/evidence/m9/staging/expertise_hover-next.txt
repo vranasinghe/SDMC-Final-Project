@@ -1,0 +1,1 @@
+12 hover/keyboard/size/mapping checks passed; normal motion passed

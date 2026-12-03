@@ -1,0 +1,53 @@
+
+> sdmc-nextjs@0.1.0 prebuild
+> node scripts/sync-assets.ts
+
+✔ Synced 232 files (8.5 MB) into public/assets
+
+> sdmc-nextjs@0.1.0 build
+> node scripts/build.ts
+
+
+▶ next build (static export)
+▲ Next.js 16.4.6 (Turbopack)
+✓ Running next.config.ts took 22ms
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 309ms
+  Running TypeScript ...
+  Finished TypeScript in 1773ms ...
+  Collecting page data using 16 workers ...
+  Generating static pages using 16 workers (0/25) ...
+  Generating static pages using 16 workers (6/25) 
+  Generating static pages using 16 workers (12/25) 
+  Generating static pages using 16 workers (18/25) 
+✓ Generating static pages using 16 workers (25/25) in 1187ms
+  Finalizing page optimization ...
+
+Route (app)
+┌ ○ /
+├ ○ /_not-found
+├ ○ /about
+├   /articles/[slug]
+│ └ ● /articles/__no-articles__
+├ ○ /consultation
+├ ○ /contact
+├ ○ /industries
+├ ○ /knowledge-centre
+├ ○ /privacy-policy
+├ ○ /robots.txt
+├ ○ /services
+├   /services/[slug]
+│ ├ ● /services/tax-advisory
+│ ├ ● /services/auditing
+│ ├ ● /services/bookkeeping-accounting
+│ └ ● [+8 more paths]
+├ ○ /sitemap.xml
+└ ○ /terms
+
+
+○  (Static)  prerendered as static content
+●  (SSG)     prerendered as static HTML (uses generateStaticParams)
+
+
+✔ static export in out/ (env: staging): _headers (22 rules), _redirects (20 redirects), 404 CSP as meta tag

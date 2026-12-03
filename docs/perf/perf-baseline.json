@@ -1,0 +1,686 @@
+{
+ "404.html@mobile": {
+  "requests": 22,
+  "bytes": {
+   "document": 12956,
+   "css": 571107,
+   "image": 313657,
+   "js": 18449,
+   "font": 254428,
+   "other": 564
+  },
+  "total": 1171161,
+  "thirdParty": [
+   "fonts.googleapis.com",
+   "fonts.gstatic.com"
+  ],
+  "lcpMs": 544,
+  "cls": 0.002
+ },
+ "about.html@mobile": {
+  "requests": 26,
+  "bytes": {
+   "document": 23104,
+   "css": 571107,
+   "image": 413006,
+   "js": 18449,
+   "font": 254428,
+   "other": 564
+  },
+  "total": 1280658,
+  "thirdParty": [
+   "fonts.googleapis.com",
+   "fonts.gstatic.com"
+  ],
+  "lcpMs": 432,
+  "cls": 0
+ },
+ "consultation.html@mobile": {
+  "requests": 24,
+  "bytes": {
+   "document": 26610,
+   "css": 571107,
+   "image": 339590,
+   "js": 18449,
+   "font": 254428,
+   "other": 564
+  },
+  "total": 1210748,
+  "thirdParty": [
+   "fonts.googleapis.com",
+   "fonts.gstatic.com"
+  ],
+  "lcpMs": 1080,
+  "cls": 0.006
+ },
+ "contact.html@mobile": {
+  "requests": 23,
+  "bytes": {
+   "document": 23419,
+   "css": 571107,
+   "image": 338185,
+   "js": 18449,
+   "font": 254428,
+   "other": 564
+  },
+  "total": 1206152,
+  "thirdParty": [
+   "fonts.googleapis.com",
+   "fonts.gstatic.com"
+  ],
+  "lcpMs": 1016,
+  "cls": 0
+ },
+ "index.html@mobile": {
+  "requests": 41,
+  "bytes": {
+   "document": 54776,
+   "css": 571107,
+   "image": 516909,
+   "js": 18449,
+   "font": 254428,
+   "other": 564
+  },
+  "total": 1416233,
+  "thirdParty": [
+   "fonts.googleapis.com",
+   "fonts.gstatic.com"
+  ],
+  "lcpMs": 288,
+  "cls": 0
+ },
+ "industries.html@mobile": {
+  "requests": 25,
+  "bytes": {
+   "document": 22342,
+   "css": 571107,
+   "image": 346768,
+   "js": 18449,
+   "font": 254428,
+   "other": 564
+  },
+  "total": 1213658,
+  "thirdParty": [
+   "fonts.googleapis.com",
+   "fonts.gstatic.com"
+  ],
+  "lcpMs": 288,
+  "cls": 0.001
+ },
+ "knowledge-centre.html@mobile": {
+  "requests": 24,
+  "bytes": {
+   "css": 571107,
+   "document": 15929,
+   "image": 339209,
+   "js": 18449,
+   "font": 254428,
+   "other": 564
+  },
+  "total": 1199686,
+  "thirdParty": [
+   "fonts.googleapis.com",
+   "fonts.gstatic.com"
+  ],
+  "lcpMs": 4932,
+  "cls": 0.013
+ },
+ "services.html@mobile": {
+  "requests": 23,
+  "bytes": {
+   "document": 25913,
+   "css": 571107,
+   "image": 338185,
+   "js": 18449,
+   "font": 254428,
+   "other": 564
+  },
+  "total": 1208646,
+  "thirdParty": [
+   "fonts.googleapis.com",
+   "fonts.gstatic.com"
+  ],
+  "lcpMs": 292,
+  "cls": 0
+ },
+ "services/auditing.html@mobile": {
+  "requests": 25,
+  "bytes": {
+   "document": 29216,
+   "css": 572100,
+   "image": 349418,
+   "js": 18449,
+   "font": 254444,
+   "other": 564
+  },
+  "total": 1224191,
+  "thirdParty": [
+   "fonts.googleapis.com",
+   "fonts.gstatic.com"
+  ],
+  "lcpMs": 244,
+  "cls": 0
+ },
+ "services/bookkeeping-accounting.html@mobile": {
+  "requests": 25,
+  "bytes": {
+   "document": 28913,
+   "css": 571107,
+   "image": 349418,
+   "js": 18449,
+   "font": 254428,
+   "other": 564
+  },
+  "total": 1222879,
+  "thirdParty": [
+   "fonts.googleapis.com",
+   "fonts.gstatic.com"
+  ],
+  "lcpMs": 240,
+  "cls": 0
+ },
+ "services/business-consulting.html@mobile": {
+  "requests": 25,
+  "bytes": {
+   "document": 28951,
+   "css": 572100,
+   "image": 348962,
+   "js": 18449,
+   "font": 254444,
+   "other": 564
+  },
+  "total": 1223470,
+  "thirdParty": [
+   "fonts.googleapis.com",
+   "fonts.gstatic.com"
+  ],
+  "lcpMs": 312,
+  "cls": 0
+ },
+ "services/company-secretarial.html@mobile": {
+  "requests": 25,
+  "bytes": {
+   "document": 28994,
+   "css": 571107,
+   "image": 349489,
+   "js": 18449,
+   "font": 254428,
+   "other": 564
+  },
+  "total": 1223031,
+  "thirdParty": [
+   "fonts.googleapis.com",
+   "fonts.gstatic.com"
+  ],
+  "lcpMs": 300,
+  "cls": 0
+ },
+ "services/employee-training.html@mobile": {
+  "requests": 25,
+  "bytes": {
+   "document": 28587,
+   "css": 571107,
+   "image": 349458,
+   "js": 18449,
+   "font": 254428,
+   "other": 564
+  },
+  "total": 1222593,
+  "thirdParty": [
+   "fonts.googleapis.com",
+   "fonts.gstatic.com"
+  ],
+  "lcpMs": 248,
+  "cls": 0
+ },
+ "services/erp-consulting.html@mobile": {
+  "requests": 25,
+  "bytes": {
+   "document": 28806,
+   "css": 571107,
+   "image": 349466,
+   "js": 18449,
+   "font": 254428,
+   "other": 564
+  },
+  "total": 1222820,
+  "thirdParty": [
+   "fonts.googleapis.com",
+   "fonts.gstatic.com"
+  ],
+  "lcpMs": 272,
+  "cls": 0
+ },
+ "services/financial-restructuring.html@mobile": {
+  "requests": 25,
+  "bytes": {
+   "document": 29035,
+   "css": 571107,
+   "image": 348962,
+   "js": 18449,
+   "font": 254428,
+   "other": 564
+  },
+  "total": 1222545,
+  "thirdParty": [
+   "fonts.googleapis.com",
+   "fonts.gstatic.com"
+  ],
+  "lcpMs": 248,
+  "cls": 0
+ },
+ "services/investment-analysis.html@mobile": {
+  "requests": 25,
+  "bytes": {
+   "document": 29477,
+   "css": 571107,
+   "image": 348962,
+   "js": 18449,
+   "font": 254428,
+   "other": 564
+  },
+  "total": 1222987,
+  "thirdParty": [
+   "fonts.googleapis.com",
+   "fonts.gstatic.com"
+  ],
+  "lcpMs": 264,
+  "cls": 0
+ },
+ "services/payroll-epf-etf.html@mobile": {
+  "requests": 25,
+  "bytes": {
+   "document": 28854,
+   "css": 571107,
+   "image": 349489,
+   "js": 18449,
+   "font": 254428,
+   "other": 564
+  },
+  "total": 1222891,
+  "thirdParty": [
+   "fonts.googleapis.com",
+   "fonts.gstatic.com"
+  ],
+  "lcpMs": 268,
+  "cls": 0
+ },
+ "services/project-management.html@mobile": {
+  "requests": 25,
+  "bytes": {
+   "document": 28858,
+   "css": 571107,
+   "image": 349466,
+   "js": 18449,
+   "font": 254428,
+   "other": 564
+  },
+  "total": 1222872,
+  "thirdParty": [
+   "fonts.googleapis.com",
+   "fonts.gstatic.com"
+  ],
+  "lcpMs": 244,
+  "cls": 0
+ },
+ "services/tax-advisory.html@mobile": {
+  "requests": 25,
+  "bytes": {
+   "document": 29002,
+   "css": 571107,
+   "image": 349438,
+   "js": 18449,
+   "font": 254428,
+   "other": 564
+  },
+  "total": 1222988,
+  "thirdParty": [
+   "fonts.googleapis.com",
+   "fonts.gstatic.com"
+  ],
+  "lcpMs": 396,
+  "cls": 0
+ },
+ "404.html@desktop": {
+  "requests": 23,
+  "bytes": {
+   "css": 571107,
+   "document": 12956,
+   "image": 324986,
+   "js": 18449,
+   "font": 254428,
+   "other": 564
+  },
+  "total": 1182490,
+  "thirdParty": [
+   "fonts.googleapis.com",
+   "fonts.gstatic.com"
+  ],
+  "lcpMs": 304,
+  "cls": 0.002
+ },
+ "about.html@desktop": {
+  "requests": 26,
+  "bytes": {
+   "document": 23104,
+   "css": 571107,
+   "image": 413006,
+   "js": 18449,
+   "font": 254428,
+   "other": 564
+  },
+  "total": 1280658,
+  "thirdParty": [
+   "fonts.googleapis.com",
+   "fonts.gstatic.com"
+  ],
+  "lcpMs": 332,
+  "cls": 0.004
+ },
+ "consultation.html@desktop": {
+  "requests": 24,
+  "bytes": {
+   "document": 26610,
+   "css": 571107,
+   "image": 339590,
+   "js": 18449,
+   "font": 254428,
+   "other": 564
+  },
+  "total": 1210748,
+  "thirdParty": [
+   "fonts.googleapis.com",
+   "fonts.gstatic.com"
+  ],
+  "lcpMs": 272,
+  "cls": 0
+ },
+ "contact.html@desktop": {
+  "requests": 23,
+  "bytes": {
+   "document": 23419,
+   "css": 571107,
+   "image": 338185,
+   "js": 18449,
+   "font": 254428,
+   "other": 564
+  },
+  "total": 1206152,
+  "thirdParty": [
+   "fonts.googleapis.com",
+   "fonts.gstatic.com"
+  ],
+  "lcpMs": 312,
+  "cls": 0.001
+ },
+ "index.html@desktop": {
+  "requests": 44,
+  "bytes": {
+   "document": 54776,
+   "css": 571107,
+   "image": 553036,
+   "js": 18449,
+   "font": 254428,
+   "other": 564
+  },
+  "total": 1452360,
+  "thirdParty": [
+   "fonts.googleapis.com",
+   "fonts.gstatic.com"
+  ],
+  "lcpMs": 332,
+  "cls": 0.001
+ },
+ "industries.html@desktop": {
+  "requests": 27,
+  "bytes": {
+   "document": 22342,
+   "css": 571107,
+   "image": 355347,
+   "js": 18449,
+   "font": 254428,
+   "other": 564
+  },
+  "total": 1222237,
+  "thirdParty": [
+   "fonts.googleapis.com",
+   "fonts.gstatic.com"
+  ],
+  "lcpMs": 5060,
+  "cls": 0.001
+ },
+ "knowledge-centre.html@desktop": {
+  "requests": 24,
+  "bytes": {
+   "document": 15929,
+   "css": 571107,
+   "image": 339209,
+   "js": 18449,
+   "font": 254428,
+   "other": 564
+  },
+  "total": 1199686,
+  "thirdParty": [
+   "fonts.googleapis.com",
+   "fonts.gstatic.com"
+  ],
+  "lcpMs": 240,
+  "cls": 0.001
+ },
+ "services.html@desktop": {
+  "requests": 23,
+  "bytes": {
+   "document": 25913,
+   "css": 571107,
+   "image": 338185,
+   "js": 18449,
+   "font": 254428,
+   "other": 564
+  },
+  "total": 1208646,
+  "thirdParty": [
+   "fonts.googleapis.com",
+   "fonts.gstatic.com"
+  ],
+  "lcpMs": 288,
+  "cls": 0.003
+ },
+ "services/auditing.html@desktop": {
+  "requests": 25,
+  "bytes": {
+   "document": 29216,
+   "css": 571107,
+   "image": 349418,
+   "js": 18449,
+   "font": 254428,
+   "other": 564
+  },
+  "total": 1223182,
+  "thirdParty": [
+   "fonts.googleapis.com",
+   "fonts.gstatic.com"
+  ],
+  "lcpMs": 248,
+  "cls": 0
+ },
+ "services/bookkeeping-accounting.html@desktop": {
+  "requests": 25,
+  "bytes": {
+   "document": 28913,
+   "css": 571107,
+   "image": 349418,
+   "js": 18449,
+   "font": 254428,
+   "other": 564
+  },
+  "total": 1222879,
+  "thirdParty": [
+   "fonts.googleapis.com",
+   "fonts.gstatic.com"
+  ],
+  "lcpMs": 304,
+  "cls": 0
+ },
+ "services/business-consulting.html@desktop": {
+  "requests": 25,
+  "bytes": {
+   "document": 28951,
+   "css": 571107,
+   "image": 348962,
+   "js": 18449,
+   "font": 254428,
+   "other": 564
+  },
+  "total": 1222461,
+  "thirdParty": [
+   "fonts.googleapis.com",
+   "fonts.gstatic.com"
+  ],
+  "lcpMs": 688,
+  "cls": 0.001
+ },
+ "services/company-secretarial.html@desktop": {
+  "requests": 25,
+  "bytes": {
+   "document": 28994,
+   "css": 571107,
+   "image": 349489,
+   "js": 18449,
+   "font": 254428,
+   "other": 564
+  },
+  "total": 1223031,
+  "thirdParty": [
+   "fonts.googleapis.com",
+   "fonts.gstatic.com"
+  ],
+  "lcpMs": 1684,
+  "cls": 0
+ },
+ "services/employee-training.html@desktop": {
+  "requests": 25,
+  "bytes": {
+   "document": 28587,
+   "css": 571107,
+   "image": 349458,
+   "js": 18449,
+   "font": 254428,
+   "other": 564
+  },
+  "total": 1222593,
+  "thirdParty": [
+   "fonts.googleapis.com",
+   "fonts.gstatic.com"
+  ],
+  "lcpMs": 816,
+  "cls": 0
+ },
+ "services/erp-consulting.html@desktop": {
+  "requests": 25,
+  "bytes": {
+   "document": 28806,
+   "css": 571107,
+   "image": 349466,
+   "js": 18449,
+   "font": 254428,
+   "other": 564
+  },
+  "total": 1222820,
+  "thirdParty": [
+   "fonts.googleapis.com",
+   "fonts.gstatic.com"
+  ],
+  "lcpMs": 660,
+  "cls": 0
+ },
+ "services/financial-restructuring.html@desktop": {
+  "requests": 25,
+  "bytes": {
+   "document": 29035,
+   "css": 571107,
+   "image": 348962,
+   "js": 18449,
+   "font": 254428,
+   "other": 564
+  },
+  "total": 1222545,
+  "thirdParty": [
+   "fonts.googleapis.com",
+   "fonts.gstatic.com"
+  ],
+  "lcpMs": 788,
+  "cls": 0
+ },
+ "services/investment-analysis.html@desktop": {
+  "requests": 25,
+  "bytes": {
+   "document": 29477,
+   "css": 571107,
+   "image": 348962,
+   "js": 18449,
+   "font": 254428,
+   "other": 564
+  },
+  "total": 1222987,
+  "thirdParty": [
+   "fonts.googleapis.com",
+   "fonts.gstatic.com"
+  ],
+  "lcpMs": 472,
+  "cls": 0
+ },
+ "services/payroll-epf-etf.html@desktop": {
+  "requests": 25,
+  "bytes": {
+   "document": 28854,
+   "css": 571107,
+   "image": 349489,
+   "js": 18449,
+   "font": 254428,
+   "other": 564
+  },
+  "total": 1222891,
+  "thirdParty": [
+   "fonts.googleapis.com",
+   "fonts.gstatic.com"
+  ],
+  "lcpMs": 528,
+  "cls": 0
+ },
+ "services/project-management.html@desktop": {
+  "requests": 25,
+  "bytes": {
+   "document": 28858,
+   "css": 571107,
+   "image": 349466,
+   "js": 18449,
+   "font": 254428,
+   "other": 564
+  },
+  "total": 1222872,
+  "thirdParty": [
+   "fonts.googleapis.com",
+   "fonts.gstatic.com"
+  ],
+  "lcpMs": 3904,
+  "cls": 0
+ },
+ "services/tax-advisory.html@desktop": {
+  "requests": 25,
+  "bytes": {
+   "document": 29002,
+   "css": 571107,
+   "image": 349438,
+   "js": 18449,
+   "font": 254428,
+   "other": 564
+  },
+  "total": 1222988,
+  "thirdParty": [
+   "fonts.googleapis.com",
+   "fonts.gstatic.com"
+  ],
+  "lcpMs": 592,
+  "cls": 0
+ }
+}

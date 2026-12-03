@@ -1,0 +1,9 @@
+
+ RUN  v5.1.1 C:/Users/LENOVO/Downloads/consen-finance-and-consulting-template-2026-09-06-08-56-04-utc/sdmc-nextjs
+
+
+ Test Files  18 passed (18)
+      Tests  211 passed (211)
+   Start at  12:02:23
+   Duration  7.02s (environment 47%, import 19%, tests 16%, setup 11%, transform 6%, worker 1%)
+

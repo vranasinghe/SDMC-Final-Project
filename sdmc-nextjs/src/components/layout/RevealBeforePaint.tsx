@@ -1,3 +1,5 @@
+import { REVEAL_SCRIPT } from '@/lib/security/inline';
+
 /**
  * M8 fix M8-D1 (layout shift). Some controls are `hidden` in the HTML because they only work with
  * JavaScript (no-JS visitors must not see dead buttons). sdmc.js revealed them on DOMContentLoaded,
@@ -6,11 +8,9 @@
  *
  * Placed IMMEDIATELY after such an element, this constant one-line script reveals it while the HTML
  * is parsed, before anything below it is painted. Without JavaScript it never runs, so the no-JS
- * page is unchanged. The production CSP allows it by hash (scripts/build.ts hashes every inline
- * script of every page). It never contains data, so it cannot inject anything.
+ * page is unchanged. The runtime CSP allows it by its fixed hash (src/lib/security/inline.ts,
+ * src/proxy.ts). It never contains data, so it cannot inject anything.
  */
-const REVEAL = 'document.currentScript.previousElementSibling.hidden=false';
-
 export function RevealBeforePaint() {
-  return <script dangerouslySetInnerHTML={{ __html: REVEAL }} />;
+  return <script dangerouslySetInnerHTML={{ __html: REVEAL_SCRIPT }} />;
 }

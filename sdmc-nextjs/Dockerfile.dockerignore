@@ -1,0 +1,18 @@
+# Build context = repository root (see Dockerfile). Allow-list: only what the build needs.
+*
+!sdmc/src/**
+!sdmc/build/asset-manifest.json
+!consenbuyerfile/consen/assets/css/bootstrap.min.css
+!sdmc-nextjs/**
+sdmc-nextjs/node_modules
+sdmc-nextjs/.next
+sdmc-nextjs/.data
+sdmc-nextjs/.generated
+sdmc-nextjs/src/generated
+sdmc-nextjs/public/assets
+sdmc-nextjs/test-results
+sdmc-nextjs/playwright-report
+sdmc-nextjs/.env
+sdmc-nextjs/.env.*
+!sdmc-nextjs/.env.example
+**/__pycache__

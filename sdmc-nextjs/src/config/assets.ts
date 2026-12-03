@@ -38,18 +38,8 @@ export const STYLESHEETS = [
   '/assets/css/sdmc-photography.css',
 ] as const;
 
-/**
- * Production static export only (decision P-1 (a), M8): every stylesheet above, in this order,
- * purged and bundled into ONE file by scripts/build-export.ts — the static site's production step
- * (sdmc/tools/optimise-css.py), ported. Staging builds keep the separate files, as the static
- * staging build does.
- */
-export const CSS_BUNDLE = '/assets/css/site.min.css';
-
-/** True while scripts/build-export.ts renders the bundled production pages (internal build flag). */
-export function cssBundleBuild(): boolean {
-  return process.env.SDMC_CSS_BUNDLE === '1';
-}
+/** The icon-font subset (also loaded by the admin panel, whose pickers show these glyphs). */
+export const ICON_STYLESHEET = STYLESHEETS[1];
 
 /** Fonts preloaded on every page (head.html). */
 export const FONT_PRELOADS = ['/assets/fonts/rubik-var-latin.woff2', '/assets/fonts/fira-sans-700-latin.woff2'] as const;

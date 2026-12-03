@@ -1,0 +1,42 @@
+{
+  "method": "Fresh browser context per page; DPR 1; resource timing wire transfer includes response headers; first viewport recorded before scrolling; screenshots after every lazy image decoded. Local unthrottled, not field data.",
+  "results": {
+    "index.html@375": {
+      "firstViewport": {
+        "transferBytes": 508242,
+        "encodedBodyBytes": 495642,
+        "decodedBodyBytes": 964794,
+        "imageTransferBytes": 247152
+      },
+      "probes": {
+        "broken": [],
+        "missingAlt": [],
+        "photos": [],
+        "overflow": false,
+        "highPriority": 0
+      },
+      "javascriptErrors": [],
+      "failedRequests": [],
+      "thirdPartyHosts": []
+    },
+    "index.html@1440": {
+      "firstViewport": {
+        "transferBytes": 539170,
+        "encodedBodyBytes": 525670,
+        "decodedBodyBytes": 994822,
+        "imageTransferBytes": 278080
+      },
+      "probes": {
+        "broken": [],
+        "missingAlt": [],
+        "photos": [],
+        "overflow": false,
+        "highPriority": 0
+      },
+      "javascriptErrors": [],
+      "failedRequests": [],
+      "thirdPartyHosts": []
+    }
+  },
+  "failures": []
+}

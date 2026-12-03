@@ -1,10 +1,10 @@
 import { render } from '@testing-library/react';
 import { renderServer } from './server';
 import { describe, expect, it } from 'vitest';
-import { getAllServices, getContact, getContent, getRelatedServices, getServiceCategories } from '@/config';
+import { getAllServices, getContact, getStaticContent, getRelatedServices, getServiceCategories } from '@/config';
 import { ServiceDetail, ServicesCatalogue } from '@/modules/services';
 
-const c = getContent();
+const c = getStaticContent();
 const categories = getServiceCategories(c);
 const services = getAllServices(c);
 

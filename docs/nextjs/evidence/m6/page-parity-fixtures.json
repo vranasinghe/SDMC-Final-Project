@@ -1,0 +1,158 @@
+{
+ "threshold_pct": 0.0,
+ "structure": [
+  {
+   "page": "index.html",
+   "route": "/",
+   "identical": true,
+   "differences": {}
+  },
+  {
+   "page": "knowledge-centre.html",
+   "route": "/knowledge-centre",
+   "identical": true,
+   "differences": {}
+  },
+  {
+   "page": "articles/fixture-organising-business-records.html",
+   "route": "/articles/fixture-organising-business-records",
+   "identical": true,
+   "differences": {}
+  },
+  {
+   "page": "articles/fixture-payroll-records.html",
+   "route": "/articles/fixture-payroll-records",
+   "identical": true,
+   "differences": {}
+  },
+  {
+   "page": "articles/fixture-preparing-for-a-consultation.html",
+   "route": "/articles/fixture-preparing-for-a-consultation",
+   "identical": true,
+   "differences": {}
+  }
+ ],
+ "visual": [
+  {
+   "page": "index.html",
+   "width": 375,
+   "diff_pct": 0.0,
+   "diff_px": 4,
+   "height_original": 22257,
+   "height_next": 22257
+  },
+  {
+   "page": "knowledge-centre.html",
+   "width": 375,
+   "diff_pct": 0.0,
+   "diff_px": 0,
+   "height_original": 3563,
+   "height_next": 3563
+  },
+  {
+   "page": "articles/fixture-organising-business-records.html",
+   "width": 375,
+   "diff_pct": 0.0,
+   "diff_px": 0,
+   "height_original": 3950,
+   "height_next": 3950
+  },
+  {
+   "page": "articles/fixture-payroll-records.html",
+   "width": 375,
+   "diff_pct": 0.0,
+   "diff_px": 0,
+   "height_original": 3728,
+   "height_next": 3728
+  },
+  {
+   "page": "articles/fixture-preparing-for-a-consultation.html",
+   "width": 375,
+   "diff_pct": 0.0,
+   "diff_px": 0,
+   "height_original": 3906,
+   "height_next": 3906
+  },
+  {
+   "page": "index.html",
+   "width": 768,
+   "diff_pct": 0.0,
+   "diff_px": 0,
+   "height_original": 17118,
+   "height_next": 17118
+  },
+  {
+   "page": "knowledge-centre.html",
+   "width": 768,
+   "diff_pct": 0.0,
+   "diff_px": 0,
+   "height_original": 2630,
+   "height_next": 2630
+  },
+  {
+   "page": "articles/fixture-organising-business-records.html",
+   "width": 768,
+   "diff_pct": 0.0,
+   "diff_px": 0,
+   "height_original": 3092,
+   "height_next": 3092
+  },
+  {
+   "page": "articles/fixture-payroll-records.html",
+   "width": 768,
+   "diff_pct": 0.0,
+   "diff_px": 0,
+   "height_original": 2825,
+   "height_next": 2825
+  },
+  {
+   "page": "articles/fixture-preparing-for-a-consultation.html",
+   "width": 768,
+   "diff_pct": 0.0,
+   "diff_px": 0,
+   "height_original": 2988,
+   "height_next": 2988
+  },
+  {
+   "page": "index.html",
+   "width": 1440,
+   "diff_pct": 0.0,
+   "diff_px": 0,
+   "height_original": 12705,
+   "height_next": 12705
+  },
+  {
+   "page": "knowledge-centre.html",
+   "width": 1440,
+   "diff_pct": 0.0,
+   "diff_px": 0,
+   "height_original": 2064,
+   "height_next": 2064
+  },
+  {
+   "page": "articles/fixture-organising-business-records.html",
+   "width": 1440,
+   "diff_pct": 0.0,
+   "diff_px": 0,
+   "height_original": 2186,
+   "height_next": 2186
+  },
+  {
+   "page": "articles/fixture-payroll-records.html",
+   "width": 1440,
+   "diff_pct": 0.0,
+   "diff_px": 0,
+   "height_original": 2212,
+   "height_next": 2212
+  },
+  {
+   "page": "articles/fixture-preparing-for-a-consultation.html",
+   "width": 1440,
+   "diff_pct": 0.0,
+   "diff_px": 0,
+   "height_original": 2186,
+   "height_next": 2186
+  }
+ ],
+ "failures": 1
+}

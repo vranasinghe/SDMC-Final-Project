@@ -1,0 +1,86 @@
+{
+ "threshold_pct": 0.0,
+ "structure": [
+  {
+   "page": "index.html",
+   "route": "/",
+   "identical": true,
+   "differences": {}
+  }
+ ],
+ "visual": [
+  {
+   "page": "index.html",
+   "width": 320,
+   "diff_pct": 0.0,
+   "diff_px": 0,
+   "height_original": 22572,
+   "height_next": 22572
+  },
+  {
+   "page": "index.html",
+   "width": 375,
+   "diff_pct": 0.0,
+   "diff_px": 0,
+   "height_original": 22162,
+   "height_next": 22162
+  },
+  {
+   "page": "index.html",
+   "width": 390,
+   "diff_pct": 0.0,
+   "diff_px": 0,
+   "height_original": 22030,
+   "height_next": 22030
+  },
+  {
+   "page": "index.html",
+   "width": 576,
+   "diff_pct": 0.0,
+   "diff_px": 0,
+   "height_original": 23020,
+   "height_next": 23020
+  },
+  {
+   "page": "index.html",
+   "width": 768,
+   "diff_pct": 0.0,
+   "diff_px": 0,
+   "height_original": 17020,
+   "height_next": 17020
+  },
+  {
+   "page": "index.html",
+   "width": 992,
+   "diff_pct": 0.0,
+   "diff_px": 0,
+   "height_original": 12763,
+   "height_next": 12763
+  },
+  {
+   "page": "index.html",
+   "width": 1024,
+   "diff_pct": 0.0,
+   "diff_px": 0,
+   "height_original": 12765,
+   "height_next": 12765
+  },
+  {
+   "page": "index.html",
+   "width": 1440,
+   "diff_pct": 0.0,
+   "diff_px": 0,
+   "height_original": 12866,
+   "height_next": 12866
+  },
+  {
+   "page": "index.html",
+   "width": 1920,
+   "diff_pct": 0.0,
+   "diff_px": 0,
+   "height_original": 12866,
+   "height_next": 12866
+  }
+ ],
+ "failures": 0
+}
